@@ -1,0 +1,161 @@
+{
+  "name": "BIMConnectors",
+  "kind": "interface",
+  "file": "BIMConnectors.cs",
+  "summary": "BIMConnectors object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "BIMConnector",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "BIMConnectorDefinition",
+          "name": "Definition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new BIMConnector.&amp;nbsp;The type of connector definition supplied will determine the type of connector created.&amp;nbsp;The new BIMConnector is returned."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCableTrayConnectorDefinition",
+      "return_type": "BIMCableTrayConnectorDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        },
+        {
+          "type": "BIMConnectorShapeEnum",
+          "name": "ConnectorShape"
+        }
+      ],
+      "summary": "Method that creates a new cable tray connector definition.&amp;nbsp;The created definition object defines the inputs to create a cable tray connector and is used as input to the Add method of the BIMConnectors object to create a new connector."
+    },
+    {
+      "kind": "method",
+      "name": "CreateConduitConnectorDefinition",
+      "return_type": "BIMConduitConnectorDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        },
+        {
+          "type": "BIMConnectorShapeEnum",
+          "name": "ConnectorShape"
+        }
+      ],
+      "summary": "Method that creates a new conduit connector definition.&amp;nbsp;The created definition object defines the inputs to create a conduit connector and is used as input to the Add method of the BIMConnectors object to create a new conduit connector."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDuctConnectorDefinition",
+      "return_type": "BIMDuctConnectorDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        },
+        {
+          "type": "BIMConnectorShapeEnum",
+          "name": "ConnectorShape"
+        }
+      ],
+      "summary": "Method that creates a new duct connector definition.&amp;nbsp;The created definition object defines the inputs to create a duct connector and is used as input to the Add method of the BIMConnectors object to create a new connector."
+    },
+    {
+      "kind": "method",
+      "name": "CreateElectricalConnectorDefinition",
+      "return_type": "BIMElectricalConnectorDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        }
+      ],
+      "summary": "Method that creates a new electrical connector definition.&amp;nbsp;The created definition object defines the inputs to create a electrical connector and is used as input to the Add method of the BIMConnectors object to create a new connector."
+    },
+    {
+      "kind": "method",
+      "name": "CreatePipeConnectorDefinition",
+      "return_type": "BIMPipeConnectorDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        },
+        {
+          "type": "BIMConnectorShapeEnum",
+          "name": "ConnectorShape"
+        }
+      ],
+      "summary": "Method that creates a new pipe connector definition.&amp;nbsp;The created definition object defines the inputs to create a pipe connector and is used as input to the Add method of the BIMConnectors object to create a new connector."
+    },
+    {
+      "kind": "method",
+      "name": "get_Item",
+      "return_type": "BIMConnector",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

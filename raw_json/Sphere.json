@@ -1,0 +1,93 @@
+{
+  "name": "Sphere",
+  "kind": "interface",
+  "file": "Sphere.cs",
+  "summary": "The Sphere object. The object created is a transient mathematical object and is not displayed graphically.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetSphereData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Get the data defining this sphere."
+    },
+    {
+      "kind": "method",
+      "name": "PutSphereData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that sets the data defining this sphere."
+    },
+    {
+      "kind": "property",
+      "name": "CenterPoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the center of the sphere."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the radius of the sphere."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "SurfaceEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the surface evaluator for this sphere."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Sphere",
+      "params": [],
+      "summary": "Creates a copy of this Sphere object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Sphere object."
+    }
+  ]
+}

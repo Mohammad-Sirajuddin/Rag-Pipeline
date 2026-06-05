@@ -1,0 +1,126 @@
+{
+  "name": "RevisionCloud",
+  "kind": "interface",
+  "file": "RevisionCloud.cs",
+  "summary": "RevisionCloud Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Gets the Attribute Sets collection on this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "method",
+      "name": "CopyTo",
+      "return_type": "RevisionCloud",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Sheet",
+          "name": "TargetSheet"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "NewName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Position"
+        }
+      ],
+      "summary": "Method that copies the revision cloud to specified sheet."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "RevisionCloudDefinition",
+      "is_readonly": false,
+      "summary": "Gets and sets the RevisionCloudDefinition object associated with this revision cloud."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the RevisionCloud."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the name of the RevisionCloud."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the revision cloud on the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Returns a Box2d object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "Sketch",
+      "return_type": "DrawingSketch",
+      "is_readonly": true,
+      "summary": "Returns the associative DrawingSketch object."
+    }
+  ]
+}

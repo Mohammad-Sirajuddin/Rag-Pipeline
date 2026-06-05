@@ -1,0 +1,95 @@
+{
+  "name": "ModelCompositeAnnotations",
+  "kind": "interface",
+  "file": "ModelCompositeAnnotations.cs",
+  "summary": "The ModelCompositeAnnotations collection object provides access to all of the annotation groups in a part or assembly.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelCompositeAnnotation",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelCompositeAnnotation",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelCompositeAnnotationDefinition",
+          "name": "Definition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ClientId"
+        }
+      ],
+      "summary": "Adds a new ModelCompositeAnnotation object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ModelCompositeAnnotationDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelAnnotation",
+          "name": "BaseAnnotation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AnnotationType"
+        }
+      ],
+      "summary": "Creates a model composite annotation definition."
+    }
+  ]
+}

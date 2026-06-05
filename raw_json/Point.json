@@ -1,0 +1,169 @@
+{
+  "name": "Point",
+  "kind": "interface",
+  "file": "Point.cs",
+  "summary": "The Point object. The object is a transient mathematical object and is not displayed graphically. For more information see the Transient Geometry article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetPointData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Get the data defining this point."
+    },
+    {
+      "kind": "method",
+      "name": "PutPointData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Method that sets the data defining this point."
+    },
+    {
+      "kind": "property",
+      "name": "X",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write proerty that gets and sets the X coordinate value."
+    },
+    {
+      "kind": "property",
+      "name": "Y",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write proerty that gets and sets the Y coordinate value."
+    },
+    {
+      "kind": "property",
+      "name": "Z",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write proerty that gets and sets the Z coordinate value."
+    },
+    {
+      "kind": "method",
+      "name": "TransformBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        }
+      ],
+      "summary": "Transform this point by the specified matrix."
+    },
+    {
+      "kind": "method",
+      "name": "TranslateBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Vector"
+        }
+      ],
+      "summary": "Translate this point by the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "DistanceTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        }
+      ],
+      "summary": "Determine the distance between this point and the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "VectorTo",
+      "return_type": "Vector",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        }
+      ],
+      "summary": "Gets the vector of translation between this point and the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "IsEqualTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compares this point for equality with the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Point",
+      "params": [],
+      "summary": "Creates a copy of this Point object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Point object."
+    }
+  ]
+}

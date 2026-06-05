@@ -1,0 +1,281 @@
+{
+  "name": "IRxTranslatorAddInServer2",
+  "kind": "interface",
+  "file": "IRxTranslatorAddInServer2.cs",
+  "summary": "",
+  "inherits": [
+    "IRxTranslatorAddInServer"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "IRxApplicationAddInSite",
+          "name": "pAddInSite"
+        },
+        {
+          "type": "[ComAliasName(\"Inventor.BooleanType\")",
+          "name": ""
+        },
+        {
+          "type": "sbyte",
+          "name": "FirstTime"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Deactivate",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ExecuteCommand",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "CommandID"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Automation",
+      "return_type": "new object",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_HasOpenOptions",
+      "return_type": "sbyte",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "DefaultOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowOpenOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "ChosenOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Open",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "object",
+          "name": "TargetObject"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_HasSaveCopyAsOptions",
+      "return_type": "sbyte",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IUnknown)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "DefaultOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowSaveCopyAsOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IUnknown)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "ChosenOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SaveCopyAs",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IUnknown)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "TargetData"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetThumbnail",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": "FlatPunchResult",
+  "kind": "interface",
+  "file": "FlatPunchResult.cs",
+  "summary": "The FlatPunchResult object represents a single punch instance in the flat. A punch instance can result from a punch tool feature placed either in the folded model or in the flat pattern. A punch tool feature may define multiple punches, and every one of the resulting punch instances is represented by a FlatPunchResult object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "FlatPattern",
+      "is_readonly": true,
+      "summary": "Property that returns the parent FlatPattern object."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns a string that uniquely identifies a punch instance within the flat pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns the faces in the flat pattern that belong to the punch result. This property returns Nothing if punch representation is not formed feature representation."
+    },
+    {
+      "kind": "property",
+      "name": "SketchRepresentationEdges",
+      "return_type": "Edges",
+      "is_readonly": true,
+      "summary": "Property that returns the edges in the flat pattern that belong to the punch result. The property will return Nothing if the punch tool feature that resulted in this punch result does not have a sketch-based alternate representation defined for it."
+    },
+    {
+      "kind": "property",
+      "name": "PunchId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the Id associated with the punch result. This is the Id assigned during creation of the punch feature and is the same for all instances of a punch feature."
+    },
+    {
+      "kind": "property",
+      "name": "IsDirectionUp",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that whether the direction of the punch is up or down."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns a Point indicating the position of the punch instance in the flat pattern. This property may return Nothing if this information is not available."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns an angle value indicating the punch orientation. This property may return an error if this information is not available."
+    },
+    {
+      "kind": "property",
+      "name": "HasDepth",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether there is a depth value associated with this punch result."
+    },
+    {
+      "kind": "property",
+      "name": "Depth",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the depth of the punch."
+    },
+    {
+      "kind": "property",
+      "name": "FoldedPosition",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns a Point indicating the position of the punch instance in the folded model."
+    },
+    {
+      "kind": "property",
+      "name": "FoldedAngle",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns an angle value indicating the punch orientation in the folded model."
+    },
+    {
+      "kind": "property",
+      "name": "IsPunchSuppressed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the punch feature that resulted in this punch result is currently suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "IsPunchAfterStopNode",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the punch feature that resulted in this punch result is currently after the stop node."
+    }
+  ]
+}

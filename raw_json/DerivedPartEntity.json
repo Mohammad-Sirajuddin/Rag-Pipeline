@@ -1,0 +1,30 @@
+{
+  "name": "DerivedPartEntity",
+  "kind": "interface",
+  "file": "DerivedPartEntity.cs",
+  "summary": "The DerivedPartEntity object contains the information associated with an entity being derived.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ReferencedEntity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the entity in the part document. This can be used to perform additional queries to help to determine whether to include this entity or not."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeEntity",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DeriveStatus",
+      "return_type": "DerivedComponentOptionEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the derive status for this entity."
+    }
+  ]
+}

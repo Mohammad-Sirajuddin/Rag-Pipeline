@@ -1,0 +1,86 @@
+{
+  "name": "BrowserNodeDefinition",
+  "kind": "interface",
+  "file": "BrowserNodeDefinition.cs",
+  "summary": "The BrowserNodeDefinition object contains the definition of a node in the browser.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": "Property that returns the owning of this BrowserNodeDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "BuiltIn",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the node is a standard Autodesk Inventor node or not."
+    },
+    {
+      "kind": "property",
+      "name": "Label",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that gets the label of the BrowserNode. This is the string that is displayed to the user. In the case of BuiltIns, this Label is really a reflection of the corresponding name held by the underlying data - for example, a Sketch or a WorkPlane object. In order to set the Label of a ClientBrowserNodeDefinition, see SetLabel on that object."
+    },
+    {
+      "kind": "property",
+      "name": "StateIconToolTipText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets state icon tool tip text on a existing definition object."
+    },
+    {
+      "kind": "property",
+      "name": "ToolTipText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets tool tip text on a existing definition object."
+    },
+    {
+      "kind": "property",
+      "name": "Transient",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DebugInfo",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayState",
+      "return_type": "BrowserNodeDisplayStateEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the display state of browsernodes that use this definition."
+    },
+    {
+      "kind": "property",
+      "name": "AdditionalDisplayState",
+      "return_type": "BrowserNodeDisplayStateEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the additional display state of browsernodes that use this definition."
+    },
+    {
+      "kind": "property",
+      "name": "AdditionalStateIconToolTipText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets additional state icon tool tip text on a existing definition object."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

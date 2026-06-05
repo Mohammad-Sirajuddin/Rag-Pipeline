@@ -1,0 +1,109 @@
+{
+  "name": "iFeatureTableColumn",
+  "kind": "interface",
+  "file": "iFeatureTableColumn.cs",
+  "summary": "The iFeatureTableColumn object represents a single column of a table associated with a table driven iFeature.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "iFeatureTable",
+      "is_readonly": true,
+      "summary": "Property that returns the parent iFeatureTable."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of rows in the column."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "iFeatureTableCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayHeading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the heading of the column as seen in the iFeature author command."
+    },
+    {
+      "kind": "property",
+      "name": "FormattedHeading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the heading of the column in XML format."
+    },
+    {
+      "kind": "property",
+      "name": "Heading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the heading of the column in XML format."
+    },
+    {
+      "kind": "property",
+      "name": "Index",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the index of this column within the iFeatureTableColumns collection where the first column has an index of 1."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Key",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the key order for the column."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the column from the table."
+    },
+    {
+      "kind": "property",
+      "name": "CustomColumn",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this is a custom parameter column."
+    },
+    {
+      "kind": "property",
+      "name": "CustomIncrement",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the increment value for custom parameter column."
+    },
+    {
+      "kind": "property",
+      "name": "CustomRangeMaximum",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the maximum value for a custom parameter column."
+    },
+    {
+      "kind": "property",
+      "name": "CustomRangeMinimum",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the minimum value for a custom parameter column."
+    }
+  ]
+}

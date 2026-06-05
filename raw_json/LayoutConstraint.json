@@ -1,0 +1,100 @@
+{
+  "name": "LayoutConstraint",
+  "kind": "interface",
+  "file": "LayoutConstraint.cs",
+  "summary": "The LayoutConstraint object represents a layout constraint within an assembly.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the displayable name of this constraint."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "XYFlushConstraint",
+      "return_type": "FlushConstraint",
+      "is_readonly": true,
+      "summary": "Property that returns the flush constraint that defines the XY plane of the layout constraint."
+    },
+    {
+      "kind": "property",
+      "name": "XZFlushConstraint",
+      "return_type": "FlushConstraint",
+      "is_readonly": true,
+      "summary": "Property that returns the flush constraint that defines the XZ plane of the layout constraint."
+    },
+    {
+      "kind": "property",
+      "name": "YZFlushConstraint",
+      "return_type": "FlushConstraint",
+      "is_readonly": true,
+      "summary": "Property that returns the flush constraint that defines the YZ plane of the layout constraint."
+    },
+    {
+      "kind": "property",
+      "name": "ZAngleConstraint",
+      "return_type": "AngleConstraint",
+      "is_readonly": true,
+      "summary": "Property that returns the angle constraint that defines the rotation about the Z axis of the layout constraint."
+    }
+  ]
+}

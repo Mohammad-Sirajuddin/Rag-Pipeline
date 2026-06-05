@@ -1,0 +1,105 @@
+{
+  "name": "PropertySets",
+  "kind": "interface",
+  "file": "PropertySets.cs",
+  "summary": "Object that manages the collection of objects and provides the ability to add new property sets to the collection. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PropertySet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InternalName"
+        }
+      ],
+      "summary": "Adds a new PropertySet. The new set's FMTID can be optionally provided (as a string)."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PropertySet",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RefreshFromFile",
+      "return_type": "void",
+      "params": [],
+      "summary": "Refresh all of the Properties in each of the PropertySets from the File. The 'dirty' flags are reset and any edits are lost. Please note that this method is available in Apprentice only."
+    },
+    {
+      "kind": "method",
+      "name": "FlushToFile",
+      "return_type": "void",
+      "params": [],
+      "summary": "Flush all of the Properties in each of the PropertySets onto the file. The 'dirty' flags are reset. Please note that this method is available in Apprentice only."
+    },
+    {
+      "kind": "property",
+      "name": "Dirty",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns a Boolean flag that indicates whether any of the Properties have been edited, deleted or created."
+    },
+    {
+      "kind": "method",
+      "name": "PropertySetExists",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PropertySetName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PropertySet"
+        }
+      ],
+      "summary": "Function that returns a Boolean to indicate whether a PropertySet with the specified name exists in the PropertySets collection."
+    }
+  ]
+}

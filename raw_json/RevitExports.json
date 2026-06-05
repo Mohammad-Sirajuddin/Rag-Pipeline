@@ -1,0 +1,62 @@
+{
+  "name": "RevitExports",
+  "kind": "interface",
+  "file": "RevitExports.cs",
+  "summary": "RevitExports Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "RevitExport",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RevitExportDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new Revit model using the information supplied by the input RevitExportDefinition object. If RevitExportDefinition.EnableUpdating is set to True, the new RevitExport is returned and a browser node will for it."
+    },
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "RevitExportDefinition",
+      "params": [],
+      "summary": "Method that creates a new RevitExportDefinition. The returned definition provides control over the selection of components to be exported, the simplification options to be applied, and aspects of the exact format of the resulting Revit model."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RevitExport",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

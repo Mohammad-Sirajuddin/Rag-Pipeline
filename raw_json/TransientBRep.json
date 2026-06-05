@@ -1,0 +1,427 @@
+{
+  "name": "TransientBRep",
+  "kind": "interface",
+  "file": "TransientBRep.cs",
+  "summary": "The TransientBRep object is used to create and manipulate B-Rep objects within a transient space.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateSilhouetteCurve",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "ViewDirection"
+        },
+        {
+          "type": "bool",
+          "name": "ReturnCoincidentSilhouettes"
+        }
+      ],
+      "summary": "Method that calculates the silhouette curve geometry for a given face as viewed from a given direction."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSolidCylinderCone",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "BottomPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "TopPoint"
+        },
+        {
+          "type": "double",
+          "name": "BottomMajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "BottomMinorRadius"
+        },
+        {
+          "type": "double",
+          "name": "TopMajorRadius"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MajorAxisPosition"
+        }
+      ],
+      "summary": "Method that create a solid cylinder or cone."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSolidSphere",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Center"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that create a solid sphere."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSolidTorus",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Center"
+        },
+        {
+          "type": "double",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "MinorRadius"
+        }
+      ],
+      "summary": "Method that creates a solid torus."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSolidBlock",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Box",
+          "name": "Box"
+        }
+      ],
+      "summary": "Method that creates a solid box."
+    },
+    {
+      "kind": "method",
+      "name": "DoBoolean",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "BlankBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "ToolBody"
+        },
+        {
+          "type": "BooleanTypeEnum",
+          "name": "BooleanType"
+        }
+      ],
+      "summary": "Method that performs the specified Boolean operation between the blank and tool bodies."
+    },
+    {
+      "kind": "method",
+      "name": "Transform",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "SurfaceBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Transform"
+        }
+      ],
+      "summary": "Method that transforms the input SurfaceBody."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that creates a copy of the input SurfaceBody, Face, or Edge object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateIntersectionWithPlane",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "Body"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Plane",
+          "name": "Plane"
+        }
+      ],
+      "summary": "Method that intersects a body with a plane."
+    },
+    {
+      "kind": "method",
+      "name": "DeleteFaces",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Faces"
+        },
+        {
+          "type": "bool",
+          "name": "DeleteSpecifiedFaces"
+        }
+      ],
+      "summary": "Method that modifies an existing transient surface body by deleting specified faces."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSurfaceBodyDefinition",
+      "return_type": "SurfaceBodyDefinition",
+      "params": [],
+      "summary": "Method that creates a new SurfaceBodyDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "ReadFromFile",
+      "return_type": "SurfaceBodies",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Method that creates one or more new SurfaceBody objects based on the content of the input file. A SurfaceBodies collection is returned that can contain one or more SurfaceBody object."
+    },
+    {
+      "kind": "property",
+      "name": "ApplicationUtilities",
+      "return_type": "ApplicationUtilities",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateRuledSurface",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Wire",
+          "name": "SectionOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Wire",
+          "name": "SectionTwo"
+        }
+      ],
+      "summary": "Method that creates a ruled surface between the two sections."
+    },
+    {
+      "kind": "method",
+      "name": "WriteToFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Bodies"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Format"
+        }
+      ],
+      "summary": "Writes out the specified bodies as a file."
+    },
+    {
+      "kind": "method",
+      "name": "ImprintBodies",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "InputBodyOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "InputBodyTwo"
+        },
+        {
+          "type": "bool",
+          "name": "ImprintCoincidentEdges"
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "OutputBodyOne"
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "OutputBodyTwo"
+        },
+        {
+          "type": "Faces",
+          "name": "BodyOneOverlappingFaces"
+        },
+        {
+          "type": "Faces",
+          "name": "BodyTwoOverlappingFaces"
+        },
+        {
+          "type": "Edges",
+          "name": "BodyOneOverlappingEdges"
+        },
+        {
+          "type": "Edges",
+          "name": "BodyTwoOverlappingEdges"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Method that finds regions of faces on two bodies which overlap and creates new bodies where the faces are split at the edges of the overlaps. This does not modify the original bodies but creates new transient bodies that contain the imprints."
+    },
+    {
+      "kind": "method",
+      "name": "GetIdenticalBodies",
+      "return_type": "ObjectCollection",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "InputSurfaceBodies"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that find the identical SurfaceBody objects in a SurfaceBody objects collection. In the return value, all the identical surface bodies will be placed in the same ObjectCollection."
+    }
+  ]
+}

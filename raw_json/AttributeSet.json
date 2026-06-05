@@ -1,0 +1,214 @@
+{
+  "name": "AttributeSet",
+  "kind": "interface",
+  "file": "AttributeSet.cs",
+  "summary": "The AttributeSet object provides the ability to create new attributes and access existing attributes. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Attribute Set."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of attributes within this attribute set."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Attribute",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "Attribute",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AttributeName"
+        },
+        {
+          "type": "ValueTypeEnum",
+          "name": "ValueType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Value"
+        }
+      ],
+      "summary": "Method that creates a new attribute in the attribute set. The created Attribute object is returned."
+    },
+    {
+      "kind": "property",
+      "name": "CopyWithOwner",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets the Boolean flag that controls the behavior of whether this set will copied onto this Inventor Object's copy."
+    },
+    {
+      "kind": "property",
+      "name": "Copy",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets the Boolean flag that indicates whether this set was created as a result of a operation that copied the owner Inventor Object."
+    },
+    {
+      "kind": "method",
+      "name": "get_NameIsUsed",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AttributeName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this AttributeSet."
+    },
+    {
+      "kind": "property",
+      "name": "DataIO",
+      "return_type": "DataIO",
+      "is_readonly": true,
+      "summary": "Property that returns the object that allows you to write the contents of the AttributeSet as XML. The DataIO object returned supports the WriteDataToFile method with the format \"XML.\" The AttributeSet name is used as a tag name in the XML data. Because of this, the name must be a valid XML tag name. This means it must begin with a letter and can contain the following characters '_', '-', '.'. Spaces are not allowed."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Transient",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean flag indicating whether this Attribute set is transient. (Meaning it is available only during this session)."
+    },
+    {
+      "kind": "method",
+      "name": "CopyTo",
+      "return_type": "AttributeSet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Object"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Copies the Attribute Set to another object. Returns reference to the copied Attribute Set."
+    },
+    {
+      "kind": "method",
+      "name": "AddAttributes",
+      "return_type": "AttributesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AttributeNames"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "ValueTypeEnum",
+          "name": "ValueTypes"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Values"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

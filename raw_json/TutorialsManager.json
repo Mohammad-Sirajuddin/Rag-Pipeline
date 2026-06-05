@@ -1,0 +1,207 @@
+{
+  "name": "TutorialsManager",
+  "kind": "interface",
+  "file": "TutorialsManager.cs",
+  "summary": "The TutorialsManager provides functions for tutorials.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "ShowTutorialCommandIndicator",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "CommandID"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowTutorialCommandIndicatorWithStyles",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "CommandID"
+        },
+        {
+          "type": "ColorStyleEnum",
+          "name": "Color"
+        },
+        {
+          "type": "ShapeStyleEnum",
+          "name": "Shape"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ClearTutorialCommandIndicator",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowTutorialHotspot",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AttibuteNAME"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ClearTutorialHotspot",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayBuiltInTutorials",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PlayVideo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "VideoPath"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "FlushDocument",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FilePath"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "SceneDoc"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowTutorialBrowserIndicator",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "BrowserNodeFullPath"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowTutorialBrowserIndicatorWithStyles",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "BrowserNodeFullPath"
+        },
+        {
+          "type": "ColorStyleEnum",
+          "name": "Color"
+        },
+        {
+          "type": "ShapeStyleEnum",
+          "name": "Shape"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ClearTutorialBrowserIndicator",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InTutorialRecordStatus",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetDocumentTabTutorialColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "DocumentObject"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

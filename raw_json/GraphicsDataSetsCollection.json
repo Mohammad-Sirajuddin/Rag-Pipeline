@@ -1,0 +1,91 @@
+{
+  "name": "GraphicsDataSetsCollection",
+  "kind": "interface",
+  "file": "GraphicsDataSetsCollection.cs",
+  "summary": "The ClientGraphicsCollection object allows you to create new objects and supports access to existing GraphicsDataSets objects. See the article in the overview section for more information.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "GraphicsDataSets",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of coordinates defined within the set."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "GraphicsDataSets",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": "Method that creates a new GraphicsDataSets object. When the GraphicsDataSetsCollection object is obtained from a Document, this will always create a transient graphics data object. That is, its lifetime is only for the period of time the document is open. When the GraphicsDataSetsCollection object is obtained from a ClientFeatureDefinition object, the graphics data objects created are persistent and will be saved with the document. In that case it is only intended to be used for graphics that are associated with a client feature."
+    },
+    {
+      "kind": "method",
+      "name": "_Add2",
+      "return_type": "GraphicsDataSets",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "bool",
+          "name": "SaveWithDocument"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddNonTransacting",
+      "return_type": "GraphicsDataSets",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NonTransacting",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the creation of this GraphicsDataSetsCollection object and all its associated data is non-transacting."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

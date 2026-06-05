@@ -1,0 +1,158 @@
+{
+  "name": "GraphicsDataSets",
+  "kind": "interface",
+  "file": "GraphicsDataSets.cs",
+  "summary": "The GrahicsDataSets object supports methods to create the various graphics-related data objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "GraphicsDataSetsCollection",
+      "is_readonly": true,
+      "summary": "Property returns the parent of this object."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of GraphicDataSet objects in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "GraphicsDataSet",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemById",
+      "return_type": "GraphicsDataSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "DataSetId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the unique identifier for the GraphicsDataSets object. The ClientId is assigned during the creation of the GraphicsDataSets object. Typically, it is a GUID in string form, but any string is valid."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCoordinateSet",
+      "return_type": "GraphicsCoordinateSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "DataSetId"
+        }
+      ],
+      "summary": "Method that creates a new GraphicsCoordinateSet object. You use methods provided by the CoordinateSet object to define the coordinates."
+    },
+    {
+      "kind": "method",
+      "name": "CreateImageSet",
+      "return_type": "GraphicsImageSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "DataSetId"
+        }
+      ],
+      "summary": "Method that creates a new GraphicsImageSet object. You use methods provided by the GraphicsImageSet object to define the images."
+    },
+    {
+      "kind": "method",
+      "name": "CreateNormalSet",
+      "return_type": "GraphicsNormalSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "DataSetId"
+        }
+      ],
+      "summary": "Method that creates a new GraphicsNormalSet object. You use methods provided by the NormalSet object to define the normal vectors."
+    },
+    {
+      "kind": "method",
+      "name": "CreateColorSet",
+      "return_type": "GraphicsColorSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "DataSetId"
+        }
+      ],
+      "summary": "Method that creates a new GraphicsColorSet object. You use methods provided by the ColorSet object to define the colors."
+    },
+    {
+      "kind": "method",
+      "name": "CreateIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "DataSetId"
+        }
+      ],
+      "summary": "Method that creates a new GraphicsIndexSet object. You use methods provided by the GraphicsIndexSet object to define the indices."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the GraphicsDataSets object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SaveWithDocument",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether to save the GraphicsDataSets with the document."
+    },
+    {
+      "kind": "property",
+      "name": "NonTransacting",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the creation of this GraphicsDataSets object and all its associated data is non-transacting."
+    },
+    {
+      "kind": "method",
+      "name": "CreateTextureCoordinateSet",
+      "return_type": "GraphicsTextureCoordinateSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "DataSetId"
+        }
+      ],
+      "summary": "Method that creates a new GraphicsTextureCoordinateSet object. You use methods provided by the GraphicsTextureCoordinateSet object to define the coordinates."
+    },
+    {
+      "kind": "method",
+      "name": "CreateColorMapper",
+      "return_type": "GraphicsColorMapper",
+      "params": [],
+      "summary": "Method that creates a new GraphicsColorMapper object."
+    }
+  ]
+}

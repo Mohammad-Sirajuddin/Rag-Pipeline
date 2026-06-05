@@ -1,0 +1,149 @@
+{
+  "name": "FeatureControlFrame",
+  "kind": "interface",
+  "file": "FeatureControlFrame.cs",
+  "summary": "The FeatureControlFrame object represents a feature control frame symbol on a sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent Sheet object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the FeatureControlFrame."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the symbol on the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureControlFrameRows",
+      "return_type": "FeatureControlFrameRows",
+      "is_readonly": false,
+      "summary": "Gets and sets the FeatureControlFrameRows object."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "FeatureControlFrameStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the associated FeatureControlFrameStyle object."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Leader",
+      "return_type": "Leader",
+      "is_readonly": true,
+      "summary": "Property that returns the leader associated with the feature control frame symbol."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the absolute rotation angle of the symbol in radians. The value can either be positive (counter-clockwise rotation) or negative (clockwise rotation)."
+    },
+    {
+      "kind": "property",
+      "name": "AllAroundSymbol",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DatumIdentifier",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets a datum identifier for the feature control frame. Setting this property fails if the associated style does not allow the specification of a datum identifier."
+    },
+    {
+      "kind": "property",
+      "name": "Notes",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets notes for the feature control frame. The string can contain symbols specified using the StyleOverride tag. For instance, use 'm' to specify (M)."
+    },
+    {
+      "kind": "property",
+      "name": "TopNotes",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets top notes for the feature control frame. The string can contain symbols specified using the StyleOverride tag. For instance, use 'm' to specify (M)."
+    },
+    {
+      "kind": "property",
+      "name": "MergeSymbolOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets whether the OverrideMergeSymbol is set to override the MergeSymbol setting in FeatureControlFrameStyle. Set this to False will clear the override setting."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideMergeSymbol",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the merge symbol override value. Set this property will set the MergeSymbolOverridden to True."
+    },
+    {
+      "kind": "property",
+      "name": "ProfileType",
+      "return_type": "FeatureControlFrameProfileTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the profile type for the feature control frame."
+    }
+  ]
+}

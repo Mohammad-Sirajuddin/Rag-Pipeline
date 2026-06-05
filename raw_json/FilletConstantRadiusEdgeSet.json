@@ -1,0 +1,51 @@
+{
+  "name": "FilletConstantRadiusEdgeSet",
+  "kind": "interface",
+  "file": "FilletConstantRadiusEdgeSet.cs",
+  "summary": "The ConstantRadiusEdgeSet object provides access the edges and their associated radii for a constant radius fillet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "EdgeCollection",
+      "is_readonly": true,
+      "summary": "Property that provides access to the in the edge set. This property is only available when a FilletDefinition object is being defined to use as input for creating a fillet. When the parent FilletDefinition object is obtained from an existing Fillet, the end-of-part marker should be placed above this fillet feature to allow access this property."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter that controls the radius of the fillet. This property will return Nothing if the fillet feature has not been created yet."
+    },
+    {
+      "kind": "property",
+      "name": "AllFillets",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns if the edge set defines all concave edges."
+    },
+    {
+      "kind": "property",
+      "name": "AllRounds",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns if the edge set defines all convex edges."
+    },
+    {
+      "kind": "property",
+      "name": "ContinuityType",
+      "return_type": "ContinuityTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the continuity type for the edge set. Valid values are kTangentContinuity and kCurvatureContinuity. This property can currently only be set in the forward create scenario (it fails if the FilletDefinition is obtained from an existing feature)."
+    },
+    {
+      "kind": "property",
+      "name": "InvertedFillet",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether or not to use inverted fillet for the edge set."
+    }
+  ]
+}

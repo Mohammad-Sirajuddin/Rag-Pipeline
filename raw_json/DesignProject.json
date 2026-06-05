@@ -1,0 +1,350 @@
+{
+  "name": "DesignProject",
+  "kind": "interface",
+  "file": "DesignProject.cs",
+  "summary": "The DesignProject object represents an Inventor project file (.ipj).",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the fully qualified file name for this design project."
+    },
+    {
+      "kind": "property",
+      "name": "ContentCenterConfiguration",
+      "return_type": "ContentCenterConfiguration",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "StylesLibraryAccess",
+      "return_type": "StylesLibraryAccessEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the status of the styles library access for the Design Project."
+    },
+    {
+      "kind": "method",
+      "name": "_Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Save",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IntentConfiguration",
+      "return_type": "IntentConfiguration",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ContentCenterPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the directory in which to look for the Content Center components.&amp;nbsp;If set, this value overrides the corresponding application option.&amp;nbsp;The ContentCenterPathOverridden property returns whether the path is overridden and provides the ability to clear the override."
+    },
+    {
+      "kind": "property",
+      "name": "ContentCenterPathOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the content center path is overridden by this project.&amp;nbsp;Setting the property to False clears the override and path in the application option is used."
+    },
+    {
+      "kind": "property",
+      "name": "CreationTime",
+      "return_type": "DateTime",
+      "is_readonly": false,
+      "summary": "Gets and sets the creation time of the project file."
+    },
+    {
+      "kind": "property",
+      "name": "DesignDataPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the directory in which to look for the Design Data such as styles.&amp;nbsp;If set, this value overrides the corresponding application option.&amp;nbsp;The DesignDataPathOverridden property returns whether the path is overridden and provides the ability to clear the override."
+    },
+    {
+      "kind": "property",
+      "name": "DesignDataPathOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the design data path is overridden by this project.&amp;nbsp;Setting the property to False clears the override and path in the application option is used."
+    },
+    {
+      "kind": "property",
+      "name": "FrequentlyUsedPaths",
+      "return_type": "ProjectPaths",
+      "is_readonly": true,
+      "summary": "Property that returns a ProjectPaths object that contains the list of frequently used paths and provides ability to add/remove paths."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedComponentsFolderName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ImportedTopLevelAssembliesFolderName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IncludedProject",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the full file name of another project to include in this project.&amp;nbsp;The search paths in the included file are included in the project. The project type of the included file overrides the setting in the project.&amp;nbsp;The property can be set to a null string to indicate that there are no included projects."
+    },
+    {
+      "kind": "property",
+      "name": "LibraryPaths",
+      "return_type": "ProjectPaths",
+      "is_readonly": true,
+      "summary": "Property that returns a ProjectPaths object that contains the list of library paths and provides ability to add/remove paths."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the name for this design project."
+    },
+    {
+      "kind": "property",
+      "name": "OldVersionsToKeep",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of versions to store in the OldVersions folder for each file saved. The first time a file is saved."
+    },
+    {
+      "kind": "property",
+      "name": "Owner",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the string identifying the owner of the project."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DesignProjectManager",
+      "is_readonly": true,
+      "summary": "Property that returns the parent DesignProjectManager object."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectType",
+      "return_type": "MultiUserModeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the project type.&amp;nbsp;Setting the type to shared or semi-isolated requires workgroup(s) to be specified. Setting the type to a Vault project requires a workspace to be specified but no workgroups or included project should be specified."
+    },
+    {
+      "kind": "property",
+      "name": "ReleaseId",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets version of the project."
+    },
+    {
+      "kind": "property",
+      "name": "Shortcuts",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets an array of strings specifying the shortcuts for the project."
+    },
+    {
+      "kind": "property",
+      "name": "TemplatesPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the directory in which to look for the template files.&amp;nbsp;If set, this value overrides the corresponding application option.&amp;nbsp;The TemplatesPathOverridden property returns whether the path is overridden and provides the ability to clear the override."
+    },
+    {
+      "kind": "property",
+      "name": "TemplatesPathOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the templates path is overridden by this project.&amp;nbsp;Setting the property to False clears the override and path in the application option is used."
+    },
+    {
+      "kind": "property",
+      "name": "UsingUniqueFileNames",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether duplicate file names are used in the project."
+    },
+    {
+      "kind": "property",
+      "name": "VaultName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the vault name.&amp;nbsp;Applicable only if the ProjectType is set to kVaultMode."
+    },
+    {
+      "kind": "property",
+      "name": "VaultPublishPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the publish folder for Vault.&amp;nbsp;Applicable only if the ProjectType is set to kVaultMode."
+    },
+    {
+      "kind": "property",
+      "name": "VaultServer",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the vault server.&amp;nbsp;Applicable only if the ProjectType is set to kVaultMode."
+    },
+    {
+      "kind": "property",
+      "name": "VaultVirtualPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the virtual folder for Vault.&amp;nbsp;Applicable only if the ProjectType is set to kVaultMode."
+    },
+    {
+      "kind": "property",
+      "name": "WorkgroupPaths",
+      "return_type": "ProjectPaths",
+      "is_readonly": true,
+      "summary": "Property that returns a ProjectPaths object that contains the list of workgroup paths and provides ability to add/remove paths."
+    },
+    {
+      "kind": "property",
+      "name": "WorkspacePath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the workspace folder for the project."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomSection",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that returns a custom section (in the form of an XML string) from the project file."
+    },
+    {
+      "kind": "method",
+      "name": "GetIncludedCustomSection",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that returns a custom section (in the form of an XML string) from the included project file."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes the DesignProject from the list of available project files. This does not delete the .ipj file on disk. This method fails if the project is currently active."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomSection",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "CustomSection"
+        }
+      ],
+      "summary": "Method that adds or modifies a custom section (in the form of an XML string) in the project file. If a section with the given name is found, the section is replaced, else the section is added."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "SetAsDefaultProject"
+        }
+      ],
+      "summary": "Method that activates the DesignProject. This requires all the documents to be closed in Inventor."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveAppearanceLibrary",
+      "return_type": "ProjectAssetLibrary",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the currently active appearance library."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveMaterialLibrary",
+      "return_type": "ProjectAssetLibrary",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the currently active material library."
+    },
+    {
+      "kind": "property",
+      "name": "AppearanceLibraries",
+      "return_type": "ProjectAssetLibraries",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the collection of appearance libraries associated with this project."
+    },
+    {
+      "kind": "property",
+      "name": "MaterialLibraries",
+      "return_type": "ProjectAssetLibraries",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the collection of material libraries associated with this project."
+    },
+    {
+      "kind": "property",
+      "name": "PresetsPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the directory in which to look for the Presets path.&amp;nbsp;If set, this value overrides the corresponding directory."
+    },
+    {
+      "kind": "property",
+      "name": "PresetsPathOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the presets path is overridden by this project.&amp;nbsp;Setting the property to False clears the override and path in the application option is used."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "RotateAboutLineMoveOperation",
+  "kind": "interface",
+  "file": "RotateAboutLineMoveOperation.cs",
+  "summary": "The RotateAboutLineMoveOperation object represents the definition of a rotation about a line within a move feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this operation from the feature."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "MoveDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property returning the associated MoveDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that provides access to the angle of a rotate about line operation on a move body feature."
+    },
+    {
+      "kind": "property",
+      "name": "AxisEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the entity used to define the axis or rotation."
+    },
+    {
+      "kind": "property",
+      "name": "UseEntityNaturalDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write Boolean property that specifies if the rotation direction of the bodies uses the natural direction of the direction entity."
+    }
+  ]
+}

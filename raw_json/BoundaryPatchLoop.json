@@ -1,0 +1,99 @@
+{
+  "name": "BoundaryPatchLoop",
+  "kind": "interface",
+  "file": "BoundaryPatchLoop.cs",
+  "summary": "The BoundaryPatchLoop object is used to define a boundary loop for a boundary patch feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "BoundaryPath",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the boundary path for a boundary patch loop."
+    },
+    {
+      "kind": "method",
+      "name": "GetBoundaryCondition",
+      "return_type": "BoundaryPatchConditionEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BoundaryPathEntity"
+        }
+      ],
+      "summary": "Method that gets the boundary condition for the specified boundary path loop entity."
+    },
+    {
+      "kind": "method",
+      "name": "SetBoundaryCondition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BoundaryPathEntity"
+        },
+        {
+          "type": "BoundaryPatchConditionEnum",
+          "name": "BoundaryPathCondition"
+        }
+      ],
+      "summary": "Method that sets the boundary condition for the specified boundary path loop entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this boundary patch loop."
+    },
+    {
+      "kind": "method",
+      "name": "GetBoundaryTangentWeight",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BoundaryPathEntity"
+        }
+      ],
+      "summary": "Method that gets the tangent weight for the specified boundary path loop entity."
+    },
+    {
+      "kind": "method",
+      "name": "SetBoundaryTangentWeight",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BoundaryPathEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BoundaryPathTangentWeight"
+        }
+      ],
+      "summary": "Method that sets the tangetn weight for the specified boundary path loop entity."
+    }
+  ]
+}

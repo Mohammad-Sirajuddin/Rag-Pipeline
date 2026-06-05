@@ -1,0 +1,113 @@
+{
+  "name": "ModelGeneralNotes",
+  "kind": "interface",
+  "file": "ModelGeneralNotes.cs",
+  "summary": "The ModelGeneralNotes collection object provides access to all of the general notes in a part or assembly and provides functionality to create new general notes.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelGeneralNote",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelGeneralNote",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelGeneralNoteDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a general note."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ModelGeneralNoteDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FormattedText"
+        },
+        {
+          "type": "bool",
+          "name": "OnScreen"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ScreenQuadrant"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AnnotationPlaneDefinition"
+        }
+      ],
+      "summary": "Method that creates a general note definition. This is a not a general note but an object that encapsulates all of the information that defines a general note."
+    },
+    {
+      "kind": "method",
+      "name": "CreateEmbeddedSurfaceTextureSymbolDefinition",
+      "return_type": "ModelSurfaceTextureSymbolDefinition",
+      "params": [],
+      "summary": "Method that creates a ModelSurfaceTextureSymbolDefinition.&amp;nbsp;This ModelSurfaceTextureSymbolDefinition is to define the model surface texture symbol which is embedded in the model general note."
+    },
+    {
+      "kind": "method",
+      "name": "CreateEmbeddedFeatureControlFrameDefinition",
+      "return_type": "ModelFeatureControlFrameDefinition",
+      "params": [],
+      "summary": "Method that creates a ModelFeatureControlFrameDefinition.&amp;nbsp;This ModelFeatureControlFrameDefinition is to define the model feature control frame symbol which is embedded in the model general note."
+    }
+  ]
+}

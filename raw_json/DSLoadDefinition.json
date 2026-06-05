@@ -1,0 +1,188 @@
+{
+  "name": "DSLoadDefinition",
+  "kind": "interface",
+  "file": "DSLoadDefinition.cs",
+  "summary": "DSLoadDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DSLoad",
+      "is_readonly": true,
+      "summary": "Gets the parent DSLoad object this definition object is associated with.&amp;nbsp;If this definition is not associated with a load then this property returns Nothing."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "DSLoadDefinition",
+      "params": [],
+      "summary": "Creates a copy of this DSLoadDefinition object. The new DSLoadDefinition object is independent of any load. It can edited and used as input to edit an existing load or to create a new load.&amp;nbsp;Creating a copy of a definition, editing it, and then assigning it back to the load can be a more efficient way of editing multiple inputs because it results in a single recompute."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets Entity that defines the direction of the load.&amp;nbsp;Valid geometry includes planar and cylindrical faces, and linear edges."
+    },
+    {
+      "kind": "property",
+      "name": "GlyphColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets the color of the force or torque glyph as seen during the playback of the simulation.&amp;nbsp;The IsDisplayed property controls whether the glyph is displayed or not."
+    },
+    {
+      "kind": "property",
+      "name": "GlyphScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the scale of the load glyph. This property is writable when the DSLoadDefinition object has been created using the DSLoads.CreateLoadDefinition or DSLoadDefinition.Copy methods."
+    },
+    {
+      "kind": "property",
+      "name": "IsAssociativeLoadDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the how the direction of the force or torque is defined.&amp;nbsp;If True, the direction of the force or torque is defined relative to the coordinate system of the component containing the force or torque.&amp;nbsp;If False, the direction of the force or torque."
+    },
+    {
+      "kind": "property",
+      "name": "IsDefinedByVectorComponents",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the magnitude and direction of this load is defined by vector components or a specified magnitude and direction entity."
+    },
+    {
+      "kind": "property",
+      "name": "IsDirectionEntityNaturalDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the direction of the load, when defined by an entity, is in the natural direction defined by the entity or reversed."
+    },
+    {
+      "kind": "property",
+      "name": "IsDisplayed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the arrow for the force or torque is displayed during the playback of the simulation."
+    },
+    {
+      "kind": "property",
+      "name": "Location",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Gets the location of the load. The location is defined by specifying geometry and the location coordinate is inferred from the selected geometry.&amp;nbsp;This provides that inferred coordinate regardless of the entity that was used to specify the location."
+    },
+    {
+      "kind": "property",
+      "name": "LocationEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets Entity that defines the location of the load."
+    },
+    {
+      "kind": "property",
+      "name": "Magnitude",
+      "return_type": "DSValue",
+      "is_readonly": true,
+      "summary": "Gets the DSValue object that defines the magnitude of the load. The value of the magnitude can be accessed through the returned DSValue object. This property returns Nothing in the case where the IsDefinedByVectorComponents is True. To change the definition of the load to be defined by a magnitude and direction use the SetByMagnitudeAndDirection method. Setting the magnitude using the SetValueUsingArray method of the DSValue object is currently limited to motion, magnitude, and x,y,z coordinates."
+    },
+    {
+      "kind": "method",
+      "name": "SetByMagnitudeAndDirection",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Magnitude"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DirectionEntity"
+        },
+        {
+          "type": "bool",
+          "name": "NaturalEntityDirection"
+        }
+      ],
+      "summary": "Specifies the direction and magnitude of this load to be defined by a magnitude value and a direction defined by an entity."
+    },
+    {
+      "kind": "method",
+      "name": "SetByVector",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "XComponent"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "YComponent"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ZComponent"
+        }
+      ],
+      "summary": "Specifies the direction and magnitude of this load to be defined by the x, y, z components of a vector."
+    },
+    {
+      "kind": "property",
+      "name": "Vector",
+      "return_type": "Vector",
+      "is_readonly": true,
+      "summary": "Gets a Vector indicating the vector of the load.&amp;nbsp;This can be used to get the load vector regardless of whether it has been defined using geometry or the x, y, z, components."
+    },
+    {
+      "kind": "property",
+      "name": "VectorXComponent",
+      "return_type": "DSValue",
+      "is_readonly": true,
+      "summary": "Gets the DSValue object that defines the X component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method."
+    },
+    {
+      "kind": "property",
+      "name": "VectorYComponent",
+      "return_type": "DSValue",
+      "is_readonly": true,
+      "summary": "Gets the DSValue object that defines the Y component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method."
+    },
+    {
+      "kind": "property",
+      "name": "VectorZComponent",
+      "return_type": "DSValue",
+      "is_readonly": true,
+      "summary": "Gets the DSValue object that defines the Z component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method."
+    },
+    {
+      "kind": "property",
+      "name": "IsSuppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the load is suppressed."
+    }
+  ]
+}

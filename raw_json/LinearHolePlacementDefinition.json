@@ -1,0 +1,65 @@
+{
+  "name": "LinearHolePlacementDefinition",
+  "kind": "interface",
+  "file": "LinearHolePlacementDefinition.cs",
+  "summary": "The LinearHolePlacementDefinition object defines the placement of a hole feature with respect to two linear entities.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "HoleFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition. This property returns Nothing in the case where the definition object is created using one of the Create methods on the HoleFeatures object."
+    },
+    {
+      "kind": "property",
+      "name": "Plane",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that indicates the plane on which the hole feature is placed. This can be a planar Face object or a WorkPlane object."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceEntityOne",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that indicates the first entity referenced for dimensioning the placement of the hole. This can only be a linear Edge."
+    },
+    {
+      "kind": "property",
+      "name": "DistanceOne",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the distance of the hole center from the first reference entity."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionOneReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the direction of the hole placement with respect to the first reference entity is reversed."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceEntityTwo",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that indicates the second entity referenced for dimensioning the placement of the hole. This can only be a linear Edge."
+    },
+    {
+      "kind": "property",
+      "name": "DistanceTwo",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the distance of the hole center from the second reference entity."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionTwoReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the direction of the hole placement with respect to the second reference entity is reversed."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "name": "OrdinateDimensionSet",
+  "kind": "interface",
+  "file": "OrdinateDimensionSet.cs",
+  "summary": "The OrdinateDimensionSet object represents an ordinate dimension set placed on a sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sheet of the object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "AddMember",
+      "return_type": "OrdinateDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "GeometryIntent"
+        }
+      ],
+      "summary": "Method that adds a member to the ordinate set and returns an OrdinateDimension object that represents the member."
+    },
+    {
+      "kind": "property",
+      "name": "AlignMembers",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to align the text and the jog points of all the members."
+    },
+    {
+      "kind": "property",
+      "name": "AllowBrokenLeaders",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to allow jog points (movable vertices) on the dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "ContinuousRunning",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display continuity line between the set members."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the OrdinateDimensionSet."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionType",
+      "return_type": "DimensionTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the dimension type of the ordinate set. Possible values are kAlignedDimensionType, kHorizontalDimensionType and kVerticalDimensionType."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to reverse the direction of positive numbers."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer for the dimension set."
+    },
+    {
+      "kind": "property",
+      "name": "Members",
+      "return_type": "OrdinateDimensionsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the member OrdinateDimension objects."
+    },
+    {
+      "kind": "property",
+      "name": "OriginMember",
+      "return_type": "OrdinateDimension",
+      "is_readonly": false,
+      "summary": "Gets and sets the origin for the ordinate dimension set."
+    },
+    {
+      "kind": "property",
+      "name": "PositiveBothDirections",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether dimension values should be positive in both directions of the origin."
+    },
+    {
+      "kind": "property",
+      "name": "Precision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of decimal places displayed for all the members in this set."
+    },
+    {
+      "kind": "property",
+      "name": "ShowDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to place an arrow on the origin dimension pointing in the positive direction."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the dimension style used for this dimension set."
+    },
+    {
+      "kind": "property",
+      "name": "OriginArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the arrowhead type for the origin member of the ordinate dimension set."
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "name": "DisplayOptions",
+  "kind": "interface",
+  "file": "DisplayOptions.cs",
+  "summary": "The DisplayOptions object provides access to properties that provide read and write access of the display related application options. This is somewhat equivalent to the Display tab of the Application Options dialog.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "HiddenLineDimmingPercent",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/sets the dimming factor (expressed as a percentage) applied to the display of hidden lines in the model."
+    },
+    {
+      "kind": "property",
+      "name": "MinimumFrameRate",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/sets the number of frames to display for the model during interactive viewing operations like Rotate, Pan and Zoom."
+    },
+    {
+      "kind": "property",
+      "name": "ShadedDisplayOptions",
+      "return_type": "ShadedDisplayOptions",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "WireframeDisplayOptions",
+      "return_type": "WireframeDisplayOptions",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ViewTransitionTime",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/sets the time taken to transition between views of a model."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayQuality",
+      "return_type": "DisplayQualityEnum",
+      "is_readonly": false,
+      "summary": "Specifies the resolution quality to apply to the display of the model."
+    },
+    {
+      "kind": "property",
+      "name": "ReverseZoomDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/sets the zoom direction with respect to the movement of the mouse cursor or mouse wheel."
+    },
+    {
+      "kind": "property",
+      "name": "SolidLinesForHiddenEdges",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/sets whether the hidden model edges should be displayed as solid lines."
+    },
+    {
+      "kind": "property",
+      "name": "ZoomToCursor",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/sets whether the cursor position is the focus point for the zoom operation."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultOrbitType",
+      "return_type": "OrbitTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/sets the default behavior for the orbit command."
+    },
+    {
+      "kind": "property",
+      "name": "NewWindowDisplayMode",
+      "return_type": "DisplayModeEnum",
+      "is_readonly": false,
+      "summary": "Gets/sets the default display mode for new windows."
+    },
+    {
+      "kind": "property",
+      "name": "NewWindowProjectionType",
+      "return_type": "ProjectionTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/sets the default projection type for new windows."
+    },
+    {
+      "kind": "property",
+      "name": "DepthDimming",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that enables or disables the depth dimming effect that displays entities that are nearer with a brighter light to better convey the depth of the model. Setting this property to True enables the depth dimming effect."
+    },
+    {
+      "kind": "property",
+      "name": "DisplaySilhouettes",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies whether to display silhouette edges for active components."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the color for the edge display (including silhouettes) for active components."
+    },
+    {
+      "kind": "property",
+      "name": "InactiveComponentsEdgeColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the color for the edge display (including silhouettes) for inactive components."
+    },
+    {
+      "kind": "property",
+      "name": "InactiveComponentsEdgeDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies whether edges should be displayed for inactive components."
+    },
+    {
+      "kind": "property",
+      "name": "InactiveComponentsShaded",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that enables or disables contrasting shading for the display of inactive components."
+    },
+    {
+      "kind": "property",
+      "name": "InactiveComponentsShadeOpacity",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the opacity level (expressed as a percentage) for the shading of inactive components."
+    },
+    {
+      "kind": "property",
+      "name": "NewWindowShowGroundPlane",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to display ground planes for new windows."
+    },
+    {
+      "kind": "property",
+      "name": "NewWindowShowGroundReflections",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to display ground plane reflections for new windows."
+    },
+    {
+      "kind": "property",
+      "name": "UseDocumentDisplaySettings",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to use the display appearance settings defined in the document.&amp;nbsp;If set to False, the application level display settings are used."
+    },
+    {
+      "kind": "property",
+      "name": "NewWindowShowAmbientShadows",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display ambient shadows (occlusions) for new windows."
+    },
+    {
+      "kind": "property",
+      "name": "NewWindowShowGroundShadows",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display ground shadows for new windows."
+    },
+    {
+      "kind": "property",
+      "name": "NewWindowShowObjectShadows",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display object shadows for new windows."
+    },
+    {
+      "kind": "property",
+      "name": "Show3DIndicator",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Show/Hide 3D indicator."
+    },
+    {
+      "kind": "property",
+      "name": "ShowXYZAxisLabels",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to show axis labels for the 3D indicator (triad)."
+    },
+    {
+      "kind": "property",
+      "name": "UseRayTracingForRealisticDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to enable ray tracing in realistic visual styles for new windows."
+    },
+    {
+      "kind": "property",
+      "name": "RayTracingQuality",
+      "return_type": "RayTracingQualityEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the quality used when ray tracing is enabled."
+    },
+    {
+      "kind": "property",
+      "name": "AreTexturesOn",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to turn textures on."
+    },
+    {
+      "kind": "property",
+      "name": "TrackSelection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AutoUpdateReferringDocuments",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Enable/Disable automatically update referring documents."
+    },
+    {
+      "kind": "property",
+      "name": "UseNearestModelPointForOrbit",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/sets whether to use the nearest model point to the mouse position as orbit pivot."
+    }
+  ]
+}

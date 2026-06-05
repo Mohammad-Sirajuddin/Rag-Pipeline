@@ -1,0 +1,196 @@
+{
+  "name": "ControlDefinition",
+  "kind": "interface",
+  "file": "ControlDefinition.cs",
+  "summary": "The ControlDefinition object is the base class for all other command definition types. This includes the following objects: ButtonDefinition, ComboBoxDefinition, and MacroControlDefinition.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name. This name is the internal unique identifier for the ControlDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the display name of the ControlDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "BuiltIn",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the control or definition is a standard Autodesk Inventor control or definition. Built-in ones have restrictions in the edits that can be performed."
+    },
+    {
+      "kind": "property",
+      "name": "Classification",
+      "return_type": "CommandTypesEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the command classification of the ControlDefinition. These classifications are bits and can be combined to designate that a command falls within more than one classification. Because they are bits, care needs to be taken when interpreting the returned values."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "CommandManager",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "DefinitionType",
+      "return_type": "ControlDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the control definition type. The possible return values are kButtonDefinition, kComboBoxDefinition, and kMacroControlDefinition."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the control definition. This method fails for built-in definitions."
+    },
+    {
+      "kind": "property",
+      "name": "DescriptionText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets Description Text.&amp;nbsp;For MacroControlDefinition this property is read-only."
+    },
+    {
+      "kind": "property",
+      "name": "Enabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Enables/Disables the UIDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ToolTipText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets Tooltip. For MacroControlDefinition this property is read-only"
+    },
+    {
+      "kind": "method",
+      "name": "AutoAddToGUI",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that automatically adds a control based on this definition to the General panel of the Add-Ins tab in the ribbon interface."
+    },
+    {
+      "kind": "method",
+      "name": "Execute",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that runs the built-in command or sends the Click event to the Add-In. The end result of calling the Execute method is the same as if the user had clicked/pressed the relevant control - for example, by clicking on a button that references a ButtonDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "ControlDefinitionEvents",
+      "return_type": "ControlDefinitionEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the string that uniquely identifies the client. This is the CLSID of the AddIn in a string form, e.g. \"{C9A6C580-3817-11D0-BE4E-080036E87B02}\"."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultShortcut",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the default (internal) shortcut assigned to the command. Setting this property fails for built-in ControlDefinitions."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultShortcutType",
+      "return_type": "ShortcutTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of shortcut assigned to this command."
+    },
+    {
+      "kind": "property",
+      "name": "IsShortcutOverridden",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the default (internal) shortcut has been overridden by the user or through the API."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideShortcut",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the override shortcut assigned to the command. Setting this property to a null string clears the override."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideShortcutType",
+      "return_type": "ShortcutTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of override shortcut assigned to this command."
+    },
+    {
+      "kind": "method",
+      "name": "Execute2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Synchronous"
+        }
+      ],
+      "summary": "Method that executes the control definition synchronously or asynchronously."
+    },
+    {
+      "kind": "property",
+      "name": "StandardIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Gets/Sets StandardIcon. For MacroControlDefinition this property is read-only."
+    },
+    {
+      "kind": "property",
+      "name": "LargeIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Gets/Sets LargeIcon. For MacroControlDefinition this property is read-only."
+    },
+    {
+      "kind": "property",
+      "name": "ProgressiveToolTip",
+      "return_type": "ProgressiveToolTip",
+      "is_readonly": true,
+      "summary": "Property that returns a ProgressiveToolTip object providing access to enhanced tooltip display for controls in the ribbon interface."
+    },
+    {
+      "kind": "property",
+      "name": "IntroducedInVersion",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the introduced in version of the control definition. The values from AvailableComparisonVersions can be used to set this property. This is read only if the control definition is built-in or if it is MacroControlDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "LastUpdatedVersion",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the last updated version of the control definition. The values from AvailableComparisonVersions can be used to set this property. This is read only if the control definition is built-in or if it is MacroControlDefinition."
+    }
+  ]
+}

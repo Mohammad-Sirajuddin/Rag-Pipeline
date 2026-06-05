@@ -1,0 +1,141 @@
+{
+  "name": "ViewTab",
+  "kind": "interface",
+  "file": "ViewTab.cs",
+  "summary": "ViewTab Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that closes this ViewTab."
+    },
+    {
+      "kind": "property",
+      "name": "View",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the View or WebView this view tab is associated with."
+    },
+    {
+      "kind": "property",
+      "name": "ViewFrame",
+      "return_type": "ViewFrame",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ViewFrame this view tab is located in."
+    },
+    {
+      "kind": "property",
+      "name": "ViewTabGroup",
+      "return_type": "ViewTabGroup",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ViewTabGroup this view tab is located in. This returns Nothing if the ViewTab is not grouped."
+    },
+    {
+      "kind": "method",
+      "name": "MoveToGroup",
+      "return_type": "ViewTabGroup",
+      "params": [
+        {
+          "type": "bool",
+          "name": "CreateNewGroup"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ViewTab",
+          "name": "TargetViewTab"
+        },
+        {
+          "type": "DockingStateEnum",
+          "name": "DockingState"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AdditionalViewTabs"
+        }
+      ],
+      "summary": "Method that moves the current view tab to a ViewTabGroup. The ViewTabGroup the current ViewTab moves into will be returned."
+    },
+    {
+      "kind": "method",
+      "name": "MoveToNewViewFrame",
+      "return_type": "ViewFrame",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewFrameWidth"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewFrameHeight"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewFrameLeft"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewFrameTop"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AdditionalViewTabs"
+        }
+      ],
+      "summary": "Method that moves current ViewTab to a new ViewFrame."
+    }
+  ]
+}

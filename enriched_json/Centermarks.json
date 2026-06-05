@@ -1,0 +1,167 @@
+{
+  "type_name": "Centermarks",
+  "kind": "interface",
+  "summary": "The Centermarks collection object provides access to all the center marks on a sheet and provides functionality to create new center marks.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "castable_to": [],
+  "element_type": "Centermark",
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "ActiveSheet->Sheet",
+    "Centermarks->Centermarks"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "Centermarks::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface Centermarks. The Centermarks collection object provides access to all the center marks on a sheet and provides functionality to create new center marks. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, AddByWorkFeature, AddByCenterOfGravity. Collection of Centermark (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.",
+      "metadata": {
+        "type_name": "Centermarks",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "Centermarks::Item",
+      "chunk_type": "member",
+      "text_for_embedding": "Item indexer on Centermarks. Returns Centermark by index.",
+      "metadata": {
+        "type_name": "Centermarks",
+        "member_name": "Item",
+        "member_kind": "indexer",
+        "return_type": "Centermark",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "Centermarks.Item: Centermark [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks[index]",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks[index]",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "Centermarks::Count",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Count on Centermarks. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "metadata": {
+        "type_name": "Centermarks",
+        "member_name": "Count",
+        "member_kind": "property",
+        "return_type": "int",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "Centermarks.Count: int [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.Count",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.Count",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "Centermarks::GetEnumerator",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetEnumerator on Centermarks. Returns IEnumerator. Parameters: no parameters.",
+      "metadata": {
+        "type_name": "Centermarks",
+        "member_name": "GetEnumerator",
+        "member_kind": "method",
+        "return_type": "IEnumerator",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Centermarks.GetEnumerator(): IEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.GetEnumerator",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.GetEnumerator",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "Centermarks::Add",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Add on Centermarks. Returns Centermark. Parameters: [MarshalAs(UnmanagedType.Interface), GeometryIntent Intent, bool ExtensionLinesVisible, bool AtPunchCenter, [MarshalAs(UnmanagedType.Struct), In, object CentermarkStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a center mark relative to drawing geometry. This can result in a center mark at the origin of a punch center if the specified geometry is the edge of a punch and the AtPunchCenter argument is true.",
+      "metadata": {
+        "type_name": "Centermarks",
+        "member_name": "Add",
+        "member_kind": "method",
+        "return_type": "Centermark",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Centermarks.Add([MarshalAs(UnmanagedType.Interface), GeometryIntent Intent, bool ExtensionLinesVisible, bool AtPunchCenter, [MarshalAs(UnmanagedType.Struct), In, object CentermarkStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): Centermark",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.Add",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.Add",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "10"
+      }
+    },
+    {
+      "chunk_id": "Centermarks::AddByWorkFeature",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddByWorkFeature on Centermarks. Returns Centermark. Parameters: [MarshalAs(UnmanagedType.IDispatch), object WorkFeature, [MarshalAs(UnmanagedType.Interface), DrawingView DrawingView, [MarshalAs(UnmanagedType.Struct), In, object CentermarkStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a center mark that represents the work feature within the drawing view.",
+      "metadata": {
+        "type_name": "Centermarks",
+        "member_name": "AddByWorkFeature",
+        "member_kind": "method",
+        "return_type": "Centermark",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Centermarks.AddByWorkFeature([MarshalAs(UnmanagedType.IDispatch), object WorkFeature, [MarshalAs(UnmanagedType.Interface), DrawingView DrawingView, [MarshalAs(UnmanagedType.Struct), In, object CentermarkStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): Centermark",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.AddByWorkFeature",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.AddByWorkFeature",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "10"
+      }
+    },
+    {
+      "chunk_id": "Centermarks::AddByCenterOfGravity",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddByCenterOfGravity on Centermarks. Returns Centermark. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView DrawingView, [MarshalAs(UnmanagedType.Struct), In, object CentermarkStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a center mark at the center of gravity of the model in the input drawing view. This will fail in the case where the view does not contain any solid parts.",
+      "metadata": {
+        "type_name": "Centermarks",
+        "member_name": "AddByCenterOfGravity",
+        "member_kind": "method",
+        "return_type": "Centermark",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Centermarks.AddByCenterOfGravity([MarshalAs(UnmanagedType.Interface), DrawingView DrawingView, [MarshalAs(UnmanagedType.Struct), In, object CentermarkStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): Centermark",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.AddByCenterOfGravity",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centermarks->Centermarks.AddByCenterOfGravity",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "8"
+      }
+    }
+  ]
+}

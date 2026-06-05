@@ -1,0 +1,65 @@
+{
+  "name": "BIMConnectorLinks",
+  "kind": "interface",
+  "file": "BIMConnectorLinks.cs",
+  "summary": "BIMConnectorLinks object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "BIMConnectorLink",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "BIMConnector",
+          "name": "ConnectorOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "BIMConnector",
+          "name": "ConnectorTwo"
+        }
+      ],
+      "summary": "Method that creates a new BIMConnectorLink.The new BIMConnectorLink is returned."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "get_Item",
+      "return_type": "BIMConnectorLink",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

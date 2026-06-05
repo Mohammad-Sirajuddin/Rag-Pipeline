@@ -1,0 +1,72 @@
+{
+  "name": "RevisionTableColumns",
+  "kind": "interface",
+  "file": "RevisionTableColumns.cs",
+  "summary": "This collection object represents the column objects in a revision table.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RevisionTableColumn",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "RevisionTableColumn",
+      "params": [
+        {
+          "type": "RevisionTablePropertyEnum",
+          "name": "PropertyType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PropertySetId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PropertyIdentifier"
+        },
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Method that creates a new revision table column based on a property."
+    }
+  ]
+}

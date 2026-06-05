@@ -1,0 +1,178 @@
+{
+  "name": "DrawingStylesManager",
+  "kind": "interface",
+  "file": "DrawingStylesManager.cs",
+  "summary": "The DrawingStylesManager object provides utilities to manage the various styles in a drawing document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "StandardStyles",
+      "return_type": "DrawingStandardStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the DrawingStandardStylesEnumerator object. This object provides access to all the standard styles."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionStyles",
+      "return_type": "DimensionStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the DimensionStylesEnumerator object. This object provides access to all the dimension styles."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_DrawingDocument",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "TextStyles",
+      "return_type": "TextStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that gets the TextStyles collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveStandardStyle",
+      "return_type": "DrawingStandardStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the active standard style."
+    },
+    {
+      "kind": "property",
+      "name": "ObjectDefaultsStyles",
+      "return_type": "ObjectDefaultsStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that gets the ObjectDefaultsStylesEnumerator collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Layers",
+      "return_type": "LayersEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the LayersEnumerator object. This object provides access to all the layers."
+    },
+    {
+      "kind": "property",
+      "name": "Styles",
+      "return_type": "Styles",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Styles object."
+    },
+    {
+      "kind": "property",
+      "name": "LeaderStyles",
+      "return_type": "LeaderStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the LeaderStylesEnumerator object."
+    },
+    {
+      "kind": "property",
+      "name": "BalloonStyles",
+      "return_type": "BalloonStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the BalloonStylesEnumerator object."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureControlFrameStyles",
+      "return_type": "FeatureControlFrameStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the FeatureControlFrameStylesEnumerator object."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceTextureStyles",
+      "return_type": "SurfaceTextureStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the SurfaceTextureStylesEnumerator object."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTableStyles",
+      "return_type": "HoleTableStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the HoleTableStylesEnumerator object."
+    },
+    {
+      "kind": "property",
+      "name": "CentermarkStyles",
+      "return_type": "CentermarkStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the CentermarkStylesEnumerator object. This object provides access to all the center mark styles."
+    },
+    {
+      "kind": "property",
+      "name": "PartsListStyles",
+      "return_type": "PartsListStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the PartsListStylesEnumerator object. This object provides access to all the parts list styles."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionTableStyles",
+      "return_type": "RevisionTableStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the RevisionTableStylesEnumerator object. This object provides access to all the revision table styles."
+    },
+    {
+      "kind": "property",
+      "name": "TableStyles",
+      "return_type": "TableStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the TableStylesEnumerator object. This object provides access to all the general table styles."
+    },
+    {
+      "kind": "method",
+      "name": "ReplaceStyles",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ReplacedStyles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Style",
+          "name": "ReplaceStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PurgeReplacedStyles"
+        }
+      ],
+      "summary": "Method that replaces styles."
+    },
+    {
+      "kind": "property",
+      "name": "WeldSymbolStyles",
+      "return_type": "WeldSymbolStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the WeldSymbolStylesEnumerator object."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeSymbolStyles",
+      "return_type": "EdgeSymbolStylesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the EdgeSymbolStylesEnumerator object. This object provides access to all the edge symbol styles."
+    }
+  ]
+}

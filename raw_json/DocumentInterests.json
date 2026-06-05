@@ -1,0 +1,92 @@
+{
+  "name": "DocumentInterests",
+  "kind": "interface",
+  "file": "DocumentInterests.cs",
+  "summary": "Description of the collection object. Below are some common methods and properties.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DocumentInterest",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "HasInterest",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientIdOrName"
+        }
+      ],
+      "summary": "Method that returns whether an AddIn with the input ClientId/Name has expressed interest in this document."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DocumentInterest",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "DocumentInterestTypeEnum",
+          "name": "InterestType"
+        },
+        {
+          "type": "int",
+          "name": "DataVersion"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ClientData"
+        }
+      ],
+      "summary": "Method that creates a new DocumentInterest."
+    }
+  ]
+}

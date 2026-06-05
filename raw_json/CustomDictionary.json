@@ -1,0 +1,102 @@
+{
+  "name": "CustomDictionary",
+  "kind": "interface",
+  "file": "CustomDictionary.cs",
+  "summary": "CustomDictionary object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "ImportWordsFromExistingDictionary",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that imports words to this custom dictionary from an existing custom dictionary."
+    },
+    {
+      "kind": "method",
+      "name": "AddWord",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Word"
+        }
+      ],
+      "summary": "Method that adds a word to this custom dictionary."
+    },
+    {
+      "kind": "method",
+      "name": "DeleteWord",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Word"
+        }
+      ],
+      "summary": "Method that deletes a word from this custom dictionary."
+    },
+    {
+      "kind": "method",
+      "name": "GetWords",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Words"
+        }
+      ],
+      "summary": "Method that gets all words in this custom dictionary."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the name of the CustomDictionary."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the fully qualified file name of the CustomDictionary."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes the CustomDictionary from the custom dictionaries."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "name": "DerivedFuturePartComponentProxy",
+  "kind": "interface",
+  "file": "DerivedFuturePartComponentProxy.cs",
+  "summary": "DerivedFuturePartComponentProxy object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object."
+    },
+    {
+      "kind": "property",
+      "name": "LinkedToFile",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the derived component is still linked to the base part or assembly document. If True, the link still exists. If False, the link has been broken and the ReferencedFile property will return Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the DocumentDescriptor object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the component's name."
+    },
+    {
+      "kind": "property",
+      "name": "IsEmbedded",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the reference component refers to an embedded document or a linked document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFile",
+      "return_type": "ReferencedFileDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "BreakLinkToFile",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the connection of the derived component with the part or assembly from which it was created. When the link is broken the ReferencedFile property will return Nothing."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the ReferenceComponent."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end-of-part marker relative to the object this method is called from."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "DerivedFuturePartDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that returns the derived future part definition that defines the current state of the derived part.&amp;nbsp; The state of the derived part can be changed by modifying the values of the returned descriptor and assigning it back to the derived future part using the DerivedFuturePartDefinition property.&amp;nbsp;The part will be updated as a result of the assignment. Note: Definition property will return Nothing if the link to the base part is broken or if the link to the base part could not be resolved."
+    },
+    {
+      "kind": "property",
+      "name": "SolidBodies",
+      "return_type": "ReferenceFeaturesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ReferenceFeature objects that represent the solids that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "SuppressLinkToFile",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that suppresses or unsuppresses the link to the base part."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBodies",
+      "return_type": "ReferenceFeaturesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ReferenceFeature objects that represent the work surfaces that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "DerivedFuturePartComponent",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

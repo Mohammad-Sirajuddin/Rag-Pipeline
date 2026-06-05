@@ -1,0 +1,504 @@
+{
+  "name": "GeometricConstraints",
+  "kind": "interface",
+  "file": "GeometricConstraints.cs",
+  "summary": "The GeometricConstraints object provides access to all the geometric sketch constraints ( objects) in a sketch and provides methods to create additional geometric sketch constraints.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "GeometricConstraint",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddCoincident",
+      "return_type": "CoincidentConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": "Method that creates a new coincident constraint between two entities. One of the input entities must be a sketch point. The other entity can be a point or any other type of sketch entity."
+    },
+    {
+      "kind": "method",
+      "name": "AddCollinear",
+      "return_type": "CollinearConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "UseEllipseOneMajorAxis"
+        },
+        {
+          "type": "bool",
+          "name": "UseEllipseTwoMajorAxis"
+        }
+      ],
+      "summary": "Method that creates a new collinear constraint between the two input sketch entities. Valid objects for input include lines, ellipses, and elliptical arcs. Either the major or minor axis of an ellipse is used, depending on the value of the EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become collinear to the other entity. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddConcentric",
+      "return_type": "ConcentricConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": "Method that creates a new concentric constraint between the two input sketch entities. The two entities must be circles, arcs, ellipses, or elliptical arcs. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddEqualLength",
+      "return_type": "EqualLengthConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "LineOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "LineTwo"
+        }
+      ],
+      "summary": "Method that creates a new equal length constraint between the two input sketch lines. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddEqualRadius",
+      "return_type": "EqualRadiusConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": "Method that creates a new equal radius constraint between the two input sketch entities. Valid input entities are circles and arcs. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddGround",
+      "return_type": "GroundConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that creates a new ground constraint on the input sketch entity. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddHorizontal",
+      "return_type": "HorizontalConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "Entity"
+        },
+        {
+          "type": "bool",
+          "name": "UseEllipseMajorAxis"
+        }
+      ],
+      "summary": "Method that creates a new horizontal constraint on the input sketch entity. Valid input objects are lines, ellipses, and elliptical arcs. Either the major or minor axis of an ellipse is used depending on the value of the EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become horizontal. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddHorizontalAlign",
+      "return_type": "HorizontalAlignConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointTwo"
+        }
+      ],
+      "summary": "Method that creates a new horizontal alignment constraint between two sketch points. This causes the two points to align along the same horizontal axis. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddMidpoint",
+      "return_type": "MidpointConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "Line"
+        }
+      ],
+      "summary": "Method that creates a new midpoint constraint between the point and line. This causes the input sketch point to be positioned at the midpoint of the input line. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddParallel",
+      "return_type": "ParallelConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "UseEllipseOneMajorAxis"
+        },
+        {
+          "type": "bool",
+          "name": "UseEllipseTwoMajorAxis"
+        }
+      ],
+      "summary": "Method that creates a new parallel constraint between the two input sketch entities. Valid objects for input include lines and ellipses. Either the major or minor axis of an ellipse is used depending on the values of UseEllipseMajorAxis input arguments. When an ellipse is used, the specified axis of the ellipse will become parallel to the other entity. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddPerpendicular",
+      "return_type": "PerpendicularConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "UseEllipseOneMajorAxis"
+        },
+        {
+          "type": "bool",
+          "name": "UseEllipseTwoMajorAxis"
+        }
+      ],
+      "summary": "Method that creates a new perpendicular constraint between the two input sketch entities. Valid objects for input include lines and ellipses. Either the major or minor axis of an ellipse is used depending on the value of EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become perpendicular to the other entity. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddSymmetry",
+      "return_type": "SymmetryConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "SymmetryAxis"
+        }
+      ],
+      "summary": "Method that creates a new symmetry constraint between the two input entities about the specified line. The two input entities must be of the same type. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "_AddTangent",
+      "return_type": "TangentSketchConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddTangent",
+      "return_type": "TangentSketchConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityPoint"
+        }
+      ],
+      "summary": "Method that creates a new tangent constraint. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddVertical",
+      "return_type": "VerticalConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "Entity"
+        },
+        {
+          "type": "bool",
+          "name": "UseEllipseMajorAxis"
+        }
+      ],
+      "summary": "Method that creates a new vertical constraint on the input sketch entity. Valid input objects are lines and ellipses. Either the major or minor axis of an ellipse is used depending on the value of the UseEllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become vertical. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddVerticalAlign",
+      "return_type": "VerticalAlignConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointTwo"
+        }
+      ],
+      "summary": "Method that creates a new vertical alignment constraint between two sketch points. This causes the two points to align along the same vertical axis. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddSmooth",
+      "return_type": "SmoothConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityPoint"
+        }
+      ],
+      "summary": "Method that creates a new smooth (G2-continuous) constraint. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddMidPointToArc",
+      "return_type": "MidpointConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchArc",
+          "name": "Arc"
+        }
+      ],
+      "summary": "Creates a new midpoint constraint between the point and arc."
+    }
+  ]
+}

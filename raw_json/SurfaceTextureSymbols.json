@@ -1,0 +1,208 @@
+{
+  "name": "SurfaceTextureSymbols",
+  "kind": "interface",
+  "file": "SurfaceTextureSymbols.cs",
+  "summary": "The SurfaceTextureSymbols collection object provides access to all the surface texture symbols on a sheet and provides methods to create additional ones.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SurfaceTextureSymbol",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SurfaceTextureSymbol",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "LeaderPoints"
+        },
+        {
+          "type": "SurfaceTextureTypeEnum",
+          "name": "SurfaceTextureType"
+        },
+        {
+          "type": "bool",
+          "name": "ForceTail"
+        },
+        {
+          "type": "bool",
+          "name": "Majority"
+        },
+        {
+          "type": "bool",
+          "name": "AllAroundSymbol"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "MaximumRoughness"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "MinimumRoughness"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ProductionMethod"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AdditionalProductionMethod"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SamplingLength"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AdditionalSamplingLength"
+        },
+        {
+          "type": "(LayDirectionTypeEnum)",
+          "name": "0"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "MachiningAllowance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AdditionalRoughness"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SurfaceWaviness"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SurfaceTextureStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByDefinition",
+      "return_type": "SurfaceTextureSymbol",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "LeaderPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceTextureSymbolDefinition",
+          "name": "SurfaceTextureSymbolDefinition"
+        }
+      ],
+      "summary": "Method that creates a surface texture symbol."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "SurfaceTextureSymbolDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SurfaceTextureStyle"
+        }
+      ],
+      "summary": "Method that creates a surface texture definition."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "BendFeatures",
+  "kind": "interface",
+  "file": "BendFeatures.cs",
+  "summary": "The BendFeatures collection object provides access to all of the objects in a sheet metal component definition. It\"s also through the BendFeatures object that you create new BendFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "BendFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "BendFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "BendDefinition",
+          "name": "BendDefinition"
+        }
+      ],
+      "summary": "Method that creates a new bend feature. The newly created BendFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateBendDefinition",
+      "return_type": "BendDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "Edges"
+        }
+      ],
+      "summary": "Method that creates a new BendDefinition object. This object is not a bend feature but contains the information that defines bend information and can be used to help create a new feature that contains bends or edit the bend of an existing feature."
+    }
+  ]
+}

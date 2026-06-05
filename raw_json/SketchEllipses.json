@@ -1,0 +1,64 @@
+{
+  "name": "SketchEllipses",
+  "kind": "interface",
+  "file": "SketchEllipses.cs",
+  "summary": "The SketchEllipses object provides access to all the objects in a sketch and provides methods to create additional sketch ellipses. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchEllipse",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SketchEllipse",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector2d",
+          "name": "MajorAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "MinorRadius"
+        }
+      ],
+      "summary": "Method that creates a new sketch ellipse."
+    }
+  ]
+}

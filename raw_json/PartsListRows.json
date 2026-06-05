@@ -1,0 +1,48 @@
+{
+  "name": "PartsListRows",
+  "kind": "interface",
+  "file": "PartsListRows.cs",
+  "summary": "The PartsListRows collection object provides access to all existing objects in the parts list.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PartsListRow",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PartsListRow",
+      "params": [
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Method that creates a custom PartsListRow. The newly created PartsListRow is returned."
+    }
+  ]
+}

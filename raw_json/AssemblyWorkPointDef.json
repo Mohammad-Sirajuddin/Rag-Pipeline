@@ -1,0 +1,30 @@
+{
+  "name": "AssemblyWorkPointDef",
+  "kind": "interface",
+  "file": "AssemblyWorkPointDef.cs",
+  "summary": "The AssemblyWorkPointDef object allows you to get and set the information that specifies a fixed work point.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPoint",
+      "is_readonly": true,
+      "summary": "Property that returns the parent WorkPoint object."
+    },
+    {
+      "kind": "property",
+      "name": "Constraints",
+      "return_type": "AssemblyConstraintsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of constraints that are acting on the work point. This returns all of the constraints, including those returned by the DefinitionConstraints property."
+    },
+    {
+      "kind": "property",
+      "name": "Point",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the origin point of the work point."
+    }
+  ]
+}

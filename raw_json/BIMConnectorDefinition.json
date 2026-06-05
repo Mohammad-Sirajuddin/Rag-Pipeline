@@ -1,0 +1,71 @@
+{
+  "name": "BIMConnectorDefinition",
+  "kind": "interface",
+  "file": "BIMConnectorDefinition.cs",
+  "summary": "BIMConnectorDefinition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "BIMConnector",
+      "is_readonly": true,
+      "summary": "Property that returns the parent BIMConnector that this definition is associated with.&amp;nbsp;If the definition was created using one of the Create methods this property will return Nothing since the definition isn’t associated with a connector yet."
+    },
+    {
+      "kind": "property",
+      "name": "ConnectorShape",
+      "return_type": "BIMConnectorShapeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that specifies the shape of the connector.&amp;nbsp;To change the shape, use the SetShape method."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Read-only property that indicates the direction of the connection.&amp;nbsp;This property will return Nothing in the case where a valid set of referenced geometries have not yet been defined."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the geometry that defines the shape of the connection.&amp;nbsp;The returned collection is independent of the connector and any changes made to the contents of the collection will not affect the connector.&amp;nbsp;To change the geometry or the shape of the connector use the SetShape method."
+    },
+    {
+      "kind": "method",
+      "name": "ReverseDirection",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that will reverse the direction of the connection."
+    },
+    {
+      "kind": "method",
+      "name": "SetShape",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        },
+        {
+          "type": "BIMConnectorShapeEnum",
+          "name": "ConnectorShape"
+        }
+      ],
+      "summary": "Method that used to set the shape of the connector."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the origin of the connector."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "PointAndPlaneWorkAxisDef",
+  "kind": "interface",
+  "file": "PointAndPlaneWorkAxisDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work axis that is normal to a plane and passes through a point.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkAxis",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkAxis object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work axis that is normal to a plane and passes through a point."
+    },
+    {
+      "kind": "property",
+      "name": "Point",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the point of a work axis that is normal to a plane and passes through a point. This object can be a WorkPoint, Vertex, or SketchPoint object."
+    },
+    {
+      "kind": "property",
+      "name": "Plane",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the plane of a work axis that is normal to a plane and passes through a point. This object can be a planar Face, WorkPlane, or Sketch object."
+    }
+  ]
+}

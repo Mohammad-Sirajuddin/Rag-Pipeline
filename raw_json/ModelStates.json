@@ -1,0 +1,123 @@
+{
+  "name": "ModelStates",
+  "kind": "interface",
+  "file": "ModelStates.cs",
+  "summary": "ModelStates Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelState",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelState",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new ModelState. The newly created ModelState is returned."
+    },
+    {
+      "kind": "property",
+      "name": "ExcelWorkSheet",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the excel spreadsheet that represents the model states table."
+    },
+    {
+      "kind": "property",
+      "name": "MemberEditScope",
+      "return_type": "MemberEditScopeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the edits to a member should affect just the active member or all members."
+    },
+    {
+      "kind": "property",
+      "name": "ModelStateTable",
+      "return_type": "ModelStateTable",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the ModelStateTable object that represents the model states table. If the ModelStates is from a model state member document then this property will return Nothing."
+    },
+    {
+      "kind": "method",
+      "name": "AddSubstitute",
+      "return_type": "ModelState",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SkipDocumentSave"
+        }
+      ],
+      "summary": "Method that creates a new ModelState. The newly created ModelState is returned."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveModelState",
+      "return_type": "ModelState",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the active model state for this document."
+    }
+  ]
+}

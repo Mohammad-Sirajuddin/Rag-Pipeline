@@ -1,0 +1,114 @@
+{
+  "name": "DocumentDescriptor",
+  "kind": "interface",
+  "file": "DocumentDescriptor.cs",
+  "summary": "The DocumentDescriptor object represents a native document reference.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the display name of the referenced document as currently found (or the last known display name, if the reference is not found)."
+    },
+    {
+      "kind": "property",
+      "name": "FullDocumentName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the full path name of the referenced document as currently found (or the last known full document name, if the reference is not found)."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedLevelOfDetail",
+      "return_type": "LevelOfDetailEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocument",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the Document object being referenced."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentType",
+      "return_type": "DocumentTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns type of the referenced document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileDescriptor",
+      "return_type": "FileDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the descriptor object for the file object that contains the referenced document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceMissing",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the referenced document is missing (unresolved or suppressed)."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceReplaced",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceSuppressed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the reference is currently suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceDisabled",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the link to this file is disabled."
+    },
+    {
+      "kind": "property",
+      "name": "OwnershipType",
+      "return_type": "FileOwnershipEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceInternalNameDifferent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the internal name of the referenced file is different from the last time the parent (referencing) file was saved. A value of True indicates that the currently referenced file has a different internal name than the originally referenced file."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceLocationDifferent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the file path or the file name of the referenced document is different from the last time the parent (referencing) document was saved. A value of True indicates that the currently referenced document has a different file path or file name."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedModelState",
+      "return_type": "ModelStateTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the model state type of the referenced document."
+    },
+    {
+      "kind": "property",
+      "name": "IsSubstituteOccurrence",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

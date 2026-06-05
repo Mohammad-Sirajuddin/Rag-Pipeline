@@ -1,0 +1,191 @@
+{
+  "name": "OccurrencePatterns",
+  "kind": "interface",
+  "file": "OccurrencePatterns.cs",
+  "summary": "The OccurrencePatterns collection object provides access to the existing assembly patterns ( objects) and supports methods to create new patterns.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "OccurrencePattern",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddCircularPattern",
+      "return_type": "CircularOccurrencePattern",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ParentComponents"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "bool",
+          "name": "AxisEntityNaturalDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AngleOffset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Count"
+        }
+      ],
+      "summary": "Method that creates a new circular occurrence pattern of input component(s)."
+    },
+    {
+      "kind": "method",
+      "name": "AddFeatureBasedPattern",
+      "return_type": "FeatureBasedOccurrencePattern",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ParentComponents"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PartFeature",
+          "name": "FeaturePattern"
+        }
+      ],
+      "summary": "Method that creates a new occurrence pattern of the input component(s) using a pattern feature to define the positions of the elements within the pattern."
+    },
+    {
+      "kind": "method",
+      "name": "AddRectangularPattern",
+      "return_type": "RectangularOccurrencePattern",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ParentComponents"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ColumnEntity"
+        },
+        {
+          "type": "bool",
+          "name": "ColumnEntityNaturalDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ColumnOffset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ColumnCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RowEntity"
+        },
+        {
+          "type": "bool",
+          "name": "RowEntityNaturalDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RowOffset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RowCount"
+        }
+      ],
+      "summary": "Method that creates a new rectangular occurrence pattern of input component(s)."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

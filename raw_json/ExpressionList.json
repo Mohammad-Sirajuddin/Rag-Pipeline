@@ -1,0 +1,95 @@
+{
+  "name": "ExpressionList",
+  "kind": "interface",
+  "file": "ExpressionList.cs",
+  "summary": "The ExpressionList provides access to a list of possible expressions that can be used for the associated parameter.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parent Parameter object."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of expressions in the list."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ClearAll",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes all items from the list."
+    },
+    {
+      "kind": "method",
+      "name": "GetExpressionList",
+      "return_type": "string[]",
+      "params": [],
+      "summary": "Rreturns an array of Strings that represents the list of expressions used in the list."
+    },
+    {
+      "kind": "method",
+      "name": "SetExpressionList",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ExpressionList"
+        },
+        {
+          "type": "bool",
+          "name": "ChangeCurrentValue"
+        },
+        {
+          "type": "int",
+          "name": "CurrentValueIndex"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AllowCustomValues",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to allow users to specify custom values."
+    },
+    {
+      "kind": "property",
+      "name": "CustomOrder",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to disable automatically sorting the custom values. If you assign a list of values using SetExpressionList, that operation will automatically set CustomOrder to True. If you want to assign a list using SetExpressi."
+    }
+  ]
+}

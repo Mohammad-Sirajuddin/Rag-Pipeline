@@ -1,0 +1,327 @@
+{
+  "name": "IRxCurveEvaluator",
+  "kind": "interface",
+  "file": "IRxCurveEvaluator.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "IRxBox",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEndPoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pStartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pEndPoint"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetParamExtents",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "pMinParam"
+        },
+        {
+          "type": "double",
+          "name": "pMaxParam"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetParamAtPoint",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nPoints"
+        },
+        {
+          "type": "double",
+          "name": "pPoints"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pGuessParams"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pMaxDeviations"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "SolutionNatureEnum",
+          "name": "pSolTypes"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetPointAtParam",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "double",
+          "name": "pPoints"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetTangent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "double",
+          "name": "pTangents"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetCurvature",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pDirections"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pCurvatures"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetDerivatives",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pFirstDerivs"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pSecondDerivs"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pThirdDerivs"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetParamAtLength",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "FromParam"
+        },
+        {
+          "type": "double",
+          "name": "Length"
+        },
+        {
+          "type": "double",
+          "name": "pParam"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetLengthAtParam",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "FromParam"
+        },
+        {
+          "type": "double",
+          "name": "ToParam"
+        },
+        {
+          "type": "double",
+          "name": "pLength"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Continuity",
+      "return_type": "uint",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetParamAnomaly",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pPeriodicity"
+        },
+        {
+          "type": "sbyte",
+          "name": "pIsSingular"
+        },
+        {
+          "type": "sbyte",
+          "name": "pUnboundedParam"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "FromParam"
+        },
+        {
+          "type": "double",
+          "name": "ToParam"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "uint",
+          "name": "nVertexCount"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppVertexCoordinates"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

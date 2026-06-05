@@ -1,0 +1,44 @@
+{
+  "name": "AnalysisManager",
+  "kind": "interface",
+  "file": "AnalysisManager.cs",
+  "summary": "The AnalysisManager object provides access to all types of surface analysis in a part document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ComponentDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "DraftAnalyses",
+      "return_type": "DraftAnalyses",
+      "is_readonly": true,
+      "summary": "Property that returns the DraftAnalyses collection object."
+    },
+    {
+      "kind": "property",
+      "name": "IsAnalysisVisible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether the analysis visibility is turned on."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveAnalysisType",
+      "return_type": "AnalysisTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the enum indicating the type of the currently active analysis."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveAnalysis",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the active analysis object."
+    }
+  ]
+}

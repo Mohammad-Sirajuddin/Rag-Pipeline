@@ -1,0 +1,23 @@
+{
+  "name": "SketchHolePlacementDefinition",
+  "kind": "interface",
+  "file": "SketchHolePlacementDefinition.cs",
+  "summary": "The SketchHolePlacementDefinition object defines the placement of a hole feature using sketch points.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "HoleFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition. This property returns Nothing in the case where the definition object is created using one of the Create methods on the HoleFeatures object."
+    },
+    {
+      "kind": "property",
+      "name": "HoleCenterPoints",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the set of sketch points that define the centers of the holes of this feature."
+    }
+  ]
+}

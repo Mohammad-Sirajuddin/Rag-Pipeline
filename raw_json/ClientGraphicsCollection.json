@@ -1,0 +1,71 @@
+{
+  "name": "ClientGraphicsCollection",
+  "kind": "interface",
+  "file": "ClientGraphicsCollection.cs",
+  "summary": "The ClientGraphicsCollection object provides access to all of the existing objects associated with a graphics container.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ClientGraphics",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of ClientGraphics objects associated with the graphic container."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ClientGraphics",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": "Method that creates a new ClientGraphics object. The identifier supplied needs to uniquely identify the client. The method will fail in the case where a ClientGraphics object with this ClientId already exists on the object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddNonTransacting",
+      "return_type": "ClientGraphics",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NonTransacting",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the creation of this ClientGraphicsColection object and all its associated data is non-transacting."
+    }
+  ]
+}

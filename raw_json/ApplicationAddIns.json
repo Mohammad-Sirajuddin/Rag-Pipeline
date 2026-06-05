@@ -1,0 +1,55 @@
+{
+  "name": "ApplicationAddIns",
+  "kind": "interface",
+  "file": "ApplicationAddIns.cs",
+  "summary": "Object that holds a collection of interfaces.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ApplicationAddIn",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemById",
+      "return_type": "ApplicationAddIn",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "UpdateAddInList",
+      "return_type": "void",
+      "params": [],
+      "summary": "This method searches for new Add-ins installed since Inventor started.&amp;nbsp;If a new add-in is found, it is added to the add-in list and is loaded if appropriate."
+    }
+  ]
+}

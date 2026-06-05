@@ -1,0 +1,907 @@
+{
+  "name": "AssemblyConstraints",
+  "kind": "interface",
+  "file": "AssemblyConstraints.cs",
+  "summary": "Provides access to the collection in the top level of the assembly.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the object."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AssemblyConstraint",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_AddAngleConstraint",
+      "return_type": "AngleConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "bool",
+          "name": "DirectionOneReversed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "DirectionTwoReversed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_AddAngleConstraint2",
+      "return_type": "AngleConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "bool",
+          "name": "DirectionOneReversed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "DirectionTwoReversed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        },
+        {
+          "type": "bool",
+          "name": "Directed"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddAngleConstraint",
+      "return_type": "AngleConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "AngleConstraintSolutionTypeEnum",
+          "name": "SolutionType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ReferenceVectorEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that creates a new angle assembly constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddInsertConstraint",
+      "return_type": "InsertConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "AxesOpposed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that creates a new insert assembly constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddTangentConstraint",
+      "return_type": "TangentConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "InsideTangency"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that creates a new tangent assembly constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddMateConstraint",
+      "return_type": "MateConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that creates a new mate assembly constraint. The two input entities can be a combination of planar faces, linear edges, vertices, cylindrical faces, conical faces, spherical faces, revolved faces, work planes, work axes, and work points. When a cylindrical, conical, or revolved face is input, the axis of the surface is used for the constraint. When a sphere is input, the center point of the sphere is used for the constraint. To use the surface of a cylindrical, conical, or spherical face use the EntityOneInferredType or EntityTwoInferredType arguments."
+    },
+    {
+      "kind": "method",
+      "name": "AddFlushConstraint",
+      "return_type": "FlushConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that creates a new flush assembly constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddTransitionalConstraint",
+      "return_type": "TransitionalConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "FaceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "FaceTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that creates a new transitional constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddRotateRotateConstraint",
+      "return_type": "RotateRotateConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Ratio"
+        },
+        {
+          "type": "bool",
+          "name": "ForwardDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that creates a new rotation motion constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddRotateTranslateConstraint",
+      "return_type": "RotateTranslateConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Ratio"
+        },
+        {
+          "type": "bool",
+          "name": "ForwardDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that creates a new rotate-translate motion constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddCustomConstraint",
+      "return_type": "CustomConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_AddSymmetryConstraint",
+      "return_type": "AssemblySymmetryConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SymmetryPlane"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddSymmetryConstraint",
+      "return_type": "AssemblySymmetryConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SymmetryPlane"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        },
+        {
+          "type": "bool",
+          "name": "NormalsOpposed"
+        }
+      ],
+      "summary": "Creates a new Symmetry assembly constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddMateConstraint2",
+      "return_type": "MateConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        },
+        {
+          "type": "MateConstraintSolutionTypeEnum",
+          "name": "SolutionType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Creates a new Mate assembly constraint."
+    },
+    {
+      "kind": "method",
+      "name": "AddInsertConstraint2",
+      "return_type": "InsertConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "AxesOpposed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LockRotation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Creates a new Insert assembly constraint."
+    }
+  ]
+}

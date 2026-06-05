@@ -1,0 +1,23 @@
+{
+  "name": "PointInference",
+  "kind": "interface",
+  "file": "PointInference.cs",
+  "summary": "The PointInference object provides access to information that defines how the current point is being inferred.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "InferenceType",
+      "return_type": "PointInferenceEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of inference."
+    },
+    {
+      "kind": "property",
+      "name": "Entity",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the object(s) that were used in defining the inference. The enumerator contains a single GeometryIntent object when a drawing document is active."
+    }
+  ]
+}

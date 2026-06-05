@@ -1,0 +1,216 @@
+{
+  "name": "UnitVector",
+  "kind": "interface",
+  "file": "UnitVector.cs",
+  "summary": "The UnitVector object. For more information, see the Transient Geometry overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetUnitVectorData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Get the data defining this unit vector."
+    },
+    {
+      "kind": "method",
+      "name": "PutUnitVectorData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Method that sets the data defining this unit vector."
+    },
+    {
+      "kind": "property",
+      "name": "X",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the X coordinate of the vector. If not supplied, the X value will default to 0."
+    },
+    {
+      "kind": "property",
+      "name": "Y",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the Y coordinate of the vector. If not supplied, the Y value will default to 0."
+    },
+    {
+      "kind": "property",
+      "name": "Z",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the Z coordinate of the vector. If not supplied, the Z value will default to 1."
+    },
+    {
+      "kind": "method",
+      "name": "TransformBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        }
+      ],
+      "summary": "Transform this vector by the specified matrix."
+    },
+    {
+      "kind": "method",
+      "name": "AngleTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Argument"
+        }
+      ],
+      "summary": "Determines the angle between this vector and the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "IsParallelTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Argument"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Determine if this vector is parallel to the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "IsPerpendicularTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Argument"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Determine if this vector is perpendicular to the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "IsEqualTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Argument"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compare this unit vector for equality to the specified unit vector."
+    },
+    {
+      "kind": "method",
+      "name": "DotProduct",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Argument"
+        }
+      ],
+      "summary": "Determine the dot product of this vector to the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "CrossProduct",
+      "return_type": "UnitVector",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Argument"
+        }
+      ],
+      "summary": "Determine the cross product between this vector and the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "AsVector",
+      "return_type": "Vector",
+      "params": [],
+      "summary": "Get the vector equivalent of this unit vector."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "UnitVector",
+      "params": [],
+      "summary": "Creates a copy of this UnitVector object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original UnitVector object."
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "name": "SilhouetteCurve",
+  "kind": "interface",
+  "file": "SilhouetteCurve.cs",
+  "summary": "SilhouetteCurve Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets name of the silhouette curve."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property gets and set the direction used to calculate the silhouette curve."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCoincidentSilhouettes",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SketchEntities",
+      "return_type": "SketchEntities3DEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection of sketch entities that belong to silhouette curve."
+    },
+    {
+      "kind": "property",
+      "name": "FacesOrBody",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "BreakLink",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the link between the silhouette curve and the model."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the silhouette curve. This will delete all of the related sketch entities."
+    },
+    {
+      "kind": "method",
+      "name": "_Edit",
+      "return_type": "SilhouetteCurve",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FacesOrBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DirectionEntity"
+        },
+        {
+          "type": "bool",
+          "name": "IncludeCoincidentSilhouettes"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "SilhouetteCurve",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "FacesOrBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DirectionEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ExcludedFaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ExcludeStraightFaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ExcludeInternalFaces"
+        }
+      ],
+      "summary": "Method that edits all of the inputs used to compute the silhouette curve.&amp;nbsp;This method is more efficient than setting each of the individual properties since this will result in a single compute rather than computing after each property edit."
+    },
+    {
+      "kind": "property",
+      "name": "Body",
+      "return_type": "SurfaceBody",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the surfaces the silhouette is calculated for."
+    },
+    {
+      "kind": "property",
+      "name": "ExcludedFaces",
+      "return_type": "FaceCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the faces that are excluded in the silhouette curve projection."
+    },
+    {
+      "kind": "property",
+      "name": "ExcludeStraightFaces",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies whether to exclude the faces that are perpendicular to the project direction from the silhouette curve projection."
+    },
+    {
+      "kind": "property",
+      "name": "ExcludeInternalFaces",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies whether to exclude the internal faces from the silhouette curve projection."
+    }
+  ]
+}

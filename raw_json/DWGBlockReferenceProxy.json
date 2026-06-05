@@ -1,0 +1,74 @@
+{
+  "name": "DWGBlockReferenceProxy",
+  "kind": "interface",
+  "file": "DWGBlockReferenceProxy.cs",
+  "summary": "DWGBlockReferenceProxy Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "HandleID",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the HandleID for the DWGEntity."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ImportedDWGComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "ParentEntity",
+      "return_type": "DWGEntity",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent DWGEntity of the entity."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "DWGBlockDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the definition object that this DWGBlockReference is an instance of."
+    },
+    {
+      "kind": "method",
+      "name": "GetObject",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ObjectInDefinition"
+        }
+      ],
+      "summary": "Method that returns the corresponding object in the block reference for the given object from its definition."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the transformation matrix for the DWGBlockReference instance."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "DWGBlockReference",
+      "is_readonly": true,
+      "summary": "Get the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Get the component occurrence context through which the native object is being seen through."
+    }
+  ]
+}

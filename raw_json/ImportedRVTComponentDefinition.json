@@ -1,0 +1,51 @@
+{
+  "name": "ImportedRVTComponentDefinition",
+  "kind": "interface",
+  "file": "ImportedRVTComponentDefinition.cs",
+  "summary": "ImportedRVTComponentDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ImportedComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the full filename of the source file."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedAssemblyOrganizationType",
+      "return_type": "ImportedAssemblyOrganizationTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the imported assembly organization type."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedLanguage",
+      "return_type": "ImportedRevitLanguageTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the imported Revit language type."
+    },
+    {
+      "kind": "property",
+      "name": "Imported3DView",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the name of the 3D view of the Revit data to import."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceModel",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to import the component as linked reference."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "name": "WeldsComponentDefinition",
+  "kind": "interface",
+  "file": "WeldsComponentDefinition.cs",
+  "summary": "The WeldsComponentDefinition object derives from the PartComponentDefinition object. It adds weld-specific behavior to the PartComponentDefinition.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "SurfaceBodies",
+      "return_type": "SurfaceBodies",
+      "is_readonly": true,
+      "summary": "Property that returns all of the result SurfaceBody objects contained within this ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "Occurrences",
+      "return_type": "ComponentOccurrences",
+      "is_readonly": true,
+      "summary": "Property that returns the collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the containing Document object."
+    },
+    {
+      "kind": "property",
+      "name": "DataIO",
+      "return_type": "DataIO",
+      "is_readonly": true,
+      "summary": "Gets the object that directly deals with I/O to and from a storage-medium, including Streams(IStream)."
+    },
+    {
+      "kind": "property",
+      "name": "ClientGraphicsCollection",
+      "return_type": "ClientGraphicsCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the ClientGraphicsCollection object."
+    },
+    {
+      "kind": "property",
+      "name": "ModelGeometryVersion",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns a string that can be used to determine if the document has been modified. This version string is changed every time the assembly is modified. By saving a previous version string, you can compare the current version string to see if the assembly has been modified."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "BOMStructure",
+      "return_type": "BOMStructureEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how the component is used/viewed in a BOM."
+    },
+    {
+      "kind": "property",
+      "name": "BOMQuantity",
+      "return_type": "BOMQuantity",
+      "is_readonly": true,
+      "summary": "Property that returns the BOMQuantity object."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "PreciseRangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Gets a bounding box that tightly encloses all the solid and surface bodies under the ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "OrientedMinimumRangeBox",
+      "return_type": "OrientedBox",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the oriented minimum range box for this object."
+    },
+    {
+      "kind": "method",
+      "name": "FindUsingPoint",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "SelectionFilterEnum",
+          "name": "ObjectTypes"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityTolerance"
+        },
+        {
+          "type": "bool",
+          "name": "VisibleObjectsOnly"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ImmediateReferencedDefinitions",
+      "return_type": "ComponentDefinitionReferences",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_InvalidateSketchNodes",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "FindUsingVector",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Direction"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "SelectionFilterEnum",
+          "name": "ObjectTypes"
+        },
+        {
+          "type": "bool",
+          "name": "UseCylinder"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityTolerance"
+        },
+        {
+          "type": "bool",
+          "name": "VisibleObjectsOnly"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LocationPoints"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetUnusedGeometries",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ObjectCollection",
+          "name": "UnusedGeometries"
+        }
+      ],
+      "summary": "Method that gets the unused sketches and work features."
+    },
+    {
+      "kind": "method",
+      "name": "PurgeUnusedGeometries",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnusedGeometries"
+        }
+      ],
+      "summary": "Method that purges unused sketches and work features."
+    }
+  ]
+}

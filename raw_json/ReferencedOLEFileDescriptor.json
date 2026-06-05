@@ -1,0 +1,137 @@
+{
+  "name": "ReferencedOLEFileDescriptor",
+  "kind": "interface",
+  "file": "ReferencedOLEFileDescriptor.cs",
+  "summary": "The ReferencedOLEFileDescriptor object represents an OLE reference to another file.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "OLEDocumentType",
+      "return_type": "OLEDocumentTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of OLE reference this represents. Valid values are kOLEDocumentEmbeddingObject, kOLEDocumentLinkObject, or kOLEDocumentUnknownObject."
+    },
+    {
+      "kind": "property",
+      "name": "LogicalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the logical name of the reference. This is essentially the relative path used by Autodesk Inventor to find the file using the project paths as the search paths."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the display name of the file as currently found (or the last known display name, if reference is not found)."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the full path name of the file as currently found (or the last known full file name, if reference is not found). This property returns a null string for an embedding descriptor."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "OLEVerbEnum",
+          "name": "Verb"
+        },
+        {
+          "type": "object",
+          "name": "OLEDocumentObject"
+        }
+      ],
+      "summary": "Method that causes the OLE file to be activated by the process currently registered to handle that type of document."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the reference file attachment."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceStatus",
+      "return_type": "ReferenceStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the current status of the file reference. This property returns kUpToDateReference for embeddings."
+    },
+    {
+      "kind": "property",
+      "name": "LastKnownFileTime",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the time stamp on the file when it was last reviewed. This property returns Nothing for embeddings."
+    },
+    {
+      "kind": "property",
+      "name": "FileDescriptor",
+      "return_type": "FileDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the corresponding FileDescriptor object. The ReplaceReference method on the returned object can be used to replace the referenced file. This property returns Nothing for embeddings."
+    },
+    {
+      "kind": "property",
+      "name": "BrowserVisible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets visible of the file reference in 3rdPartyFolder."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether the linked/embedded object is visible in the graphics window."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceMonitoring",
+      "return_type": "IntPtr",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether the referenced file is monitored by Inventor for changes."
+    }
+  ]
+}

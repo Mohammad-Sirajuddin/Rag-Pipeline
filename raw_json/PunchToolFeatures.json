@@ -1,0 +1,124 @@
+{
+  "name": "PunchToolFeatures",
+  "kind": "interface",
+  "file": "PunchToolFeatures.cs",
+  "summary": "The PunchToolFeatures collection object provides access to all of the objects in a sheet metal component definition.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PunchToolFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "PunchToolFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PunchCenterPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "iFeatureDefinition",
+          "name": "Definition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PunchToolFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PunchCenterPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "iFeatureDefinition",
+          "name": "Definition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "bool",
+          "name": "AcrossBends"
+        }
+      ],
+      "summary": "Creates a new PunchToolFeature using the input placement information."
+    },
+    {
+      "kind": "method",
+      "name": "CreateiFeatureDefinition",
+      "return_type": "iFeatureDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that creates a new iFeatureDefinition."
+    }
+  ]
+}

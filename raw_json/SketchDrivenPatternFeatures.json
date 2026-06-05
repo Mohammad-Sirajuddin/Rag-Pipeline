@@ -1,0 +1,96 @@
+{
+  "name": "SketchDrivenPatternFeatures",
+  "kind": "interface",
+  "file": "SketchDrivenPatternFeatures.cs",
+  "summary": "Part Sketch Driven Pattern Features Collection Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchDrivenPatternFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SketchDrivenPatternFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchDrivenPatternDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new sketch driven pattern feature.&amp;nbsp;The new SketchDrivenPatternFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "SketchDrivenPatternDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ParentFeatures"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Sketch"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ReferenceFaces"
+        }
+      ],
+      "summary": "Method that creates a new sketch driven pattern feature definition."
+    }
+  ]
+}

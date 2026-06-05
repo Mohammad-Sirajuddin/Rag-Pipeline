@@ -1,0 +1,108 @@
+{
+  "name": "ShellDefinition",
+  "kind": "interface",
+  "file": "ShellDefinition.cs",
+  "summary": "The ShellDefinition object is used to define all of the input required for fillet features. It is also used to query and edit existing shell features.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "ShellDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the shell boundary relative to part face."
+    },
+    {
+      "kind": "property",
+      "name": "FaceSetCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of face sets currently defined in the defintion."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ShellFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Thickness",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter that controls the thickness of the shell. This property will return Nothing if the shell feature has not been created yet."
+    },
+    {
+      "kind": "method",
+      "name": "get_FaceSetItem",
+      "return_type": "ShellThicknessFaceSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InputFaces",
+      "return_type": "FaceCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the faces that were specified to create or edit the Shell feature."
+    },
+    {
+      "kind": "method",
+      "name": "AddThicknessFaceSet",
+      "return_type": "ShellThicknessFaceSet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "Faces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Thickness"
+        }
+      ],
+      "summary": "Method that creates a new thickness face set. The new ShellThicknessFaceSet is returned."
+    },
+    {
+      "kind": "property",
+      "name": "ApproximationType",
+      "return_type": "FeatureApproximationTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the approximation method used for the feature."
+    },
+    {
+      "kind": "property",
+      "name": "ApproximationOptimized",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the approximation is optimized."
+    },
+    {
+      "kind": "property",
+      "name": "ApproximationTolerance",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the approximation tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ShellDefinition",
+      "params": [],
+      "summary": "Method that returns a copy of the ShellDefinition object."
+    }
+  ]
+}

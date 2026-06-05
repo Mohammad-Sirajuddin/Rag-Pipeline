@@ -1,0 +1,215 @@
+{
+  "name": "Arc3d",
+  "kind": "interface",
+  "file": "Arc3d.cs",
+  "summary": "The Arc3d object is a mathematical representation of a 3d arc.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetArcData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "RefVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Get the data defining this arc."
+    },
+    {
+      "kind": "method",
+      "name": "PutArcData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "RefVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Method that sets the data defining this arc."
+    },
+    {
+      "kind": "property",
+      "name": "Center",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the center point for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "Normal",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Specifies the normal for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceVector",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Specifies the reference vector for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the radius for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "StartAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the starting angle for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "SweepAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the sweep angle from the start angle for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "StartPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that gets the start point of the arc."
+    },
+    {
+      "kind": "property",
+      "name": "EndPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the end point of the arc."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Property that gets the CurveEvaluator for this arc."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Arc3d",
+      "params": [],
+      "summary": "Creates a copy of this Arc3d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Arc3d object."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "DSServer",
+  "kind": "interface",
+  "file": "DSServer.cs",
+  "summary": "DSServer object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetDynamicSimulations",
+      "return_type": "DynamicSimulations",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentDefinition",
+          "name": "ComponentDefinition"
+        }
+      ],
+      "summary": "Returns the DynamicSimulations associated with the provided Inventor part or assembly component definition."
+    },
+    {
+      "kind": "method",
+      "name": "GetXMLData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DocumentName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ControlData"
+        },
+        {
+          "type": "string",
+          "name": "OutputData"
+        },
+        {
+          "type": "string",
+          "name": "Status"
+        }
+      ],
+      "summary": "Get test data."
+    }
+  ]
+}

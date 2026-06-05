@@ -1,0 +1,30 @@
+{
+  "name": "AngleExtent",
+  "kind": "interface",
+  "file": "AngleExtent.cs",
+  "summary": "The AngleExtent object provides access to the information that defines the extent for a feature using an angle.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter that controls the sweep angle of the revolution."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Property that indicates the distance direction of the feature. Valid input is kPositiveExtentDirection, kNegativeExtentDirection, or kSymmetricExtentDirection. kPositiveExtentDirection defines the offset direction to be in the same direction as the normal of the sketch plane."
+    }
+  ]
+}

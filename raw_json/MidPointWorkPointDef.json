@@ -1,0 +1,23 @@
+{
+  "name": "MidPointWorkPointDef",
+  "kind": "interface",
+  "file": "MidPointWorkPointDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work point defined to be at the midpoint of an edge.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPoint",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkPoint object."
+    },
+    {
+      "kind": "property",
+      "name": "Edge",
+      "return_type": "Edge",
+      "is_readonly": true,
+      "summary": "Property that returns the object of a work point that is defined to be at the center of the edge. Any open edge is valid as input. Inputting a closed edge, (i.e. circle), will cause and error to occur."
+    }
+  ]
+}

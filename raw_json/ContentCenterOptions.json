@@ -1,0 +1,73 @@
+{
+  "name": "ContentCenterOptions",
+  "kind": "interface",
+  "file": "ContentCenterOptions.cs",
+  "summary": "The ContentCenterOptions object provides access to properties that provide read and write access of the content center related application options.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetAccessOption",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ContentCenterAccessOptionEnum",
+          "name": "AccessOption"
+        },
+        {
+          "type": "string",
+          "name": "LibrariesLocation"
+        }
+      ],
+      "summary": "Method that gets the access option for content center (Inventor Desktop or Vault/Productstream)."
+    },
+    {
+      "kind": "method",
+      "name": "SetAccessOption",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ContentCenterAccessOptionEnum",
+          "name": "AccessOption"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibrariesLocation"
+        }
+      ],
+      "summary": "Method that sets the access option for content center (Inventor Desktop or Vault/Productstream)."
+    },
+    {
+      "kind": "property",
+      "name": "RefreshOutOfDateStandardParts",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/sets whether to automatically refresh out of date standard parts during placement."
+    },
+    {
+      "kind": "property",
+      "name": "CustomFamilyAsStandard",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/sets whether to place Family with custom's columns As Standard or As Custom."
+    },
+    {
+      "kind": "property",
+      "name": "CheckFamiliesUpdates",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/sets how to handle linked families - check/do not check for parent version."
+    },
+    {
+      "kind": "property",
+      "name": "FilenameDecimalMarker",
+      "return_type": "ContentCenterDecimalMarkerOptionEnum",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

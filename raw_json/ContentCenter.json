@@ -1,0 +1,245 @@
+{
+  "name": "ContentCenter",
+  "kind": "interface",
+  "file": "ContentCenter.cs",
+  "summary": "The ContentCenter object provides the API interface to the Content Center functionality.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Query",
+      "return_type": "ContentQuery",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Language",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Refresh",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Full"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ContentCenterControlled",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Document"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetMoniker",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Document"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CategoryManager",
+      "return_type": "CategoryManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FamilyManager",
+      "return_type": "FamilyManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MemberManager",
+      "return_type": "MemberManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "QueryManager",
+      "return_type": "QueryManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "LibraryManager",
+      "return_type": "LibraryManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ContentCenterEvents",
+      "return_type": "ContentCenterEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateContentCenterDialog",
+      "return_type": "ContentCenterDialog",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetTableOfContents",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "GeneralDataTypeEnum",
+          "name": "ReturnAs"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ForceRefreshCache",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetOutOfDateParts",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_AssemblyDocument",
+          "name": "DocumentObject"
+        },
+        {
+          "type": "bool",
+          "name": "Recursive"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RefreshStandardComponents",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_AssemblyDocument",
+          "name": "DocumentObject"
+        },
+        {
+          "type": "bool",
+          "name": "Recursive"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Settings"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AssemblyRefreshInfo"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TreeViewTopNode",
+      "return_type": "ContentTreeViewNode",
+      "is_readonly": true,
+      "summary": "Property that returns the top-most node in the Content Center tree. The entire tree can be accessed by traversing the tree beginning at this node."
+    },
+    {
+      "kind": "method",
+      "name": "GetContentObject",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ContentIdentifier"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryId"
+        }
+      ],
+      "summary": "Property that returns the specified content center object specified by the content identifier. If the object cannot be found then Nothing is returned. This can return a ContentFamily or ContentRow depending on what the identifier represents."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "name": "VertexProxy",
+  "kind": "interface",
+  "file": "VertexProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "Edges",
+      "is_readonly": true,
+      "summary": "Gets the &lt;link Inventor::Edges, Edges&gt; referenced by this Vertex."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns the &lt;link Inventor::Faces, Faces&gt; that this Vertex is referenced from."
+    },
+    {
+      "kind": "method",
+      "name": "GetPoint",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Point"
+        }
+      ],
+      "summary": "Method that gets the coordinates of the vertex point."
+    },
+    {
+      "kind": "property",
+      "name": "Point",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns a Point geometry object. The Point object returned provides information about the position of the vertex."
+    },
+    {
+      "kind": "property",
+      "name": "IsTolerant",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates if this vertex is using tolerant modeling to allow a non-exact model."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Returns the tolerance being used for modeling calculations and this Vertex."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "TransientKey",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview"
+    },
+    {
+      "kind": "method",
+      "name": "GetSourceVertex",
+      "return_type": "Vertex",
+      "params": [
+        {
+          "type": "bool",
+          "name": "GetLeafSource"
+        }
+      ],
+      "summary": "Method that gets the source vertex that has been overridden by this vertex. The method returns Nothing if this vertex is not an override. An error is returned if this method is called on a vertex in a part."
+    },
+    {
+      "kind": "property",
+      "name": "AssociativeID",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "Vertex",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

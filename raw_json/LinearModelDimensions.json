@@ -1,0 +1,99 @@
+{
+  "name": "LinearModelDimensions",
+  "kind": "interface",
+  "file": "LinearModelDimensions.cs",
+  "summary": "The LinearModelDimensions collection object provides access to all of the linear model dimensions in a part or assembly and provides functionality to create new linear dimensions.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "LinearModelDimension",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "LinearModelDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "LinearModelDimensionDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a linear dimension."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "LinearModelDimensionDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "TextPosition"
+        },
+        {
+          "type": "DimensionTypeEnum",
+          "name": "DimensionType"
+        }
+      ],
+      "summary": "Method that creates a linear dimension definition.&amp;nbsp;This is a not a linear dimension but an object that encapsulates all of the information that defines a dimension.&amp;nbsp;You use the methods an properties of this object to define the dimension you want to create and then provide it as input to the Add method."
+    }
+  ]
+}

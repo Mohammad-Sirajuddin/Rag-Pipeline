@@ -1,0 +1,51 @@
+{
+  "name": "iAssemblyTableCell",
+  "kind": "interface",
+  "file": "iAssemblyTableCell.cs",
+  "summary": "The iAssemblyTableCell object represents an individual cell in the iAssembly factory table.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "iAssemblyFactory",
+      "is_readonly": true,
+      "summary": "Property that returns the parent iAssemblyFactory object."
+    },
+    {
+      "kind": "property",
+      "name": "Value",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the value of the cell."
+    },
+    {
+      "kind": "property",
+      "name": "Row",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the index of this cell within the parent iAssemblyTableRow."
+    },
+    {
+      "kind": "property",
+      "name": "Column",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the index of this cell within the parent iAssemblyTableColumn."
+    },
+    {
+      "kind": "property",
+      "name": "HasFormula",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether a formula (equation) was input into this cell via Excel. Such cells show with a red background in the user interface and are not editable."
+    },
+    {
+      "kind": "property",
+      "name": "IsValid",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the contents of this cell are valid. Invalid cells show with a yellow background in the user interface."
+    }
+  ]
+}

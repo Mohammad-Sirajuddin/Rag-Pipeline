@@ -1,0 +1,64 @@
+{
+  "name": "AutoCADBlockDefinitions",
+  "kind": "interface",
+  "file": "AutoCADBlockDefinitions.cs",
+  "summary": "The AutoCADBlockDefinitions collection object provides access to all the existing AutoCADBlockDefinition objects in a (DWG) drawing document and provides methods to import additional definitions.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AutoCADBlockDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddFromFile",
+      "return_type": "AutoCADBlockDefinitionsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DWGFullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DefinitionNames"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that imports AutoCAD block definitions from an AutoCAD or an Inventor DWG file."
+    }
+  ]
+}

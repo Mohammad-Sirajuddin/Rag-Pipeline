@@ -1,0 +1,316 @@
+{
+  "name": "RevolveFeatures",
+  "kind": "interface",
+  "file": "RevolveFeatures.cs",
+  "summary": "The RevolveFeatures collection object provides access to all of the objects in a component definition and provides methods to create additional RevolveFeatures.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RevolveFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_AddFull",
+      "return_type": "RevolveFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_AddByAngle",
+      "return_type": "RevolveFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddFull",
+      "return_type": "RevolveFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": "Method that creates a new RevolveFeature that is a full 360-degree sweep. The new RevolveFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddByAngle",
+      "return_type": "RevolveFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": "Method that creates a new RevolveFeature that sweeps a specified angle. The new RevolveFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddByFromToExtent",
+      "return_type": "RevolveFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FromFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendFromFace"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendToFace"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "bool",
+          "name": "MinimumSolution"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": "Method that creates a new RevolveFeature using 'from and to face' extents. The new RevolveFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddByToFaceExtent",
+      "return_type": "RevolveFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendToFace"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "bool",
+          "name": "MinimumSolution"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": "Method that creates a new RevolveFeature using 'to face' extents. The new RevolveFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddByToNextExtent",
+      "return_type": "RevolveFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "Terminator"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": "Method that creates a new RevolveFeature using 'to next' extents. The new RevolveFeature is returned."
+    }
+  ]
+}

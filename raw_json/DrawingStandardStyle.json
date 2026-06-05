@@ -1,0 +1,414 @@
+{
+  "name": "DrawingStandardStyle",
+  "kind": "interface",
+  "file": "DrawingStandardStyle.cs",
+  "summary": "The DrawingStandardStyle object represents a drawing standard.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "method",
+      "name": "_Copy",
+      "return_type": "DrawingStandardStyle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ActiveObjectDefaults",
+      "return_type": "ObjectDefaultsStyle",
+      "is_readonly": false,
+      "summary": "Returns the active ObjectDefaultsStyle object."
+    },
+    {
+      "kind": "property",
+      "name": "_InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_ConvertToLocal",
+      "return_type": "DrawingStandardStyle",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ApplyExcludeCharactersToBendTables",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to exclude characters specified in the ExcludeCharacters property from bend tables and its associated tags."
+    },
+    {
+      "kind": "property",
+      "name": "ApplyExcludeCharactersToHoleTables",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to exclude characters specified in the ExcludeCharacters property from hole tables and its associated tags."
+    },
+    {
+      "kind": "property",
+      "name": "ApplyExcludeCharactersToRevisionTables",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to exclude characters specified in the ExcludeCharacters property from revision tables and its associated tags."
+    },
+    {
+      "kind": "property",
+      "name": "ApplyExcludeCharactersToViewNames",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to exclude characters specified in the ExcludeCharacters property from view names."
+    },
+    {
+      "kind": "property",
+      "name": "DecimalMarkerType",
+      "return_type": "DecimalMarkerTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the character to use as a decimal marker."
+    },
+    {
+      "kind": "property",
+      "name": "ExcludeCharacters",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comma separated list of characters to be excluded from automatic alphabetical indexing."
+    },
+    {
+      "kind": "property",
+      "name": "FirstAngleProjection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the projection type is first angle or third angle projection."
+    },
+    {
+      "kind": "property",
+      "name": "FrontViewPlane",
+      "return_type": "FrontViewPlaneEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the viewing plane to use as front view when creating a drawing view."
+    },
+    {
+      "kind": "method",
+      "name": "GetViewLabelDefaults",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "DrawingViewTypeEnum",
+          "name": "ViewType"
+        },
+        {
+          "type": "string",
+          "name": "Prefix"
+        },
+        {
+          "type": "bool",
+          "name": "Visible"
+        },
+        {
+          "type": "string",
+          "name": "FormattedText"
+        },
+        {
+          "type": "bool",
+          "name": "ConstrainToBorder"
+        },
+        {
+          "type": "bool",
+          "name": "PlaceBelowView"
+        }
+      ],
+      "summary": "Method that returns the drawing view label defaults for the specified view type."
+    },
+    {
+      "kind": "method",
+      "name": "SetViewLabelDefaults",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "DrawingViewTypeEnum",
+          "name": "ViewType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Prefix"
+        },
+        {
+          "type": "bool",
+          "name": "Visible"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FormattedText"
+        },
+        {
+          "type": "bool",
+          "name": "ConstrainToBorder"
+        },
+        {
+          "type": "bool",
+          "name": "PlaceBelowView"
+        }
+      ],
+      "summary": "Method that sets the drawing view label defaults for the specified view type."
+    },
+    {
+      "kind": "property",
+      "name": "GlobalLineScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the line scale for all line styles in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "InternationalStandardReference",
+      "return_type": "DraftingStandardEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the International Standard on which this standard style is based."
+    },
+    {
+      "kind": "property",
+      "name": "LinearUnits",
+      "return_type": "UnitsTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the units of length measure."
+    },
+    {
+      "kind": "property",
+      "name": "PartialSectionThreadEnd",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets thread edge display type for sectional views."
+    },
+    {
+      "kind": "property",
+      "name": "PartialCircularThreadEdge",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets thread edge display type for top views."
+    },
+    {
+      "kind": "property",
+      "name": "PresetLineWeights",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets an array of Doubles that specify the set of default values for line weights."
+    },
+    {
+      "kind": "property",
+      "name": "PresetScales",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets an array of Strings that specify the set of default values for drawing view scales."
+    },
+    {
+      "kind": "property",
+      "name": "PresetTextHeights",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets an array of Doubles that specify the set of default values for text heights."
+    },
+    {
+      "kind": "property",
+      "name": "PresetSectionHatchAngles",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets an array of Doubles that specify the set of default values for section view hatch angles."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "TwoLinesWorkPointDef",
+  "kind": "interface",
+  "file": "TwoLinesWorkPointDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work point defined by the intersection of two lines.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPoint",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkPoint object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Line1"
+        },
+        {
+          "type": "object",
+          "name": "Line2"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work point at the intersection of two lines."
+    },
+    {
+      "kind": "property",
+      "name": "Line1",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the first line of a work point that is defined by the intersection of two lines. This object can be a linear Edge, WorkAxis, or SketchLine object."
+    },
+    {
+      "kind": "property",
+      "name": "Line2",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the second line of a work point that is defined by the intersection of two lines. This object can be a linear Edge, WorkAxis, or SketchLine object.."
+    }
+  ]
+}

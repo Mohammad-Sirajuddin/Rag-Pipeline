@@ -1,0 +1,72 @@
+{
+  "name": "DistanceFromFaceExtent",
+  "kind": "interface",
+  "file": "DistanceFromFaceExtent.cs",
+  "summary": "The DistanceFromFaceExtent object provides access to the information that defines the extent for a feature that's extent is determined by extruding from a Face with offset. This is derived from the PartFeatureExtent object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the distance direction of the feature. Valid input is kPositiveExtentDirection, kNegativeExtentDirection, or kSymmetricExtentDirection. kPositiveExtentDirection defines the offset direction to be in the same direction as the normal of the sketch plane."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateSolutionDirection",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the alternate solution direction of the feature. Valid input is kPositiveExtentDirection or kNegativeExtentDirection. kPositiveExtentDirection defines the offset direction to be in the same direction as the normal of the sketch plane."
+    },
+    {
+      "kind": "property",
+      "name": "MinimumSolution",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the feature starts from the nearest valid face when there are multiple options for valid starting faces."
+    },
+    {
+      "kind": "property",
+      "name": "Distance",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parameter controlling the distance extent of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "DistanceTwo",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parameter controlling the distance extent of the feature in the other direction. This returns Nothing if the IsTwoDirectional returns False."
+    },
+    {
+      "kind": "property",
+      "name": "IsTwoDirectional",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the distance from face, this can be a Face or WorkPlane object. This is applicable when the Direction is not set to kSymmetricExtentDirection."
+    },
+    {
+      "kind": "property",
+      "name": "ExtendFromFace",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether the 'from face' should be extended to contain the extents of the feature. This property is not valid for every surface type."
+    },
+    {
+      "kind": "property",
+      "name": "FromFace",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the distance from face, this can be a Face or WorkPlane object."
+    }
+  ]
+}

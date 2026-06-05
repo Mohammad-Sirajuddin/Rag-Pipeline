@@ -1,0 +1,64 @@
+{
+  "name": "RipFeatures",
+  "kind": "interface",
+  "file": "RipFeatures.cs",
+  "summary": "The RipFeatures collection object provides access to the RipFeature objects",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RipFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "RipFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RipDefinition",
+          "name": "RipDefinition"
+        }
+      ],
+      "summary": "Method that creates a new rip feature. The newly created RipFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateRipDefinition",
+      "return_type": "RipDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "RipFace"
+        }
+      ],
+      "summary": "Method that creates a new RipDefinition object."
+    }
+  ]
+}

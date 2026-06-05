@@ -1,0 +1,83 @@
+{
+  "name": "IRxFaceShell",
+  "kind": "interface",
+  "file": "IRxFaceShell.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "IRxEnumFaces",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "IRxEnumEdges",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBody",
+      "return_type": "IRxSurfaceBody",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsClosed",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsVoid",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_IsPointInside",
+      "return_type": "sbyte",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Point"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "IRxBox",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_Volume",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "double",
+          "name": "PrecisionPercent"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

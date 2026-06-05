@@ -1,0 +1,112 @@
+{
+  "name": "UnwrapFeatures",
+  "kind": "interface",
+  "file": "UnwrapFeatures.cs",
+  "summary": "Part Unwrap Features Collection Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "UnwrapFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "UnwrapFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnwrapDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new Unwrap feature.&amp;nbsp;The newly created UnwrapFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "UnwrapDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "Faces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "pOrigin"
+        },
+        {
+          "type": "UnwrapResultAlignmentEnum",
+          "name": "Align"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LinearResult"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RigidResult"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticFaceChain"
+        },
+        {
+          "type": "bool",
+          "name": "MergeResultBody"
+        }
+      ],
+      "summary": "Method that creates a new UnwrapDefinition object.&amp;nbsp;The object created does not represent a Unwrap feature but instead is a representation of the information that defines a Unwrap feature.&amp;nbsp;You can use this object as input to the UnwrapFeatures.Add method to create the actual feature."
+    }
+  ]
+}

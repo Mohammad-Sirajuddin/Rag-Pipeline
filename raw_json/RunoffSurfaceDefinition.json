@@ -1,0 +1,148 @@
+{
+  "name": "RunoffSurfaceDefinition",
+  "kind": "interface",
+  "file": "RunoffSurfaceDefinition.cs",
+  "summary": "This object represents a runoff surface definition.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "AddExtrusionPiece",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "EdgeUses"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that adds an extrusion type of runoff surface to this runoff surface definition."
+    },
+    {
+      "kind": "method",
+      "name": "AddRadiatePiece",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EdgeUse"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "RulingPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "RulingVectors"
+        }
+      ],
+      "summary": "Method that adds an extrusion type of runoff surface to this runoff surface definition."
+    },
+    {
+      "kind": "method",
+      "name": "AddSurfaceExtensionPiece",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EdgeUse"
+        }
+      ],
+      "summary": "Method that creates a runoff piece by extending the face attached to the input EdgeUse object."
+    },
+    {
+      "kind": "method",
+      "name": "AddCornerPiece",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vertex",
+          "name": "Corner"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "StartVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "EndVector"
+        }
+      ],
+      "summary": "Method that adds a planar patch to fill in a corner of the runoff surface."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSingleRunoffPiece",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that creates the runoff surface for a single piece of the runoff definition."
+    },
+    {
+      "kind": "method",
+      "name": "CreateRunoff",
+      "return_type": "SurfaceBody",
+      "params": [],
+      "summary": "Method that creates the runoff surface for all of the pieces defined in the RunoffSurfaceDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "AddTangentExtensionPiece",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "EdgeUses"
+        }
+      ],
+      "summary": "Adds a runoff surface by tangentially extending the face attached to the input EdgeUse object.&amp;nbsp;This method returns the index identifying this piece of the runoff."
+    }
+  ]
+}

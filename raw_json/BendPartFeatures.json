@@ -1,0 +1,92 @@
+{
+  "name": "BendPartFeatures",
+  "kind": "interface",
+  "file": "BendPartFeatures.cs",
+  "summary": "The BendPartFeatures collection object provides access to existing bend part features and supports the ability to create new bend part features.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "BendPartFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "BendPartFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "BendLine"
+        },
+        {
+          "type": "BendPartTypeEnum",
+          "name": "BendPartType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InputOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InputTwo"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "BendSide"
+        },
+        {
+          "type": "bool",
+          "name": "BendInSketchNormalDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Body"
+        },
+        {
+          "type": "bool",
+          "name": "BendMinimum"
+        }
+      ],
+      "summary": "Method that creates a new bend part feature. If the bend part feature is created successfully, a BendPartFeature object corresponding to the newly created bend part feature is returned."
+    }
+  ]
+}

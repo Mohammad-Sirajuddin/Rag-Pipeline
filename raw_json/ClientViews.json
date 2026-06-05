@@ -1,0 +1,72 @@
+{
+  "name": "ClientViews",
+  "kind": "interface",
+  "file": "ClientViews.cs",
+  "summary": "The ClientViews collection object represents the collection of objects for a document/drawing sheet, along with the ability to add new views to the collection. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ClientView",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ClientView",
+      "params": [
+        {
+          "type": "int",
+          "name": "HWND"
+        }
+      ],
+      "summary": "Method that adds a new to the collection."
+    },
+    {
+      "kind": "method",
+      "name": "AddBySubset",
+      "return_type": "ClientView",
+      "params": [
+        {
+          "type": "int",
+          "name": "HWND"
+        },
+        {
+          "type": "int",
+          "name": "Left"
+        },
+        {
+          "type": "int",
+          "name": "Top"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        }
+      ],
+      "summary": "Add a new within a rectangular region of a window, identified by its hWnd. This allows multiple views in a single hWnd."
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "name": "ApprenticeServerDrawingDocument",
+  "kind": "interface",
+  "file": "ApprenticeServerDrawingDocument.cs",
+  "summary": "The ApprenticeServerDrawingDocument object represents the drawing document within an Apprentice context, and provides access to the Sheets in the drawing.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DocumentType",
+      "return_type": "DocumentTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the constant that indicates the type of this document."
+    },
+    {
+      "kind": "property",
+      "name": "ComponentDefinitions",
+      "return_type": "ComponentDefinitions",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ComponentDefinition",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the primary that resides in this file."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the fully qualified file-name of this document."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the user-displayable name of this Document. Defaults to file-name."
+    },
+    {
+      "kind": "method",
+      "name": "GetLocationFoundIn",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LocationName"
+        },
+        {
+          "type": "LocationTypeEnum",
+          "name": "Type"
+        }
+      ],
+      "summary": "Obtains the name of the location this file was found in."
+    },
+    {
+      "kind": "property",
+      "name": "FileSaveCounter",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number that indicates the number of times the file has been saved."
+    },
+    {
+      "kind": "property",
+      "name": "SoftwareVersionCreated",
+      "return_type": "SoftwareVersion",
+      "is_readonly": true,
+      "summary": "Gets the object that encapsulates the version of the software with which this document was first created."
+    },
+    {
+      "kind": "property",
+      "name": "SoftwareVersionSaved",
+      "return_type": "SoftwareVersion",
+      "is_readonly": true,
+      "summary": "Gets the object that encapsulates the version of the software with which this document was last saved."
+    },
+    {
+      "kind": "property",
+      "name": "NeedsMigrating",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean indicating whether this file needs to be migrated first, using Autodesk Inventor (opened and saved using Autodesk Inventor), before any edits can be performed to the Autodesk Inventor-specific data within this file."
+    },
+    {
+      "kind": "property",
+      "name": "Dirty",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets a Boolean flag indicating if the Document has been written into, since opened."
+    },
+    {
+      "kind": "property",
+      "name": "Compacted",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean that states whether this file has been processed for compaction since the last save."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWrite",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean flag indicating whether this file has been reserved for write by someone."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteByMe",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Boolean flag indicating whether this file has been reserved for write by the caller."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of the person who currently holds the reservation to write."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteLogin",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the login of the person who currently holds the reservation to write."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteVersion",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the version within this file that has been reserved for write."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteTime",
+      "return_type": "DateTime",
+      "is_readonly": true,
+      "summary": "Gets the time at which the reservation was made."
+    },
+    {
+      "kind": "method",
+      "name": "RevertReservedForWriteByMe",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that reverts the file checked out by the caller."
+    },
+    {
+      "kind": "property",
+      "name": "IsModifiable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this document can be currently modified. One of the reasons a document may be non-modifiable is if any other document belonging to the file containing this document is currently being edited."
+    },
+    {
+      "kind": "method",
+      "name": "FindWhereUsed",
+      "return_type": "ApprenticeServerDocuments",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that obtains the set of documents that reference the given file within this document."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedOLEFileDescriptors",
+      "return_type": "ReferencedOLEFileDescriptors",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of linked files in the document. Embeddings are not accessible in Apprentice."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedOpaqueFileDescriptors",
+      "return_type": "ReferencedOpaqueFileDescriptors",
+      "is_readonly": true,
+      "summary": "Gets the collection of descriptor objects, presenting (editable) information about opaque references held."
+    },
+    {
+      "kind": "property",
+      "name": "PropertySets",
+      "return_type": "PropertySets",
+      "is_readonly": true,
+      "summary": "Gets the object that manages the File Properties."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the Internal Name (a GUID) for this document."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DatabaseRevisionId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the GUID that represents the last saved revision of database contained in this document. This revision id tracks modifications to the database (such as reference changes, geometry changes, etc.) but does not track file property changes."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeManager",
+      "return_type": "AttributeManager",
+      "is_readonly": true,
+      "summary": "Returns the AttributeManager object."
+    },
+    {
+      "kind": "property",
+      "name": "UnitsOfMeasure",
+      "return_type": "UnitsOfMeasure",
+      "is_readonly": true,
+      "summary": "Property that returns the UnitsOfMeasure object."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveRenderStyle",
+      "return_type": "RenderStyle",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Thumbnail",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": true,
+      "summary": "Property that returns a bitmap picture of the document."
+    },
+    {
+      "kind": "property",
+      "name": "ClientViews",
+      "return_type": "ClientViews",
+      "is_readonly": true,
+      "summary": "Property that returns the document's ."
+    },
+    {
+      "kind": "property",
+      "name": "PrintManager",
+      "return_type": "ApprenticePrintManager",
+      "is_readonly": true,
+      "summary": "Property that returns the object for this document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptors",
+      "return_type": "DocumentDescriptorsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns an enumeration of descriptors that represent the native document references held by this document."
+    },
+    {
+      "kind": "property",
+      "name": "File",
+      "return_type": "File",
+      "is_readonly": true,
+      "summary": "Property that returns the file (storage) on disk that contains this document."
+    },
+    {
+      "kind": "property",
+      "name": "FullDocumentName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the fully qualified name of the document. The string is the full file name concatenated with the document name and is a unique identifier for the document. The document name is returned by the Name property on the Document object."
+    },
+    {
+      "kind": "property",
+      "name": "Open",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this document is currently open. If False, the document has only been initialized and calling methods or properties on the document could cause it to open."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocuments",
+      "return_type": "ApprenticeServerDocuments",
+      "is_readonly": true,
+      "summary": "Property that returns all the documents referenced by this document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencingDocuments",
+      "return_type": "ApprenticeServerDocuments",
+      "is_readonly": true,
+      "summary": "Property that returns all the documents in memory that reference this document."
+    },
+    {
+      "kind": "property",
+      "name": "AllReferencedDocuments",
+      "return_type": "ApprenticeServerDocuments",
+      "is_readonly": true,
+      "summary": "Property that returns all the document references of this document along with all of the recursively nested references."
+    },
+    {
+      "kind": "method",
+      "name": "CreateHighlightSet",
+      "return_type": "HighlightSet",
+      "params": [],
+      "summary": "Method that creates a new highlight set."
+    },
+    {
+      "kind": "property",
+      "name": "DocumentInterests",
+      "return_type": "DocumentInterests",
+      "is_readonly": true,
+      "summary": "Property that returns the DocumentInterests collection object."
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": "Closes this document."
+    },
+    {
+      "kind": "property",
+      "name": "IsSubstitutePart",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether this part is intended to be used as a substitute part. (applies only to part documents)."
+    },
+    {
+      "kind": "property",
+      "name": "SubstitutePartStatus",
+      "return_type": "ReferenceStatusEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceKeyManager",
+      "return_type": "ReferenceKeyManager",
+      "is_readonly": true,
+      "summary": "Gets this Document's ReferenceKeyManager object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "RequiresUpdate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the document requires an update. Note that the document cannot be updated in Apprentice."
+    },
+    {
+      "kind": "property",
+      "name": "_DocPerformanceMonitor",
+      "return_type": "_DocPerformanceMonitor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_GetReferenceInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "DatabaseRevisionId"
+        },
+        {
+          "type": "string",
+          "name": "LastSavedLocation"
+        },
+        {
+          "type": "object",
+          "name": "Indices"
+        },
+        {
+          "type": "object",
+          "name": "OldPaths"
+        },
+        {
+          "type": "object",
+          "name": "CurrentPaths"
+        },
+        {
+          "type": "bool",
+          "name": "SkipUnreferenced"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_GetForeignFileReferenceInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Indices"
+        },
+        {
+          "type": "object",
+          "name": "CurrentPaths"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RedirectionInfo",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFiles",
+      "return_type": "ApprenticeServerDocuments",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AllReferencedFiles",
+      "return_type": "ApprenticeServerDocuments",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileDescriptors",
+      "return_type": "ReferencedFileDescriptors",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "HighlightSets",
+      "return_type": "HighlightSets",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FilePropertySets",
+      "return_type": "PropertySets",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the file PropertySets. This is equivalent to the iProperties that got from Shell Extension."
+    },
+    {
+      "kind": "property",
+      "name": "Sheets",
+      "return_type": "Sheets",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of all the sheets making up this document."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveStandard",
+      "return_type": "DraftingStandard",
+      "is_readonly": true,
+      "summary": "Gets the currently active drafting standard that applies to all of the sheets."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingDWGDocument",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Gets the reference to the containing DWG document when this document is stored in a DWG."
+    },
+    {
+      "kind": "property",
+      "name": "IsInventorDWG",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this is an Inventor DWG document."
+    }
+  ]
+}

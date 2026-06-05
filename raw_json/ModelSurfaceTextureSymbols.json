@@ -1,0 +1,79 @@
+{
+  "name": "ModelSurfaceTextureSymbols",
+  "kind": "interface",
+  "file": "ModelSurfaceTextureSymbols.cs",
+  "summary": "The ModelSurfaceTextureSymbols collection object provides access to all of the surface texture symbols in a part or assembly and provides functionality to create new surface texture symbols.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelSurfaceTextureSymbol",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelSurfaceTextureSymbol",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelSurfaceTextureSymbolDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a surface texture symbol."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ModelSurfaceTextureSymbolDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "LeaderPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        }
+      ],
+      "summary": "Method that creates a surface texture symbol definition.&amp;nbsp;This is a not a surface texture symbol but an object that encapsulates all of the information that defines a surface texture symbol.&amp;nbsp;You use the methods and properties of this object to define the surface texture symbol you want to create and then provide it as input to the Add method."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "name": "BalloonStyle",
+  "kind": "interface",
+  "file": "BalloonStyle.cs",
+  "summary": "The BalloonStyle object represents a balloon style in a drawing. The properties and methods listed below are in addition to those supported by the Style object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "property",
+      "name": "LeaderStyle",
+      "return_type": "LeaderStyle",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the leader style used for a balloon."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateLeaderStyle",
+      "return_type": "LeaderStyle",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the alternate leader style used for the balloon style. Alternate leader style is used when a balloon termination is dragged away from its associative edge."
+    },
+    {
+      "kind": "property",
+      "name": "TextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the text style used to format the text in a balloon."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultOffset",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the default distance between balloons when they are aligned. Changing this value has no effect on previously created balloons."
+    },
+    {
+      "kind": "property",
+      "name": "BalloonType",
+      "return_type": "BalloonTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the shape of the balloon. Valid types are kCircularWithOneEntryBalloonType, kCircularWithTwoEntriesBalloonType, kHexagonBalloonType, kLinearBalloonType and kNoneBalloonType."
+    },
+    {
+      "kind": "property",
+      "name": "Properties",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the properties to display in the balloon. The number of properties displayed depends on the balloon shape."
+    },
+    {
+      "kind": "property",
+      "name": "ScaleToTextHeight",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether to define the balloon size by text height. This property is not applicable if the balloon type is kNoneBalloonType or kLinearBalloonType."
+    },
+    {
+      "kind": "property",
+      "name": "BalloonDiameter",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the balloon diameter. This value is used only if the ScaleToTextHeight property is set to False. This property is not applicable if the balloon type is kNoneBalloonType or kLinearBalloonType."
+    },
+    {
+      "kind": "property",
+      "name": "StretchBalloonToText",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether to size the balloon horizontally to accommodate long text strings. If set to False, the balloon is restricted to the defined size. This property is not applicable if the balloon type is kNoneBalloonType or kLinearBalloonType."
+    }
+  ]
+}

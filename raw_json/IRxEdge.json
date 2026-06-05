@@ -1,0 +1,77 @@
+{
+  "name": "IRxEdge",
+  "kind": "interface",
+  "file": "IRxEdge.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "StartVertex",
+      "return_type": "IRxVertex",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "StopVertex",
+      "return_type": "IRxVertex",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "EdgeUses",
+      "return_type": "IRxEnumEdgeUses",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "IRxEnumFaces",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsParamReversed",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CurveType",
+      "return_type": "Guid",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_Curve",
+      "return_type": "IntPtr",
+      "params": [
+        {
+          "type": "Guid",
+          "name": "GeomIID"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "GeometryForm",
+      "return_type": "uint",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "IRxCurveEvaluator",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

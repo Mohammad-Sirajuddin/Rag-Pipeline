@@ -1,0 +1,88 @@
+{
+  "name": "SketchSplines",
+  "kind": "interface",
+  "file": "SketchSplines.cs",
+  "summary": "The SketchSplines object provides access to all the objects in a sketch and provides methods to create additional sketch splines. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchSpline",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "SketchSpline",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "FitPoints"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SketchSpline",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "FitPoints"
+        },
+        {
+          "type": "SplineFitMethodEnum",
+          "name": "FitMethod"
+        }
+      ],
+      "summary": "Method that creates a sketch spline through the set of input points."
+    },
+    {
+      "kind": "method",
+      "name": "_AddFixedLengthSpline",
+      "return_type": "SketchSpline",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "FitPoints"
+        },
+        {
+          "type": "SplineFitMethodEnum",
+          "name": "FitMethod"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

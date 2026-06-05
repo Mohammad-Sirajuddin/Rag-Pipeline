@@ -1,0 +1,55 @@
+{
+  "name": "RevisionTableRows",
+  "kind": "interface",
+  "file": "RevisionTableRows.cs",
+  "summary": "This collection object represents row objects in the revision table.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RevisionTableRow",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "RevisionTableRow",
+      "params": [],
+      "summary": "Method that creates a new RevisionTableRow. The new created RevisionTableRow is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddCustom",
+      "return_type": "RevisionTableRow",
+      "params": [
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Creates a new custom RevisionTableRow."
+    }
+  ]
+}

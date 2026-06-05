@@ -1,0 +1,185 @@
+{
+  "name": "OGSRenderItem",
+  "kind": "interface",
+  "file": "OGSRenderItem.cs",
+  "summary": "OGS Render Item Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AmbientColor",
+      "return_type": "Color",
+      "is_readonly": true,
+      "summary": "Propod that gets the ambient color."
+    },
+    {
+      "kind": "property",
+      "name": "DiffuseColor",
+      "return_type": "Color",
+      "is_readonly": true,
+      "summary": "Propod that gets the diffuse color."
+    },
+    {
+      "kind": "property",
+      "name": "SpecularColor",
+      "return_type": "Color",
+      "is_readonly": true,
+      "summary": "Propod that gets the specular color."
+    },
+    {
+      "kind": "property",
+      "name": "EmissiveColor",
+      "return_type": "Color",
+      "is_readonly": true,
+      "summary": "Propod that gets the emissive color."
+    },
+    {
+      "kind": "property",
+      "name": "TransmissionColor",
+      "return_type": "Color",
+      "is_readonly": true,
+      "summary": "Method that gets the Transmission color."
+    },
+    {
+      "kind": "property",
+      "name": "Opacity",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the opacity."
+    },
+    {
+      "kind": "property",
+      "name": "AmbientFactor",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the AmbientFactor."
+    },
+    {
+      "kind": "property",
+      "name": "DiffuseFactor",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the DiffuseFactor."
+    },
+    {
+      "kind": "property",
+      "name": "Shininess",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the Shininess."
+    },
+    {
+      "kind": "property",
+      "name": "Gloss",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the Gloss."
+    },
+    {
+      "kind": "property",
+      "name": "OGSGeometryType",
+      "return_type": "OGSGeometryTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the OGS Geometry Type."
+    },
+    {
+      "kind": "property",
+      "name": "OGSPrimitiveType",
+      "return_type": "OGSPrimitiveTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the OGS Primitive Type."
+    },
+    {
+      "kind": "property",
+      "name": "TextureFilename",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets Texture full File Name."
+    },
+    {
+      "kind": "method",
+      "name": "GetMaterialString",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "OGSMaterialStringTypeEnum",
+          "name": "sType"
+        },
+        {
+          "type": "string",
+          "name": "materialX"
+        },
+        {
+          "type": "string",
+          "name": "itemName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetVerticesData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "NormalVectors"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "TextureCoordinates"
+        }
+      ],
+      "summary": "Gets the Vertex Data."
+    },
+    {
+      "kind": "property",
+      "name": "SubRenderItems",
+      "return_type": "OGSRenderItemsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the RenderItemsEnumerator."
+    },
+    {
+      "kind": "property",
+      "name": "TextureTransformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Gets the transformation of the diffuse texture."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Gets the transformation of this render item."
+    }
+  ]
+}

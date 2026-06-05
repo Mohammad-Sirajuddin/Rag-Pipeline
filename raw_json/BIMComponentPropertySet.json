@@ -1,0 +1,62 @@
+{
+  "name": "BIMComponentPropertySet",
+  "kind": "interface",
+  "file": "BIMComponentPropertySet.cs",
+  "summary": "BIMComponentPropertySet object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "BIMComponent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent BIMComponent object of this object."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "get_Item",
+      "return_type": "BIMComponentProperty",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the internal name of this property set.&amp;nbsp;This name is consistent and can be used as a reliable index for this property set."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the visible name of this property set.&amp;nbsp;This is the name shown to the end-user in the Component Properties list in the Export Building Components dialog.&amp;nbsp;This name is localized and can change for different languages."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "name": "LoftDefinition",
+  "kind": "interface",
+  "file": "LoftDefinition.cs",
+  "summary": "The LoftDefinition object is used to define additional input required for creating loft features.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Centerline",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that specifies the centerline for the loft. Valid objects includes Profile, Profile3D, EdgeLoop and EdgeCollection. When this LoftDefinition is associative with an existing LoftFeature or if it is copied from an LoftDefinition that is associative with a LoftFeature, then set this property you should follow below rules, otherwise an error would occur: If the LoftDefinition.LoftType returns kRegularLoft you can set this property directly. If the LoftDefinition.LoftType returns kLoftWithRails you need to clear the LoftDefinition.LoftRails before setting this property. If the LoftDefinition.LoftType returns kLoftWithAreaGraphSections you need to clear the LoftDefinition.LoftSectionDimensions if any before setting this property,"
+    },
+    {
+      "kind": "property",
+      "name": "Closed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that specifies whether the loft needs to be closed or not."
+    },
+    {
+      "kind": "property",
+      "name": "FirstSectionAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that specifies the angle of the loft in relation to the sketch plane of the starting section."
+    },
+    {
+      "kind": "property",
+      "name": "FirstSectionCondition",
+      "return_type": "LoftConditionEnum",
+      "is_readonly": false,
+      "summary": "Property that specifies the condition of the loft at the starting section."
+    },
+    {
+      "kind": "property",
+      "name": "FirstSectionImpact",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that specifies the impact the starting section's condition has on the shape of the entire loft."
+    },
+    {
+      "kind": "property",
+      "name": "FirstSectionDirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that specifies whether the takeoff direction for the starting section should be reversed from its default direction."
+    },
+    {
+      "kind": "property",
+      "name": "FirstSectionTangentPlane",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that specifies the tangent plane for the starting section in the case that the section is a point."
+    },
+    {
+      "kind": "property",
+      "name": "LastSectionAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that specifies the angle of the loft in relation to the sketch plane of the ending section."
+    },
+    {
+      "kind": "property",
+      "name": "LastSectionCondition",
+      "return_type": "LoftConditionEnum",
+      "is_readonly": false,
+      "summary": "Property that specifies the condition of the loft at the ending section."
+    },
+    {
+      "kind": "property",
+      "name": "LastSectionImpact",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that specifies the impact the ending section's condition has on the shape of the entire loft."
+    },
+    {
+      "kind": "property",
+      "name": "LastSectionDirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that specifies whether the takeoff direction for the ending section should be reversed from its default direction."
+    },
+    {
+      "kind": "property",
+      "name": "LastSectionTangentPlane",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that specifies the tangent plane for the ending section in the case that the section is a point."
+    },
+    {
+      "kind": "property",
+      "name": "LoftRails",
+      "return_type": "LoftRails",
+      "is_readonly": true,
+      "summary": "Read-only property that specifies the rails for the loft. If the LoftDefinition.LoftType is not kRegularLoft or kLoftWithRails then set this property will raise error, you should follow below rules to set this property: If the LoftDefinition.LoftType returns kRegularLoft you can set this property directly. If the LoftDefinition.LoftType returns kLoftWithCenterline you need to clear the LoftDefinition.Centerline before setting this property. If the LoftDefinition.LoftType returns kLoftWithAreaGraphSections you need to clear the LoftDefinition.LoftSectionDimensions if any and LoftDefinition.Centerline before setting this property,"
+    },
+    {
+      "kind": "property",
+      "name": "LoftSectionDimensions",
+      "return_type": "LoftSectionDimensions",
+      "is_readonly": true,
+      "summary": "Read-only property that specifies the placed section dimensions for an area-graph type loft. Before adding new LoftSectionDimension into this collection the LoftDefinition.Centerline should be set first, otherwise an error would occur."
+    },
+    {
+      "kind": "property",
+      "name": "MapPointCurves",
+      "return_type": "MapPointCurves",
+      "is_readonly": false,
+      "summary": "Property that specifies the mapping to use between sections."
+    },
+    {
+      "kind": "property",
+      "name": "MergeTangentFaces",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that specifies if the tangent faces of the loft should be merged or not."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Property that specifies the type of operation used to add the feature to the model."
+    },
+    {
+      "kind": "property",
+      "name": "Sections",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Property that specifies the sections used for a loft."
+    },
+    {
+      "kind": "property",
+      "name": "LoftType",
+      "return_type": "LoftTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that gets the type of loft feature."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "LoftDefinition",
+      "params": [],
+      "summary": "Method that creates and returns a copy of this loft definition."
+    }
+  ]
+}

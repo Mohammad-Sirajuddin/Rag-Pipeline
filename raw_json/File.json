@@ -1,0 +1,114 @@
+{
+  "name": "File",
+  "kind": "interface",
+  "file": "File.cs",
+  "summary": "The File object represents an Inventor file on disk.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AvailableDocuments",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns an enumeration of all the documents within this file that are currently available (i.e. have been initialized). The returned documents may or may not be open. The property returns a DocumentsEnumerator object in Inventor and a ApprenticeServerDocuments in Apprentice."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the fully qualified name of this file. This property can only be set if this file has never been saved."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileDescriptors",
+      "return_type": "FileDescriptorsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns an enumeration of descriptors that represent the direct file references held by this file."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFiles",
+      "return_type": "FilesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the files directly referenced by this file."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencingFiles",
+      "return_type": "FilesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the files in memory that reference this file."
+    },
+    {
+      "kind": "property",
+      "name": "AllReferencedFiles",
+      "return_type": "FilesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the file references of this File along with all of the recursively nested references."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that gets the Internal Name (a GUID) for this File."
+    },
+    {
+      "kind": "property",
+      "name": "FileSaveCounter",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Returns the number that is indicative of the number of times the file has been saved."
+    },
+    {
+      "kind": "property",
+      "name": "OwnershipType",
+      "return_type": "FileOwnershipEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RevisionId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the GUID that represents the last saved revision of this file. Works as a stamp of the contents of this file."
+    },
+    {
+      "kind": "property",
+      "name": "DatabaseRevisionId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the GUID that represents the last saved revision of database contained in this file. This revision id tracks modifications to the database (such as reference changes, geometry changes, etc.) but does not track file property changes."
+    },
+    {
+      "kind": "property",
+      "name": "HasLoadedDocuments",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether any documents within this file is loaded or not."
+    },
+    {
+      "kind": "property",
+      "name": "HasReferencingFiles",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether this file is referenced by any other files in memory or not."
+    },
+    {
+      "kind": "property",
+      "name": "SoftwareVersionCreated",
+      "return_type": "SoftwareVersion",
+      "is_readonly": true,
+      "summary": "Read-only property that returns object that encapsulates version of the software with which this file was created."
+    },
+    {
+      "kind": "property",
+      "name": "SoftwareVersionSaved",
+      "return_type": "SoftwareVersion",
+      "is_readonly": true,
+      "summary": "Read-only property that returns object that encapsulates version of the software with which this file was last saved."
+    }
+  ]
+}

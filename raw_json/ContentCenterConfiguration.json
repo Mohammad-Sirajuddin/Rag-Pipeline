@@ -1,0 +1,44 @@
+{
+  "name": "ContentCenterConfiguration",
+  "kind": "interface",
+  "file": "ContentCenterConfiguration.cs",
+  "summary": "Content Center configuration Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DesignProject",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "ConfigurationXML",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the content center configuration XML."
+    },
+    {
+      "kind": "property",
+      "name": "InheritedConfigurationXML",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the content center configuration XML that is inherited from the included project file."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean flag indicating whether the configuration data needs to be updated from the project file."
+    },
+    {
+      "kind": "method",
+      "name": "Refresh",
+      "return_type": "void",
+      "params": [],
+      "summary": "Refreshes the content center configuration XML from the project file."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "ContentTableRows",
+  "kind": "interface",
+  "file": "ContentTableRows.cs",
+  "summary": "The ContentTableRows object is a collection that provides access to the rows of the table associated with a particular content center family.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ContentTableRow",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "RowData"
+        },
+        {
+          "type": "int",
+          "name": "Position"
+        }
+      ],
+      "summary": "Method that creates a new row. Any changes to the table are not actually applied until the ContentFamily.Save method is called."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of ContentTableRow objects in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ContentTableRow",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

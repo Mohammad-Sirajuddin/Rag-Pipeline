@@ -1,0 +1,189 @@
+{
+  "type_name": "GraphicsDataSetsCollection",
+  "kind": "interface",
+  "summary": "The ClientGraphicsCollection object allows you to create new objects and supports access to existing GraphicsDataSets objects. See the article in the overview section for more information.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "castable_to": [],
+  "element_type": "GraphicsDataSets",
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(inherits)->Document",
+    "GraphicsDataSetsCollection->GraphicsDataSetsCollection"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "GraphicsDataSetsCollection::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface GraphicsDataSetsCollection. The ClientGraphicsCollection object allows you to create new objects and supports access to existing GraphicsDataSets objects. See the article in the overview section for more information. Inherits: IEnumerable. Properties: Count, NonTransacting. Methods: Add, _Add2, AddNonTransacting, GetEnumerator. Collection of GraphicsDataSets (indexed access). Access path: Application > ActiveDocument->_Document > (inherits)->Document > GraphicsDataSetsCollection->GraphicsDataSetsCollection.",
+      "metadata": {
+        "type_name": "GraphicsDataSetsCollection",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "GraphicsDataSetsCollection::Item",
+      "chunk_type": "member",
+      "text_for_embedding": "Item indexer on GraphicsDataSetsCollection. Returns GraphicsDataSets by index.",
+      "metadata": {
+        "type_name": "GraphicsDataSetsCollection",
+        "member_name": "Item",
+        "member_kind": "indexer",
+        "return_type": "GraphicsDataSets",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "GraphicsDataSetsCollection.Item: GraphicsDataSets [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > GraphicsDataSetsCollection->GraphicsDataSetsCollection[index]",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "GraphicsDataSetsCollection::Count",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Count on GraphicsDataSetsCollection. Returns int. Read-only.  Property that returns the number of coordinates defined within the set.",
+      "metadata": {
+        "type_name": "GraphicsDataSetsCollection",
+        "member_name": "Count",
+        "member_kind": "property",
+        "return_type": "int",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "GraphicsDataSetsCollection.Count: int [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > GraphicsDataSetsCollection->GraphicsDataSetsCollection.Count",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "GraphicsDataSetsCollection::Add",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Add on GraphicsDataSetsCollection. Returns GraphicsDataSets. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId. Method that creates a new GraphicsDataSets object. When the GraphicsDataSetsCollection object is obtained from a Document, this will always create a transient graphics data object. That is, its lifetime is only for the period of time the document is open. When the GraphicsDataSetsCollection object is obtained from a ClientFeatureDefinition object, the graphics data objects created are persistent and will be saved with the document. In that case it is only intended to be used for graphics that are associated with a client feature.",
+      "metadata": {
+        "type_name": "GraphicsDataSetsCollection",
+        "member_name": "Add",
+        "member_kind": "method",
+        "return_type": "GraphicsDataSets",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GraphicsDataSetsCollection.Add([MarshalAs(UnmanagedType.BStr), string ClientId): GraphicsDataSets",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > GraphicsDataSetsCollection->GraphicsDataSetsCollection.Add",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "GraphicsDataSetsCollection::_Add2",
+      "chunk_type": "member",
+      "text_for_embedding": "Method _Add2 on GraphicsDataSetsCollection. Returns GraphicsDataSets. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId, bool SaveWithDocument.",
+      "metadata": {
+        "type_name": "GraphicsDataSetsCollection",
+        "member_name": "_Add2",
+        "member_kind": "method",
+        "return_type": "GraphicsDataSets",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GraphicsDataSetsCollection._Add2([MarshalAs(UnmanagedType.BStr), string ClientId, bool SaveWithDocument): GraphicsDataSets",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > GraphicsDataSetsCollection->GraphicsDataSetsCollection._Add2",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "GraphicsDataSetsCollection::AddNonTransacting",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddNonTransacting on GraphicsDataSetsCollection. Returns GraphicsDataSets. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId.",
+      "metadata": {
+        "type_name": "GraphicsDataSetsCollection",
+        "member_name": "AddNonTransacting",
+        "member_kind": "method",
+        "return_type": "GraphicsDataSets",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GraphicsDataSetsCollection.AddNonTransacting([MarshalAs(UnmanagedType.BStr), string ClientId): GraphicsDataSets",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > GraphicsDataSetsCollection->GraphicsDataSetsCollection.AddNonTransacting",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "GraphicsDataSetsCollection::NonTransacting",
+      "chunk_type": "member",
+      "text_for_embedding": "Property NonTransacting on GraphicsDataSetsCollection. Returns bool. Read-only.  Read-only property that returns whether the creation of this GraphicsDataSetsCollection object and all its associated data is non-transacting.",
+      "metadata": {
+        "type_name": "GraphicsDataSetsCollection",
+        "member_name": "NonTransacting",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "GraphicsDataSetsCollection.NonTransacting: bool [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > GraphicsDataSetsCollection->GraphicsDataSetsCollection.NonTransacting",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "GraphicsDataSetsCollection::GetEnumerator",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetEnumerator on GraphicsDataSetsCollection. Returns IEnumerator. Parameters: no parameters.",
+      "metadata": {
+        "type_name": "GraphicsDataSetsCollection",
+        "member_name": "GetEnumerator",
+        "member_kind": "method",
+        "return_type": "IEnumerator",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GraphicsDataSetsCollection.GetEnumerator(): IEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > GraphicsDataSetsCollection->GraphicsDataSetsCollection.GetEnumerator",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    }
+  ]
+}

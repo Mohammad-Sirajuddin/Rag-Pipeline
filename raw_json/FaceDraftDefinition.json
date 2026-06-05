@@ -1,0 +1,280 @@
+{
+  "name": "FaceDraftDefinition",
+  "kind": "interface",
+  "file": "FaceDraftDefinition.cs",
+  "summary": "The FaceDraftDefinition object represents the definition for a FaceDraftFeature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AbsoluteDraftAngle",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the draft angle of the face draft is absolute against the pull direction."
+    },
+    {
+      "kind": "property",
+      "name": "AutomaticBlending",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether include the blended features in the face draft feature."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "FaceDraftDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this FaceDraftDefinition object.&amp;nbsp;The new FaceDraftDefinition object is independent of any feature.&amp;nbsp;It can be edited and used as input to edit an existing feature or to create a new face draft feature."
+    },
+    {
+      "kind": "property",
+      "name": "CutMaterial",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to cut material or not when create a draft face feature using parting tool. This is applicable only when the DefinitionType is&amp;nbsp;kPartingToolFaceDraftDefinitionType."
+    },
+    {
+      "kind": "property",
+      "name": "DefinitionType",
+      "return_type": "FaceDraftDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the FaceDraftDefinitionTypeEnum indicating which face draft type the definition is."
+    },
+    {
+      "kind": "property",
+      "name": "DraftAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the draft angle of the face draft. For parting line face draft, this DraftAngle will be the minimum draft angle value for the two sides face draft."
+    },
+    {
+      "kind": "property",
+      "name": "DraftAngleConstraintType",
+      "return_type": "DraftAngleConstraintTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the draft angle constraint type for the face draft."
+    },
+    {
+      "kind": "property",
+      "name": "DraftAngleTwo",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the draft angle two of the face draft. This property is applicable only when the DraftAngleConstraintType is set to kAsymmetricDraftAngles."
+    },
+    {
+      "kind": "property",
+      "name": "FixedEdges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the fixed edges on the input faces.&amp;nbsp;This property is applicable when the DefinitionType is kFixedEdgeFaceDraftDefinitionType or kPartingToolFaceDraftDefinitionType and the CutMaterial is False."
+    },
+    {
+      "kind": "property",
+      "name": "InputFaces",
+      "return_type": "FaceCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies the faces used to create the feature."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "FaceDraftFeature",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "PullDirection",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that specifies the object used to determine the pull direction.&amp;nbsp;For a fixed edge face draft this could be a planar Face, an Edge, a WorkPlane or a WorkAxis.&amp;nbsp;For a fixed plane face draft this could either be a planar Face or a WorkPlane."
+    },
+    {
+      "kind": "property",
+      "name": "PullDirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether reverse the pull direction."
+    },
+    {
+      "kind": "method",
+      "name": "SetFixedEdge",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "InputFaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "FixedEdges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PullDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DraftAngle"
+        },
+        {
+          "type": "bool",
+          "name": "PullDirectionReversed"
+        },
+        {
+          "type": "bool",
+          "name": "AbsoluteDraftAngle"
+        }
+      ],
+      "summary": "Method that set the face draft definition to be kFixedEdgeFaceDraftDefinitionType with input values."
+    },
+    {
+      "kind": "method",
+      "name": "SetFixedPlane",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "InputFaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FixedPlane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DraftAngle"
+        },
+        {
+          "type": "DraftAngleConstraintTypeEnum",
+          "name": "DraftAngleConstraintType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DraftAngleTwo"
+        },
+        {
+          "type": "bool",
+          "name": "AbsoluteDraftAngle"
+        }
+      ],
+      "summary": "Method that set the face draft definition to be kFixedPlaneFaceDraftDefinitionType with input values."
+    },
+    {
+      "kind": "method",
+      "name": "SetPartingTool",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "InputFaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PartingTool"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PullDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DraftAngle"
+        },
+        {
+          "type": "bool",
+          "name": "CutMaterial"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FixedEdges"
+        },
+        {
+          "type": "DraftAngleConstraintTypeEnum",
+          "name": "DraftAngleConstraintType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DraftAngleTwo"
+        },
+        {
+          "type": "bool",
+          "name": "PullDirectionReversed"
+        },
+        {
+          "type": "bool",
+          "name": "AbsoluteDraftAngle"
+        }
+      ],
+      "summary": "Method that set the face draft definition to be kPartingToolFaceDraftDefinitionType with input values."
+    }
+  ]
+}

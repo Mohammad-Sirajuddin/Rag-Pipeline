@@ -1,0 +1,87 @@
+{
+  "name": "ModelLeaderNotes",
+  "kind": "interface",
+  "file": "ModelLeaderNotes.cs",
+  "summary": "The ModelLeaderNotes collection object provides access to all of the leader notes in a part or assembly and provides functionality to create new leader notes.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelLeaderNote",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelLeaderNote",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelLeaderNoteDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a leader note."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ModelLeaderNoteDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "LeaderPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FormattedText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        }
+      ],
+      "summary": "Method that creates a leader note definition.&amp;nbsp;This is a not a leader note but an object that encapsulates all of the information that defines a leader note.&amp;nbsp;You use the methods and properties of this object to define the leader note you want to create and then provide it as input to the Add method."
+    }
+  ]
+}

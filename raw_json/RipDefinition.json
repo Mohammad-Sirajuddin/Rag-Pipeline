@@ -1,0 +1,140 @@
+{
+  "name": "RipDefinition",
+  "kind": "interface",
+  "file": "RipDefinition.cs",
+  "summary": "The RipDefinition object represents all of the information that defines a rip feature. The RipDefinition object is used in two ways. First it is used as input when creating a rip feature. Second it is used to query and edit existing rip features.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "RipFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent rip definition feature."
+    },
+    {
+      "kind": "property",
+      "name": "RipFace",
+      "return_type": "Face",
+      "is_readonly": false,
+      "summary": "Gets and sets the face that the rip is defined along."
+    },
+    {
+      "kind": "property",
+      "name": "RipType",
+      "return_type": "RipTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the method used to define the type of rip. The valid values for this property are kSinglePointRipType, kPointToPointRipType, and kFaceExtentsRipType."
+    },
+    {
+      "kind": "property",
+      "name": "RipTypeDefinition",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the RipTypeDefinition object that defines the type of rip."
+    },
+    {
+      "kind": "method",
+      "name": "SetSinglePointRipType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "RipFace"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "GapSize"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "GapSide"
+        }
+      ],
+      "summary": "Method that sets the RipDefinition so that it defines a single point rip."
+    },
+    {
+      "kind": "method",
+      "name": "SetPointToPointRipType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "RipFace"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "GapSize"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "GapSide"
+        }
+      ],
+      "summary": "Method that sets the RipDefinition so that it defines a point to point rip."
+    },
+    {
+      "kind": "method",
+      "name": "SetFaceExtentsRipType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "RipFace"
+        }
+      ],
+      "summary": "Method that sets the RipDefinition so that it defines a rip that uses the entire rip face to determine the extent of the rip."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "RipDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this RipDefinition object. The new RipDefinition object is independent of any feature. It can be edited and used as input to edit an existing feature or to create a new rip feature."
+    }
+  ]
+}

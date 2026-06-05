@@ -1,0 +1,125 @@
+{
+  "name": "PartsListRow",
+  "kind": "interface",
+  "file": "PartsListRow.cs",
+  "summary": "The PartsListRow object represents a row in a parts list table.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartsList",
+      "is_readonly": true,
+      "summary": "Property that gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PartsListCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Expandable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this row is a nested one. (i.e. it references an assembly.)"
+    },
+    {
+      "kind": "property",
+      "name": "Expanded",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets or sets whether this row is expanded if this row is a nested one i.e. it references an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes this row from the parts list. This method works only for custom rows."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the row is visible."
+    },
+    {
+      "kind": "property",
+      "name": "Custom",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this row is a custom row."
+    },
+    {
+      "kind": "property",
+      "name": "Ballooned",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the item represented by this row in the parts list has been ballooned."
+    },
+    {
+      "kind": "method",
+      "name": "Reposition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Method that repositions the row within the parts list."
+    },
+    {
+      "kind": "method",
+      "name": "SaveItemOverridesToBOM",
+      "return_type": "void",
+      "params": [],
+      "summary": "Saves any overrides to the item values in the balloon to the model BOM."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedRows",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns an enumerator of DrawingBOMRow objects."
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the height of the parts list row."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFiles",
+      "return_type": "ReferencedFileDescriptors",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

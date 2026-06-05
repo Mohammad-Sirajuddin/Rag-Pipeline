@@ -1,0 +1,87 @@
+{
+  "name": "DerivedAssemblyComponents",
+  "kind": "interface",
+  "file": "DerivedAssemblyComponents.cs",
+  "summary": "The DerivedAssemblyComponents collection object provides access to all of the existing objects in a part and provides methods to create additional derived assembly components.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DerivedAssemblyComponent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DerivedAssemblyDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new using the information supplied by the input DerivedAssemblyDefinition object. If successful, the new DerivedAssemblyComponent is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "DerivedAssemblyDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": "Method that creates a new Definition. The returned definition provides access to all of the items in the document that can be derived."
+    },
+    {
+      "kind": "method",
+      "name": "_CreateDefinition",
+      "return_type": "DerivedAssemblyDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DerivedAssemblyComponent",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ComponentDefinition object."
+    }
+  ]
+}

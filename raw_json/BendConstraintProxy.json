@@ -1,0 +1,107 @@
+{
+  "name": "BendConstraintProxy",
+  "kind": "interface",
+  "file": "BendConstraintProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint. In the case of coincident constraint, all the connected lines are disconnected and the constraint is deleted."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Deletable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this object can be deleted."
+    },
+    {
+      "kind": "property",
+      "name": "Arc",
+      "return_type": "SketchArc3D",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchArc3D object associated with the bend."
+    },
+    {
+      "kind": "property",
+      "name": "LineOne",
+      "return_type": "SketchLine3D",
+      "is_readonly": true,
+      "summary": "Property that returns the Sketch Line used to construct the bend feature."
+    },
+    {
+      "kind": "property",
+      "name": "LineTwo",
+      "return_type": "SketchLine3D",
+      "is_readonly": true,
+      "summary": "Property that returns the Sketch Line used to construct the bend feature."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the radius of the bend."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "BendConstraint",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

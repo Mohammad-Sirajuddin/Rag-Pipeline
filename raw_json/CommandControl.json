@@ -1,0 +1,86 @@
+{
+  "name": "CommandControl",
+  "kind": "interface",
+  "file": "CommandControl.cs",
+  "summary": "A CommandControl object represents a user interface control (button, combobox, split button, etc.).",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the display name of the control."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the unique internal name of the control."
+    },
+    {
+      "kind": "property",
+      "name": "ChildControls",
+      "return_type": "CommandControls",
+      "is_readonly": true,
+      "summary": "Property that returns a CommandControls collection object that provides access to the child controls of this control."
+    },
+    {
+      "kind": "property",
+      "name": "ControlDefinition",
+      "return_type": "ControlDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the ControlDefinition associated with this control."
+    },
+    {
+      "kind": "property",
+      "name": "ControlType",
+      "return_type": "ControlTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the control type."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the CommandControl. This simply removes the control from the panel, but does not delete the underlying ControlDefinition(s)."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayedControl",
+      "return_type": "ControlDefinition",
+      "is_readonly": false,
+      "summary": "Gets and sets the current ControlDefinition object for kButtonPopupControl, kPopupControl, kSplitButtonMRUControl and kSplitButtonControl control types. For other control types, this property returns Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "ShowText",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the text (display name) associated with the control.&amp;nbsp;The 'Ribbon Appearance' user choice overrides this setting."
+    },
+    {
+      "kind": "property",
+      "name": "UseLargeIcon",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the control in the larger size. The 'Ribbon Appearance' user choice overrides this setting."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this control is currently visible in the ribbon."
+    },
+    {
+      "kind": "property",
+      "name": "KeyTip",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the keyboard access key for the control."
+    }
+  ]
+}

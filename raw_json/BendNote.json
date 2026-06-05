@@ -1,0 +1,226 @@
+{
+  "name": "BendNote",
+  "kind": "interface",
+  "file": "BendNote.cs",
+  "summary": "The BendNote object represents a bend note on a sheet and derives from the LeaderNote object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sheet of the object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets/Sets color of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "Text",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets&amp;nbsp;text of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "FormattedText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets formatted text of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "HorizontalJustification",
+      "return_type": "HorizontalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets horizontal justification of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "VerticalJustification",
+      "return_type": "VerticalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets vertical justification of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets/Sets the layer used by the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "LineSpacing",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the LineSpacing used by the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "LineSpacingType",
+      "return_type": "TextLineSpacingTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the LineSpacingType used by the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets/Sets the position of the DrawingNote on the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "WidthScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the width scale factor of the DrawingNote."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "StackedTextPosition",
+      "return_type": "VerticalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the position (alignment) of the stacked text with respect to regular text."
+    },
+    {
+      "kind": "property",
+      "name": "_AttachedEntity",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets/Sets the DimensionStyle associated with the LeaderNote."
+    },
+    {
+      "kind": "property",
+      "name": "Leader",
+      "return_type": "Leader",
+      "is_readonly": true,
+      "summary": "Property that returns the Leader object."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the rotation of the LeaderNote."
+    },
+    {
+      "kind": "property",
+      "name": "UnitAttributes",
+      "return_type": "UnitAttributes",
+      "is_readonly": true,
+      "summary": "Get the unit attributes associated with the LeaderNote."
+    },
+    {
+      "kind": "property",
+      "name": "BackgroundColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets/Sets the BackgroundColor associated with the LeaderNote."
+    },
+    {
+      "kind": "property",
+      "name": "UseBackgroundColor",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the UseBackgroundColor associated with the LeaderNote."
+    },
+    {
+      "kind": "property",
+      "name": "ShowTextBorder",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to show the text border or not."
+    },
+    {
+      "kind": "property",
+      "name": "BendEdge",
+      "return_type": "DrawingCurve",
+      "is_readonly": true,
+      "summary": "Property that returns the bend edge associated with the note."
+    },
+    {
+      "kind": "property",
+      "name": "FormattedBendNote",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the fully formatted string that defines the contents of the bend note."
+    },
+    {
+      "kind": "property",
+      "name": "HideValue",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the bend note value in the note."
+    },
+    {
+      "kind": "property",
+      "name": "UsePartUnits",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to use model units or the units specified by dimension style."
+    }
+  ]
+}

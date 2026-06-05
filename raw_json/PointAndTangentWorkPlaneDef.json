@@ -1,0 +1,46 @@
+{
+  "name": "PointAndTangentWorkPlaneDef",
+  "kind": "interface",
+  "file": "PointAndTangentWorkPlaneDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work plane that passes through a point and is tangent to a surface.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPlane",
+      "is_readonly": true,
+      "summary": "Property that returns the parent WorkPlane object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work that passes through a point and is tangent to the input face."
+    },
+    {
+      "kind": "property",
+      "name": "Point",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the point of a work plane that passes through a point and is tangent to a surface. This object can be a Vertex, WorkPoint, SketchPoint, or SketchPoint3D object."
+    },
+    {
+      "kind": "property",
+      "name": "Face",
+      "return_type": "Face",
+      "is_readonly": true,
+      "summary": "Property that returns the tangent face of the work plane. This face must either be a cylinder whose axis is parallel to the line, a cone that is positioned such that a valid tangent exists, a sphere or a bspline surface."
+    }
+  ]
+}

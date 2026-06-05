@@ -1,0 +1,44 @@
+{
+  "name": "RevisionCloudDefinition",
+  "kind": "interface",
+  "file": "RevisionCloudDefinition.cs",
+  "summary": "RevisionCloudDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "RevisionCloud",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "RevisionCloudDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this RevisionCloudDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "ControlPoints",
+      "return_type": "RevisionCloudControlPoints",
+      "is_readonly": true,
+      "summary": "Returns the RevisionCloudControlPoints object that handles control points of the revision cloud."
+    },
+    {
+      "kind": "property",
+      "name": "Inverted",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the revision cloud is inverted or not."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer associated with this object."
+    }
+  ]
+}

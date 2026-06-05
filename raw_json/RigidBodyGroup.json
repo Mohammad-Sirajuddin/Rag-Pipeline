@@ -1,0 +1,57 @@
+{
+  "name": "RigidBodyGroup",
+  "kind": "interface",
+  "file": "RigidBodyGroup.cs",
+  "summary": "RigidBodyGroup Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "RigidBodyGroups",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Grounded",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the group behaves as a grounded body or not. Returns True if the group is grounded."
+    },
+    {
+      "kind": "property",
+      "name": "Occurrences",
+      "return_type": "ComponentOccurrencesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of occurrences that are in the group. A group can consist of a single occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "GroupID",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the unique group identifier."
+    },
+    {
+      "kind": "method",
+      "name": "GetOccurrencesAndStates",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ComponentOccurrencesEnumerator",
+          "name": "Occurrences"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "OccurrenceDOFStateEnum",
+          "name": "States"
+        }
+      ],
+      "summary": "Method that returns the occurrences within this group and their associated degree of freedom state."
+    }
+  ]
+}

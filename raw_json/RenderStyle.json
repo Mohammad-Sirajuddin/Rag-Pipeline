@@ -1,0 +1,435 @@
+{
+  "name": "RenderStyle",
+  "kind": "interface",
+  "file": "RenderStyle.cs",
+  "summary": "The RenderStyle object provides access to all of the properties that define a specific rendering style.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetDiffuseColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that gets the diffuse color of the rendering style."
+    },
+    {
+      "kind": "method",
+      "name": "SetDiffuseColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that sets the diffuse color of the rendering style."
+    },
+    {
+      "kind": "method",
+      "name": "GetSpecularColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that gets the specular color of the rendering style."
+    },
+    {
+      "kind": "method",
+      "name": "SetSpecularColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that sets the specular color of the rendering style."
+    },
+    {
+      "kind": "method",
+      "name": "GetEmissiveColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that gets the emissive color of the rendering style."
+    },
+    {
+      "kind": "method",
+      "name": "SetEmissiveColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that sets the emissive color of the rendering style."
+    },
+    {
+      "kind": "method",
+      "name": "GetAmbientColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that gets the ambient color of the rendering style."
+    },
+    {
+      "kind": "method",
+      "name": "SetAmbientColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that sets the ambient color of the rendering style."
+    },
+    {
+      "kind": "property",
+      "name": "Opacity",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the opacity of the render style. The opacity is defined using a value between 0 and 1. A value of 0 results in a completely translucent style while a value of 1 is completely opaque."
+    },
+    {
+      "kind": "property",
+      "name": "Reflectivity",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the reflectivity of the render style. The reflectivity is defined using a value between 0 and 1. A value of 0 results in a non-reflective rendering style while a value of 1 is very reflective."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "RenderStyle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "NewName"
+        }
+      ],
+      "summary": "Method that copies the rendering style and assigns the specified name to the copy. The new style is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the RenderStyle."
+    },
+    {
+      "kind": "property",
+      "name": "TextureFilename",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the filename of the bitmap used for the texture. The texture can be cleared by setting this to an empty string."
+    },
+    {
+      "kind": "property",
+      "name": "TextureScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the scale of the texture."
+    },
+    {
+      "kind": "property",
+      "name": "TextureRotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the rotation of the texture. The angle is defined in radians."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that indicates the name of this object or instance."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayInteriorFaces",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the visibility of interior faces."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that gets the internal name of the render style."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "This method saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "If a property of both a Local and Global style is changed, its UpToDate property returns False until UpdateFromGlobal is called. UpdateFromGlobal undoes any changes made locally on this style, so then the UpToDate property will return True."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that indicates the location status ( ) of this render style."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "RenderStyle",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style. This method fails if this style is already local. Use the Local property to determine whether the style is local."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this render style is in use in the document."
+    },
+    {
+      "kind": "property",
+      "name": "BumpMapImageFilename",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the filename of the bitmap used for the bump map. The bump map image can be cleared by setting this to an empty string."
+    },
+    {
+      "kind": "property",
+      "name": "BumpMapAmount",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the amount of apparent bumpiness provided by the bump image. Valid range of values is from 0 to 1."
+    },
+    {
+      "kind": "property",
+      "name": "BumpMapScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the scale of the bump map. Valid range of values is .01 to 10 indicating a range of 1% to 1000%."
+    },
+    {
+      "kind": "property",
+      "name": "BumpMapRotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the rotation of the bump map. The angle is defined in radians."
+    },
+    {
+      "kind": "property",
+      "name": "BumpMapInvert",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether to invert the bump effect on the surface."
+    },
+    {
+      "kind": "property",
+      "name": "RealisticAppearanceInternalName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the realistic material associated with this render style using the internal name of the realistic material. This property returns a null string if there is no associated realistic material and can be set to a null string to clear the associated material."
+    },
+    {
+      "kind": "property",
+      "name": "RealisticAppearanceName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the realistic material associated with this render style using the display name of the realistic material. This property returns a null string if there is no associated realistic material and can be set to a null string to clear the associated material."
+    },
+    {
+      "kind": "property",
+      "name": "RealisticAppearanceRotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the rotation to be applied to the realistic appearance texture. The angle is defined in radians. This property returns 0 if there is no associated realistic material."
+    },
+    {
+      "kind": "property",
+      "name": "RealisticAppearanceScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the scale to be applied to the realistic appearance texture. Valid range of values is .01 to 10 indicating a range of 1% to 1000%. This property returns 1 if there is no associated realistic material."
+    },
+    {
+      "kind": "property",
+      "name": "RealisticAppearanceThumbnail",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": true,
+      "summary": "Property that returns the thumbnail image of the associated realistic material. This property returns Nothing if there is no associated realistic material."
+    },
+    {
+      "kind": "method",
+      "name": "ApproximateFromRealisticAppearance",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that extracts information (such as ambient color, diffuse color, etc.) from the associated realistic material and assigns it to the render style. Calling this method \\returns an error if there is no associated realistic material."
+    },
+    {
+      "kind": "property",
+      "name": "Category",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the category of the render style."
+    },
+    {
+      "kind": "property",
+      "name": "ReflectionImageFilename",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Reflection image file name of the render style."
+    },
+    {
+      "kind": "property",
+      "name": "Refraction",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Refraction of the render style."
+    },
+    {
+      "kind": "method",
+      "name": "GetProteinAsset",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Stream"
+        }
+      ],
+      "summary": "Gets the Protein asset associated with the RenderStyle object as an IStream."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "name": "FoldDefinition",
+  "kind": "interface",
+  "file": "FoldDefinition.cs",
+  "summary": "The FoldDefinition object represents all of the information that defines a fold feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "FoldFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent FoldFeature object of this FoldDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "BendAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend angle of a sheet metal fold feature."
+    },
+    {
+      "kind": "property",
+      "name": "BendLine",
+      "return_type": "SketchLine",
+      "is_readonly": false,
+      "summary": "Gets and sets the SketchLine object that defines the location of the bend line."
+    },
+    {
+      "kind": "property",
+      "name": "BendLocation",
+      "return_type": "BendLocationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the bend with respect to the bend line."
+    },
+    {
+      "kind": "property",
+      "name": "BendOptions",
+      "return_type": "BendOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the BendOptions object that defines the bend options for this bend feature."
+    },
+    {
+      "kind": "property",
+      "name": "BendRadius",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend radius of a sheet metal fold feature."
+    },
+    {
+      "kind": "property",
+      "name": "IsPositiveBendDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the direction of the fold is in the positive or negative direction."
+    },
+    {
+      "kind": "property",
+      "name": "IsPositiveBendSide",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the flip direction is positive or negative."
+    },
+    {
+      "kind": "property",
+      "name": "UnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "is_readonly": false,
+      "summary": "Gets and sets the UnfoldMethod object that defines how this bend is unfolded."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "FoldDefinition",
+      "params": [],
+      "summary": "Function that creates a copy of this FoldDefinition object. The copy is independent of any fold feature and can be edited without affecting anything else. It can then be used as input to edit an existing fold feature or create a new fold feature."
+    },
+    {
+      "kind": "property",
+      "name": "IsUnfoldMethodOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set whether the unfold method has been overridden for this feature. Setting this property to False clears the override.&amp;nbsp;Setting the property to True returns a failure."
+    }
+  ]
+}

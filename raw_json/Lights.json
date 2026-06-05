@@ -1,0 +1,44 @@
+{
+  "name": "Lights",
+  "kind": "interface",
+  "file": "Lights.cs",
+  "summary": "The Lights collection object allows for the creation of new Light objects and provides access to existing model space and view space lights.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Light",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of Light objects in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "Light",
+      "params": [
+        {
+          "type": "LightTypeEnum",
+          "name": "LightType"
+        }
+      ],
+      "summary": "Method that creates a new Light object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

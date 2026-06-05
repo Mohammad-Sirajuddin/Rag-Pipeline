@@ -1,0 +1,30 @@
+{
+  "name": "ConcentricHolePlacementDefinition",
+  "kind": "interface",
+  "file": "ConcentricHolePlacementDefinition.cs",
+  "summary": "The ConcentricHolePlacementDefinition object defines the placement of a hole feature with a circular edge or a cylindrical face.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "HoleFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition. This property returns Nothing in the case where the definition object is created using one of the Create methods on the HoleFeatures object."
+    },
+    {
+      "kind": "property",
+      "name": "Plane",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that indicates the Face or WorkPlane on which the hole feature is placed."
+    },
+    {
+      "kind": "property",
+      "name": "ConcentricReference",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that indicates the circular Edge or the cylindrical Face which forms the reference for the hole placement."
+    }
+  ]
+}

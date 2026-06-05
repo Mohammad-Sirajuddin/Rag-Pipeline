@@ -1,0 +1,121 @@
+{
+  "type_name": "AutoCADBlocks",
+  "kind": "interface",
+  "summary": "The AutoCADBlocks collection object provides access to the instances of the blocks on a specific sheet. It also provides the ability to place blocks onto a sheet.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "castable_to": [],
+  "element_type": "AutoCADBlock",
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "ActiveSheet->Sheet",
+    "AutoCADBlocks->AutoCADBlocks"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "AutoCADBlocks::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface AutoCADBlocks. The AutoCADBlocks collection object provides access to the instances of the blocks on a specific sheet. It also provides the ability to place blocks onto a sheet. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add. Collection of AutoCADBlock (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.",
+      "metadata": {
+        "type_name": "AutoCADBlocks",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "AutoCADBlocks::Item",
+      "chunk_type": "member",
+      "text_for_embedding": "Item indexer on AutoCADBlocks. Returns AutoCADBlock by index.",
+      "metadata": {
+        "type_name": "AutoCADBlocks",
+        "member_name": "Item",
+        "member_kind": "indexer",
+        "return_type": "AutoCADBlock",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "AutoCADBlocks.Item: AutoCADBlock [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks[index]",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks[index]",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "AutoCADBlocks::Count",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Count on AutoCADBlocks. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "metadata": {
+        "type_name": "AutoCADBlocks",
+        "member_name": "Count",
+        "member_kind": "property",
+        "return_type": "int",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "AutoCADBlocks.Count: int [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.Count",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.Count",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "AutoCADBlocks::GetEnumerator",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetEnumerator on AutoCADBlocks. Returns IEnumerator. Parameters: no parameters.",
+      "metadata": {
+        "type_name": "AutoCADBlocks",
+        "member_name": "GetEnumerator",
+        "member_kind": "method",
+        "return_type": "IEnumerator",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "AutoCADBlocks.GetEnumerator(): IEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.GetEnumerator",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.GetEnumerator",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "AutoCADBlocks::Add",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Add on AutoCADBlocks. Returns AutoCADBlock. Parameters: [MarshalAs(UnmanagedType.Interface), AutoCADBlockDefinition Definition, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Rotation, double Scale, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings, bool Static. Method that places an AutoCAD block onto the sheet.",
+      "metadata": {
+        "type_name": "AutoCADBlocks",
+        "member_name": "Add",
+        "member_kind": "method",
+        "return_type": "AutoCADBlock",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "AutoCADBlocks.Add([MarshalAs(UnmanagedType.Interface), AutoCADBlockDefinition Definition, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Rotation, double Scale, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings, bool Static): AutoCADBlock",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.Add",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.Add",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "10"
+      }
+    }
+  ]
+}

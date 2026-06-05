@@ -1,0 +1,170 @@
+{
+  "name": "Box",
+  "kind": "interface",
+  "file": "Box.cs",
+  "summary": "The Box object is a mathematical utility object that represents a rectangular box whose faces are always parallel to the model XYZ planes. A common use of the Box object is as a means of passing the range box information of an entity and interacting with that range box.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetBoxData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MinPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MaxPoint"
+        }
+      ],
+      "summary": "Get the data defining this Box."
+    },
+    {
+      "kind": "method",
+      "name": "PutBoxData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MinPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MaxPoint"
+        }
+      ],
+      "summary": "Method that sets the data defining this Box."
+    },
+    {
+      "kind": "property",
+      "name": "MinPoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the minimum corner of the box."
+    },
+    {
+      "kind": "property",
+      "name": "MaxPoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the maximum corner of the box."
+    },
+    {
+      "kind": "method",
+      "name": "Extend",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        }
+      ],
+      "summary": "Extends the Box to include the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "Expand",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Distance"
+        }
+      ],
+      "summary": "Expands the Box on all sides by the specified distance."
+    },
+    {
+      "kind": "method",
+      "name": "Contains",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        }
+      ],
+      "summary": "Determines whether the specified point is contained within this Box."
+    },
+    {
+      "kind": "method",
+      "name": "IsDisjoint",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Box",
+          "name": "Box"
+        }
+      ],
+      "summary": "Determines whether this Box intersects the specified Box.&amp;nbsp;A return value of True indicates that the box do not intersect."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Box",
+      "params": [],
+      "summary": "Creates a copy of this Box object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Box object."
+    }
+  ]
+}

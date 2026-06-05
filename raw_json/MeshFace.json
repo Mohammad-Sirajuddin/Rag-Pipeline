@@ -1,0 +1,79 @@
+{
+  "name": "MeshFace",
+  "kind": "interface",
+  "file": "MeshFace.cs",
+  "summary": "MeshFace Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the underlying geometry of the MeshFace."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceType",
+      "return_type": "SurfaceTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a SurfaceTypeEnum that specifies the surface type for this MeshFace."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "SurfaceEvaluator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the surface evaluator for this MeshFace.This evaluator differs from the one that could be obtained from the surface geometry definition in that this evaluator accounts for the topological orientation."
+    },
+    {
+      "kind": "property",
+      "name": "Face",
+      "return_type": "Face",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the transient Brep Face for the MeshFace."
+    },
+    {
+      "kind": "property",
+      "name": "MeshFeature",
+      "return_type": "MeshFeature",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the MeshFeature this MeshFace is located on."
+    },
+    {
+      "kind": "property",
+      "name": "MeshFeatureEntity",
+      "return_type": "MeshFeatureEntity",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the MeshFeatureEntity this MeshFace is located on."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    }
+  ]
+}

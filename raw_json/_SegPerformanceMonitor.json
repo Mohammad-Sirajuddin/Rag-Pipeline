@@ -1,0 +1,63 @@
+{
+  "name": "_SegPerformanceMonitor",
+  "kind": "interface",
+  "file": "_SegPerformanceMonitor.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "State",
+      "return_type": "_SegmentLoadState",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetMemoryInUse",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Committed"
+        },
+        {
+          "type": "int",
+          "name": "Reserved"
+        },
+        {
+          "type": "int",
+          "name": "RSeManagement"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetMemoryInUseFor64Bit",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "long",
+          "name": "Committed"
+        },
+        {
+          "type": "long",
+          "name": "Reserved"
+        },
+        {
+          "type": "long",
+          "name": "RSeManagement"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

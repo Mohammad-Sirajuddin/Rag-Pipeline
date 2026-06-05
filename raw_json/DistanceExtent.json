@@ -1,0 +1,30 @@
+{
+  "name": "DistanceExtent",
+  "kind": "interface",
+  "file": "DistanceExtent.cs",
+  "summary": "The DistanceExtent object defines an extent given by a specified distance value.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Distance",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the distance extent of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the distance direction of the feature. Valid input is kPositiveExtentDirection, kNegativeExtentDirection, or kSymmetricExtentDirection. kPositiveExtentDirection defines the offset direction to be in the same direction as the normal of the sketch plane."
+    }
+  ]
+}

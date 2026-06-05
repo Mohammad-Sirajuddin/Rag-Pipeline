@@ -1,0 +1,112 @@
+{
+  "name": "ClientNodeResources",
+  "kind": "interface",
+  "file": "ClientNodeResources.cs",
+  "summary": "This object is accessible through the . But it is in fact, just the one associated with the Document. In other words, all of the ClientNodeResource objects that are used inside the various BrowserPanes of this Document are to be found here.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ClientNodeResource",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ItemById",
+      "return_type": "ClientNodeResource",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "int",
+          "name": "Id"
+        }
+      ],
+      "summary": "Returns the specified NodeResource object from the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ClientNodeResource",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "int",
+          "name": "Id"
+        },
+        {
+          "type": "[ComAliasName(\"stdole.IPictureDisp\")",
+          "name": ""
+        },
+        {
+          "type": "MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "stdole.IPictureDisp",
+          "name": "Icon"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddNodeResource",
+      "return_type": "ClientNodeResource",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "int",
+          "name": "Id"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "IconName"
+        }
+      ],
+      "summary": "Method which creates new client resource object."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "name": "TransientObjects",
+  "kind": "interface",
+  "file": "TransientObjects.cs",
+  "summary": "Object through which all general transient objects are constructed.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateTranslationContext",
+      "return_type": "TranslationContext",
+      "params": [],
+      "summary": "Constructs a new TranslationContext object, used in TranslatorAddin workflows."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDataMedium",
+      "return_type": "DataMedium",
+      "params": [],
+      "summary": "Method that constructs a new DataMedium object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateNameValueMap",
+      "return_type": "NameValueMap",
+      "params": [],
+      "summary": "Constructs a new NameValueMap object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateObjectCollection",
+      "return_type": "ObjectCollection",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ObjectsEnumerator"
+        }
+      ],
+      "summary": "Constructs a new ObjectCollection object. If an ObjectsEnumerator is passed in, the collection starts off containing the enumerated objects."
+    },
+    {
+      "kind": "method",
+      "name": "CreateObjectCollectionByVariant",
+      "return_type": "ObjectCollectionByVariant",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ObjectsEnumeratorByVariant"
+        }
+      ],
+      "summary": "Constructs a new ObjectCollectionByVariant object. If an ObjectsEnumeratorByVariant is passed in, the collection starts off containing the enumerated objects."
+    },
+    {
+      "kind": "method",
+      "name": "CreateEdgeCollection",
+      "return_type": "EdgeCollection",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ObjectsEnumerator"
+        }
+      ],
+      "summary": "Method creates a new EdgeCollection object. Optionally, the resulting EdgeCollection can be initialized with the contents of an enumerator containing edges that is passed in. Typically, an empty EdgeCollection will be created and populated using the Add method of the EdgeCollection object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFaceCollection",
+      "return_type": "FaceCollection",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ObjectsEnumerator"
+        }
+      ],
+      "summary": "Constructs a new FaceCollection object. If an ObjectsEnumerator is passed in, the collection starts off containing the enumerated objects."
+    },
+    {
+      "kind": "method",
+      "name": "CreateColor",
+      "return_type": "Color",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        },
+        {
+          "type": "double",
+          "name": "Opacity"
+        }
+      ],
+      "summary": "Method to construct a new Color object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSignatureString",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "StringToSign"
+        }
+      ],
+      "summary": "Constructs a unique signature for a string."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFileMetadata",
+      "return_type": "FileMetadata",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that creates a new FileMetadata object. The newly created FileMetadata is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCamera",
+      "return_type": "Camera",
+      "params": [],
+      "summary": "Constructs a new Camera object."
+    }
+  ]
+}

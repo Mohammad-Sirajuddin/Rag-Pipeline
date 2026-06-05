@@ -1,0 +1,158 @@
+{
+  "name": "Centerline",
+  "kind": "interface",
+  "file": "Centerline.cs",
+  "summary": "The Centerline object represents a centerline on a sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent Sheet object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Centerline."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the centerline is visible."
+    },
+    {
+      "kind": "property",
+      "name": "CenterlineType",
+      "return_type": "CenterlineTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that gets the centerline type. This could return kRegularCenterline, kBisectorCenterline, kCenteredPatternCenterline or kWorkFeatureCenterline. If the property returns kWorkFeatureCenterline, the centerline is associated with a model work feature. The work feature can be obtained using the ModelWorkFeature property."
+    },
+    {
+      "kind": "property",
+      "name": "ModelWorkFeature",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the model work feature associated with this centerline. This property returns Nothing if the CenterlineType property is not kWorkFeatureCenterline."
+    },
+    {
+      "kind": "property",
+      "name": "Attached",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the centerline is sick. Returns False if the centerline is sick."
+    },
+    {
+      "kind": "property",
+      "name": "StartPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the start point of the centerline."
+    },
+    {
+      "kind": "property",
+      "name": "EndPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the end point of the centerline."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the geometry that defines the shape of the centerline object."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryType",
+      "return_type": "CurveTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of the curve used to define the centerline. This property allows you to determine what type of object will be returned by the Geometry."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "CentermarkStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the style associated with this centerline."
+    },
+    {
+      "kind": "property",
+      "name": "FitPoints",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of objects that define the path of the centerline."
+    },
+    {
+      "kind": "method",
+      "name": "GetBisectorEntities",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "GeometryIntent",
+          "name": "EntityOne"
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": "Returns the two entities that the centerline bisects. This method is only valid for kBisectorCenterline type centerlines and will fail in all other cases."
+    },
+    {
+      "kind": "property",
+      "name": "PatternCenter",
+      "return_type": "GeometryIntent",
+      "is_readonly": true,
+      "summary": "Property that returns the geometry the center that defines the center of the centerline pattern. This property is only valid for kCenteredPatternCenterline type centerlines and will return Nothing in all other cases."
+    }
+  ]
+}

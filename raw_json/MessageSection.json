@@ -1,0 +1,76 @@
+{
+  "name": "MessageSection",
+  "kind": "interface",
+  "file": "MessageSection.cs",
+  "summary": "A MessageSection object can be used to clear, adopt or retain error/warning messages created during the section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ErrorManager",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ErrorManager object."
+    },
+    {
+      "kind": "method",
+      "name": "AdoptMessages",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Message"
+        },
+        {
+          "type": "bool",
+          "name": "Error"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Reserved"
+        }
+      ],
+      "summary": "Method that adopts all messages within this section under the specified message and terminates the section."
+    },
+    {
+      "kind": "method",
+      "name": "ClearMessages",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that clears all messages within this section and terminates the section."
+    },
+    {
+      "kind": "property",
+      "name": "HasErrors",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this message section has any errors reported in it."
+    },
+    {
+      "kind": "property",
+      "name": "HasWarnings",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this message section has any warnings reported in it."
+    },
+    {
+      "kind": "method",
+      "name": "End",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that retains all the messages within this section as is and terminates the section. Calling this method is not required if either the ClearMessages or the AdoptMessages method has been called."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Column",
+  "kind": "interface",
+  "file": "Column.cs",
+  "summary": "The Column object represents a single column in this custom table.See the Custom Tables overview for more information.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "CustomTable",
+      "is_readonly": true,
+      "summary": "Property that returns the parent Table."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Specifies the title of the column."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the width of the column."
+    },
+    {
+      "kind": "property",
+      "name": "TitleHorizontalJustification",
+      "return_type": "HorizontalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Specifies the horizontal justification of the column title."
+    },
+    {
+      "kind": "property",
+      "name": "ValueHorizontalJustification",
+      "return_type": "HorizontalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Specifies the horizontal justification of the column values."
+    },
+    {
+      "kind": "property",
+      "name": "InternalTitle",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the column title."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this Column object."
+    },
+    {
+      "kind": "method",
+      "name": "Reposition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Method that repositions the column within the table."
+    }
+  ]
+}

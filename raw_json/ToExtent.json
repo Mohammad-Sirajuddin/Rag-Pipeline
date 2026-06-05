@@ -1,0 +1,58 @@
+{
+  "name": "ToExtent",
+  "kind": "interface",
+  "file": "ToExtent.cs",
+  "summary": "The ToExtent object defines the feature extent type where the feature extent is defined up to a specified entity.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "ToFace",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ToEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the entity that defines the 'to' extents of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "ExtendToFace",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether the plane defined by the 'to entity' should be extended to contain the extents of the profile."
+    },
+    {
+      "kind": "property",
+      "name": "MinimumSolution",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the feature terminates on the nearest valid face when there are multiple options for valid termination faces."
+    },
+    {
+      "kind": "property",
+      "name": "SolutionDirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the direction of the feature."
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "name": "IRxFileLocations",
+  "kind": "interface",
+  "file": "IRxFileLocations.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Workspace",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_WorkspaceActive",
+      "return_type": "sbyte",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Locals",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "pnPaths"
+        },
+        {
+          "type": "IntPtr",
+          "name": "pppNames"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppbstrPaths"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RemoveLocal",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddLocal",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrPath"
+        },
+        {
+          "type": "int",
+          "name": "nIndex"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_LocalsActive",
+      "return_type": "sbyte",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Workgroups",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "pnPaths"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppbstrNames"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppbstrPaths"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RemoveWorkgroup",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddWorkgroup",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrPath"
+        },
+        {
+          "type": "int",
+          "name": "nIndex"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_WorkgroupsActive",
+      "return_type": "sbyte",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Libraries",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "pnPaths"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppbstrNames"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppbstrPaths"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RemoveLibrary",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddLibrary",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrPath"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileLocationsFilesDir",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileLocationsFile",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_CurrentSettingsDirty",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_ApplyCurrentSettings",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_Dirty",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Save",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SaveAs",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrFile"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "FindInLocations",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrFullFileName"
+        },
+        {
+          "type": "string",
+          "name": "pbstrRepositoryName"
+        },
+        {
+          "type": "LocationTypeEnum",
+          "name": "pType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "FindLogicalInLocations",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrRelativeFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrLibraryName"
+        },
+        {
+          "type": "string",
+          "name": "pbstrRepositoryName"
+        },
+        {
+          "type": "LocationTypeEnum",
+          "name": "pType"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

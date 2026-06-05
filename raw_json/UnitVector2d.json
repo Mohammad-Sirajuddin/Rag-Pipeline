@@ -1,0 +1,193 @@
+{
+  "name": "UnitVector2d",
+  "kind": "interface",
+  "file": "UnitVector2d.cs",
+  "summary": "The UnitVector2d object. For more information, see the Transient Geometry overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetUnitVectorData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Get the data defining this unit vector."
+    },
+    {
+      "kind": "method",
+      "name": "PutUnitVectorData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Method that sets the data defining this unit vector."
+    },
+    {
+      "kind": "property",
+      "name": "X",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets the X-component for this UnitVector2d."
+    },
+    {
+      "kind": "property",
+      "name": "Y",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets the Y-component for this UnitVector2d."
+    },
+    {
+      "kind": "method",
+      "name": "TransformBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix2d",
+          "name": "Value"
+        }
+      ],
+      "summary": "Transform this unit vector2d by the specified matrix."
+    },
+    {
+      "kind": "method",
+      "name": "AngleTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector2d",
+          "name": "Vector"
+        }
+      ],
+      "summary": "Determines the angle between this unit vector2d and the specified unit vector2d."
+    },
+    {
+      "kind": "method",
+      "name": "IsParallelTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector2d",
+          "name": "Vector"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Determine if this unit vector2d is parallel to the specified unit vector2d."
+    },
+    {
+      "kind": "method",
+      "name": "IsPerpendicularTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector2d",
+          "name": "Vector"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Determine if this unit vector2d is perpendicular to the specified unit vector2d."
+    },
+    {
+      "kind": "method",
+      "name": "IsEqualTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector2d",
+          "name": "Vector"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compare this unit vector2d for equality to the specified unit vector2d."
+    },
+    {
+      "kind": "method",
+      "name": "DotProduct",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector2d",
+          "name": "Vector"
+        }
+      ],
+      "summary": "Determine the dot product of this unit vector2d to the specified unit vector2d."
+    },
+    {
+      "kind": "method",
+      "name": "AsVector",
+      "return_type": "Vector2d",
+      "params": [],
+      "summary": "Get the vector2d equivalent of this unit vector2d."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "UnitVector2d",
+      "params": [],
+      "summary": "Creates a copy of this UnitVector2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original UnitVector2d object."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "MoldSplitResult",
+  "kind": "interface",
+  "file": "MoldSplitResult.cs",
+  "summary": "MoldSplitResult Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Status",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the status of the mold analysis."
+    },
+    {
+      "kind": "property",
+      "name": "NoteCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of notes associated with this result."
+    },
+    {
+      "kind": "method",
+      "name": "_GetNote",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "NoteIndex"
+        },
+        {
+          "type": "int",
+          "name": "NoteType"
+        },
+        {
+          "type": "ObjectsEnumerator",
+          "name": "Entities"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetNote",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "NoteIndex"
+        },
+        {
+          "type": "int",
+          "name": "NoteType"
+        },
+        {
+          "type": "ObjectsEnumerator",
+          "name": "Entities"
+        },
+        {
+          "type": "double",
+          "name": "Value"
+        },
+        {
+          "type": "string",
+          "name": "ErrorMessage"
+        }
+      ],
+      "summary": "Gets the information associated with a note."
+    }
+  ]
+}

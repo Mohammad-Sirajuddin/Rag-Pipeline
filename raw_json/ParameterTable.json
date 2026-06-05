@@ -1,0 +1,125 @@
+{
+  "name": "ParameterTable",
+  "kind": "interface",
+  "file": "ParameterTable.cs",
+  "summary": "The ParameterTable object represents the connection to a spreadsheet. From the ParameterTable object you can access the spreadsheet and the properties that define how the spreadsheet is read. In addition, the ParameterTable object provides access to the parameters that were created as a result of reading in the spreadsheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "TableParameters",
+      "return_type": "TableParameters",
+      "is_readonly": true,
+      "summary": "Property that returns the TableParameters collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Linked",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the Excel document is linked or embedded to the Autodesk Inventor document."
+    },
+    {
+      "kind": "property",
+      "name": "FileName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the File Name of this linked table. Fails if this table is embedded. Setting a new File Name may add new parameters, update existing ones, and may turn some to DriverLost."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the ParameterTable object."
+    },
+    {
+      "kind": "property",
+      "name": "WorkSheet",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the Excel WorkSheet object. Using the Excel Automation interface you can query and modify the contents of the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "StartCell",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets the starting cell in the WorkSheet from which the table is derived."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileDescriptor",
+      "return_type": "ReferencedOLEFileDescriptor",
+      "is_readonly": true,
+      "summary": "Gets the description of the linked file."
+    },
+    {
+      "kind": "method",
+      "name": "Export",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "FileFormatEnum",
+          "name": "FileFormat"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Exports the ParameterTable to an external file."
+    }
+  ]
+}

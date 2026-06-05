@@ -1,0 +1,123 @@
+{
+  "name": "iPartTableColumn",
+  "kind": "interface",
+  "file": "iPartTableColumn.cs",
+  "summary": "The iPartTableColumn object represents a column in the iPart factory table.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "iPartTableCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "iPartFactory",
+      "is_readonly": true,
+      "summary": "Property that returns the parent iPartFactory object."
+    },
+    {
+      "kind": "property",
+      "name": "Heading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the heading of the column."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayHeading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the localized heading of the column."
+    },
+    {
+      "kind": "property",
+      "name": "FormattedHeading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the heading of the column in XML format."
+    },
+    {
+      "kind": "property",
+      "name": "Index",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the index of this column within the iPart factory table."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CustomColumn",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this is a custom parameter column."
+    },
+    {
+      "kind": "property",
+      "name": "CustomIncrement",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the increment value for custom parameter columns."
+    },
+    {
+      "kind": "property",
+      "name": "CustomRangeMaximum",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the maximum value for a custom parameter."
+    },
+    {
+      "kind": "property",
+      "name": "CustomRangeMinimum",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the minimum value for a custom parameter."
+    },
+    {
+      "kind": "property",
+      "name": "Key",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the key order for the column."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this column in the factory. The \"Member\" and \"Part Number\" columns cannot be deleted."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDataType",
+      "return_type": "iComponentColumnTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the data type contained in the column."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedObject",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the object referenced by the column. For instance, if the column references a fillet feature suppression, the corresponding FilletFeature object is returned. Similarly, if a file property is referenced, the corresponding Property object is returned."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "ASideDefinition",
+  "kind": "interface",
+  "file": "ASideDefinition.cs",
+  "summary": "The ASideFaceDefinition object provides the properties and methods for this object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SheetMetalComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this ASideFaceDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Status",
+      "return_type": "ASideFaceStatusEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the status of the A-side face."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Read-only property that returns all the faces that are tangentially connected with each other to define the A-side face definition, includes the ASideFace."
+    },
+    {
+      "kind": "property",
+      "name": "ASideFace",
+      "return_type": "Face",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the face object that is used to define the A-side face definition."
+    }
+  ]
+}

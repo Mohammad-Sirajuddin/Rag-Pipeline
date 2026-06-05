@@ -1,0 +1,123 @@
+{
+  "type_name": "DerivedFutureAssemblyOccurrence",
+  "kind": "interface",
+  "summary": "The DerivedFutureAssemblyOccurrence object defines the behavior of an occurrence within a derived future assembly. This object is derived from the ReferenceComponent object.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->PartDocument",
+    "ComponentDefinition->PartComponentDefinition",
+    "ReferenceComponents->ReferenceComponents",
+    "DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents",
+    "CreateDefinition->DerivedFutureAssemblyDefinition",
+    "Occurrences->DerivedFutureAssemblyOccurrences",
+    "[index]->DerivedFutureAssemblyOccurrence"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "DerivedFutureAssemblyOccurrence::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface DerivedFutureAssemblyOccurrence. The DerivedFutureAssemblyOccurrence object defines the behavior of an occurrence within a derived future assembly. This object is derived from the ReferenceComponent object. Properties: SubOccurrences, IsAssembly, InclusionOption, Name. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.",
+      "metadata": {
+        "type_name": "DerivedFutureAssemblyOccurrence",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "DerivedFutureAssemblyOccurrence::SubOccurrences",
+      "chunk_type": "member",
+      "text_for_embedding": "Property SubOccurrences on DerivedFutureAssemblyOccurrence. Returns DerivedFutureAssemblyOccurrences. Read-only.  Read-only property that returns the occurrences in the top-level of the assembly this DerivedFutureAssemblyOccurrence object represents.&amp;nbsp;This property is only valid in the case where the IsAssembly property is True. .",
+      "metadata": {
+        "type_name": "DerivedFutureAssemblyOccurrence",
+        "member_name": "SubOccurrences",
+        "member_kind": "property",
+        "return_type": "DerivedFutureAssemblyOccurrences",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DerivedFutureAssemblyOccurrence.SubOccurrences: DerivedFutureAssemblyOccurrences [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.SubOccurrences",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.SubOccurrences",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DerivedFutureAssemblyOccurrence::IsAssembly",
+      "chunk_type": "member",
+      "text_for_embedding": "Property IsAssembly on DerivedFutureAssemblyOccurrence. Returns bool. Read-only.  Read-only property that specifies whether this DerivedFutureAssemblyOccurrence object represents a subassembly or a leaf part.&amp;nbsp;This property is True in the case where it represents a subassembly.&amp;nbsp;When it is a subassembly, the SubOccurrences property can be used to access the occurrences within this subassembly.",
+      "metadata": {
+        "type_name": "DerivedFutureAssemblyOccurrence",
+        "member_name": "IsAssembly",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DerivedFutureAssemblyOccurrence.IsAssembly: bool [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.IsAssembly",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.IsAssembly",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DerivedFutureAssemblyOccurrence::InclusionOption",
+      "chunk_type": "member",
+      "text_for_embedding": "Property InclusionOption on DerivedFutureAssemblyOccurrence. Returns DerivedComponentOptionEnum. Read-write.  Read-write property that defines if this occurrence is included and if it is how it is used in the derived assembly.&amp;nbsp;Valid values for this property are kDerivedIncludeAll, kDerivedExcludeAll and kDerivedIndividualDefined. &amp;nbsp; If this occurrence represents a subassembly, setting to kDerivedIncludeAll will cause all sub occurrences to add material to the solid body.&amp;nbsp;If setting to kDerivedIndividualDefined, the sub occurrence’s define their behavior.&amp;nbsp;An important distinction between “All” and “IndividualDefined” switches is that as occurrences are added to the subassembly they will automatically be included if any of the “All” switches are used.&amp;nbsp;If the “InidividualDefined” switch is used, new components added to the assembly will be set to kDerivedExludeAll. If this occurrence represents a leaf part, then valid options are kDerivedIncludeAll or kDerivedExcludeAll.",
+      "metadata": {
+        "type_name": "DerivedFutureAssemblyOccurrence",
+        "member_name": "InclusionOption",
+        "member_kind": "property",
+        "return_type": "DerivedComponentOptionEnum",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DerivedFutureAssemblyOccurrence.InclusionOption: DerivedComponentOptionEnum [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.InclusionOption",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.InclusionOption",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "DerivedFutureAssemblyOccurrence::Name",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Name on DerivedFutureAssemblyOccurrence. Returns string. Read-only.  Gets the name of this DerivedFutureAssemblyOccurrence within the scope of this Document.",
+      "metadata": {
+        "type_name": "DerivedFutureAssemblyOccurrence",
+        "member_name": "Name",
+        "member_kind": "property",
+        "return_type": "string",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DerivedFutureAssemblyOccurrence.Name: string [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.Name",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedFutureAssemblyComponents->DerivedFutureAssemblyComponents > CreateDefinition->DerivedFutureAssemblyDefinition > Occurrences->DerivedFutureAssemblyOccurrences > [index]->DerivedFutureAssemblyOccurrence.Name",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    }
+  ]
+}

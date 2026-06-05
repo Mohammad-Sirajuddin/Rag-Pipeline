@@ -1,0 +1,137 @@
+{
+  "name": "_DocPerformanceMonitorObject",
+  "kind": "interface",
+  "file": "_DocPerformanceMonitorObject.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetGraphicsLOD",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "NumberOfLODs"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "LODTolerances"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetGraphicsLOD",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "NumberOfLODs"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SegmentCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_SegmentItem",
+      "return_type": "_SegPerformanceMonitor",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetMemoryInUse",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Committed"
+        },
+        {
+          "type": "int",
+          "name": "Reserved"
+        },
+        {
+          "type": "int",
+          "name": "InActiveUse"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NodeCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ASMHistoryMemory",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetDetectLeaks",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "detect"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "LeakDetected",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "DontSaveIdentifiedMTLeaks",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "dontSave"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

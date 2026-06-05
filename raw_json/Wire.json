@@ -1,0 +1,61 @@
+{
+  "name": "Wire",
+  "kind": "interface",
+  "file": "Wire.cs",
+  "summary": "A Wire object represents a set of 3D curves. They are used in several different areas within the Inventor API. The bend and fold lines on the 3D flattened model of a sheet metal part are returned as a Wire object. It is also used to define 3D curves that are used as input when using some of the functions to create transient B-Rep bodies.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeUses",
+      "return_type": "EdgeUses",
+      "is_readonly": true,
+      "summary": "Property that returns the EdgeUses collection object associated with this Wire."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "Edges",
+      "is_readonly": true,
+      "summary": "Gets the &lt;link Inventor::Edges, Edges&gt; referenced by this Wire."
+    },
+    {
+      "kind": "property",
+      "name": "IsPlanar",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that indicates if this wire is planar or not."
+    },
+    {
+      "kind": "method",
+      "name": "OffsetPlanarWire",
+      "return_type": "Wires",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Normal"
+        },
+        {
+          "type": "double",
+          "name": "Distance"
+        },
+        {
+          "type": "OffsetCornerClosureTypeEnum",
+          "name": "CornerClosureType"
+        }
+      ],
+      "summary": "Method that computes the offset for a planar wire.&amp;nbsp;A SurfaceBody containing the resulting Wire object(s) is returned.&amp;nbsp;It’s possible that the offset result of a single wire can result in multiple wires."
+    }
+  ]
+}

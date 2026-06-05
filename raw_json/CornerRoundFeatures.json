@@ -1,0 +1,72 @@
+{
+  "name": "CornerRoundFeatures",
+  "kind": "interface",
+  "file": "CornerRoundFeatures.cs",
+  "summary": "The CornerRoundFeatures collection object provides access to all of the objects in a sheet metal component definition.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CornerRoundFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "CornerRoundFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CornerRoundDefinition",
+          "name": "CornerRoundDefinition"
+        }
+      ],
+      "summary": "Method that creates a new sheet metal corner round feature."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCornerRoundDefinition",
+      "return_type": "CornerRoundDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "CornerEdges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that creates a new CornerRoundDefinition object."
+    }
+  ]
+}

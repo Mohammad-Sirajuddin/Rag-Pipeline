@@ -1,0 +1,145 @@
+{
+  "name": "GraphicsTextureCoordinateSet",
+  "kind": "interface",
+  "file": "GraphicsTextureCoordinateSet.cs",
+  "summary": "The GraphicsTextureCoordinateSet object contains a list of coordinate values",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of objects in this collection."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property returning the unique id of this GraphicsDataSet."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes a coordinate from the set."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the GraphicsDataSet."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Coordinate"
+        }
+      ],
+      "summary": "Method that adds a single coordinate to the set."
+    },
+    {
+      "kind": "method",
+      "name": "get_Coordinate",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_Coordinate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetCoordinates",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coordinates"
+        }
+      ],
+      "summary": "Method that gets all of the coordinates of the set."
+    },
+    {
+      "kind": "method",
+      "name": "PutCoordinates",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coordinates"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TextureDimension",
+      "return_type": "TextureDimensionEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the dimension of the texture coordinate array."
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "name": "LeaderStyle",
+  "kind": "interface",
+  "file": "LeaderStyle.cs",
+  "summary": "The LeaderStyle object represents a leader style in a drawing. The properties and methods listed below are in addition to those supported by the Style object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the arrowhead style to use."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadSize",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the size of the arrowhead (i.e. the terminator). The value is that of width of the arrow if the terminator is an arrowhead or for diameter if the terminator is a circle."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadHeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the height of the arrowhead relative to the associated line."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the color for the style. Setting the property to Nothing restores the style to the color defined by the layer."
+    },
+    {
+      "kind": "property",
+      "name": "LineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the thickness of this primitive/object. If LineDefinitionSpace is set to kScreenSpace, this value is defined in pixels. If LineDefinitionSpace is set to kModelSpace, this value is defined in model units (centimeters)."
+    },
+    {
+      "kind": "property",
+      "name": "LineType",
+      "return_type": "LineTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the line type override. Setting the property to kDefaultLineType restores the default line type. If the property returns kCustomLineType, the GetCustomLineType method can be used to get further details about the line type."
+    },
+    {
+      "kind": "property",
+      "name": "ExtensionLineOffset",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the space from the end of the edge to which the leader attaches to the beginning of the leader extension line."
+    },
+    {
+      "kind": "property",
+      "name": "ExtensionLineOvershoot",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the length of the leader extension line past the end of the terminator."
+    },
+    {
+      "kind": "property",
+      "name": "ScaleToTextHeight",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether to define the all-around symbol size by the height of text from the symbol's text style. This specifies the size of the all-around symbol for Feature Control Frames, Surface symbols, and Weld symbols (circular only)."
+    },
+    {
+      "kind": "property",
+      "name": "AllAroundSymbolDiameter",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the size of the all-around symbol for Feature Control Frames, Surface symbols, and Weld symbols (circular only). This value is used only if the ScaleToTextHeight property is set to False."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "string",
+          "name": "LineTypeDescription"
+        }
+      ],
+      "summary": "Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that sets a custom line type to the style from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType."
+    }
+  ]
+}

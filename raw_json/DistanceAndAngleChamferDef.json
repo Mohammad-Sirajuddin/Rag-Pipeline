@@ -1,0 +1,100 @@
+{
+  "name": "DistanceAndAngleChamferDef",
+  "kind": "interface",
+  "file": "DistanceAndAngleChamferDef.cs",
+  "summary": "The DistanceAndAngleChamferDef object provides access to the information that defines the variables for a chamfer feature created using a distance and an angle.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ChamferFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "DefinitionType",
+      "return_type": "ChamferDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ChamferedEdges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AutomaticEdgeChain",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PreserveAllFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CornerSetback",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Face",
+      "return_type": "Face",
+      "is_readonly": true,
+      "summary": "Returns the face used to define the chamfer feature created using a distance and an angle or two distances."
+    },
+    {
+      "kind": "property",
+      "name": "Distance",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Returns the parameter that controls the distance used for the chamfer feature. This is applicable when the DefinitionType is kDistance."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Returns the parameter that controls the angle used for the chamfer feature. This is applicable when the DefinitionType is kDistanceAndAngle."
+    },
+    {
+      "kind": "property",
+      "name": "DistanceOne",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DistanceTwo",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PartialChamferEdges",
+      "return_type": "PartialChamferEdges",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreatePartialChamferEdges",
+      "return_type": "PartialChamferEdges",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

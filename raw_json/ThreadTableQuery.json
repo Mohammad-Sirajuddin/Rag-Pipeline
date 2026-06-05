@@ -1,0 +1,164 @@
+{
+  "name": "ThreadTableQuery",
+  "kind": "interface",
+  "file": "ThreadTableQuery.cs",
+  "summary": "The ThreadTableQuery object has methods to query the thread table data contained in the Thread.xls spreadsheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetAvailableThreadTypes",
+      "return_type": "string[]",
+      "params": [],
+      "summary": "Method that returns all the available thread types (families)."
+    },
+    {
+      "kind": "method",
+      "name": "GetAvailableThreadSizes",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Internal"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadType"
+        }
+      ],
+      "summary": "Method that returns all the available thread sizes for a given thread type."
+    },
+    {
+      "kind": "method",
+      "name": "GetAvailableDesignations",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Internal"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "NominalSize"
+        }
+      ],
+      "summary": "Method that returns all the available thread designations for a thread type of a given size."
+    },
+    {
+      "kind": "method",
+      "name": "GetAvailableClasses",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Internal"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadDesignation"
+        }
+      ],
+      "summary": "Method that returns all the available classes for a thread type of a given thread designation."
+    },
+    {
+      "kind": "method",
+      "name": "GetThreadTypeIdentifier",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadTypeName"
+        }
+      ],
+      "summary": "Method that returns the non-localized thread type identifier given the localized thread type name"
+    },
+    {
+      "kind": "method",
+      "name": "GetThreadTypeName",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadTypeIdentifier"
+        }
+      ],
+      "summary": "Method that returns the localized thread type name given the non-localized thread type identifier"
+    },
+    {
+      "kind": "method",
+      "name": "CreateThreadInfo",
+      "return_type": "ThreadInfo",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Internal"
+        },
+        {
+          "type": "bool",
+          "name": "RightHanded"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadDesignation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Class"
+        }
+      ],
+      "summary": "Method that creates a new ThreadInfo object that can be used in creating thread features. The object returned is a StandardThreadInfo for parallel threads and TaperedThreadInfo for tapered threads. See the Thread.xls file that is delivered with Autodesk Inventor for examples of valid input for these arguments."
+    }
+  ]
+}

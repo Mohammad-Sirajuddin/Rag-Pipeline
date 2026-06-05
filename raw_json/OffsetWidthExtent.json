@@ -1,0 +1,51 @@
+{
+  "name": "OffsetWidthExtent",
+  "kind": "interface",
+  "file": "OffsetWidthExtent.cs",
+  "summary": "The OffsetWidthExtent is used by sheet metal features when the width of the feature is defined with respect to two entities.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Edge",
+      "return_type": "Edge",
+      "is_readonly": true,
+      "summary": "Property that gets the Edge object that the width is defined relative to."
+    },
+    {
+      "kind": "property",
+      "name": "OffsetDistanceOne",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the distance of the feature from this offset entity."
+    },
+    {
+      "kind": "property",
+      "name": "OffsetDistanceTwo",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the distance of the feature from this offset entity."
+    },
+    {
+      "kind": "property",
+      "name": "OffsetEntityOne",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that gets and set the entity the width is measured relative to."
+    },
+    {
+      "kind": "property",
+      "name": "OffsetEntityTwo",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that gets and set the entity the width is measured relative to."
+    }
+  ]
+}

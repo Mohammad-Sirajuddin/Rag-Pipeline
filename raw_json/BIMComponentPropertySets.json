@@ -1,0 +1,41 @@
+{
+  "name": "BIMComponentPropertySets",
+  "kind": "interface",
+  "file": "BIMComponentPropertySets.cs",
+  "summary": "BIMComponentPropertySets object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the total number of BIM component property sets this BIM document."
+    },
+    {
+      "kind": "method",
+      "name": "get_Item",
+      "return_type": "BIMComponentPropertySet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "ModelDimensions",
+  "kind": "interface",
+  "file": "ModelDimensions.cs",
+  "summary": "The ModelDimensions collection object provides access to all of the model dimensions in a part or assembly.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AngularModelDimensions",
+      "return_type": "AngularModelDimensions",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection providing access to the existing angular dimensions and provides functionality to create new angular dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DiameterModelDimensions",
+      "return_type": "DiameterModelDimensions",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection providing access to the existing diameter dimensions and provides functionality to create new diameter dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "LinearModelDimensions",
+      "return_type": "LinearModelDimensions",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection providing access to the existing linear dimensions and provides functionality to create new linear dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "RadiusModelDimensions",
+      "return_type": "RadiusModelDimensions",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection providing access to the existing radial dimensions and provides functionality to create new radial dimensions."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelDimension",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PromoteFrom",
+      "return_type": "ModelDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "pDimConstr"
+        }
+      ],
+      "summary": "Method that promotes a dimension constraint to ModelDimension."
+    }
+  ]
+}

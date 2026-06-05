@@ -1,0 +1,109 @@
+{
+  "name": "IRxEllipseFull2d",
+  "kind": "interface",
+  "file": "IRxEllipseFull2d.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetEllipseFullData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pCenter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pMajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "pMinorMajorRatio"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutEllipseFullData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pCenter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pMajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Center",
+      "return_type": "IRxPoint2d",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MajorAxisVector",
+      "return_type": "IRxVector2d",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MinorMajorRatio",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "IRxCurve2dEvaluator",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

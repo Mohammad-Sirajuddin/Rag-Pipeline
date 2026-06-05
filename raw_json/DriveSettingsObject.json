@@ -1,0 +1,248 @@
+{
+  "name": "DriveSettingsObject",
+  "kind": "interface",
+  "file": "DriveSettingsObject.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "CollisionDetection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DriveAdaptivity",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DriveType",
+      "return_type": "DriveTypeEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "EndValue",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FrameRate",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsInitialized",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PauseDelay",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RepetitionCount",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RepetitionStartEndStart",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "StartValue",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetIncrement",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "IncrementTypeEnum",
+          "name": "IncrementType"
+        },
+        {
+          "type": "string",
+          "name": "Increment"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GoToStart",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GoToEnd",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PlayForward",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PlayReverse",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetIncrement",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "IncrementTypeEnum",
+          "name": "IncrementType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Increment"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartAVIRecording",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Compressor"
+        },
+        {
+          "type": "int",
+          "name": "CompressionQuality"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MoreOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartWMVRecording",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "int",
+          "name": "NetworkBandwidth"
+        },
+        {
+          "type": "176",
+          "name": "/*0xB0*/"
+        },
+        {
+          "type": "144",
+          "name": "/*0x90*/"
+        },
+        {
+          "type": "bool",
+          "name": "AddMarkers"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MoreOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StepForward",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StepReverse",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StopRecording",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

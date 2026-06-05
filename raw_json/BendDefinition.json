@@ -1,0 +1,72 @@
+{
+  "name": "BendDefinition",
+  "kind": "interface",
+  "file": "BendDefinition.cs",
+  "summary": "The BendDefinition object represents all of the information that defines a bend.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the set of edges that define the location of the bend."
+    },
+    {
+      "kind": "property",
+      "name": "BendRadius",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend radius."
+    },
+    {
+      "kind": "property",
+      "name": "ExtendFaces",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies if the existing faces will be extended to the bend or if a perpendicular section should be created to connect to the bend."
+    },
+    {
+      "kind": "property",
+      "name": "DoubleBendType",
+      "return_type": "DoubleBendTypeEnum",
+      "is_readonly": false,
+      "summary": "Specifies if the bend is a double bend or not."
+    },
+    {
+      "kind": "property",
+      "name": "IsDoubleBendFirstEdgeFixed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specify which face remains fixed and which one is extended or trimmed in the case of double bends."
+    },
+    {
+      "kind": "property",
+      "name": "BendOptions",
+      "return_type": "BendOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the BendOptions object that defines the options for a bend."
+    },
+    {
+      "kind": "property",
+      "name": "UnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "is_readonly": false,
+      "summary": "Gets and sets the UnfoldMethod object that defines how this bend is unfolded."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "BendDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this BendDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "IsUnfoldMethodOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set whether the unfold method has been overridden for this feature. Setting this property to False clears the override.&amp;nbsp;Setting the property to True returns a failure."
+    }
+  ]
+}

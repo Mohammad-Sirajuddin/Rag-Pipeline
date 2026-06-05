@@ -1,0 +1,62 @@
+{
+  "name": "InventorVBAProjects",
+  "kind": "interface",
+  "file": "InventorVBAProjects.cs",
+  "summary": "A collection of Autodesk Inventor's VBA projects ( objects).",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Application",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "InventorVBAProject",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "InventorVBAProject",
+      "params": [],
+      "summary": "Method that creates a new Autodesk Inventor VBA project. Please note that this method works only for user-defined VBA projects."
+    },
+    {
+      "kind": "method",
+      "name": "Open",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that opens the specified VBA project."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "DerivedFuturePartComponents",
+  "kind": "interface",
+  "file": "DerivedFuturePartComponents.cs",
+  "summary": "The DerivedFuturePartComponents collection object provides access to all of the existing DerivedFuturePartComponent objects in a part and provides methods to create additional derived components.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DerivedFuturePartComponent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DerivedFuturePartDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new DerivedFuturePartComponent using the information supplied by the input DerivedFuturePartDefinition object.&amp;nbsp;If successful, the new DerivedFuturePartComponent is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "DerivedFuturePartDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DerivedFuturePartComponent",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ComponentDefinition object."
+    }
+  ]
+}

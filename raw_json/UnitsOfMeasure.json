@@ -1,0 +1,323 @@
+{
+  "name": "UnitsOfMeasure",
+  "kind": "interface",
+  "file": "UnitsOfMeasure.cs",
+  "summary": "The UnitsOfMeasure object supports various functions to allow you to interact with the units associated with the document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "LengthUnits",
+      "return_type": "UnitsTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the default unit of length for this Document."
+    },
+    {
+      "kind": "property",
+      "name": "AngleUnits",
+      "return_type": "UnitsTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the default unit of angle for this Document."
+    },
+    {
+      "kind": "property",
+      "name": "MassUnits",
+      "return_type": "UnitsTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the default unit of mass for this Document."
+    },
+    {
+      "kind": "property",
+      "name": "TimeUnits",
+      "return_type": "UnitsTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the default unit of time for this Document."
+    },
+    {
+      "kind": "property",
+      "name": "LengthDisplayPrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the number of places to display after the decimal point, when displaying a length value."
+    },
+    {
+      "kind": "property",
+      "name": "AngleDisplayPrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the number of places to display after the decimal point, when displaying an angle value."
+    },
+    {
+      "kind": "method",
+      "name": "_GetValueFromExpression",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetValueFromExpression",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": "Method that evaluates the input expression using the units specified and returns a value in database units."
+    },
+    {
+      "kind": "method",
+      "name": "GetStringFromValue",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "double",
+          "name": "Value"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": "Method that creates a string that represents the input value evaluated using the specified units."
+    },
+    {
+      "kind": "method",
+      "name": "GetTypeFromString",
+      "return_type": "UnitsTypeEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "UnitsString"
+        }
+      ],
+      "summary": "Given a string defining a unit this method returns the corresponding unit from the UnitsTypeEnum constant list. If the unit specified by the string does not exist in the constant list an error will occur. For example, inputting \"mm\" will return kMillimeterLengthUnits. This method is not currently supported when the UnitsOfMeasure object was obtained using Apprentice."
+    },
+    {
+      "kind": "method",
+      "name": "GetStringFromType",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "UnitsTypeEnum",
+          "name": "UnitsType"
+        }
+      ],
+      "summary": "Given a unit type from the UnitsTypeEnum as input, this method returns the string that can be used to specify the same unit type."
+    },
+    {
+      "kind": "method",
+      "name": "CompatibleUnits",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression2"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier2"
+        }
+      ],
+      "summary": "Method that evaluates the two input expressions and determines if the result in units that have the same base unit type."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertUnits",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "double",
+          "name": "Value"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InputUnitsSpecifier"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OutputUnitsSpecifier"
+        }
+      ],
+      "summary": "Method that converts a value from one unit to another. The input and output unit specifiers must both define compatible units. For example, \"in\" (inches) and \"cm\" (centimeters) will work because they both define lengths. If incompatible units are specified, this method will fail. The converted value, in the units specified by the OutputUnitsSpecifier argument is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetLocaleCorrectedExpression",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": "This method converts the input expression to a locale-friendly version. For instance, if you input \"1.0 in\" on a machine set to the German locale, the return value is \"1,0 in\". In this case, the decimal separator is different."
+    },
+    {
+      "kind": "method",
+      "name": "GetDrivingParameters",
+      "return_type": "ParametersEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        }
+      ],
+      "summary": "Obtains the driving parameters enumerator corresponding to the input string."
+    },
+    {
+      "kind": "method",
+      "name": "GetDatabaseUnitsFromExpression",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": "Evaluates an input string and returns equivalent database units as a string."
+    },
+    {
+      "kind": "method",
+      "name": "GetPreciseStringFromValue",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "double",
+          "name": "Value"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": "Obtains the precise string along with the units, given a value. The output units needs to be specified as well."
+    },
+    {
+      "kind": "method",
+      "name": "IsExpressionValid",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": "Returns whether the input expression is valid or not."
+    }
+  ]
+}

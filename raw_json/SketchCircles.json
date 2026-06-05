@@ -1,0 +1,84 @@
+{
+  "name": "SketchCircles",
+  "kind": "interface",
+  "file": "SketchCircles.cs",
+  "summary": "The SketchCircles object provides access to all the objects in a sketch and provides methods to create additional sketch circles. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchCircle",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByCenterRadius",
+      "return_type": "SketchCircle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that creates a new sketch circle at a specified location and radius."
+    },
+    {
+      "kind": "method",
+      "name": "AddByThreePoints",
+      "return_type": "SketchCircle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointThree"
+        }
+      ],
+      "summary": "Method that creates a new sketch circle passing through the three input points. The three points are any three points along the perimeter of the desired circle."
+    }
+  ]
+}

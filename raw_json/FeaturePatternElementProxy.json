@@ -1,0 +1,100 @@
+{
+  "name": "FeaturePatternElementProxy",
+  "kind": "interface",
+  "file": "FeaturePatternElementProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the feature pattern this element is a member of."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Index",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the index of this element within the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns a collection object generated as a result of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether the element is suppressed or not. A value of True indicates it is suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "Transform",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Property that returns the transform that describes this occurrences relative position to the parent feature(s). The transform returned for the first element in a pattern (the parent feature(s)) will be an identity matrix."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "ResultFeatures",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the features that were created for this pattern element. These can be work planes, work axes, work points and work surfaces."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "FeaturePatternElement",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

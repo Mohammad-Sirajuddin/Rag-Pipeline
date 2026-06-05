@@ -1,0 +1,114 @@
+{
+  "name": "CircularPatternFeatureDefinition",
+  "kind": "interface",
+  "file": "CircularPatternFeatureDefinition.cs",
+  "summary": "Part Circular Pattern Definition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of bodies affected by this feature. If this property is not set for multi-body parts, the default solid body is used as the affected body.&amp;nbsp;This property applies only to features in a part."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedOccurrences",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of occurrences that should participate in this feature. If this property is not set, all possible occurrences will participate.&amp;nbsp;This property applies only to features in an assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ComputeType",
+      "return_type": "PatternComputeTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that that indicates the method of solution for the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the angle of the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of instances."
+    },
+    {
+      "kind": "property",
+      "name": "LockRotation",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the patterned occurrences keep the same rotation as their parent features."
+    },
+    {
+      "kind": "property",
+      "name": "PatternRadiusPoint",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the point used to define the pattern radius against the rotation axis."
+    },
+    {
+      "kind": "property",
+      "name": "RotationAxis",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the entity as rotation axis. This can be a linear Edge, a WorkAxis, a cylindrical or conical Face (axis is used)."
+    },
+    {
+      "kind": "property",
+      "name": "MidPlanePattern",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the patterned occurrences should fall on either side of the original."
+    },
+    {
+      "kind": "property",
+      "name": "NaturalRotationAxisDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the flag that indicates if the direction of the pattern is in the natural direction of the RotationAxis or reversed."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of operation used to add the feature to the model.&amp;nbsp;Valid values are kNewBodyOperation and kJoinOperation."
+    },
+    {
+      "kind": "property",
+      "name": "PositioningMethod",
+      "return_type": "PatternPositioningMethodEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the enum indicating the positioning method used for pattern creation."
+    },
+    {
+      "kind": "property",
+      "name": "ParentFeatures",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the parent features of the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "PatternOfBody",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether this pattern resulted from patterning the SurfaceBody objects."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "CircularPatternFeatureDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this CircularPatternFeatureDefinition object."
+    }
+  ]
+}

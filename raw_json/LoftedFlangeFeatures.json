@@ -1,0 +1,72 @@
+{
+  "name": "LoftedFlangeFeatures",
+  "kind": "interface",
+  "file": "LoftedFlangeFeatures.cs",
+  "summary": "The LoftedFlangeFeatures collection object provides access to the LoftedFlangeFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "LoftedFlangeFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "LoftedFlangeFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "LoftedFlangeDefinition",
+          "name": "LoftedFlangeDefinition"
+        }
+      ],
+      "summary": "Method that creates a new lofted flange feature. The newly created LoftedFlangeFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateLoftedFlangeDefinition",
+      "return_type": "LoftedFlangeDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "ProfileOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "ProfileTwo"
+        }
+      ],
+      "summary": "Method that creates a new LoftedFlangeDefinition object."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "name": "GraphicsNormalSet",
+  "kind": "interface",
+  "file": "GraphicsNormalSet.cs",
+  "summary": "The GraphicsNormalSet object contains a list of normals. This object can be referenced by any number of graphic primitives to help define the normals to be used when rendering.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of objects in this collection."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property returning the unique id of this GraphicsDataSet."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes a coordinate from the set."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the GraphicsDataSet."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Normal"
+        }
+      ],
+      "summary": "Method that adds a new normal to the set."
+    },
+    {
+      "kind": "method",
+      "name": "GetNormals",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Normals"
+        }
+      ],
+      "summary": "Method that gets all of the normals of the set."
+    },
+    {
+      "kind": "method",
+      "name": "PutNormals",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Normals"
+        }
+      ],
+      "summary": "Method that sets all of the normals of the set. This will replace any existing normals currently defined for the set."
+    }
+  ]
+}

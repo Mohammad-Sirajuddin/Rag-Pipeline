@@ -1,0 +1,105 @@
+{
+  "name": "ClientGraphics",
+  "kind": "interface",
+  "file": "ClientGraphics.cs",
+  "summary": "The ClientGraphics object is a collection of objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ClientGraphicsCollection",
+      "is_readonly": true,
+      "summary": "Property returns the logical parent of this object."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of GraphicsNode objects associated with this ClientGraphics object."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "GraphicsNode",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemById",
+      "return_type": "GraphicsNode",
+      "params": [
+        {
+          "type": "int",
+          "name": "NodeId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the ID of this ClientGraphics object."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "method",
+      "name": "AddNode",
+      "return_type": "GraphicsNode",
+      "params": [
+        {
+          "type": "int",
+          "name": "NodeId"
+        }
+      ],
+      "summary": "Method that creates a new GraphicsNode object."
+    },
+    {
+      "kind": "property",
+      "name": "Selectable",
+      "return_type": "GraphicsSelectabilityEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether all of the GraphicsNode objects within the ClientGraphics object are selectable. When getting this property valid values are kAllGraphicsSelectable, kNoGraphicsSelectable, and kSomeGraphicsSelectable. When setting this property kAllGraphicsSelectable and kNoGraphicsSelectable are valid."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "GraphicsVisibilityEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether all of the GraphicsNode objects within the ClientGraphics object are visible. When getting this property valid values are kAllGraphicsVisible, kNoGraphicsVisible, and kSomeGraphicsVisible. When setting this property kAllGraphicsVisible and kNoGraphicsVisible are valid."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this ClientGraphics object. This will delete all of its associated GraphicsNode objects too."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NonTransacting",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the creation of this ClientGraphics object and all its associated data is non-transacting."
+    }
+  ]
+}

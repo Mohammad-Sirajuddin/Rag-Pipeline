@@ -1,0 +1,59 @@
+{
+  "name": "PointCloudCrops",
+  "kind": "interface",
+  "file": "PointCloudCrops.cs",
+  "summary": "PointCloudCrops Collection Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PointCloudCrop",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PointCloudCrop",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "OrientedBox",
+          "name": "BoundingBox"
+        },
+        {
+          "type": "bool",
+          "name": "KeepInside"
+        }
+      ],
+      "summary": "Method that adds a crop to the point cloud and the result PointCloudCrop is returned."
+    },
+    {
+      "kind": "method",
+      "name": "Clear",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that clears all the point cloud crops in this collection."
+    }
+  ]
+}

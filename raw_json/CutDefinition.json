@@ -1,0 +1,163 @@
+{
+  "name": "CutDefinition",
+  "kind": "interface",
+  "file": "CutDefinition.cs",
+  "summary": "The CutDefinition object represents all of the information that defines a cut feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "CutAcrossBends",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this cut feature goes across bends or not."
+    },
+    {
+      "kind": "property",
+      "name": "Extent",
+      "return_type": "PartFeatureExtent",
+      "is_readonly": true,
+      "summary": "Property that returns the PartFeatureExtent object that defines how the extent of the feature is defined."
+    },
+    {
+      "kind": "property",
+      "name": "ExtentType",
+      "return_type": "PartFeatureExtentEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum value indicating how the extent of the feature is defined."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "CutFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent CutFeature object of this CutDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Profile",
+      "return_type": "Profile",
+      "is_readonly": false,
+      "summary": "Gets the Profile object that defines the shape of the cut."
+    },
+    {
+      "kind": "method",
+      "name": "SetCutAcrossBendsExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        }
+      ],
+      "summary": "Method that changes the cut to cut across bends."
+    },
+    {
+      "kind": "method",
+      "name": "SetToExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendToFace"
+        }
+      ],
+      "summary": "Method that changes the extent to be a 'to' extent."
+    },
+    {
+      "kind": "method",
+      "name": "SetToNextExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that changes the extent to be a 'to next' extent."
+    },
+    {
+      "kind": "method",
+      "name": "SetThroughAllExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that changes the extent to be a 'to next' extent."
+    },
+    {
+      "kind": "method",
+      "name": "SetFromToExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FromFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendFromFace"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendToFace"
+        }
+      ],
+      "summary": "Method that changes the extent to be a 'from to' extent."
+    },
+    {
+      "kind": "method",
+      "name": "SetDistanceExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that changes the extent to be a distance extent."
+    },
+    {
+      "kind": "property",
+      "name": "CutNormalToFlat",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the side faces of this cut feature are perpendicular to the top/bottom faces of the flat.&amp;nbsp;This simulates most manufacturing processes where the cut is made perpendicular to the sheet stock."
+    }
+  ]
+}

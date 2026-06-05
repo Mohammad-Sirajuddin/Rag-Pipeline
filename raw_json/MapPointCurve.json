@@ -1,0 +1,95 @@
+{
+  "name": "MapPointCurve",
+  "kind": "interface",
+  "file": "MapPointCurve.cs",
+  "summary": "The MapPointCurve object is used to define a set of mapping points between sections in a loft feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "PointCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of MapPoints in the set."
+    },
+    {
+      "kind": "method",
+      "name": "SetPosition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        },
+        {
+          "type": "double",
+          "name": "Value"
+        }
+      ],
+      "summary": "Method that sets the position of the map point. The entity implicitly defines which section the point is for. The position of the map points is defined using a 3D coordinate point. If a map point already exists for the section the input entity is a member of, the current map point will be replaced."
+    },
+    {
+      "kind": "method",
+      "name": "SetPositionUsingPoint",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "SectionIndex"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Position"
+        }
+      ],
+      "summary": "Method that sets the position of the map point using a 3D coordinate. The index corresponds with the section of the same index. If a map point already exists for the section the input entity is a member of, the current map point will be replaced."
+    },
+    {
+      "kind": "method",
+      "name": "GetPosition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        },
+        {
+          "type": "double",
+          "name": "Result"
+        }
+      ],
+      "summary": "Method that gets the position of the specified map point along the input entity."
+    },
+    {
+      "kind": "method",
+      "name": "GetPositionPoint",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that returns the position of the specified map point in 3D space."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this set of mapping points for a loft."
+    }
+  ]
+}

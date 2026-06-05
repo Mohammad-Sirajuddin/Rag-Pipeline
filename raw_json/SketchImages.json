@@ -1,0 +1,60 @@
+{
+  "name": "SketchImages",
+  "kind": "interface",
+  "file": "SketchImages.cs",
+  "summary": "The SketchImages collection object provides access to all the images in a sketch.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchImage",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SketchImage",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Position"
+        },
+        {
+          "type": "bool",
+          "name": "Link"
+        }
+      ],
+      "summary": "Method that creates an image based on an input picture file name."
+    }
+  ]
+}

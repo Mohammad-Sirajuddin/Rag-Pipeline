@@ -1,0 +1,191 @@
+{
+  "name": "ClientNodeResource",
+  "kind": "interface",
+  "file": "ClientNodeResource.cs",
+  "summary": "This object is accessible through the BrowserPane. But it is in fact, just the one associated with the Document. In other words, all of the ClientNodeResource objects that are used inside the various BrowserPanes of this Document are to be found here.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of this object. Though this document is reachable from the BrowserPane out of convenience, it's true parent is the Document itself. That is, this object is not BrowserPane specific, rather, it has its scope or influence across all BrowserPanes (of the TreeBrowser kind)."
+    },
+    {
+      "kind": "property",
+      "name": "Icon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that gets rid of this object. If it is being used currently by some node definition object, the method fails."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property returning the integer identifier that was supplied during the creation of this resource."
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property returning the string identifier that stood for the client or AddIn that was supplied during the creation of this resource."
+    },
+    {
+      "kind": "property",
+      "name": "IconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets picture name associated with a ClientNodeResource object."
+    },
+    {
+      "kind": "property",
+      "name": "InvisibleIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the icon name to be used when the associated data model object becomes invisible."
+    },
+    {
+      "kind": "property",
+      "name": "SuppressedIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the icon name to be used when the associated data model object becomes suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "DisabledIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the icon name to be used when the associated data model object becomes disabled."
+    },
+    {
+      "kind": "property",
+      "name": "ExpandedInvisibleIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expanded icon name to be used when the associated data model object becomes invisible."
+    },
+    {
+      "kind": "property",
+      "name": "ExpandedSuppressedIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expanded icon name to be used when the associated data model object becomes suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "ExpandedDisabledIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expanded icon name to be used when the associated data model objects becomes disabled."
+    },
+    {
+      "kind": "property",
+      "name": "GroundedIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the icon name to be used when the associated data model object becomes grounded."
+    },
+    {
+      "kind": "property",
+      "name": "GroundedSuppressedIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the icon name to be used when the associated data model object becomes grounded and suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "GroundedInvisibleIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the icon name to be used when the associated data model object becomes grounded and invisible."
+    },
+    {
+      "kind": "property",
+      "name": "GroundedDisabledIconName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the icon name to be used when the associated data model object becomes grounded and disabled."
+    },
+    {
+      "kind": "property",
+      "name": "InvisibleIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SuppressedIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisabledIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ExpandedInvisibleIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ExpandedSuppressedIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ExpandedDisabledIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "GroundedIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "GroundedSuppressedIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "GroundedInvisibleIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "GroundedDisabledIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

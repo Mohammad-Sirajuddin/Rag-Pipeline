@@ -1,0 +1,135 @@
+{
+  "name": "AngleiMateDefinition",
+  "kind": "interface",
+  "file": "AngleiMateDefinition.cs",
+  "summary": "The AngleiMateDefinition object represents an angle iMate definition. It is derived from the iMateDefinition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the iMateDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "Identifier",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal unique identifier for this iMateDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets the name of this iMateDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "SequenceIndex",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets the index of this iMateDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets the boolean flag that indicates whether this iMateDefinition is suppressed or not."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "MatchList",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets an array of strings that specifies the priority order for iMate definition matches."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedEntity",
+      "return_type": "iMateDefinition",
+      "is_readonly": true,
+      "summary": "Gets the object this entity is dependent on."
+    },
+    {
+      "kind": "property",
+      "name": "HasReferenceComponent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the object was created as the result of a derived part."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceComponent",
+      "return_type": "ReferenceComponent",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceComponent that resulted in the creation of this feature."
+    },
+    {
+      "kind": "property",
+      "name": "Exported",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the Parameter object that controls the angle of the angle iMate definition."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionOneReversed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets whether the direction is reversed."
+    },
+    {
+      "kind": "property",
+      "name": "Entity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the entity used for the iMate definition."
+    }
+  ]
+}

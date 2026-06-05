@@ -1,0 +1,44 @@
+{
+  "name": "DrawingBOM",
+  "kind": "interface",
+  "file": "DrawingBOM.cs",
+  "summary": "The DrawingBOM object represents a locally stored BOM. This is the equivalent of the table displayed when the 'Attach Balloon From List' command in the context menu of a balloon is invoked.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DrawingBOMColumns",
+      "return_type": "DrawingBOMColumns",
+      "is_readonly": true,
+      "summary": "Property that gets the DrawingBOMColumns collection object."
+    },
+    {
+      "kind": "property",
+      "name": "DrawingBOMRows",
+      "return_type": "DrawingBOMRows",
+      "is_readonly": true,
+      "summary": "Property that gets the DrawingBOMRows collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Level",
+      "return_type": "PartsListLevelEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of numbering for the BOM."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_DrawingDocument",
+      "is_readonly": true,
+      "summary": "Property that returns the parent DrawingDocument object."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that gets the model document referenced by this DrawingBOM."
+    }
+  ]
+}

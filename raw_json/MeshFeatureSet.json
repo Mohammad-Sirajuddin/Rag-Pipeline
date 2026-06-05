@@ -1,0 +1,137 @@
+{
+  "name": "MeshFeatureSet",
+  "kind": "interface",
+  "file": "MeshFeatureSet.cs",
+  "summary": "MeshFeatureSet Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "MeshFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Gets the Attribute Sets collection on this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end of part marker relative to the object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the name of the object."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainDependentFeaturesAndSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentWorkFeatures"
+        }
+      ],
+      "summary": "Method that deletes the object."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "MeshFeaturesVisibilityEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether all of the mesh features within this set are visible."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "MeshFeaturesSuppressionEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the whether all of the mesh features within this set are suppressed or not."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns an enum indicating the current state of the object."
+    }
+  ]
+}

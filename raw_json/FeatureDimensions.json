@@ -1,0 +1,39 @@
+{
+  "name": "FeatureDimensions",
+  "kind": "interface",
+  "file": "FeatureDimensions.cs",
+  "summary": "The FeatureDimensions collection object contains all the dimensions that are associated with a feature. These do not include the dimensions within sketches used by the feature.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "FeatureDimension",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Show",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that displays all the dimensions for the feature. This is the equivalent of the 'Show Dimensions' command in the user interface."
+    }
+  ]
+}

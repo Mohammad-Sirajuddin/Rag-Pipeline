@@ -1,0 +1,121 @@
+{
+  "name": "OffsetSplineDimConstraint",
+  "kind": "interface",
+  "file": "OffsetSplineDimConstraint.cs",
+  "summary": "The OffsetSplineDimConstraint is automatically created when offset spline dimensions are created. The OffsetDimConstraint object represents a constraint that controls the distance between two parallel lines or a line and a point. This constraint cannot be explicitly deleted.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the object."
+    },
+    {
+      "kind": "property",
+      "name": "TextPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the dimension text."
+    },
+    {
+      "kind": "property",
+      "name": "Driven",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this dimension constraint is driving the geometry or the geometry is defining the value associated with the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "Parameter",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter associated with this dimension constraint. If the Driven property of the constraint is True, this will return a ReferenceParameter object. Otherwise it will return a ModelParameter object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "_DisplayValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DimensionCenterPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Gets the center of the dimension line."
+    },
+    {
+      "kind": "property",
+      "name": "AnchorPoints",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Gets the anchor points of dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Spline",
+      "return_type": "SketchSpline",
+      "is_readonly": true,
+      "summary": "Gets the SketchSpline being constrained."
+    },
+    {
+      "kind": "property",
+      "name": "OffsetSpline",
+      "return_type": "SketchOffsetSpline",
+      "is_readonly": true,
+      "summary": "Gets the SketchOffsetSpline being constrained to."
+    }
+  ]
+}

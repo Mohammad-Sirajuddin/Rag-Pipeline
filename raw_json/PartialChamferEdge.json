@@ -1,0 +1,51 @@
+{
+  "name": "PartialChamferEdge",
+  "kind": "interface",
+  "file": "PartialChamferEdge.cs",
+  "summary": "Partial Chamfer edge object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ChamferDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Edge",
+      "return_type": "EdgeCollection",
+      "is_readonly": true,
+      "summary": "Returns the Edge or EdgeCollection contains the Edge objects of being partially chamfered."
+    },
+    {
+      "kind": "property",
+      "name": "StartDistance",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the start distance of the chamfer on the Edge or Edge chain."
+    },
+    {
+      "kind": "property",
+      "name": "ChamferDistance",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the distance of the chamfer on the Edge or Edge chain."
+    },
+    {
+      "kind": "property",
+      "name": "EndDistance",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the end distance of the chamfer on the Edge or Edge chain."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Deletes this object."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "name": "FinishFeatures",
+  "kind": "interface",
+  "file": "FinishFeatures.cs",
+  "summary": "Finish Features Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "FinishFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "FinishFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FinishDefinition",
+          "name": "pDefinition"
+        }
+      ],
+      "summary": "Method that creates a new finish feature. The newly created FinishFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFinishDefinition",
+      "return_type": "FinishDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "pInputFaces"
+        },
+        {
+          "type": "FinishTypeEnum",
+          "name": "FinishType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "vtProcessName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "vtAppearance"
+        }
+      ],
+      "summary": "Method that creates a new FinishDefinition object. The object created does not represent a finish feature but instead is a representation of the information that defines a finish feature. You can use this object as input to the FinishFeatures.Add method to cre."
+    }
+  ]
+}

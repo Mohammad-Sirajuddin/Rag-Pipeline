@@ -1,0 +1,109 @@
+{
+  "name": "IRxCylinder",
+  "kind": "interface",
+  "file": "IRxCylinder.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetCylinderData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pBasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "pRadius"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutCylinderData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pBasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "BasePoint",
+      "return_type": "IRxPoint",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AxisVector",
+      "return_type": "IRxUnitVector",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "IRxSurfaceEvaluator",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

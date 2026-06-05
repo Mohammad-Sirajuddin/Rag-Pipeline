@@ -1,0 +1,143 @@
+{
+  "name": "SketchedSymbolDefinitions",
+  "kind": "interface",
+  "file": "SketchedSymbolDefinitions.cs",
+  "summary": "The SketchedSymbolDefinitions collection object provides access to all the existing objects in a drawing document and provides methods to create additional sketched symbol definitions. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchedSymbolDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SketchedSymbolDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new sketched symbol definition. This method will fail in the case where a sketch is currently active. You can check for this case using the ActiveEditObject property of the Application object to see if a sketch is active."
+    },
+    {
+      "kind": "property",
+      "name": "SketchedSymbolDefinitionLibraries",
+      "return_type": "SketchedSymbolDefinitionLibraries",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the SketchedSymbolDefinitionLibraries collection object."
+    },
+    {
+      "kind": "method",
+      "name": "AddFromLibrary",
+      "return_type": "SketchedSymbolDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SketchedSymbolDefinitionLibrary"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SketchedSymbolDefinitionName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Imports a new sketched symbol definition from library."
+    },
+    {
+      "kind": "method",
+      "name": "SaveAllToLibrary",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TargetSketchedSymbolDefinitionLibrary"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RetainResourceFolderStructure"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DestinationFolder"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Saves all the sketched symbol definitions in current document to the specified library."
+    }
+  ]
+}

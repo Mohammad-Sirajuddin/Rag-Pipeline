@@ -1,0 +1,23 @@
+{
+  "name": "ThroughAllExtent",
+  "kind": "interface",
+  "file": "ThroughAllExtent.cs",
+  "summary": "The ThroughAllExtent object provides access to the information that defines the extent for a feature using through all extent.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the distance direction of the feature. Valid input is kPositiveExtentDirection, kNegativeExtentDirection, or kSymmetricExtentDirection. kPositiveExtentDirection defines the offset direction to be in the same direction as the normal of the sketch plane."
+    }
+  ]
+}

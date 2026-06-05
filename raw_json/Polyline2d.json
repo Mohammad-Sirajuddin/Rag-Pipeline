@@ -1,0 +1,90 @@
+{
+  "name": "Polyline2d",
+  "kind": "interface",
+  "file": "Polyline2d.cs",
+  "summary": "The Polyline2d object is a mathematical utility object that represents a set of connected line segments in a two dimension space. It is a transient object that is never shown graphically or saved in the Inventor document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Property that returns an evaluator object for the curve. The evaluator supports general curve evaluation functions."
+    },
+    {
+      "kind": "method",
+      "name": "GetPoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Points"
+        }
+      ],
+      "summary": "Method that returns the points defining the shape of the polyline."
+    },
+    {
+      "kind": "method",
+      "name": "get_PointAtIndex",
+      "return_type": "Point2d",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_PointAtIndex",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "Point2d",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PointCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of points defining the polyline."
+    },
+    {
+      "kind": "method",
+      "name": "PutPoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Points"
+        }
+      ],
+      "summary": "Method that sets all of the coordinates of the polyline."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Polyline2d",
+      "params": [],
+      "summary": "Creates a copy of this Polyline2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Polyline2d object."
+    }
+  ]
+}

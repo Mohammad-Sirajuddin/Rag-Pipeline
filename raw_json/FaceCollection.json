@@ -1,0 +1,90 @@
+{
+  "name": "FaceCollection",
+  "kind": "interface",
+  "file": "FaceCollection.cs",
+  "summary": "The FaceCollection object is a transient object created by the CreateFaceCollection method of the TransientObjects object. Typically used when creating a ShellFeature, FaceDraftFeature, etc.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Object"
+        }
+      ],
+      "summary": "Adds an object to the generic collection."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes the specified object from the generic collection."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveByObject",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Object"
+        }
+      ],
+      "summary": "Method that removes the specified object from the generic object collection."
+    },
+    {
+      "kind": "method",
+      "name": "Clear",
+      "return_type": "void",
+      "params": [],
+      "summary": "Removes all objects from the generic collection."
+    },
+    {
+      "kind": "property",
+      "name": "CollectionType",
+      "return_type": "FaceCollectionEnum",
+      "is_readonly": true,
+      "summary": "Property returning a constant indicating the Face Collection type."
+    }
+  ]
+}

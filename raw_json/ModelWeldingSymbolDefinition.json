@@ -1,0 +1,86 @@
+{
+  "name": "ModelWeldingSymbolDefinition",
+  "kind": "interface",
+  "file": "ModelWeldingSymbolDefinition.cs",
+  "summary": "ModelWeldingSymbolDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelWeldingSymbol",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AllAroundSymbol",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to add the all-around indicator to the symbol."
+    },
+    {
+      "kind": "property",
+      "name": "IdentificationLinePlacement",
+      "return_type": "IdentificationLinePlacementEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the placement of the identification line against the reference line. Available for ISO and DIN only."
+    },
+    {
+      "kind": "property",
+      "name": "SwapArrowAndSymbols",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to switch the arrow and symbols above or below the reference line."
+    },
+    {
+      "kind": "property",
+      "name": "StaggerType",
+      "return_type": "StaggerTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the stagger type of the welding symbols for fillets. This is applicable only if fillet welding symbols are set on both sides of the reference line."
+    },
+    {
+      "kind": "property",
+      "name": "TailNote",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the description to the reference line."
+    },
+    {
+      "kind": "property",
+      "name": "ClosedNoteTail",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to enclose the note text in a box or not."
+    },
+    {
+      "kind": "property",
+      "name": "FieldWeldingSymbol",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to add a flag indicating a field or site weld to the selected reference line or not."
+    },
+    {
+      "kind": "property",
+      "name": "UseSpacer",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to use spacer or not."
+    },
+    {
+      "kind": "property",
+      "name": "WeldSymbolOne",
+      "return_type": "WeldSymbol",
+      "is_readonly": true,
+      "summary": "Returns the WeldSymbol object that is above the reference line."
+    },
+    {
+      "kind": "property",
+      "name": "WeldSymbolTwo",
+      "return_type": "WeldSymbol",
+      "is_readonly": true,
+      "summary": "Returns the WeldSymbol object that is below the reference line."
+    }
+  ]
+}

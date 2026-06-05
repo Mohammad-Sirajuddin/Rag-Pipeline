@@ -1,0 +1,86 @@
+{
+  "name": "GraphicsImageSet",
+  "kind": "interface",
+  "file": "GraphicsImageSet.cs",
+  "summary": "The GraphicsImageSet defines images that can be used when displaying client graphics objects that support images. Currently this is limited to the GraphicsPoint object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of objects in this collection."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property returning the unique id of this GraphicsDataSet."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes a coordinate from the set."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the GraphicsDataSet."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[ComAliasName(\"stdole.IPictureDisp\")",
+          "name": ""
+        },
+        {
+          "type": "MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "stdole.IPictureDisp",
+          "name": "Image"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TransparentColor"
+        },
+        {
+          "type": "int",
+          "name": "HotPointX"
+        },
+        {
+          "type": "int",
+          "name": "HotPointY"
+        }
+      ],
+      "summary": "Method that adds a new custom point to the set."
+    }
+  ]
+}

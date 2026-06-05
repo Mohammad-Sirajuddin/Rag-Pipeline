@@ -1,0 +1,359 @@
+{
+  "name": "TextBox",
+  "kind": "interface",
+  "file": "TextBox.cs",
+  "summary": "The TextBox object represents text on a sheet or sketch.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "FormattedText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the fully formatted string that defines the contents of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "Text",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the string that defines the contents of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets/Sets the text style associated with the text box."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the text box."
+    },
+    {
+      "kind": "property",
+      "name": "HorizontalJustification",
+      "return_type": "HorizontalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the horizontal justification override of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "VerticalJustification",
+      "return_type": "VerticalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the vertical justification override of the text box."
+    },
+    {
+      "kind": "method",
+      "name": "GetColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "WidthScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets override stretch factor for the text box."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the override rotation of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "Fitted",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns if the text box remains tightly fitted to the text within the box. True indicates the text box just encloses the text."
+    },
+    {
+      "kind": "property",
+      "name": "FittedTextHeight",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the actual height of the text within the text box. This does not necessarily represent the current height of the text box, but only the text within the box. If the Fitted property is True then this value is the same as the height of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "FittedTextWidth",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the actual width of the text within the text box. This does not necessarily represent the current width of the text box, but only the text within the box. If the Fitted property is True then this value is the same as the width of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of upper-left corner of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "OriginSketchPoint",
+      "return_type": "SketchPoint",
+      "is_readonly": true,
+      "summary": "Gets the SketchPoint on the origin of this TextBox. This will be Nothing in the case that the boundaries are displayed"
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the width of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the height of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "LineSpacingType",
+      "return_type": "TextLineSpacingTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the method used to define the line spacing."
+    },
+    {
+      "kind": "property",
+      "name": "LineSpacing",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the line spacing of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "ShowBoundaries",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether boundary geometry is displayed for the text box."
+    },
+    {
+      "kind": "property",
+      "name": "BoundaryGeometry",
+      "return_type": "SketchEntitiesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the four construction sketch lines that form the boundary of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer applied to this text box."
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets/Sets the color of the text box."
+    },
+    {
+      "kind": "property",
+      "name": "SingleLineText",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the single line text option.&amp;nbsp;If True, all line breaks are removed from multi-line text."
+    },
+    {
+      "kind": "property",
+      "name": "StackedTextPosition",
+      "return_type": "VerticalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the position (alignment) of the stacked text with respect to regular text."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingSketchBlock",
+      "return_type": "SketchBlock",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch block that contains this object. This is the same SketchBlock returned as the last item in the SketchBlockPath property. This property returns Nothing if this object does not belong to a sketch block and lives directly under a sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchBlockPath",
+      "return_type": "SketchBlocksEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the path of sketch blocks at the leaf of which this sketch object is found. The enumerator returns a count of 0 if the object lives directly under a sketch."
+    },
+    {
+      "kind": "property",
+      "name": "BackgroundColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets/Sets the BackgroundColor associated with the TextBox."
+    },
+    {
+      "kind": "property",
+      "name": "UseBackgroundColor",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the UseBackgroundColor associated with the TextBox."
+    },
+    {
+      "kind": "method",
+      "name": "GetFacetsInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "FacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        }
+      ],
+      "summary": "Returns facets’ coordinates of the text box."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToGeometry",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SHXFont"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UseBigFont"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BigFont"
+        }
+      ],
+      "summary": "Method that converts the text box to sketch geometries."
+    }
+  ]
+}

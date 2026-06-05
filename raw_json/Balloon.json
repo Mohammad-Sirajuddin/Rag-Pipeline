@@ -1,0 +1,168 @@
+{
+  "name": "Balloon",
+  "kind": "interface",
+  "file": "Balloon.cs",
+  "summary": "The Balloon object provides the ability to access existing balloons.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property returning the parent sheet (the sheet object this balloon is associated with)."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "BalloonValueSets",
+      "return_type": "BalloonValueSets",
+      "is_readonly": true,
+      "summary": "This property gets the collection of objects. See the BalloonValueSets and BalloonValueSet objects for more information."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method to delete this Balloon."
+    },
+    {
+      "kind": "method",
+      "name": "GetBalloonType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "BalloonTypeEnum",
+          "name": "BalloonType"
+        },
+        {
+          "type": "object",
+          "name": "BalloonTypeData"
+        }
+      ],
+      "summary": "Method that gets the balloon type."
+    },
+    {
+      "kind": "method",
+      "name": "SetBalloonType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "BalloonTypeEnum",
+          "name": "BalloonType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BalloonTypeData"
+        }
+      ],
+      "summary": "Method that sets the balloon type."
+    },
+    {
+      "kind": "property",
+      "name": "ParentView",
+      "return_type": "DrawingView",
+      "is_readonly": true,
+      "summary": "Property that returns the parent DrawingView object. In other words, the sheet contains a view with which this balloon is associated."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the balloon on the Sheet."
+    },
+    {
+      "kind": "property",
+      "name": "PlacementDirection",
+      "return_type": "BalloonDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the direction in which to place attached balloons."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer applied to this balloons."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "BalloonStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the associated BalloonStyle object."
+    },
+    {
+      "kind": "property",
+      "name": "Attached",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the balloon is attached to a component."
+    },
+    {
+      "kind": "property",
+      "name": "Leader",
+      "return_type": "Leader",
+      "is_readonly": true,
+      "summary": "Property that returns the leader associated with the balloon."
+    },
+    {
+      "kind": "method",
+      "name": "SaveItemOverridesToBOM",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves any overrides to the item values in the balloon to the model BOM. Only the overrides applies to the BallonValueSet.Value property are saved. The value of the OverrideValue property is ignored."
+    },
+    {
+      "kind": "method",
+      "name": "SortValueSets",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sorts the balloon value sets."
+    }
+  ]
+}

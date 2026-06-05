@@ -1,0 +1,79 @@
+{
+  "name": "ConcentricConstraint3DProxy",
+  "kind": "interface",
+  "file": "ConcentricConstraint3DProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint. In the case of coincident constraint, all the connected lines are disconnected and the constraint is deleted."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Deletable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this object can be deleted."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "ConcentricConstraint3D",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "PresentationTweak",
+  "kind": "interface",
+  "file": "PresentationTweak.cs",
+  "summary": "PresentationTweak object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the name of this tweak."
+    },
+    {
+      "kind": "property",
+      "name": "TweakType",
+      "return_type": "TweakTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the TweakTypeEnum indicating the type of the tweak."
+    },
+    {
+      "kind": "property",
+      "name": "Translation",
+      "return_type": "Vector",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the translation of the tweak. This is applicable only if the TweakType is kTranslationTweakType."
+    },
+    {
+      "kind": "method",
+      "name": "GetRotationData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        },
+        {
+          "type": "Point",
+          "name": "BasePoint"
+        },
+        {
+          "type": "double",
+          "name": "Angle"
+        }
+      ],
+      "summary": "Method that gets the rotation data of the tweak. This is applicable only if the TweakType is kRotationTweakType."
+    },
+    {
+      "kind": "property",
+      "name": "TrailSegments",
+      "return_type": "TrailSegmentsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the trail segments objects associative with this tweak."
+    }
+  ]
+}

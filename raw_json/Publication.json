@@ -1,0 +1,292 @@
+{
+  "name": "Publication",
+  "kind": "interface",
+  "file": "Publication.cs",
+  "summary": "Publication object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_PresentationDocument",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "PublicationComponents",
+      "return_type": "PublicationComponents",
+      "is_readonly": true,
+      "summary": "Read-only property that returns PublicationComponents collection object."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-only property that gets the publication display name."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveStoryboard",
+      "return_type": "Storyboard",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the active storyboard."
+    },
+    {
+      "kind": "method",
+      "name": "CreateGeometryIntent",
+      "return_type": "GeometryIntent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Geometry"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Intent"
+        }
+      ],
+      "summary": "Method that creates a GeometryIntent object for the publication."
+    },
+    {
+      "kind": "property",
+      "name": "Storyboards",
+      "return_type": "Storyboards",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Storyboards collection object."
+    },
+    {
+      "kind": "property",
+      "name": "CurrentFrameTime",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the current frame time in active storyboard."
+    },
+    {
+      "kind": "method",
+      "name": "SetActiveStoryboard",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Storyboard",
+          "name": "Storyboard"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CurrentFrameTime"
+        }
+      ],
+      "summary": "Method that sets the active storyboard with specified current frame time."
+    },
+    {
+      "kind": "property",
+      "name": "MarkedViews",
+      "return_type": "PublicationMarkedViews",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationMarkedViews collection object."
+    },
+    {
+      "kind": "property",
+      "name": "GraphicsDataSetsCollection",
+      "return_type": "GraphicsDataSetsCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the GraphicsDataSetsCollection."
+    },
+    {
+      "kind": "property",
+      "name": "ClientGraphicsCollection",
+      "return_type": "ClientGraphicsCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the ClientGraphicsCollection."
+    },
+    {
+      "kind": "property",
+      "name": "DeferUpdates",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that indicates whether to defer updating of the publication when edit its contents."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that makes this publication the active one."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this publication."
+    },
+    {
+      "kind": "property",
+      "name": "InitialCamera",
+      "return_type": "Camera",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the initial camera for the publication."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the publication internal name."
+    },
+    {
+      "kind": "property",
+      "name": "InPreviewMode",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether in the preview mode or not. The preview mode can be in PublicationTweak creation and edit, or animation preview mode."
+    },
+    {
+      "kind": "property",
+      "name": "DesignViewAssociative",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the publication design view is associative or not."
+    },
+    {
+      "kind": "method",
+      "name": "GetClonedEntity",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceEntity"
+        }
+      ],
+      "summary": "Method that gets the cloned entity if this Publication is copied from another Publication object."
+    },
+    {
+      "kind": "method",
+      "name": "SetComponentsOverrideOpacity",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "__MIDL__Publication0000"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "__MIDL__Publication0001"
+        }
+      ],
+      "summary": "Method that sets the override opacity of a set of PublicationComponent objects."
+    },
+    {
+      "kind": "method",
+      "name": "SetComponentsOverrideVisibility",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "__MIDL__Publication0002"
+        },
+        {
+          "type": "bool",
+          "name": "__MIDL__Publication0003"
+        }
+      ],
+      "summary": "Method that sets the override visibility of a set of PublicationComponent objects."
+    },
+    {
+      "kind": "method",
+      "name": "ClearComponentsOverrideVisibility",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "__MIDL__Publication0004"
+        }
+      ],
+      "summary": "Method that clears the override visibility of a set of PublicationComponent objects."
+    },
+    {
+      "kind": "property",
+      "name": "TopSceneComponent",
+      "return_type": "PublicationComponent",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

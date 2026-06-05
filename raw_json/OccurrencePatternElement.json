@@ -1,0 +1,51 @@
+{
+  "name": "OccurrencePatternElement",
+  "kind": "interface",
+  "file": "OccurrencePatternElement.cs",
+  "summary": "The OccurrencePatternElement object represents a single instance within an occurrence pattern.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name of the element."
+    },
+    {
+      "kind": "property",
+      "name": "Independent",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether the element is independent of the pattern or not."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether the element is suppressed or not."
+    },
+    {
+      "kind": "property",
+      "name": "Occurrences",
+      "return_type": "ComponentOccurrencesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the set of occurrences that were created for this particular instance."
+    },
+    {
+      "kind": "property",
+      "name": "Components",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the set of components that were created for this particular instance. There are cases where this collection can contain a count of zero. The obvious cases are when this element has been set to be independent or suppressed. There is another case when this element is the result of a feature based occurrence pattern and the instance it is associated with within the feature pattern has been suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "Index",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the index of this element within the OccurrencePatternElements collection it is a member of."
+    }
+  ]
+}

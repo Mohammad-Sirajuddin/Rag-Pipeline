@@ -1,0 +1,280 @@
+{
+  "type_name": "BorderDefinition",
+  "kind": "interface",
+  "summary": "The BorderDefinition object represents a border definition.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "BorderDefinitions->BorderDefinitions",
+    "[index]->BorderDefinition"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "BorderDefinition::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface BorderDefinition. The BorderDefinition object represents a border definition. Properties: Parent, IsReferenced, Sketch, Name, IsDefault, AttributeSets. Methods: Delete, Edit, ExitEdit, CopyTo, GetReferenceKey. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on BorderDefinition. Returns _DrawingDocument. Read-only.  Property returning the parent .",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "_DrawingDocument",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BorderDefinition.Parent: _DrawingDocument [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Parent",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Parent",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::IsReferenced",
+      "chunk_type": "member",
+      "text_for_embedding": "Property IsReferenced on BorderDefinition. Returns bool. Read-only.  Property that specifies if the border definition is being referenced or not. A border definition is referenced whenever it is used on a sheet. A referenced border definition cannot be deleted.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "IsReferenced",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BorderDefinition.IsReferenced: bool [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.IsReferenced",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.IsReferenced",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::Delete",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Delete on BorderDefinition. Returns void. Parameters: no parameters. Method that deletes the BorderDefinition object. This method will fail in the case where the definition is being referenced. This can be determined by using the IsReferenced property.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "Delete",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BorderDefinition.Delete(): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Delete",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Delete",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::Sketch",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Sketch on BorderDefinition. Returns DrawingSketch. Read-only.  Property that returns the sketch associated with the border definition. The DrawingSketch returned by the Sketch property supports all query functionality but cannot be edited. To edit the contents of a border definition, use the Edit method. This creates a copy of the border definition's sketch for edit. The ExitEdit method of the BorderDefinition can then be used to save the edited sketch as the border definition's sketch.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "Sketch",
+        "member_kind": "property",
+        "return_type": "DrawingSketch",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BorderDefinition.Sketch: DrawingSketch [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Sketch",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Sketch",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::Name",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Name on BorderDefinition. Returns string. Read-write.  Gets and sets the name of the border definition.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "Name",
+        "member_kind": "property",
+        "return_type": "string",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BorderDefinition.Name: string [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Name",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Name",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::Edit",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Edit on BorderDefinition. Returns void. Parameters: DrawingSketch Sketch. Method that opens a copy of the border definition's sketch for edit in the Sketch environment.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "Edit",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BorderDefinition.Edit(DrawingSketch Sketch): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Edit",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.Edit",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::ExitEdit",
+      "chunk_type": "member",
+      "text_for_embedding": "Method ExitEdit on BorderDefinition. Returns void. Parameters: bool SaveChanges, [MarshalAs(UnmanagedType.Struct), In, object SaveAsName. Method that closes the currently active sketch (see below for limitations) and depending on the input parameters, replaces the sketch of the border definition with the edited sketch.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "ExitEdit",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BorderDefinition.ExitEdit(bool SaveChanges, [MarshalAs(UnmanagedType.Struct), In, object SaveAsName): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.ExitEdit",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.ExitEdit",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "4"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::CopyTo",
+      "chunk_type": "member",
+      "text_for_embedding": "Method CopyTo on BorderDefinition. Returns BorderDefinition. Parameters: [MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument, bool ReplaceExisting.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "CopyTo",
+        "member_kind": "method",
+        "return_type": "BorderDefinition",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BorderDefinition.CopyTo([MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument, bool ReplaceExisting): BorderDefinition",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.CopyTo",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.CopyTo",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::IsDefault",
+      "chunk_type": "member",
+      "text_for_embedding": "Property IsDefault on BorderDefinition. Returns bool. Read-only.  Gets if the border definition is default or not.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "IsDefault",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BorderDefinition.IsDefault: bool [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.IsDefault",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.IsDefault",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::AttributeSets",
+      "chunk_type": "member",
+      "text_for_embedding": "Property AttributeSets on BorderDefinition. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "AttributeSets",
+        "member_kind": "property",
+        "return_type": "AttributeSets",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BorderDefinition.AttributeSets: AttributeSets [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.AttributeSets",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.AttributeSets",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BorderDefinition::GetReferenceKey",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetReferenceKey on BorderDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "metadata": {
+        "type_name": "BorderDefinition",
+        "member_name": "GetReferenceKey",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BorderDefinition.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.GetReferenceKey",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions > [index]->BorderDefinition.GetReferenceKey",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "5"
+      }
+    }
+  ]
+}

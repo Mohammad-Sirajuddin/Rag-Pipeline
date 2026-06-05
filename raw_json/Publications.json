@@ -1,0 +1,60 @@
+{
+  "name": "Publications",
+  "kind": "interface",
+  "file": "Publications.cs",
+  "summary": "Publications collection object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Publication",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "Publication",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        }
+      ],
+      "summary": "Create a new publication object."
+    },
+    {
+      "kind": "method",
+      "name": "PublishToSVF",
+      "return_type": "Publication",
+      "params": [
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Publish Publication to SVF."
+    }
+  ]
+}

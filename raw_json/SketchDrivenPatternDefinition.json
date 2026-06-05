@@ -1,0 +1,79 @@
+{
+  "name": "SketchDrivenPatternDefinition",
+  "kind": "interface",
+  "file": "SketchDrivenPatternDefinition.cs",
+  "summary": "Part Sketch Driven Pattern Feature Definition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AffectedOccurrences",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of occurrences that should participate in this feature. If this property is not set, all possible occurrences will participate.&amp;nbsp;This property applies only to features in an assembly."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of bodies affected by this feature. If this property is not set for multi-body parts, the default solid body is used as the affected body.&amp;nbsp;This property applies only to features in a part."
+    },
+    {
+      "kind": "property",
+      "name": "BasePoint",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the geometry that defines the base point. When set this property, it can be a SketchPoint, SketchPoint3D, WorkPoint, GeometryIntent that indicates a point on geometry. If a GeometryIntent is provided, you can specify the mid-point of sketch line, start/end/mid-point of a linear edge, the center of a circular/elliptical edge, planar face center, the start/mid/end point of the axis of a cylindrical/conical face, or the center of torus/spherical face."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceFaces",
+      "return_type": "FaceCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets FaceCollection object to specify the reference faces."
+    },
+    {
+      "kind": "property",
+      "name": "ComputeType",
+      "return_type": "PatternComputeTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that indicates the method of solution for the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the operation type.&amp;nbsp;Valid values are kNewBodyOperation and kJoinOperation."
+    },
+    {
+      "kind": "property",
+      "name": "ParentFeatures",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the parent features of the pattern.&amp;nbsp;The ObjectCollection returned by this property is a “tear off” and does not affect the pattern if its contents are modified.&amp;nbsp;To change the which features are the parents of the pattern you need to use this property to set the parent features by providing an ObjectCollection that contains the desired set of parent features."
+    },
+    {
+      "kind": "property",
+      "name": "PatternOfBody",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether this pattern resulted from patterning the Surface Body."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "SketchDrivenPatternDefinition",
+      "params": [],
+      "summary": "Method that returns a copy of the SketchDrivenPatternDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Sketch",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets PlanarSketch or Sketch3D object that contains the sketch points to locate the pattern occurrences."
+    }
+  ]
+}

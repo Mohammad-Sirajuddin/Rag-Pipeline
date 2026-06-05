@@ -1,0 +1,83 @@
+{
+  "name": "CommandBarList",
+  "kind": "interface",
+  "file": "CommandBarList.cs",
+  "summary": "The CommandBarList object defines a list of objects that are displayed to the users in various contexts.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CommandBar",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of command bars currently in the list."
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CommandBar"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CommandBar",
+          "name": "CommandBar"
+        }
+      ],
+      "summary": "Method that adds a new CommandBar object to the list."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes the specified CommandBar from the list."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InheritAll",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that specifies if this list is to inherit all of the command bars from the parent environment."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "BSplineCurveDefinition",
+  "kind": "interface",
+  "file": "BSplineCurveDefinition.cs",
+  "summary": "The BSplineCurveDefinition object is a transient object. It is a convenient way to define a spline, perhaps to then create a BSplineCurve object. For more information, see the Transient Geometry overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "FitMethod",
+      "return_type": "SplineFitMethodEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the FitMethod setting."
+    },
+    {
+      "kind": "method",
+      "name": "AddPoint",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        },
+        {
+          "type": "double",
+          "name": "Weight"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Tangent"
+        }
+      ],
+      "summary": "Method that adds point and its corresponding weight and tangent information to the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Length",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the length for the curve."
+    },
+    {
+      "kind": "property",
+      "name": "FixedLength",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the curve should have a fixed length."
+    }
+  ]
+}

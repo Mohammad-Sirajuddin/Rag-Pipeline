@@ -1,0 +1,60 @@
+{
+  "name": "Welds",
+  "kind": "interface",
+  "file": "Welds.cs",
+  "summary": "The Welds object provides access to all of the existing welds within a weldment.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Weld",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CosmeticWelds",
+      "return_type": "CosmeticWelds",
+      "is_readonly": true,
+      "summary": "Property that returns the CosmeticWelds object."
+    },
+    {
+      "kind": "property",
+      "name": "WeldBeads",
+      "return_type": "WeldBeads",
+      "is_readonly": true,
+      "summary": "Property that returns the WeldBeads object."
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that activates this object for editing by the user."
+    },
+    {
+      "kind": "method",
+      "name": "ExitEdit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the current editing environment to be closed and the user interface to return to weldment editing environment."
+    }
+  ]
+}

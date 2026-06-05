@@ -1,0 +1,131 @@
+{
+  "name": "MoveFaceDefinition",
+  "kind": "interface",
+  "file": "MoveFaceDefinition.cs",
+  "summary": "<summary />",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "MoveFaceFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent MoveFaceFeature of this MoveFaceDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "MoveFaceDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this MoveFaceDefinition object. The new MoveFaceDefinition object is independent of any feature. It can edited and used as input to edit an existing feature or to create a new Move Face feature."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "FaceCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the FaceCollection object that contains the faces that are used to define the Move Face feature."
+    },
+    {
+      "kind": "property",
+      "name": "MoveFaceType",
+      "return_type": "MoveFaceTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the method used to define the type of the move face operation. The valid values for this property are kDirectionAndDistanceMoveType, kPlanarMoveType, and kFreeMoveType. This property is initialized to kFreeMoveType when the definition is created. Use the MoveFaceTypeDefinition property to get the corresponding definition object."
+    },
+    {
+      "kind": "property",
+      "name": "MoveFaceTypeDefinition",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the definition object that defines the type of move."
+    },
+    {
+      "kind": "method",
+      "name": "SetDirectionAndDistanceMoveType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Direction"
+        },
+        {
+          "type": "bool",
+          "name": "DirectionReversed"
+        }
+      ],
+      "summary": "Method that sets the move face type to kDirectionAndDistanceMoveType. The move is defined using a direction and a distance along the direction."
+    },
+    {
+      "kind": "method",
+      "name": "SetFreeMoveType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Transformation"
+        }
+      ],
+      "summary": "Method that sets the move face type to kFreeMoveType. The move is defined using a matrix that defines the transform to be applies to the face(s)."
+    },
+    {
+      "kind": "method",
+      "name": "SetPlanarMoveType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        }
+      ],
+      "summary": "Method that sets the move face type to kPlanarMoveType. The move is defined using two points, and optionally, a plane for the move."
+    },
+    {
+      "kind": "property",
+      "name": "AutomaticBlending",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the move operation should propagate to adjacent tangent faces."
+    }
+  ]
+}

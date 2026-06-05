@@ -1,0 +1,144 @@
+{
+  "type_name": "DerivedParameterTables",
+  "kind": "interface",
+  "summary": "Creates and provides access to the parameters that reference parameters in another Inventor document.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "castable_to": [],
+  "element_type": "DerivedParameterTable",
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "Parameters->Parameters",
+    "DerivedParameterTables->DerivedParameterTables"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "DerivedParameterTables::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface DerivedParameterTables. Creates and provides access to the parameters that reference parameters in another Inventor document. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, Add2. Collection of DerivedParameterTable (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.",
+      "metadata": {
+        "type_name": "DerivedParameterTables",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "DerivedParameterTables::Item",
+      "chunk_type": "member",
+      "text_for_embedding": "Item indexer on DerivedParameterTables. Returns DerivedParameterTable by index.",
+      "metadata": {
+        "type_name": "DerivedParameterTables",
+        "member_name": "Item",
+        "member_kind": "indexer",
+        "return_type": "DerivedParameterTable",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DerivedParameterTables.Item: DerivedParameterTable [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables[index]",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables[index]",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DerivedParameterTables::Count",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Count on DerivedParameterTables. Returns int. Read-only.  Property that specifies the number of items in the collection.",
+      "metadata": {
+        "type_name": "DerivedParameterTables",
+        "member_name": "Count",
+        "member_kind": "property",
+        "return_type": "int",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DerivedParameterTables.Count: int [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.Count",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.Count",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DerivedParameterTables::GetEnumerator",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetEnumerator on DerivedParameterTables. Returns IEnumerator. Parameters: no parameters.",
+      "metadata": {
+        "type_name": "DerivedParameterTables",
+        "member_name": "GetEnumerator",
+        "member_kind": "method",
+        "return_type": "IEnumerator",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "DerivedParameterTables.GetEnumerator(): IEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.GetEnumerator",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.GetEnumerator",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "DerivedParameterTables::Add",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Add on DerivedParameterTables. Returns DerivedParameterTable. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that creates a new DerivedParameterTable object, given an existing Inventor part or assembly document as input. Returns the resulting DerivedParameterTable object. The creation fails if the input document does not have any exported parameters.",
+      "metadata": {
+        "type_name": "DerivedParameterTables",
+        "member_name": "Add",
+        "member_kind": "method",
+        "return_type": "DerivedParameterTable",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "DerivedParameterTables.Add([MarshalAs(UnmanagedType.BStr), string FullFileName): DerivedParameterTable",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.Add",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.Add",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "DerivedParameterTables::Add2",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Add2 on DerivedParameterTables. Returns DerivedParameterTable. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.Struct), In, object ParametersToLink. Method that creates a new DerivedParameterTable object, given an existing Inventor part or assembly document as input. Returns the resulting DerivedParameterTable object. This method fails if the input document has already been linked.",
+      "metadata": {
+        "type_name": "DerivedParameterTables",
+        "member_name": "Add2",
+        "member_kind": "method",
+        "return_type": "DerivedParameterTable",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "DerivedParameterTables.Add2([MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.Struct), In, object ParametersToLink): DerivedParameterTable",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.Add2",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > DerivedParameterTables->DerivedParameterTables.Add2",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "5"
+      }
+    }
+  ]
+}

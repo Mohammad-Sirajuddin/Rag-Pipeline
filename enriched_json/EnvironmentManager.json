@@ -1,0 +1,164 @@
+{
+  "type_name": "EnvironmentManager",
+  "kind": "interface",
+  "summary": "This object provides methods and properties to get and set the base and override environments for this document. For more information, refer to the Environments overviews.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "EnvironmentManager->EnvironmentManager"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "EnvironmentManager::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface EnvironmentManager. This object provides methods and properties to get and set the base and override environments for this document. For more information, refer to the Environments overviews. Properties: Parent, BaseEnvironment, OverrideEnvironment, EditObjectEnvironment. Methods: GetCurrentEnvironment, SetCurrentEnvironment. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.",
+      "metadata": {
+        "type_name": "EnvironmentManager",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "EnvironmentManager::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on EnvironmentManager. Returns _Document. Read-only.  Property that returns the parent of the EnvironmentManager.",
+      "metadata": {
+        "type_name": "EnvironmentManager",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "_Document",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "EnvironmentManager.Parent: _Document [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.Parent",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.Parent",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "EnvironmentManager::BaseEnvironment",
+      "chunk_type": "member",
+      "text_for_embedding": "Property BaseEnvironment on EnvironmentManager. Returns Environment. Read-only.  Property that returns the Environment that is defined as the default for this document. This is the environment displayed when the document is opened unless an override environment has been specified for this document.",
+      "metadata": {
+        "type_name": "EnvironmentManager",
+        "member_name": "BaseEnvironment",
+        "member_kind": "property",
+        "return_type": "Environment",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "EnvironmentManager.BaseEnvironment: Environment [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.BaseEnvironment",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.BaseEnvironment",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "EnvironmentManager::GetCurrentEnvironment",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetCurrentEnvironment on EnvironmentManager. Returns void. Parameters: Environment Environment, string EditTargetId. Method that gets the current Environment for this document. This is the environment that the document is currently displayed in.",
+      "metadata": {
+        "type_name": "EnvironmentManager",
+        "member_name": "GetCurrentEnvironment",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "EnvironmentManager.GetCurrentEnvironment(Environment Environment, string EditTargetId): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.GetCurrentEnvironment",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.GetCurrentEnvironment",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "EnvironmentManager::SetCurrentEnvironment",
+      "chunk_type": "member",
+      "text_for_embedding": "Method SetCurrentEnvironment on EnvironmentManager. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Environment Environment, [MarshalAs(UnmanagedType.BStr), string EditObjectId. Method that sets the current Environment for this document. This is the environment that the document is currently displayed in. The change is not persisted with the document; i.e. the next time the document is opened, it will show up in its base environment or the override environment if specified.",
+      "metadata": {
+        "type_name": "EnvironmentManager",
+        "member_name": "SetCurrentEnvironment",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "EnvironmentManager.SetCurrentEnvironment([MarshalAs(UnmanagedType.Interface), Environment Environment, [MarshalAs(UnmanagedType.BStr), string EditObjectId): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.SetCurrentEnvironment",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.SetCurrentEnvironment",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "4"
+      }
+    },
+    {
+      "chunk_id": "EnvironmentManager::OverrideEnvironment",
+      "chunk_type": "member",
+      "text_for_embedding": "Property OverrideEnvironment on EnvironmentManager. Returns Environment. Read-write.  Gets and sets the current override environment for this document.",
+      "metadata": {
+        "type_name": "EnvironmentManager",
+        "member_name": "OverrideEnvironment",
+        "member_kind": "property",
+        "return_type": "Environment",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "EnvironmentManager.OverrideEnvironment: Environment [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.OverrideEnvironment",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.OverrideEnvironment",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "EnvironmentManager::EditObjectEnvironment",
+      "chunk_type": "member",
+      "text_for_embedding": "Property EditObjectEnvironment on EnvironmentManager. Returns Environment. Read-only.  This method returns the environment associated with the currently active edit object. This is the environment which is the topmost entry in the Application menu. Since Autodesk Inventor 10, the active environment and EditObjectEnvironment are not necessarily the same. Using parallel environments, one can switch to a parallel environment for the same edit object.",
+      "metadata": {
+        "type_name": "EnvironmentManager",
+        "member_name": "EditObjectEnvironment",
+        "member_kind": "property",
+        "return_type": "Environment",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "EnvironmentManager.EditObjectEnvironment: Environment [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.EditObjectEnvironment",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > EnvironmentManager->EnvironmentManager.EditObjectEnvironment",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    }
+  ]
+}

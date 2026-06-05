@@ -1,0 +1,59 @@
+{
+  "name": "IRxApplicationAddInServer",
+  "kind": "interface",
+  "file": "IRxApplicationAddInServer.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "IRxApplicationAddInSite",
+          "name": "pAddInSite"
+        },
+        {
+          "type": "[ComAliasName(\"Inventor.BooleanType\")",
+          "name": ""
+        },
+        {
+          "type": "sbyte",
+          "name": "FirstTime"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Deactivate",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ExecuteCommand",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "CommandID"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Automation",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

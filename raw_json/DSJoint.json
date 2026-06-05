@@ -1,0 +1,44 @@
+{
+  "name": "DSJoint",
+  "kind": "interface",
+  "file": "DSJoint.cs",
+  "summary": "DSJoint object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DynamicSimulation",
+      "is_readonly": true,
+      "summary": "Gets the parent DynamicSimulation object."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "DSJointDefinition",
+      "is_readonly": false,
+      "summary": "Gets the definition object associated with this joint."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the displayed name of the joint.&amp;nbsp;This is the name that is visible in the browser and is editable by the end-user."
+    },
+    {
+      "kind": "property",
+      "name": "IsSuppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets whether the joint is suppressed or not.&amp;nbsp;A value of True indicates the joint is suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "JointType",
+      "return_type": "DSJointTypeEnum",
+      "is_readonly": true,
+      "summary": "Returns the type of simulation joint this object represents"
+    }
+  ]
+}

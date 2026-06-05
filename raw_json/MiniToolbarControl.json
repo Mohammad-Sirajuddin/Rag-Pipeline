@@ -1,0 +1,93 @@
+{
+  "name": "MiniToolbarControl",
+  "kind": "interface",
+  "file": "MiniToolbarControl.cs",
+  "summary": "The MiniToolbarControl object is the base class for all controls within a MiniToolbar.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "MiniToolbar",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AutoHide",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the control should be automatically hidden when the user moves the cursor away from the MiniToolbar."
+    },
+    {
+      "kind": "property",
+      "name": "ControlType",
+      "return_type": "MiniToolbarControlTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the control type."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the control."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the display name for the control."
+    },
+    {
+      "kind": "property",
+      "name": "Enabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the control is enabled."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a string uniquely identifying this control within the toolbar."
+    },
+    {
+      "kind": "property",
+      "name": "LargeIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the large icon for the control."
+    },
+    {
+      "kind": "property",
+      "name": "StandardIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the standard (small) icon for the control."
+    },
+    {
+      "kind": "property",
+      "name": "ToolTipText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the tooltip text for the control."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the control is visible."
+    },
+    {
+      "kind": "property",
+      "name": "Index",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the index this control is currently positioned at within the mini toolbar."
+    }
+  ]
+}

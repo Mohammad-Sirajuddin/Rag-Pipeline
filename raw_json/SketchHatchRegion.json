@@ -1,0 +1,86 @@
+{
+  "name": "SketchHatchRegion",
+  "kind": "interface",
+  "file": "SketchHatchRegion.cs",
+  "summary": "SketchHatchRegion Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DrawingSketch",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the rotation angle of the pattern in radians."
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the color of the hatch pattern."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the SketchHatchRegion."
+    },
+    {
+      "kind": "property",
+      "name": "DoublePattern",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies if a duplicate hatch pattern should be created that is perpendicular to the hatch pattern assigned to the sketch hatch region."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the layer associated with the hatch region object."
+    },
+    {
+      "kind": "property",
+      "name": "LineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies the line weight of the sketch hatch region object in centimeters. A value of 0 indicates the line weight is By Layer."
+    },
+    {
+      "kind": "property",
+      "name": "Pattern",
+      "return_type": "DrawingHatchPattern",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the DrawingHatchPattern of the sketch hatch region."
+    },
+    {
+      "kind": "property",
+      "name": "Profile",
+      "return_type": "Profile",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the profile associated with the sketch hatch region."
+    },
+    {
+      "kind": "property",
+      "name": "Scale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies the scale of the distance between lines."
+    },
+    {
+      "kind": "property",
+      "name": "Shift",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies the hatch pattern offset from original hatch pattern position."
+    }
+  ]
+}

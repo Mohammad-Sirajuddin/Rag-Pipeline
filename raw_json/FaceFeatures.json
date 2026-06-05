@@ -1,0 +1,64 @@
+{
+  "name": "FaceFeatures",
+  "kind": "interface",
+  "file": "FaceFeatures.cs",
+  "summary": "The FaceFeatures collection object provides access to all of the objects in a sheet metal component definition.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "FaceFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "FaceFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceFeatureDefinition",
+          "name": "FaceFeatureDefinition"
+        }
+      ],
+      "summary": "Method that creates a new face feature. The newly created FaceFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFaceFeatureDefinition",
+      "return_type": "FaceFeatureDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        }
+      ],
+      "summary": "Method that creates a new FaceFeatureDefinition object."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "AssemblyWorkAxisDef",
+  "kind": "interface",
+  "file": "AssemblyWorkAxisDef.cs",
+  "summary": "The AssemblyWorkAxisDef object allows you to get and set the information that specifies a fixed work axis.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkAxis",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Constraints",
+      "return_type": "AssemblyConstraintsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of constraints that are acting on the work axis. This returns all of the constraints, including those returned by the DefinitionConstraints property."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        }
+      ],
+      "summary": "Method that gets all of the data defining an assembly work axis."
+    },
+    {
+      "kind": "method",
+      "name": "PutData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        }
+      ],
+      "summary": "Method that sets all of the data defining an assembly work axis."
+    },
+    {
+      "kind": "property",
+      "name": "OriginPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the origin point of the work axis."
+    },
+    {
+      "kind": "property",
+      "name": "Axis",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Property that returns the X-axis vector of the work axis."
+    }
+  ]
+}

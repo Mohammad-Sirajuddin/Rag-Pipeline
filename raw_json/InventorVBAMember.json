@@ -1,0 +1,64 @@
+{
+  "name": "InventorVBAMember",
+  "kind": "interface",
+  "file": "InventorVBAMember.cs",
+  "summary": "Represents a member within a InventorVBAComponent.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that indicates the member's display name."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "InventorVBAComponent",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Arguments",
+      "return_type": "InventorVBAArguments",
+      "is_readonly": true,
+      "summary": "Property that returns the collection containing the member's arguments."
+    },
+    {
+      "kind": "property",
+      "name": "VBMember",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the member object that corresponds to this InventorVBAMember object."
+    },
+    {
+      "kind": "property",
+      "name": "MemberType",
+      "return_type": "MemberTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns a constant that specifies the member type."
+    },
+    {
+      "kind": "method",
+      "name": "Execute",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FunctionReturnValue"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

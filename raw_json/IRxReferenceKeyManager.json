@@ -1,0 +1,193 @@
+{
+  "name": "IRxReferenceKeyManager",
+  "kind": "interface",
+  "file": "IRxReferenceKeyManager.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateKeyContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "phKeyContext"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SaveKeyContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "hKeyContext"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "IStream",
+          "name": "pKeyContextStream"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LoadKeyContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "phKeyContext"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "IStream",
+          "name": "pKeyContextStream"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "BindKeyToInterface",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "hKeyContext"
+        },
+        {
+          "type": "Guid",
+          "name": "ObjectInterfaceIID"
+        },
+        {
+          "type": "uint",
+          "name": "dwKeySize"
+        },
+        {
+          "type": "byte",
+          "name": "pKey"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppPrimaryMatch"
+        },
+        {
+          "type": "SolutionNatureEnum",
+          "name": "pMatchType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "IEnumUnknown",
+          "name": "ppAllMatches"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "BindTransientKeyToInterface",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Guid",
+          "name": "ObjectInterfaceIID"
+        },
+        {
+          "type": "int",
+          "name": "TransientKey"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppMatch"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetTransientKeyFromKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "hKeyContext"
+        },
+        {
+          "type": "uint",
+          "name": "dwKeySize"
+        },
+        {
+          "type": "byte",
+          "name": "pKey"
+        },
+        {
+          "type": "int",
+          "name": "pPrimaryTransientKey"
+        },
+        {
+          "type": "SolutionNatureEnum",
+          "name": "pMatchType"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "pdwNumMatches"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppAllMatches"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetKeyFromTransientKey",
+      "return_type": "IntPtr",
+      "params": [
+        {
+          "type": "int",
+          "name": "TransientKey"
+        },
+        {
+          "type": "uint",
+          "name": "hKeyContext"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "pdwKeySize"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "FaceFeatureDefinition",
+  "kind": "interface",
+  "file": "FaceFeatureDefinition.cs",
+  "summary": "The FaceFeatureDefinition object represents all of the information that defines a face feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the extent direction which indicates which side of the sketch the projection of the face is in."
+    },
+    {
+      "kind": "property",
+      "name": "BendDefinition",
+      "return_type": "BendDefinition",
+      "is_readonly": false,
+      "summary": "Get and sets the BendDefinition object that defines the bend information for this face feature."
+    },
+    {
+      "kind": "property",
+      "name": "Profile",
+      "return_type": "Profile",
+      "is_readonly": false,
+      "summary": "Gets and sets the Profile object that defines the shape of the face feature."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "FaceFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent FaceFeature object of this FaceFeatureDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the type of operation used to add the feature to the model.&amp;nbsp;Valid inputs are kNewBodyOperation, kJoinOperation."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body."
+    },
+    {
+      "kind": "property",
+      "name": "UseDefaultSheetMetalRule",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to use the document active sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body and this can only be set to True from False."
+    },
+    {
+      "kind": "property",
+      "name": "SheetMetalRule",
+      "return_type": "SheetMetalStyle",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body. When set this property the default sheet metal rule will be overridden and."
+    }
+  ]
+}

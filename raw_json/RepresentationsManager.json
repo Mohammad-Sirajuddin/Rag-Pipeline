@@ -1,0 +1,79 @@
+{
+  "name": "RepresentationsManager",
+  "kind": "interface",
+  "file": "RepresentationsManager.cs",
+  "summary": "The RepresentationsManager object provides access to all types of representations in an assembly, and design view representations in a part.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent AssemblyComponentDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "PositionalRepresentations",
+      "return_type": "PositionalRepresentations",
+      "is_readonly": true,
+      "summary": "Property that returns the PositionalRepresentations collection object. This property returns Nothing in part documents."
+    },
+    {
+      "kind": "property",
+      "name": "ActivePositionalRepresentation",
+      "return_type": "PositionalRepresentation",
+      "is_readonly": true,
+      "summary": "Property that returns the active PositionalRepresentation object. This property returns Nothing in part documents."
+    },
+    {
+      "kind": "property",
+      "name": "LevelOfDetailRepresentations",
+      "return_type": "LevelOfDetailRepresentations",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ActiveLevelOfDetailRepresentation",
+      "return_type": "LevelOfDetailRepresentation",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DesignViewRepresentations",
+      "return_type": "DesignViewRepresentations",
+      "is_readonly": true,
+      "summary": "Property that returns the DesignViewRepresentations collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveDesignViewRepresentation",
+      "return_type": "DesignViewRepresentation",
+      "is_readonly": true,
+      "summary": "Property that returns the active DesignViewRepresentation object."
+    },
+    {
+      "kind": "property",
+      "name": "PrivateRepresentationFileName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PrivateRepresentationFileLoaded",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

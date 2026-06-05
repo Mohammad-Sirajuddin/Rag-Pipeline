@@ -1,0 +1,163 @@
+{
+  "name": "RectangularPatternFeatureDefinition",
+  "kind": "interface",
+  "file": "RectangularPatternFeatureDefinition.cs",
+  "summary": "Part Rectangular Pattern Definition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of bodies affected by this feature. If this property is not set for multi-body parts, the default solid body is used as the affected body.&amp;nbsp;This property applies only to features in a part."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedOccurrences",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of occurrences that should participate in this feature. If this property is not set, all possible occurrences will participate.&amp;nbsp;This property applies only to features in an assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ComputeType",
+      "return_type": "PatternComputeTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that that indicates the method of solution for the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "NaturalXDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the flag that indicates if the direction of the pattern is in the natural direction of the XDirectionEntity or reversed."
+    },
+    {
+      "kind": "property",
+      "name": "NaturalYDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the flag that indicates if the direction of the pattern is in the natural direction of the YDirectionEntity or reversed."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of operation used to add the feature to the model.&amp;nbsp;Valid values are kNewBodyOperation and kJoinOperation."
+    },
+    {
+      "kind": "property",
+      "name": "OrientationMethod",
+      "return_type": "PatternOrientationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of operation used to add the feature to the model.&amp;nbsp;Valid values are kNewBodyOperation and kJoinOperation."
+    },
+    {
+      "kind": "property",
+      "name": "ParentFeatures",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the parent features of the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "PatternOfBody",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether this pattern resulted from patterning the SurfaceBody objects."
+    },
+    {
+      "kind": "property",
+      "name": "XCount",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of instances in the X direction."
+    },
+    {
+      "kind": "property",
+      "name": "XDirectionEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the X direction entity. This can be a linear Edge, a WorkAxis, a WorkPlane (normal is used), a planar Face (normal is used), or a GeometryIntent."
+    },
+    {
+      "kind": "property",
+      "name": "XDirectionSpacingType",
+      "return_type": "PatternSpacingTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the enum that indicates if the occurrences in the x-direction have been fitted within a specified distance. Valid values are kDefault, kFitted and kFitToPathLength."
+    },
+    {
+      "kind": "property",
+      "name": "XDirectionStartPoint",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the X direction start point. This can be a vertex, planar sketch point or a 3D sketch point."
+    },
+    {
+      "kind": "property",
+      "name": "XSpacing",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the spacing between instances in the X direction."
+    },
+    {
+      "kind": "property",
+      "name": "XDirectionMidPlanePattern",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the patterned occurrences should fall on either side of the original in the X direction."
+    },
+    {
+      "kind": "property",
+      "name": "YCount",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of instances in the Y direction."
+    },
+    {
+      "kind": "property",
+      "name": "YDirectionEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the Y direction entity. This can be a linear Edge, a WorkAxis, a WorkPlane (normal is used), a planar Face (normal is used), or a GeometryIntent."
+    },
+    {
+      "kind": "property",
+      "name": "YDirectionSpacingType",
+      "return_type": "PatternSpacingTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the enum that indicates if the occurrences in the y-direction have been fitted within a specified distance. Valid values are kDefault, kFitted and kFitToPathLength."
+    },
+    {
+      "kind": "property",
+      "name": "YDirectionStartPoint",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the Y direction start point. This can be a vertex, planar sketch point or a 3D sketch point."
+    },
+    {
+      "kind": "property",
+      "name": "YSpacing",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the spacing between instances in the Y direction."
+    },
+    {
+      "kind": "property",
+      "name": "YDirectionMidPlanePattern",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the patterned occurrences should fall on either side of the original in the Y direction."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "RectangularPatternFeatureDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this RectangularPatternFeatureDefinition object."
+    }
+  ]
+}

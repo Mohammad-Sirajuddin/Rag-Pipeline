@@ -1,0 +1,107 @@
+{
+  "name": "ModelDatumReferenceFrame",
+  "kind": "interface",
+  "file": "ModelDatumReferenceFrame.cs",
+  "summary": "ModelDatumReferenceFrame Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Gets the Attribute Sets collection on this object."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Returns string that uniquely identifies the client."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "ModelDatumReferenceFrameDefinition",
+      "is_readonly": false,
+      "summary": "Gets and sets the ModelDatumReferenceFrameDefinition associative with this object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Deletes the model datum reference frame."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Returns the current health status of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets or sets the name of the tolerance feature."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets or sets the visibility of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Identifier",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the identifier of the object."
+    }
+  ]
+}

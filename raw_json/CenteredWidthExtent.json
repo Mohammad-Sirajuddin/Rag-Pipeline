@@ -1,0 +1,30 @@
+{
+  "name": "CenteredWidthExtent",
+  "kind": "interface",
+  "file": "CenteredWidthExtent.cs",
+  "summary": "The CenteredWidthExtent is used by sheet metal features when the width of the feature is defined using an explicit width and the width is centered along the selected edge.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Edge",
+      "return_type": "Edge",
+      "is_readonly": true,
+      "summary": "Property that gets the Edge object that the width is defined relative to."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the width of the flange."
+    }
+  ]
+}

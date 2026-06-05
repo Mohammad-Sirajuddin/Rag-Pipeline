@@ -1,0 +1,149 @@
+{
+  "name": "DrawingNote",
+  "kind": "interface",
+  "file": "DrawingNote.cs",
+  "summary": "The DrawingNote object is the base class for all the drawing notes on a sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sheet of the object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets/Sets color of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "Text",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets&amp;nbsp;text of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "FormattedText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets formatted text of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "HorizontalJustification",
+      "return_type": "HorizontalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets horizontal justification of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "VerticalJustification",
+      "return_type": "VerticalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets vertical justification of the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets/Sets the layer used by the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "LineSpacing",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the LineSpacing used by the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "LineSpacingType",
+      "return_type": "TextLineSpacingTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the LineSpacingType used by the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets/Sets the position of the DrawingNote on the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "WidthScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the width scale factor of the DrawingNote."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the DrawingNote."
+    },
+    {
+      "kind": "property",
+      "name": "StackedTextPosition",
+      "return_type": "VerticalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the position (alignment) of the stacked text with respect to regular text."
+    },
+    {
+      "kind": "property",
+      "name": "_AttachedEntity",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    }
+  ]
+}

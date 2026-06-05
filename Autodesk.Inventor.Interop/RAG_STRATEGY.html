@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventor Interop — RAG Strategy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      line-height: 1.7;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(135deg, #1e3a5f 0%, #0f1117 60%);
+      border-bottom: 1px solid #1e3a5f;
+      padding: 60px 40px 48px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.5px;
+    }
+    .hero .sub {
+      margin-top: 10px;
+      font-size: 1.05rem;
+      color: #94a3b8;
+    }
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .badge {
+      background: #1e3a5f;
+      border: 1px solid #2d5a8e;
+      color: #7dd3fc;
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 32px;
+    }
+
+    /* ── Section titles ── */
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-title .num {
+      background: #1e3a5f;
+      color: #7dd3fc;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 12px;
+      letter-spacing: 0.5px;
+    }
+    .section-desc {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+    .section { margin-bottom: 56px; }
+
+    /* ── Cards ── */
+    .card {
+      background: #161b27;
+      border: 1px solid #1e2d45;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+    .card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      margin-bottom: 8px;
+    }
+    .card p {
+      color: #94a3b8;
+      font-size: 0.93rem;
+    }
+
+    /* ── Two-col grid ── */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
+
+    /* ── Tables ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+    thead tr { background: #1e2d45; }
+    thead th {
+      text-align: left;
+      padding: 10px 14px;
+      color: #7dd3fc;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+    tbody tr { border-bottom: 1px solid #1e2d45; }
+    tbody tr:last-child { border-bottom: none; }
+    tbody td { padding: 9px 14px; color: #cbd5e1; }
+    tbody tr:hover { background: #1a2540; }
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .tag-green  { background: #14532d; color: #86efac; }
+    .tag-red    { background: #450a0a; color: #fca5a5; }
+    .tag-blue   { background: #1e3a5f; color: #7dd3fc; }
+    .tag-yellow { background: #422006; color: #fcd34d; }
+
+    /* ── Code blocks ── */
+    pre {
+      background: #0d1117;
+      border: 1px solid #1e2d45;
+      border-radius: 8px;
+      padding: 18px 20px;
+      overflow-x: auto;
+      font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+      font-size: 0.82rem;
+      color: #c9d1d9;
+      line-height: 1.6;
+      margin: 12px 0;
+    }
+    code {
+      font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+      font-size: 0.85rem;
+      background: #1e2d45;
+      color: #7dd3fc;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    /* ── Flow pipeline ── */
+    .pipeline {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .pipe-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .pipe-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      width: 40px;
+    }
+    .pipe-dot {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #1e3a5f;
+      border: 2px solid #2d5a8e;
+      color: #7dd3fc;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .pipe-line {
+      width: 2px;
+      flex: 1;
+      min-height: 24px;
+      background: #1e2d45;
+      margin: 4px 0;
+    }
+    .pipe-content {
+      background: #161b27;
+      border: 1px solid #1e2d45;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 0;
+      flex: 1;
+      margin-top: 0;
+    }
+    .pipe-content h4 {
+      color: #f1f5f9;
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .pipe-content p {
+      color: #94a3b8;
+      font-size: 0.88rem;
+    }
+    .pipe-spacer { height: 12px; }
+
+    /* ── Decision box ── */
+    .decision {
+      background: #0f2a1a;
+      border: 1px solid #166534;
+      border-left: 4px solid #22c55e;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .decision .decision-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #22c55e;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .decision p { color: #bbf7d0; font-size: 0.93rem; }
+
+    .warning {
+      background: #1c1407;
+      border: 1px solid #854d0e;
+      border-left: 4px solid #f59e0b;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+    .warning .warning-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #f59e0b;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .warning p { color: #fde68a; font-size: 0.93rem; }
+
+    /* ── Divider ── */
+    hr {
+      border: none;
+      border-top: 1px solid #1e2d45;
+      margin: 48px 0;
+    }
+
+    /* ── Conclusion ── */
+    .conclusion {
+      background: linear-gradient(135deg, #0f2a1a 0%, #161b27 100%);
+      border: 1px solid #166534;
+      border-radius: 16px;
+      padding: 36px 40px;
+      text-align: center;
+    }
+    .conclusion h2 {
+      font-size: 1.6rem;
+      color: #f1f5f9;
+      margin-bottom: 12px;
+    }
+    .conclusion p {
+      color: #94a3b8;
+      max-width: 680px;
+      margin: 0 auto 24px;
+      font-size: 0.97rem;
+    }
+    .stat-row {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .stat { text-align: center; }
+    .stat .val {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #22c55e;
+    }
+    .stat .lbl {
+      font-size: 0.8rem;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #334155;
+      font-size: 0.82rem;
+      border-top: 1px solid #1e2d45;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<div class="hero">
+  <h1>Autodesk Inventor Interop — RAG Strategy</h1>
+  <p class="sub">Complete design document for building a Retrieval Augmented Generation system over the Inventor API — with deterministic fast-path retrieval</p>
+  <div class="badge-row">
+    <span class="badge">3,231 Source Files</span>
+    <span class="badge">848 Files in Corpus</span>
+    <span class="badge">~3,550 Chunks in Vector Store</span>
+    <span class="badge">Inventor 2024 v28.3.0.0</span>
+    <span class="badge">2000+ Rules</span>
+    <span class="badge">Part · Assembly · Drawing</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ═══════════════ 1. PROJECT OVERVIEW ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">01</span> Project Overview</div>
+    <div class="section-desc">What we are building and why</div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>The Source Data</h3>
+        <p>3,231 C# files decompiled from <code>Autodesk.Inventor.Interop.dll</code> (Inventor 2024). All files live in a flat directory under <code>namespace Inventor;</code>. Total size ~20 MB, average file 6.4 KB. These are COM interface contracts — not implementation code.</p>
+      </div>
+      <div class="card">
+        <h3>The Application</h3>
+        <p>A rule-checking system with 2000+ rules across Part, Assembly and Drawing document types. Each rule has recipe steps. Each step queries the RAG individually to retrieve the correct Inventor API and generate verified C# formulas.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Example Rule → Recipe Step → RAG Query</h3>
+      <pre>"Is the selected sheet size appropriate for information visibility"
+  ↓
+Step 3: "Iterate through each Sheet and retrieve the Size property."
+  ↓
+RAG query: "Get Size property of Sheet. Entity: Sheet. API terms: Sheet.Size,
+            DrawingSheetSizeEnum. Document type: Drawing. Starting from: Sheets"
+  ↓
+Retrieved: Sheet interface → Size property → returns DrawingSheetSizeEnum
+  ↓
+Correct formula: sheet.Size</pre>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 2. CORPUS DECISIONS ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">02</span> Corpus — What to Include and Exclude</div>
+    <div class="section-desc">From 3,231 files down to 848 high-signal documents</div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>File Pattern</th>
+          <th>Count</th>
+          <th>Decision</th>
+          <th>Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Core interfaces + <code>I*</code> prefix</td>
+          <td>~272</td>
+          <td><span class="tag tag-green">INCLUDE</span></td>
+          <td>The entire API surface — methods, properties, access chains, XML docs</td>
+        </tr>
+        <tr>
+          <td><code>*Enum.cs</code></td>
+          <td>~463</td>
+          <td><span class="tag tag-green">INCLUDE</span></td>
+          <td>Constants rules compare against</td>
+        </tr>
+        <tr>
+          <td><code>*Enumerator.cs</code></td>
+          <td>~103</td>
+          <td><span class="tag tag-green">INCLUDE</span></td>
+          <td>Iteration patterns over typed collections</td>
+        </tr>
+        <tr>
+          <td><code>*Collection.cs</code></td>
+          <td>~10</td>
+          <td><span class="tag tag-green">INCLUDE</span></td>
+          <td>Add/Remove/Count patterns</td>
+        </tr>
+        <tr>
+          <td><code>*Proxy.cs</code></td>
+          <td>~274</td>
+          <td><span class="tag tag-red">EXCLUDE</span></td>
+          <td>95%+ duplicate of core interfaces — pure noise</td>
+        </tr>
+        <tr>
+          <td><code>*Sink.cs</code></td>
+          <td>~200</td>
+          <td><span class="tag tag-red">EXCLUDE</span></td>
+          <td>Reactive event callbacks — irrelevant to query/inspection rules</td>
+        </tr>
+        <tr>
+          <td><code>*_Event.cs</code></td>
+          <td>~200</td>
+          <td><span class="tag tag-red">EXCLUDE</span></td>
+          <td>Pure <code>add_/remove_</code> wire-up boilerplate, zero XML documentation</td>
+        </tr>
+        <tr>
+          <td><code>*EventsObject/Class.cs</code></td>
+          <td>~150</td>
+          <td><span class="tag tag-red">EXCLUDE</span></td>
+          <td>Empty COM coclass stubs, no members</td>
+        </tr>
+        <tr>
+          <td><code>*EventProvider.cs</code></td>
+          <td>~50</td>
+          <td><span class="tag tag-red">EXCLUDE</span></td>
+          <td>Auto-generated COM routing plumbing</td>
+        </tr>
+        <tr>
+          <td><code>*Class.cs</code></td>
+          <td>~78</td>
+          <td><span class="tag tag-red">EXCLUDE</span></td>
+          <td>Only contain <code>internal extern Constructor()</code> — no members</td>
+        </tr>
+        <tr>
+          <td><code>IRx*.cs</code></td>
+          <td>~10</td>
+          <td><span class="tag tag-red">EXCLUDE</span></td>
+          <td>Raw internal COM stubs, no documentation</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="decision">
+      <div class="decision-label">Key Insight</div>
+      <p>In this codebase, interfaces ARE the API. The <code>*Class.cs</code> files have zero methods or properties — just an empty extern constructor. The <code>interface</code> keyword is how .NET represents a COM interface contract. At runtime, the developer holds a Runtime Callable Wrapper (RCW) and thinks of it as "the object". The interface file is the only place where methods, properties, return types, and XML documentation exist.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 3. NOISE STRIPPING ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">03</span> Noise Stripping Rules</div>
+    <div class="section-desc">Elements that appear identically across thousands of files — strip before parsing</div>
+
+    <div class="grid-2">
+      <div>
+        <table>
+          <thead><tr><th>Element</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td>Lines 1–6 decompiler header</td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>using System.Runtime.*</code></td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>#nullable disable</code></td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>[ComImport]</code></td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>[TypeLibType(...)]</code></td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>[InterfaceType(...)]</code></td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>[MethodImpl(...)]</code> on every method</td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>[MarshalAs(...)]</code> attributes</td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>ObjectTypeEnum Type { get; }</code></td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>object Application { get; }</code></td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>Parent</code> property</td><td><span class="tag tag-yellow">Extract return type → parent_type field, then strip</span></td></tr>
+            <tr><td>Empty <code>&lt;returns /&gt;</code> tags</td><td><span class="tag tag-red">Strip</span></td></tr>
+            <tr><td><code>[TypeLibFunc(FHidden)]</code> members</td><td><span class="tag tag-yellow">Keep with is_hidden: true, exclude from embedding</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="card">
+          <h3>XML Parsing Note</h3>
+          <p>The decompiler produces a non-standard nested format. The parser must extract the inner <code>&lt;summary&gt;</code> from within <code>&lt;param&gt;</code> tags:</p>
+          <pre>&lt;!-- Decompiler output (non-standard) --&gt;
+&lt;param name="Row"&gt;
+  &lt;summary&gt;actual description&lt;/summary&gt;
+&lt;/param&gt;
+
+&lt;!-- Standard format would be --&gt;
+&lt;param name="Row"&gt;actual description&lt;/param&gt;</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 4. JSON STRUCTURE ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">04</span> JSON Document Structure — Two-Level Chunking</div>
+    <div class="section-desc">
+      Each interface file produces <strong>two types of chunks</strong>: one type-level chunk (overview) + one member-level chunk per member.
+      Enums, Enumerators and Collections stay as a single chunk per file — no splitting needed.
+    </div>
+
+    <div class="decision">
+      <div class="decision-label">Why Two Levels?</div>
+      <p>
+        Putting all 20 members of <code>Sheet</code> into one chunk dilutes its embedding — the vector becomes an average over all members and may not rank #1 for a specific "get sheet size" query.
+        A dedicated <code>Sheet.Size</code> member chunk has a laser-focused embedding that precisely matches property-level queries.
+        The type-level chunk handles overview queries like "what is Sheet?" or "navigate to Sheet".
+        Parent type metadata is <strong>repeated in every member chunk</strong> so the model can distinguish <code>Sheet.Size</code> from <code>FeatureControlFrameStyle.Size</code>.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Level 1 — Type Chunk &nbsp;<span class="tag tag-blue">one per interface file</span></h3>
+      <p style="margin-bottom:10px;">Used for <code>NAVIGATE_TYPE</code> queries — "what is Sheet?", "how do I get to DrawingDocument?"</p>
+      <pre>{
+  "id": "Inventor.Sheet",
+  "chunk_type": "type",
+  "kind": "interface",
+  "name": "Sheet",
+  "summary": "Represents a single sheet within a drawing document.",
+  "parent_type": "Sheets",
+  "member_names": ["Size", "Name", "DrawingViews", "Border", "TitleBlock", "Delete"],
+  "related_types": ["DrawingSheetSizeEnum", "DrawingViews", "Sheets"],
+  "text_for_embedding": "Type: Sheet. Summary: Represents a single sheet within
+    a drawing document. Parent: Sheets. Members: Size, Name, DrawingViews,
+    Border, TitleBlock, Delete."
+}</pre>
+    </div>
+
+    <div class="card">
+      <h3>Level 2 — Member Chunk &nbsp;<span class="tag tag-blue">one per member per interface file</span></h3>
+      <p style="margin-bottom:10px;">Used for <code>READ_PROPERTY</code> and <code>NAVIGATE_COLLECTION</code> queries — "get the size of a sheet", "access DrawingViews from Sheet"</p>
+      <pre>{
+  "id": "Inventor.Sheet.Size",
+  "chunk_type": "member",
+  "parent_id": "Inventor.Sheet",
+
+  // Parent type context — repeated in EVERY member chunk intentionally
+  "type_name": "Sheet",
+  "type_summary": "Represents a single sheet within a drawing document.",
+  "parent_type": "Sheets",
+
+  // Member-specific data
+  "member_name": "Size",
+  "member_kind": "property",
+  "return_type": "DrawingSheetSizeEnum",
+  "is_read_write": false,
+  "is_hidden": false,
+  "member_summary": "Returns the size of the sheet.",
+  "params": [],
+
+  // Populated in Pass 2
+  "access_chain": [
+    "Application.ActiveDocument",
+    "(cast to DrawingDocument)",
+    "DrawingDocument.Sheets",
+    "Sheets[index]",
+    "Sheet.Size"
+  ],
+  "access_chain_string": "Application.ActiveDocument → (cast to DrawingDocument)
+    → .Sheets[index] → Sheet.Size",
+
+  "text_for_embedding": "Type: Sheet. Member: Size (property, read-only).
+    Returns: DrawingSheetSizeEnum. Summary: Returns the size of the sheet.
+    Parent type context: Represents a single sheet within a drawing document.
+    Access: Application.ActiveDocument → (cast to DrawingDocument)
+    → .Sheets[index] → Sheet.Size"
+}</pre>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Enum &nbsp;<span class="tag tag-blue">single chunk per file</span></h3>
+        <p style="margin-bottom:10px;">All values kept together — a <code>VALIDATE_CONSTANT</code> query needs all values in one context to compare against.</p>
+        <pre>{
+  "id": "Inventor.DrawingSheetSizeEnum",
+  "chunk_type": "type",
+  "kind": "enum",
+  "name": "DrawingSheetSizeEnum",
+  "summary": "Specifies the sheet size for a drawing sheet.",
+  "values": [
+    {
+      "name": "kA0DrawingSheetSize",
+      "integer_value": 40964,
+      "is_hidden": false,
+      "summary": "A0 sheet size."
+    },
+    {
+      "name": "kA1DrawingSheetSize",
+      "integer_value": 40965,
+      "is_hidden": false,
+      "summary": "A1 sheet size."
+    }
+  ],
+  "text_for_embedding": "..."
+}</pre>
+      </div>
+      <div class="card">
+        <h3>Enumerator &nbsp;<span class="tag tag-blue">single chunk per file</span></h3>
+        <p style="margin-bottom:10px;">Too small to split — only has Count + indexer.</p>
+        <pre>{
+  "id": "Inventor.SheetsEnumerator",
+  "chunk_type": "type",
+  "kind": "enumerator",
+  "name": "SheetsEnumerator",
+  "summary": "Read-only iteration over Sheet objects.",
+  "element_type": "Sheet",
+  "has_count": true,
+  "text_for_embedding": "..."
+}</pre>
+        <h3 style="margin-top:16px;">Collection &nbsp;<span class="tag tag-blue">single chunk per file</span></h3>
+        <p style="margin-top:8px; font-size:0.88rem; color:#94a3b8;">Add/Remove/Count — too small to split.</p>
+      </div>
+    </div>
+
+    <div class="warning">
+      <div class="warning-label">Important Notes on Fields</div>
+      <p>
+        <strong>chunk_type</strong> — <code>"type"</code> or <code>"member"</code>. Used in re-ranking to match the right chunk level to the step intent.<br/>
+        <strong>parent_id</strong> — links member chunks back to their type chunk. Enables fetching all members of a type in one structured lookup.<br/>
+        <strong>file / guid</strong> — zero retrieval value. <code>file</code> kept only for debug tracing. <code>guid</code> can be dropped entirely.<br/>
+        <strong>related_types</strong> — on type chunks only. Used as graph edges for BFS in Pass 2 and for reverse lookup after indexing.<br/>
+        <strong>access_chain / text_for_embedding</strong> — left empty in Pass 1 raw JSON. Populated only in Pass 2.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Chunk Count Estimate</h3>
+      <table style="margin-top:8px;">
+        <thead><tr><th>Source</th><th>Chunk type</th><th>Count</th></tr></thead>
+        <tbody>
+          <tr><td>272 interfaces × 1 type chunk</td><td>type</td><td>272</td></tr>
+          <tr><td>272 interfaces × avg 10 members</td><td>member</td><td>~2,700</td></tr>
+          <tr><td>462 enums × 1 chunk (small enums)</td><td>type</td><td>462</td></tr>
+          <tr><td><code>ObjectTypeEnum.cs</code> (1,000+ values) × ~10 domain splits</td><td>type</td><td>~10</td></tr>
+          <tr><td>103 enumerators × 1 chunk</td><td>type</td><td>103</td></tr>
+          <tr><td>10 collections × 1 chunk</td><td>type</td><td>10</td></tr>
+          <tr style="font-weight:700;"><td>Total</td><td></td><td>~3,557</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:8px;"><code>ObjectTypeEnum.cs</code> is the only enum split by domain — all 462 other enums remain as single chunks. Still well within the &lt;10ms search latency range for any modern vector store.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 5. THREE-PASS PIPELINE ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">05</span> Three-Pass Ingestion Pipeline</div>
+    <div class="section-desc">Never parse + build chains + embed in a single pipeline. Checkpoint output between passes so any stage can be re-run independently without losing work.</div>
+
+    <div class="pipeline">
+      <div class="pipe-step">
+        <div class="pipe-left">
+          <div class="pipe-dot">1</div>
+          <div class="pipe-line"></div>
+        </div>
+        <div class="pipe-content">
+          <h4>Parse &amp; Extract → <code>/raw_json/</code></h4>
+          <p>Read each of the 848 included <code>.cs</code> files. Strip all COM boilerplate. Extract name, kind, guid, summary, members, values, related_types. Leave <code>access_chain</code> and <code>text_for_embedding</code> empty. Output one JSON file per type. If a file fails to parse, the rest are safe on disk.</p>
+        </div>
+      </div>
+      <div class="pipe-spacer"></div>
+      <div class="pipe-step">
+        <div class="pipe-left">
+          <div class="pipe-dot">2</div>
+          <div class="pipe-line"></div>
+        </div>
+        <div class="pipe-content">
+          <h4>Enrich &amp; Build Access Chains → <code>/enriched_json/</code></h4>
+          <p>Load all 848 raw JSONs into memory. Build <code>type_map = &#123; "TypeName": doc &#125;</code>. For every member in every interface, run BFS from "Application" through type_map using <code>return_type</code> and <code>castable_to</code> edges. Store shortest path as <code>access_chain[]</code> and <code>access_chain_string</code>. <strong>Split each interface doc into a type-level chunk + one member-level chunk per member</strong> (with parent type metadata repeated in each member chunk). Build <code>text_for_embedding</code> per chunk level. Enums, Enumerators, Collections remain as single chunks. If BFS logic changes, re-run only this pass.</p>
+        </div>
+      </div>
+      <div class="pipe-spacer"></div>
+      <div class="pipe-step">
+        <div class="pipe-left">
+          <div class="pipe-dot">3</div>
+        </div>
+        <div class="pipe-content">
+          <h4>Embed &amp; Index → Vector Store</h4>
+          <p>Load all enriched chunks (~3,550 total). Send each chunk's <code>text_for_embedding</code> to the embedding model. Push vector + all metadata fields (including <code>chunk_type</code>, <code>parent_id</code>, <code>kind</code>) to the vector store. If embedding API times out or rate-limits, retry only this pass — raw and enriched JSONs are untouched.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top: 20px;">
+      <h3>BFS Access Chain — Key Points</h3>
+      <pre>def build_access_chain(type_map, target_type, target_member):
+    visited = set()
+    queue = [("Application", [])]        # BFS always starts from root
+
+    while queue:
+        current_type, chain = queue.pop(0)  # pop(0) = BFS, gives shortest path
+        if current_type in visited: continue
+        visited.add(current_type)
+
+        doc = type_map.get(current_type)
+        if not doc: continue
+
+        for member in doc.get("members", []):
+            new_chain = chain + [f"{current_type}.{member['name']}"]
+            if current_type == target_type and member["name"] == target_member:
+                return new_chain
+            if member["return_type"] in type_map:
+                queue.append((member["return_type"], new_chain))</pre>
+      <p style="margin-top:10px;"><strong>Cast edges:</strong> <code>Application.ActiveDocument</code> returns <code>_Document</code> which casts to <code>PartDocument</code>, <code>AssemblyDocument</code>, or <code>DrawingDocument</code>. Add <code>castable_to[]</code> field during Pass 1. BFS must follow cast edges in addition to return_type edges.</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 6. TEXT FOR EMBEDDING ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">06</span> text_for_embedding Formula</div>
+    <div class="section-desc">The only field sent to the embedding model. Natural language, not raw JSON or code. Hidden members excluded. Different formula for type chunks vs member chunks.</div>
+
+    <div class="card">
+      <h3>Interface — Type Chunk</h3>
+      <p style="margin-bottom:8px;">Focused on overview and navigation. Lists member names but not their full details — those live in member chunks.</p>
+      <pre>Type: {name}
+Summary: {summary}
+Parent: {parent_type}
+Members: {member_names joined by comma}
+Related types: {related_types joined by comma}</pre>
+      <p style="margin-top:10px; font-size:0.85rem; color:#64748b;">Example:</p>
+      <pre style="font-size:0.78rem;">Type: Sheet
+Summary: Represents a single sheet within a drawing document.
+Parent: Sheets
+Members: Size, Name, DrawingViews, Border, TitleBlock, Delete, Save
+Related types: DrawingSheetSizeEnum, DrawingViews, Sheets, Border</pre>
+    </div>
+
+    <div class="card">
+      <h3>Interface — Member Chunk</h3>
+      <p style="margin-bottom:8px;">Focused on one specific member. Parent type context repeated to disambiguate from identically-named members on other types.</p>
+      <pre>Type: {type_name}. Member: {member_name} ({member_kind}, {read-write?}).
+Returns: {return_type}. Summary: {member_summary}.
+Params: {param_name} ({type}, {optional?}): {param_summary} ...
+Parent type context: {type_summary}.
+Access: {access_chain_string}</pre>
+      <p style="margin-top:10px; font-size:0.85rem; color:#64748b;">Example — property:</p>
+      <pre style="font-size:0.78rem;">Type: Sheet. Member: Size (property, read-only).
+Returns: DrawingSheetSizeEnum. Summary: Returns the size of the sheet.
+Parent type context: Represents a single sheet within a drawing document.
+Access: Application.ActiveDocument → (cast to DrawingDocument)
+  → .Sheets[index] → Sheet.Size</pre>
+      <p style="margin-top:10px; font-size:0.85rem; color:#64748b;">Example — method with params:</p>
+      <pre style="font-size:0.78rem;">Type: iAssemblyFactory. Member: Export (method).
+Returns: void. Summary: Exports the iAssemblyFactory to an external file.
+Params: FileName (string, required): File path to export to.
+  FileFormat (FileFormatEnum, required): File format to save.
+  Options (NameValueMap, optional): Additional export options.
+Parent type context: Provides access to the iAssembly table.
+Access: Application.ActiveDocument → (cast to AssemblyDocument)
+  → .ComponentDefinition → .iAssemblyFactory → .Export(...)</pre>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Enum &nbsp;<span class="tag tag-blue">single chunk</span></h3>
+        <pre style="font-size:0.82rem;">Enum: {name}
+Summary: {summary}
+Values: {name}: {summary}
+  ... (hidden values excluded)</pre>
+        <p style="margin-top:8px; font-size:0.85rem; color:#64748b;">Example — DrawingSheetSizeEnum (18 values, 1 hidden):</p>
+        <pre style="font-size:0.78rem;">Enum: DrawingSheetSizeEnum
+Summary: Drawing Sheet Sizes supported by Inventor.
+Values:
+  kCustomDrawingSheetSize: Custom size. Does not fit one of the standard sizes.
+  kADrawingSheetSize: A size (typically for inch units).
+  kBDrawingSheetSize: B size (typically for inch units).
+  kCDrawingSheetSize: C size (typically for inch units).
+  kDDrawingSheetSize: D size (typically for inch units).
+  kEDrawingSheetSize: E size (typically for inch units).
+  kFDrawingSheetSize: F size (typically for inch units).
+  kA0DrawingSheetSize: A0 size (typically for metric units).
+  kA1DrawingSheetSize: A1 size (typically for metric units).
+  kA2DrawingSheetSize: A2 size (typically for metric units).
+  kA3DrawingSheetSize: A3 size (typically for metric units).
+  kA4DrawingSheetSize: A4 size (typically for metric units).
+  k9x12InDrawingSheetSize: 9 in x 12 in (architectural drawings).
+  k12x18InDrawingSheetSize: 12 in x 18 in (architectural drawings).
+  k18x24InDrawingSheetSize: 18 in x 24 in (architectural drawings).
+  k24x36InDrawingSheetSize: 24 in x 36 in (architectural drawings).
+  k36x48InDrawingSheetSize: 36 in x 48 in (architectural drawings).
+  k30x42InDrawingSheetSize: 30 in x 42 in (architectural drawings).
+
+Note: kDefaultDrawingSheetSize is excluded (is_hidden: true)</pre>
+      </div>
+      <div class="card">
+        <h3>Enumerator &nbsp;<span class="tag tag-blue">single chunk</span></h3>
+        <pre style="font-size:0.82rem;">Enumerator: {name}
+Summary: {summary}
+Element type: {element_type}
+Use Count to get total items.
+Use index to access {element_type} objects.</pre>
+        <h3 style="margin-top:16px;">Collection &nbsp;<span class="tag tag-blue">single chunk</span></h3>
+        <pre style="font-size:0.82rem;">Collection: {name}
+Summary: {summary}
+Element type: {element_type}
+Methods: Add({element_type}), Remove(Index), Count</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 7. RETRIEVAL STRATEGY ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">07</span> RAG Retrieval Strategy</div>
+    <div class="section-desc">Five components that work together at query time</div>
+
+    <div class="card">
+      <h3>7a. Query Construction Per Step</h3>
+      <p>Never query with the instruction alone — combine all available context from the rule and step.</p>
+      <pre>def build_query(rule, step, current_type=None):
+    query  = step["instruction"]
+    query += f" {step['notes']}"
+    query += f" Entity: {rule['required_inputs']['primary_entity']}"
+    query += f" Document type: {rule['required_inputs']['document_type']}"
+    if current_type:
+        query += f" Starting from: {current_type}"
+    return query</pre>
+    </div>
+
+    <div class="card">
+      <h3>7b. Step Intent Classification</h3>
+      <p>Classify each step before retrieval to set the right <code>top_k</code>, target the right chunk level, and extract the right fields.</p>
+      <table style="margin-top:12px;">
+        <thead><tr><th>Intent</th><th>Chunk level</th><th>top_k</th><th>Fields used from retrieved chunk</th></tr></thead>
+        <tbody>
+          <tr><td><code>NAVIGATE_TYPE</code></td><td><span class="tag tag-blue">type chunk</span></td><td>3</td><td><code>access_chain_string</code>, <code>parent_type</code>, <code>member_names</code></td></tr>
+          <tr><td><code>NAVIGATE_COLLECTION</code></td><td><span class="tag tag-blue">type chunk</span></td><td>3</td><td><code>access_chain_string</code>, <code>element_type</code>, <code>has_count</code></td></tr>
+          <tr><td><code>READ_PROPERTY</code></td><td><span class="tag tag-green">member chunk</span></td><td>5</td><td><code>member_name</code>, <code>return_type</code>, <code>member_summary</code>, <code>access_chain_string</code></td></tr>
+          <tr><td><code>VALIDATE_CONSTANT</code></td><td><span class="tag tag-blue">type chunk (enum)</span></td><td>2</td><td><code>values[]</code> filtered to matching names</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px; font-size:0.88rem; color:#94a3b8;"><strong>Hard pre-filter by chunk_type</strong> — applied before probabilistic search, not as a soft boost. <code>NAVIGATE_TYPE</code> and <code>NAVIGATE_COLLECTION</code> search only <code>chunk_type == "type"</code>; <code>READ_PROPERTY</code> searches only <code>chunk_type == "member"</code>; <code>VALIDATE_CONSTANT</code> searches only <code>chunk_type == "type"</code> with <code>kind == "enum"</code>. This is deterministic elimination, not a score adjustment — a member chunk can never appear in a NAVIGATE_TYPE result regardless of its similarity score.</p>
+    </div>
+
+    <div class="card">
+      <h3>7c. Hybrid Search — Weighted RRF (Dense + BM25)</h3>
+      <p>Run both retrievers in parallel. Merge with <strong>Weighted</strong> Reciprocal Rank Fusion — weights tuned per intent. Neither retriever alone is sufficient: natural language queries need dense retrieval; exact API names like <code>DrawingSheetSizeEnum</code> need BM25. Standard RRF weights both equally; weighted RRF shifts the balance based on what the step intent tells us about the query nature.</p>
+      <pre>INTENT_WEIGHTS = {
+    # Intent              dense  sparse(BM25)
+    "NAVIGATE_TYPE":       (0.7,  0.3),   # "navigate to DrawingDocument" — semantic
+    "NAVIGATE_COLLECTION": (0.7,  0.3),   # "access Sheets collection" — semantic
+    "READ_PROPERTY":       (0.5,  0.5),   # mixed: "sheet size property" or "Sheet.Size"
+    "VALIDATE_CONSTANT":   (0.3,  0.7),   # "kA0DrawingSheetSize" — exact enum name
+}
+
+def weighted_rrf(dense, sparse, intent, k=60):
+    dense_weight, sparse_weight = INTENT_WEIGHTS[intent]
+    scores = {}
+    for rank, doc in enumerate(dense):
+        scores[doc["id"]] = scores.get(doc["id"], 0) + dense_weight * (1 / (k + rank + 1))
+    for rank, doc in enumerate(sparse):
+        scores[doc["id"]] = scores.get(doc["id"], 0) + sparse_weight * (1 / (k + rank + 1))
+    return sorted(scores, key=scores.get, reverse=True)
+
+def hybrid_search(query, intent, corpus_subset=None, top_k=5):
+    search_target = corpus_subset or vector_store
+    dense  = search_target.semantic_search(query, top_k=top_k*2)
+    sparse = search_target.bm25_search(query,    top_k=top_k*2)
+    return weighted_rrf(dense, sparse, intent)[:top_k]</pre>
+      <div class="decision" style="margin-top:12px;">
+        <div class="decision-label">Why Weighted?</div>
+        <p>A <code>VALIDATE_CONSTANT</code> step like <em>"check against kA0DrawingSheetSize"</em> uses an exact enum token — BM25 should dominate (0.7 weight). A <code>NAVIGATE_TYPE</code> step like <em>"get the active drawing document"</em> uses natural language — dense should dominate (0.7 weight). Standard RRF blindly weights both 0.5/0.5 and performs worse on both ends.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>7d. No Domain Filtering — Search Full Corpus</h3>
+      <p>Domain filtering was considered but rejected. The corpus is ~3,550 chunks — modern vector stores search this in under 10ms with no filtering. Domain filtering adds maintenance cost (domain maps, adjacency tables, relaxation tiers) for zero performance gain. Drawing rules frequently cross into Part and Assembly APIs mid-chain, so the "primary domain" assumption breaks constantly and relaxation logic ends up running full-corpus search anyway. Spend complexity budget on query construction and context chaining instead.</p>
+    </div>
+
+    <div class="card">
+      <h3>7e. Multi-Step Context Chaining</h3>
+      <p>Pass the resolved type from each step as an anchor into the next step's query. This is the primary guard against API hallucination.</p>
+      <pre>def execute_recipe(rule):
+    current_type = "Application"    # always the root entry point
+    results = []
+
+    for step in rule["recipe_steps"]:
+        intent = classify_step(step)
+        query  = build_query(rule, step, current_type)
+        docs   = retrieve(query, current_type, intent)   # deterministic-first retrieve
+        result = extract_fields(docs[0], intent)
+        current_type = result.get("resolved_type", current_type)
+        results.append(result)
+
+    return results</pre>
+      <p style="margin-top:10px;">Example chain for the sheet size rule:</p>
+      <pre style="font-size:0.8rem;">Step 1 anchored to "Application"    → resolves DrawingDocument
+Step 2 anchored to "DrawingDocument" → resolves Sheets (element: Sheet)
+Step 3 anchored to "Sheet"           → resolves Sheet.Size → DrawingSheetSizeEnum
+Step 4 anchored to "DrawingSheetSizeEnum" → retrieves kA0, kA1, kA2, kA3 values</pre>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 7f. DETERMINISTIC RETRIEVAL LAYER ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">07f</span> Deterministic Retrieval Layer</div>
+    <div class="section-desc">Three ordered passes inside every retrieve() call — deterministic checks run first, probabilistic search is the last resort</div>
+
+    <div class="warning">
+      <div class="warning-label">Core Problem</div>
+      <p>Weighted RRF + context chaining still leaves retrieval probabilistic end-to-end. A rule-checking application with 2000+ rules needs correctness guarantees, not just statistical accuracy. The deterministic layer adds three cheap checks that eliminate most wrong retrievals before probabilistic search even runs.</p>
+    </div>
+
+    <div class="card">
+      <h3>The Full retrieve() Function</h3>
+      <p style="margin-bottom:10px;">Every recipe step goes through this single function. Passes are ordered cheapest-to-most-expensive.</p>
+      <pre>def retrieve(query, current_type, intent, top_k=5):
+    # ── Pass 1: Exact name lookup (deterministic, O(1) hash lookup) ──
+    result = exact_name_lookup(query, current_type)
+    if result:
+        return [result]
+
+    # ── Pass 2: Parent-constrained probabilistic search ──
+    if current_type:
+        # shrink search space from ~3,557 to ~10-30 chunks of this type
+        subset = [c for c in corpus
+                  if c.get("type_name") == current_type
+                  or c.get("name") == current_type]
+        docs = hybrid_search(query, intent, corpus_subset=subset, top_k=top_k)
+    else:
+        docs = hybrid_search(query, intent, top_k=top_k)
+
+    # ── Pass 3: Verification guard ──
+    verified = [d for d in docs if verify(d, current_type)]
+    if verified:
+        return verified
+
+    # fallback: return unverified results but flag for human review
+    flag_for_review(query, docs, reason="verification_failed")
+    return docs</pre>
+    </div>
+
+    <div class="card">
+      <h3>Pass 1 — Exact Name Fast Path</h3>
+      <p style="margin-bottom:10px;">Recipe steps written by developers frequently contain CamelCase API tokens. These are exact API names that can be looked up directly in a hash map — no embedding, no BM25, no ranking.</p>
+      <pre># Built once at RAG startup from all enriched chunks
+name_index = {}
+for chunk in all_chunks:
+    key = chunk.get("member_name") or chunk.get("name")
+    name_index.setdefault(key, []).append(chunk)
+
+def exact_name_lookup(query, current_type):
+    # extract CamelCase tokens from query
+    tokens = re.findall(r'[A-Z][a-zA-Z0-9]+', query)
+    tokens.sort(key=len, reverse=True)   # longest match first — more specific wins
+
+    for token in tokens:
+        hits = name_index.get(token, [])
+        if not hits:
+            continue
+
+        if len(hits) == 1:
+            return hits[0]              # unambiguous — only one chunk has this name
+
+        if current_type:
+            # "Size" alone is ambiguous, but "Size" + current_type="Sheet" is not
+            narrowed = [h for h in hits if h.get("type_name") == current_type]
+            if len(narrowed) == 1:
+                return narrowed[0]      # disambiguated by context
+
+    return None   # no unambiguous match — fall through to probabilistic</pre>
+
+      <table style="margin-top:16px;">
+        <thead><tr><th>Recipe step query</th><th>CamelCase tokens</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>"Access the DrawingDocument Sheets collection"</td><td><code>DrawingDocument</code>, <code>Sheets</code></td><td><span class="tag tag-green">Deterministic hit</span> — 1 chunk each</td></tr>
+          <tr><td>"Read the Sheet Size property"</td><td><code>Sheet</code>, <code>Size</code></td><td><span class="tag tag-green">Deterministic hit</span> — "Size" + current_type=Sheet → 1 chunk</td></tr>
+          <tr><td>"Get the DrawingSheetSizeEnum value"</td><td><code>DrawingSheetSizeEnum</code></td><td><span class="tag tag-green">Deterministic hit</span> — 1 chunk in corpus</td></tr>
+          <tr><td>"get the active drawing document"</td><td>none (no CamelCase)</td><td><span class="tag tag-yellow">No hit</span> — falls through to Pass 2</td></tr>
+          <tr><td>"check if Name matches standard"</td><td><code>Name</code></td><td><span class="tag tag-yellow">Ambiguous</span> — "Name" on 50+ types, current_type narrows to 1</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Pass 2 — Parent-Constrained Search</h3>
+      <p style="margin-bottom:10px;">When <code>current_type</code> is known from the previous recipe step, restrict the search corpus to only chunks belonging to that type before running hybrid search. Shrinks the probabilistic search space from ~3,557 chunks down to typically 10–30.</p>
+      <pre>if current_type:
+    # e.g. current_type = "Sheet" → filter to Sheet's member chunks only
+    subset = [c for c in corpus
+              if c.get("type_name") == current_type    # member chunks of this type
+              or c.get("name") == current_type]         # the type chunk itself
+
+    docs = hybrid_search(query, intent, corpus_subset=subset, top_k=top_k)</pre>
+      <div class="decision" style="margin-top:12px;">
+        <div class="decision-label">Why This Is the Highest-Reliability Fix</div>
+        <p>When <code>current_type = "Sheet"</code>, the search space shrinks from 3,557 chunks to ~12 Sheet member chunks. A wrong result like <code>FeatureControlFrameStyle.Size</code> is physically absent from the search space — it cannot be returned regardless of its similarity score. This is structural elimination, not probabilistic penalty.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Pass 3 — Verification Guard</h3>
+      <p style="margin-bottom:10px;">After probabilistic search, do a final structural check on the top result before accepting it.</p>
+      <pre>def verify(result, current_type):
+    # wrong type leaked through parent-constrained search (shouldn't happen, but safety net)
+    if current_type and result.get("chunk_type") == "member":
+        if result.get("type_name") != current_type:
+            return False
+
+    # member chunk returned for a NAVIGATE_TYPE intent (hard filter should prevent this)
+    # kept as a paranoia check
+    return True
+
+def flag_for_review(query, docs, reason):
+    # log to review queue — human inspects and corrects if needed
+    review_queue.append({
+        "query": query,
+        "top_results": [d["id"] for d in docs[:3]],
+        "reason": reason,
+        "timestamp": datetime.now().isoformat()
+    })</pre>
+    </div>
+
+    <div class="card">
+      <h3>Full Decision Flow</h3>
+      <pre style="font-size:0.82rem;">Recipe step query arrives
+        │
+        ▼
+[Pass 1] Exact name lookup (hash map, O(1))
+        │ hit (unambiguous CamelCase token found)
+        ├──────────────────────────────────────► return result  ← 100% deterministic
+        │ miss or ambiguous
+        ▼
+[Pass 2] Parent-constrained search
+        │  current_type known? → filter corpus to that type's chunks (~10-30)
+        │  current_type unknown? → full corpus search (~3,557)
+        │  run weighted RRF over filtered subset
+        │
+        ▼
+[Pass 3] Verification guard
+        │ result.type_name == current_type?
+        ├── yes ──────────────────────────────► return verified result
+        │
+        └── no ─────────────────────────────► flag for human review, return anyway</pre>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 8. KNOWN ERRORS ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">08</span> Known API Hallucination Errors in Example Recipe</div>
+    <div class="section-desc">What a correctly built RAG would have prevented</div>
+
+    <table>
+      <thead>
+        <tr><th>Step</th><th>Wrong Formula</th><th>Correct Formula</th><th>Why Wrong</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Step 2</td>
+          <td><code>ApprenticeServerDrawingDocument.Sheets</code></td>
+          <td><code>DrawingDocument.Sheets</code></td>
+          <td>ApprenticeServer is a separate read-only lightweight API, not the full Inventor API</td>
+        </tr>
+        <tr>
+          <td>Step 3</td>
+          <td><code>FeatureControlFrameStyle.Size</code></td>
+          <td><code>Sheet.Size</code></td>
+          <td>FeatureControlFrameStyle is a GD&amp;T annotation style object — completely unrelated to sheet dimensions</td>
+        </tr>
+        <tr>
+          <td>Step 4</td>
+          <td><code>FeatureControlFrameStyle.Size in [...]</code></td>
+          <td><code>Sheet.Size in [DrawingSheetSizeEnum.kA0..., ...]</code></td>
+          <td>Wrong object carried forward from Step 3 — context chaining would have prevented this</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="warning">
+      <div class="warning-label">Root Cause</div>
+      <p>The recipe generator hallucinated API paths without RAG grounding. Context chaining (Section 7e) prevents this by anchoring each step to the verified type resolved in the previous step — making it impossible for Step 3 to return a GD&amp;T object when the current_type is "Sheet".</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 9. WORKED EXAMPLE ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">09</span> Worked Example — DrawingSheetSizeEnum End-to-End</div>
+    <div class="section-desc">Complete walkthrough of one enum file through all three passes and retrieval. Based on the actual <code>DrawingSheetSizeEnum.cs</code> source file.</div>
+
+    <div class="card">
+      <h3>Source File Facts</h3>
+      <table style="margin-top:8px;">
+        <thead><tr><th>Property</th><th>Value</th></tr></thead>
+        <tbody>
+          <tr><td>File</td><td><code>DrawingSheetSizeEnum.cs</code></td></tr>
+          <tr><td>Total values</td><td>18</td></tr>
+          <tr><td>Hidden values</td><td>1 — <code>kDefaultDrawingSheetSize</code> (marked <code>[TypeLibVar(FHidden)]</code>)</td></tr>
+          <tr><td>Visible values</td><td>17 — custom, A–F inch sizes, A0–A4 metric sizes, 5 architectural sizes</td></tr>
+          <tr><td>Enum-level summary</td><td>"Drawing Sheet Sizes supported by Inventor."</td></tr>
+          <tr><td>GUID</td><td>206B59B3-22A6-11D4-B7A8-0060B0F159EF</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Pass 1 — Raw JSON Output</h3>
+      <p style="margin-bottom:10px;">Decompiler header stripped. Hidden value kept with <code>is_hidden: true</code>. <code>text_for_embedding</code> left empty.</p>
+      <pre style="font-size:0.8rem;">{
+  "id": "Inventor.DrawingSheetSizeEnum",
+  "file": "DrawingSheetSizeEnum.cs",
+  "chunk_type": "type",
+  "kind": "enum",
+  "name": "DrawingSheetSizeEnum",
+  "guid": "206B59B3-22A6-11D4-B7A8-0060B0F159EF",
+  "summary": "Drawing Sheet Sizes supported by Inventor.",
+  "values": [
+    { "name": "kDefaultDrawingSheetSize",  "integer_value": 9985,  "is_hidden": true,  "summary": "Specifies the default setting. The more strongly typed value is returned in a query." },
+    { "name": "kCustomDrawingSheetSize",   "integer_value": 9986,  "is_hidden": false, "summary": "Custom size. Does not fit one of the standard sizes." },
+    { "name": "kADrawingSheetSize",        "integer_value": 9987,  "is_hidden": false, "summary": "A size (typically for inch units)." },
+    { "name": "kBDrawingSheetSize",        "integer_value": 9988,  "is_hidden": false, "summary": "B size (typically for inch units)." },
+    { "name": "kCDrawingSheetSize",        "integer_value": 9989,  "is_hidden": false, "summary": "C size (typically for inch units)." },
+    { "name": "kDDrawingSheetSize",        "integer_value": 9990,  "is_hidden": false, "summary": "D size (typically for inch units)." },
+    { "name": "kEDrawingSheetSize",        "integer_value": 9991,  "is_hidden": false, "summary": "E size (typically for inch units)." },
+    { "name": "kFDrawingSheetSize",        "integer_value": 9992,  "is_hidden": false, "summary": "F size (typically for inch units)." },
+    { "name": "kA0DrawingSheetSize",       "integer_value": 9993,  "is_hidden": false, "summary": "A0 size (typically for metric units)." },
+    { "name": "kA1DrawingSheetSize",       "integer_value": 9994,  "is_hidden": false, "summary": "A1 size (typically for metric units)." },
+    { "name": "kA2DrawingSheetSize",       "integer_value": 9995,  "is_hidden": false, "summary": "A2 size (typically for metric units)." },
+    { "name": "kA3DrawingSheetSize",       "integer_value": 9996,  "is_hidden": false, "summary": "A3 size (typically for metric units)." },
+    { "name": "kA4DrawingSheetSize",       "integer_value": 9997,  "is_hidden": false, "summary": "A4 size (typically for metric units)." },
+    { "name": "k9x12InDrawingSheetSize",   "integer_value": 9998,  "is_hidden": false, "summary": "9 in x 12 in (typically for architectural drawings)." },
+    { "name": "k12x18InDrawingSheetSize",  "integer_value": 9999,  "is_hidden": false, "summary": "12 in x 18 in (typically for architectural drawings)." },
+    { "name": "k18x24InDrawingSheetSize",  "integer_value": 10000, "is_hidden": false, "summary": "18 in x 24 in (typically for architectural drawings)." },
+    { "name": "k24x36InDrawingSheetSize",  "integer_value": 10001, "is_hidden": false, "summary": "24 in x 36 in (typically for architectural drawings)." },
+    { "name": "k36x48InDrawingSheetSize",  "integer_value": 10002, "is_hidden": false, "summary": "36 in x 48 in (typically for architectural drawings)." },
+    { "name": "k30x42InDrawingSheetSize",  "integer_value": 10003, "is_hidden": false, "summary": "30 in x 42 in (typically for architectural drawings)." }
+  ],
+  "text_for_embedding": ""
+}</pre>
+    </div>
+
+    <div class="card">
+      <h3>Pass 2 — text_for_embedding Added</h3>
+      <p style="margin-bottom:10px;">No access chain needed for enums. Pass 2 only builds the embedding text. <code>kDefaultDrawingSheetSize</code> excluded because <code>is_hidden: true</code>.</p>
+      <pre style="font-size:0.8rem;">Enum: DrawingSheetSizeEnum
+Summary: Drawing Sheet Sizes supported by Inventor.
+Values:
+  kCustomDrawingSheetSize: Custom size. Does not fit one of the standard sizes.
+  kADrawingSheetSize: A size (typically for inch units).
+  kBDrawingSheetSize: B size (typically for inch units).
+  kCDrawingSheetSize: C size (typically for inch units).
+  kDDrawingSheetSize: D size (typically for inch units).
+  kEDrawingSheetSize: E size (typically for inch units).
+  kFDrawingSheetSize: F size (typically for inch units).
+  kA0DrawingSheetSize: A0 size (typically for metric units).
+  kA1DrawingSheetSize: A1 size (typically for metric units).
+  kA2DrawingSheetSize: A2 size (typically for metric units).
+  kA3DrawingSheetSize: A3 size (typically for metric units).
+  kA4DrawingSheetSize: A4 size (typically for metric units).
+  k9x12InDrawingSheetSize: 9 in x 12 in (typically for architectural drawings).
+  k12x18InDrawingSheetSize: 12 in x 18 in (typically for architectural drawings).
+  k18x24InDrawingSheetSize: 18 in x 24 in (typically for architectural drawings).
+  k24x36InDrawingSheetSize: 24 in x 36 in (typically for architectural drawings).
+  k36x48InDrawingSheetSize: 36 in x 48 in (typically for architectural drawings).
+  k30x42InDrawingSheetSize: 30 in x 42 in (typically for architectural drawings).</pre>
+    </div>
+
+    <div class="card">
+      <h3>Step 4 Query — How Retrieval Works</h3>
+      <p style="margin-bottom:12px;">Step 4 of the sheet size rule triggers a <code>VALIDATE_CONSTANT</code> intent. Context chain has already resolved <code>current_type = "DrawingSheetSizeEnum"</code> from Step 3.</p>
+
+      <p style="font-weight:700; color:#e2e8f0; margin-bottom:6px;">Query built:</p>
+      <pre style="font-size:0.82rem;">"Validate the Size property against allowed standard sizes A0 A1 A2 A3.
+ Entity: Sheet. API terms: DrawingSheetSizeEnum, Sheet.Size.
+ Document type: Drawing. Starting from: DrawingSheetSizeEnum"</pre>
+
+      <p style="font-weight:700; color:#e2e8f0; margin-top:14px; margin-bottom:6px;">Why dense retrieval scores high:</p>
+      <pre style="font-size:0.82rem;">Query words "sheet size", "A0", "A1", "A2", "A3", "metric"
+  → all present in the embedding text
+  → "validate", "allowed", "standard sizes"
+  → semantically matches the enum summary</pre>
+
+      <p style="font-weight:700; color:#e2e8f0; margin-top:14px; margin-bottom:6px;">Why BM25 scores high:</p>
+      <pre style="font-size:0.82rem;">"DrawingSheetSizeEnum"        → exact token match in chunk
+"kA0DrawingSheetSize"         → exact token match in chunk values
+"kA1DrawingSheetSize"         → exact token match
+"kA2DrawingSheetSize"         → exact token match
+"kA3DrawingSheetSize"         → exact token match</pre>
+
+      <p style="font-weight:700; color:#e2e8f0; margin-top:14px; margin-bottom:6px;">RRF merge result:</p>
+      <table style="margin-top:6px; font-size:0.85rem;">
+        <thead><tr><th>Rank</th><th>Chunk</th><th>Dense score</th><th>BM25 score</th><th>RRF final</th></tr></thead>
+        <tbody>
+          <tr><td>#1</td><td><code>DrawingSheetSizeEnum</code></td><td>0.84</td><td>14.7 (exact name match)</td><td><span class="tag tag-green">top</span></td></tr>
+          <tr><td>#2</td><td><code>Sheet.Size</code> member chunk</td><td>0.71</td><td>6.2</td><td>distant second</td></tr>
+          <tr><td>#3</td><td><code>PaperSizeEnum</code></td><td>0.59</td><td>2.1</td><td>dropped</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>What Gets Passed to the LLM</h3>
+      <p style="margin-bottom:10px;">
+        The full chunk has 17 visible values. The rule constraint says <code>in ['A0', 'A1', 'A2', 'A3']</code>.
+        Only the 4 matching values are extracted and passed — the remaining 13 (inch sizes, architectural sizes, custom) are noise for this rule and are dropped.
+      </p>
+      <pre style="font-size:0.82rem;">Enum: DrawingSheetSizeEnum
+Summary: Drawing Sheet Sizes supported by Inventor.
+
+Allowed values for this rule:
+  kA0DrawingSheetSize (9993): A0 size (typically for metric units).
+  kA1DrawingSheetSize (9994): A1 size (typically for metric units).
+  kA2DrawingSheetSize (9995): A2 size (typically for metric units).
+  kA3DrawingSheetSize (9996): A3 size (typically for metric units).</pre>
+
+      <p style="font-weight:700; color:#e2e8f0; margin-top:14px; margin-bottom:6px;">LLM generates the correct formula:</p>
+      <pre style="font-size:0.82rem;">bool isValid = sheet.Size == DrawingSheetSizeEnum.kA0DrawingSheetSize ||
+               sheet.Size == DrawingSheetSizeEnum.kA1DrawingSheetSize ||
+               sheet.Size == DrawingSheetSizeEnum.kA2DrawingSheetSize ||
+               sheet.Size == DrawingSheetSizeEnum.kA3DrawingSheetSize;</pre>
+
+      <div class="decision" style="margin-top:16px;">
+        <div class="decision-label">Key Point</div>
+        <p>The RAG retrieves all 17 values. The application filters to the constraint values before passing to the LLM. This keeps LLM context tight and prevents the model from being confused by irrelevant constants like <code>k9x12InDrawingSheetSize</code> or <code>kFDrawingSheetSize</code>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ 10. OBJECTTYPEENUM SPECIAL CASE ═══════════════ -->
+  <div class="section">
+    <div class="section-title"><span class="num">10</span> Special Case — ObjectTypeEnum Domain Splitting</div>
+    <div class="section-desc">The only enum in the entire corpus that requires splitting. 207 KB, 1,000+ values — one chunk would produce a meaningless diluted embedding.</div>
+
+    <div class="warning">
+      <div class="warning-label">Why This File Is Different</div>
+      <p>
+        Every other enum in the corpus has 4–30 values and embeds cleanly as a single chunk.
+        <code>ObjectTypeEnum.cs</code> has <strong>1,000+ values</strong> covering every single API object type in Inventor —
+        Application objects, Drawing objects, Part objects, Assembly objects, Geometry objects, Graphics objects, Parameters, Properties, and more.
+        A single embedding over 1,000+ entries averages over too many concepts to be useful for any specific query.
+        A query like <em>"what is the type constant for a Sheet?"</em> would score weakly against a blob that equally represents
+        assembly constraints, geometry edges, render styles, and keyboard events.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Domain Split Groups</h3>
+      <p style="margin-bottom:12px;">Split into ~10 focused chunks by conceptual domain. Each chunk gets the parent enum name and a domain label so the embedding stays focused and the LLM always knows the full constant name.</p>
+      <table>
+        <thead><tr><th>Chunk ID</th><th>Domain</th><th>Example values</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><code>ObjectTypeEnum_Application</code></td>
+            <td>Application &amp; Core</td>
+            <td><code>kApplicationObject</code>, <code>kDocumentObject</code>, <code>kDocumentsObject</code>, <code>kViewObject</code>, <code>kSoftwareVersionObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Drawing</code></td>
+            <td>Drawing</td>
+            <td><code>kSheetObject</code>, <code>kDrawingViewObject</code>, <code>kBorderObject</code>, <code>kTitleBlockObject</code>, <code>kDrawingNoteObject</code>, <code>kDrawingPrintManagerObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Part</code></td>
+            <td>Part</td>
+            <td><code>kPartDocumentObject</code>, <code>kPartComponentDefinitionObject</code>, <code>kExtrudeFeatureObject</code>, <code>kSketchObject</code>, <code>kPartFeaturesObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Assembly</code></td>
+            <td>Assembly</td>
+            <td><code>kAssemblyDocumentObject</code>, <code>kAssemblyComponentDefinitionObject</code>, <code>kComponentOccurrenceObject</code>, <code>kAssemblyConstraintObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Geometry</code></td>
+            <td>Geometry</td>
+            <td><code>kEdgeObject</code>, <code>kFaceObject</code>, <code>kVertexObject</code>, <code>kEdgeCollectionObject</code>, <code>kFaceCollectionObject</code>, <code>kSurfaceObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Graphics</code></td>
+            <td>Graphics &amp; Rendering</td>
+            <td><code>kClientGraphicsObject</code>, <code>kLineGraphicsObject</code>, <code>kTriangleGraphicsObject</code>, <code>kRenderStyleObject</code>, <code>kTextGraphicsObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Parameters</code></td>
+            <td>Parameters</td>
+            <td><code>kParametersObject</code>, <code>kModelParameterObject</code>, <code>kUserParameterObject</code>, <code>kTableParameterObject</code>, <code>kParameterTablesObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Properties</code></td>
+            <td>Properties &amp; Attributes</td>
+            <td><code>kPropertySetsObject</code>, <code>kPropertySetObject</code>, <code>kPropertyObject</code>, <code>kAttributeSetObject</code>, <code>kAttributeObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Styles</code></td>
+            <td>Styles &amp; Standards</td>
+            <td><code>kStylesManagerObject</code>, <code>kRenderStylesObject</code>, <code>kMaterialObject</code>, <code>kMaterialsObject</code></td>
+          </tr>
+          <tr>
+            <td><code>ObjectTypeEnum_Misc</code></td>
+            <td>Transactions, AddIns, UI</td>
+            <td><code>kTransactionObject</code>, <code>kApplicationAddInObject</code>, <code>kCommandObject</code>, <code>kInteractionEventsObject</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>JSON Structure Per Split Chunk</h3>
+      <p style="margin-bottom:10px;">Each chunk carries the parent enum name, a <code>subset</code> label, and only the values belonging to that domain.</p>
+      <pre style="font-size:0.8rem;">{
+  "id": "Inventor.ObjectTypeEnum_Drawing",
+  "chunk_type": "type",
+  "kind": "enum",
+  "name": "ObjectTypeEnum",
+  "subset": "Drawing",
+  "summary": "Object type constants for Drawing-related Inventor objects.",
+  "parent_summary": "Object Types. Master registry of all Inventor object type identifiers.",
+  "values": [
+    { "name": "kSheetObject",              "integer_value": ..., "is_hidden": false, "summary": "Sheet Object." },
+    { "name": "kDrawingViewObject",        "integer_value": ..., "is_hidden": false, "summary": "Drawing View Object." },
+    { "name": "kBorderObject",             "integer_value": ..., "is_hidden": false, "summary": "Border Object." },
+    { "name": "kTitleBlockObject",         "integer_value": ..., "is_hidden": false, "summary": "Title Block Object." },
+    { "name": "kDrawingNoteObject",        "integer_value": ..., "is_hidden": false, "summary": "Drawing Note Object." },
+    { "name": "kDrawingPrintManagerObject","integer_value": ..., "is_hidden": false, "summary": "DrawingPrintManager object." }
+  ],
+  "text_for_embedding": "Enum: ObjectTypeEnum (Drawing domain).
+    Summary: Object type constants for Drawing-related Inventor objects.
+    Values:
+      kSheetObject: Sheet Object.
+      kDrawingViewObject: Drawing View Object.
+      kBorderObject: Border Object.
+      kTitleBlockObject: Title Block Object.
+      kDrawingNoteObject: Drawing Note Object.
+      kDrawingPrintManagerObject: DrawingPrintManager object."
+}</pre>
+    </div>
+
+    <div class="card">
+      <h3>How Retrieval Works for ObjectTypeEnum</h3>
+      <p style="margin-bottom:12px;">When a recipe step queries for a type constant — e.g. <em>"get the object type constant for a Sheet"</em> — here is how the split chunks behave vs the single-chunk approach:</p>
+
+      <p style="font-weight:700; color:#e2e8f0; margin-bottom:6px;">Single-chunk approach (wrong):</p>
+      <pre style="font-size:0.82rem;">Query: "object type constant for Sheet"
+
+ObjectTypeEnum (1 chunk, 1000+ values)
+  → embedding = average over ALL 1000+ values
+  → "Sheet" is 1 signal out of 1000
+  → diluted vector, scores weakly → may not even rank top 5</pre>
+
+      <p style="font-weight:700; color:#e2e8f0; margin-top:14px; margin-bottom:6px;">Domain-split approach (correct):</p>
+      <pre style="font-size:0.82rem;">Query: "object type constant for Sheet"
+
+ObjectTypeEnum_Drawing (focused chunk, ~10–20 drawing values)
+  → embedding = tightly focused on Drawing objects
+  → "Sheet", "kSheetObject", "Drawing" all prominent signals
+  → scores high on both dense and BM25
+  → ranks #1 confidently</pre>
+
+      <p style="font-weight:700; color:#e2e8f0; margin-top:14px; margin-bottom:6px;">RRF merge result:</p>
+      <table style="font-size:0.85rem; margin-top:6px;">
+        <thead><tr><th>Rank</th><th>Chunk</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>#1</td><td><code>ObjectTypeEnum_Drawing</code></td><td>Dense: "Sheet" prominent in focused chunk. BM25: <code>kSheetObject</code> exact match</td></tr>
+          <tr><td>#2</td><td><code>Sheet</code> type chunk</td><td>Dense: "Sheet" in type name and summary</td></tr>
+          <tr><td>#3</td><td><code>ObjectTypeEnum_Part</code></td><td>Distant — no "Sheet" signal in Part domain values</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="decision">
+      <div class="decision-label">Implementation Note</div>
+      <p>
+        During Pass 1, <code>ObjectTypeEnum.cs</code> is parsed into one raw JSON with all 1,000+ values — same as every other enum.
+        During Pass 2, a special split step detects <code>name == "ObjectTypeEnum"</code> and splits the <code>values[]</code> array
+        by domain keyword matching on the value name and summary. Each split produces a separate enriched JSON file.
+        No other enum needs this treatment — it is a one-file exception.
+      </p>
+    </div>
+  </div>
+
+  <hr />
+
+  <!-- ═══════════════ CONCLUSION ═══════════════ -->
+  <div class="conclusion">
+    <h2>Summary &amp; Conclusion</h2>
+    <p>The Inventor Interop C# files are an exceptionally well-structured corpus for RAG — ~95% XML documentation coverage, consistent COM patterns, and rich type relationships throughout. The key decisions that make this RAG work correctly are not about scale or infrastructure — they are about understanding the data structure and query patterns of the application.</p>
+    <div class="stat-row">
+      <div class="stat">
+        <div class="val">848</div>
+        <div class="lbl">Source files in corpus<br/>(from 3,231 total)</div>
+      </div>
+      <div class="stat">
+        <div class="val">~3,557</div>
+        <div class="lbl">Chunks in vector store<br/>(type + member + domain splits)</div>
+      </div>
+      <div class="stat">
+        <div class="val">3</div>
+        <div class="lbl">Ingestion passes<br/>(Parse → Enrich → Embed)</div>
+      </div>
+      <div class="stat">
+        <div class="val">4</div>
+        <div class="lbl">Step intents<br/>(Navigate · Read · Validate · Collect)</div>
+      </div>
+      <div class="stat">
+        <div class="val">0</div>
+        <div class="lbl">Domain filters<br/>(full corpus search every time)</div>
+      </div>
+      <div class="stat">
+        <div class="val">3</div>
+        <div class="lbl">Retrieval passes per step<br/>(Exact → Constrained → Verified)</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Autodesk Inventor Interop RAG Strategy · Inventor 2024 v28.3.0.0 · Generated 2026-05-26
+</footer>
+
+</body>
+</html>

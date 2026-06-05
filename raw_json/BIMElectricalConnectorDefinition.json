@@ -1,0 +1,295 @@
+{
+  "name": "BIMElectricalConnectorDefinition",
+  "kind": "interface",
+  "file": "BIMElectricalConnectorDefinition.cs",
+  "summary": "BIMElectricalConnectorDefinition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "BIMConnector",
+      "is_readonly": true,
+      "summary": "Property that returns the parent BIMConnector that this definition is associated with.&amp;nbsp;If the definition was created using one of the Create methods this property will return Nothing since the definition isn’t associated with a connector yet."
+    },
+    {
+      "kind": "property",
+      "name": "ConnectorShape",
+      "return_type": "BIMConnectorShapeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that specifies the shape of the connector.&amp;nbsp;To change the shape, use the SetShape method."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Read-only property that indicates the direction of the connection.&amp;nbsp;This property will return Nothing in the case where a valid set of referenced geometries have not yet been defined."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the geometry that defines the shape of the connection.&amp;nbsp;The returned collection is independent of the connector and any changes made to the contents of the collection will not affect the connector.&amp;nbsp;To change the geometry or the shape of the connector use the SetShape method."
+    },
+    {
+      "kind": "method",
+      "name": "ReverseDirection",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that will reverse the direction of the connection."
+    },
+    {
+      "kind": "method",
+      "name": "SetShape",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        },
+        {
+          "type": "BIMConnectorShapeEnum",
+          "name": "ConnectorShape"
+        }
+      ],
+      "summary": "Method that used to set the shape of the connector."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the origin of the connector."
+    },
+    {
+      "kind": "property",
+      "name": "ApparentLoad",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the apparent load associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "ApparentLoadPhase1",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the phase 1 apparent load associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "ApparentLoadPhase2",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the phase 2 apparent load associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "ApparentLoadPhase3",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the phase 3 apparent load associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the description of this connector."
+    },
+    {
+      "kind": "property",
+      "name": "HasMotor",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether or not there is a motor associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "LoadClassification",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the load classification associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "NumberOfPoles",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of poles associated with this connector.&amp;nbsp;Valid values are 1, 2, or 3."
+    },
+    {
+      "kind": "property",
+      "name": "PowerFactor",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the power factor associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "PowerFactorState",
+      "return_type": "BIMElectricalPowerFactorStateEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the power factor associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "SystemType",
+      "return_type": "BIMElectricalSystemTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies the system type for this connector."
+    },
+    {
+      "kind": "property",
+      "name": "Voltage",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the voltage associated with this connector.&amp;nbsp;The units of voltage is the Volt."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeApparentLoadAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the apparent load as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ApparentLoadParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the apparent load with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeApparentLoadPhase1AsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the apparent load phase 1 as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ApparentLoadPhase1Parameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the apparent load phase 1 with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeApparentLoadPhase2AsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the apparent load phase 2 as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ApparentLoadPhase2Parameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the apparent load phase 2 with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeApparentLoadPhase3AsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the apparent load phase 3 as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ApparentLoadPhase3Parameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the apparent load phase 3 with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeNumberOfPolesAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the number of poles as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "NumberOfPolesParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of poles with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeVoltageAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the voltage as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "VoltageParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the voltage with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeLoadClassificationAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the load classification as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "LoadClassificationParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the load classification with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeHasMotorAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the HasMotor as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "HasMotorParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the HasMotor with Boolean value or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposePowerFactorAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the power factor as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "PowerFactorParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the power factor with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeDescriptionAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the description as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "DescriptionParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the description with expression or parameter."
+    }
+  ]
+}

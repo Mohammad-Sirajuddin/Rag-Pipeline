@@ -1,0 +1,52 @@
+{
+  "name": "EdgeUseDefinitions",
+  "kind": "interface",
+  "file": "EdgeUseDefinitions.cs",
+  "summary": "The EdgeUseDefinitions collection object provides access to existing EdgeUseDefinition objects, and allows creation of new EdgeUseDefinition objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "EdgeUseDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "EdgeUseDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeDefinition",
+          "name": "EdgeDefinition"
+        },
+        {
+          "type": "bool",
+          "name": "IsOpposedToEdge"
+        }
+      ],
+      "summary": "Method that creates a new EdgeUseDefinition within the associated EdgeLoopDefinition."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "type_name": "UserCoordinateSystemDefinition",
+  "kind": "interface",
+  "summary": "The UserCoordinateSystemDefinition object represents the information that defines a coordinate system. You can use this object as input to the UserCoordinateSystems.Add method to create the actual coordinate system.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->PartDocument",
+    "ComponentDefinition->PartComponentDefinition",
+    "UserCoordinateSystems->UserCoordinateSystems",
+    "CreateDefinition->UserCoordinateSystemDefinition"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "UserCoordinateSystemDefinition::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface UserCoordinateSystemDefinition. The UserCoordinateSystemDefinition object represents the information that defines a coordinate system. You can use this object as input to the UserCoordinateSystems.Add method to create the actual coordinate system. Properties: DefinitionType, Parent, Transformation. Methods: GetByThreePoints, SetByThreePoints. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.",
+      "metadata": {
+        "type_name": "UserCoordinateSystemDefinition",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "UserCoordinateSystemDefinition::DefinitionType",
+      "chunk_type": "member",
+      "text_for_embedding": "Property DefinitionType on UserCoordinateSystemDefinition. Returns UCSDefinitionTypeEnum. Read-only.  Property that returns how the inputs for the coordinate system are defined. This can return either kTransformationDefinitionType or kThreePointsDefinitionType.",
+      "metadata": {
+        "type_name": "UserCoordinateSystemDefinition",
+        "member_name": "DefinitionType",
+        "member_kind": "property",
+        "return_type": "UCSDefinitionTypeEnum",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "UserCoordinateSystemDefinition.DefinitionType: UCSDefinitionTypeEnum [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.DefinitionType",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.DefinitionType",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "UserCoordinateSystemDefinition::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on UserCoordinateSystemDefinition. Returns UserCoordinateSystem. Read-only.  Property that returns the parent UserCoordinateSystem of this definition. In the case where this is a newly created UserCoordinateSystemDefinition object, this property will return Nothing because there is not a logical parent for the object.",
+      "metadata": {
+        "type_name": "UserCoordinateSystemDefinition",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "UserCoordinateSystem",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "UserCoordinateSystemDefinition.Parent: UserCoordinateSystem [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.Parent",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.Parent",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "UserCoordinateSystemDefinition::Transformation",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Transformation on UserCoordinateSystemDefinition. Returns Matrix. Read-write.  Gets and puts the transformation matrix.",
+      "metadata": {
+        "type_name": "UserCoordinateSystemDefinition",
+        "member_name": "Transformation",
+        "member_kind": "property",
+        "return_type": "Matrix",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "UserCoordinateSystemDefinition.Transformation: Matrix [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.Transformation",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.Transformation",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "UserCoordinateSystemDefinition::GetByThreePoints",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetByThreePoints on UserCoordinateSystemDefinition. Returns void. Parameters: object Origin, object XDirectionPoint, object YDirectionPoint. Method that gets the inputs that fully define the coordinate system. The objects returned will be Nothing if the coordinate system was not parametrically defined (i.e. if the DefinitionType property returns kTransformationDefinitionType). This method returns a failure in assembly documents.",
+      "metadata": {
+        "type_name": "UserCoordinateSystemDefinition",
+        "member_name": "GetByThreePoints",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "UserCoordinateSystemDefinition.GetByThreePoints(object Origin, object XDirectionPoint, object YDirectionPoint): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.GetByThreePoints",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.GetByThreePoints",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "UserCoordinateSystemDefinition::SetByThreePoints",
+      "chunk_type": "member",
+      "text_for_embedding": "Method SetByThreePoints on UserCoordinateSystemDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Origin, [MarshalAs(UnmanagedType.IDispatch), object XDirectionPoint, [MarshalAs(UnmanagedType.IDispatch), object YDirectionPoint. Method that sets the inputs that fully define the coordinate system. This method returns a failure in assembly documents.",
+      "metadata": {
+        "type_name": "UserCoordinateSystemDefinition",
+        "member_name": "SetByThreePoints",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "UserCoordinateSystemDefinition.SetByThreePoints([MarshalAs(UnmanagedType.IDispatch), object Origin, [MarshalAs(UnmanagedType.IDispatch), object XDirectionPoint, [MarshalAs(UnmanagedType.IDispatch), object YDirectionPoint): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.SetByThreePoints",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > UserCoordinateSystems->UserCoordinateSystems > CreateDefinition->UserCoordinateSystemDefinition.SetByThreePoints",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "6"
+      }
+    }
+  ]
+}

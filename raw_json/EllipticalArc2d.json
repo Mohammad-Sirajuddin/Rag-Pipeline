@@ -1,0 +1,191 @@
+{
+  "name": "EllipticalArc2d",
+  "kind": "interface",
+  "file": "EllipticalArc2d.cs",
+  "summary": "The EllipticalArc2d object. The object created is a transient mathematical object and is not displayed graphically.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetEllipticalArcData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "MinorRadius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Get the data defining this elliptical arc."
+    },
+    {
+      "kind": "method",
+      "name": "PutEllipticalArcData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "MinorRadius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Method that sets the data defining this elliptical arc."
+    },
+    {
+      "kind": "property",
+      "name": "Center",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Specifies the center point for the arc."
+    },
+    {
+      "kind": "property",
+      "name": "MajorAxis",
+      "return_type": "UnitVector2d",
+      "is_readonly": false,
+      "summary": "Specifies the major axis for the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "MajorRadius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the major radius for the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "MinorRadius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the minor radius for the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "StartAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the start angle for the arc."
+    },
+    {
+      "kind": "property",
+      "name": "SweepAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the sweep angle from the start angle for the arc."
+    },
+    {
+      "kind": "property",
+      "name": "StartPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Gets the start point for the arc."
+    },
+    {
+      "kind": "property",
+      "name": "EndPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Gets the end point for the arc."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the Curve2DEvaluator for the arc."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "EllipticalArc2d",
+      "params": [],
+      "summary": "Creates a copy of this EllipticalArc2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original EllipticalArc2d object."
+    }
+  ]
+}

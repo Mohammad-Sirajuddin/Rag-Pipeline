@@ -1,0 +1,93 @@
+{
+  "name": "Circle2d",
+  "kind": "interface",
+  "file": "Circle2d.cs",
+  "summary": "The mathematical Circle2d object - one of the transient objects.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetCircleData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Get the data defining this circle."
+    },
+    {
+      "kind": "method",
+      "name": "PutCircleData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that sets the data defining this circle."
+    },
+    {
+      "kind": "property",
+      "name": "Center",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "The center of the 2D circle."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "The radius of the 2D circle."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the Curve2dEvaluator for this circle."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Circle2d",
+      "params": [],
+      "summary": "Creates a copy of this Circle2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Circle2d object."
+    }
+  ]
+}

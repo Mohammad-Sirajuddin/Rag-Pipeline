@@ -1,0 +1,71 @@
+{
+  "name": "LanguageTools",
+  "kind": "interface",
+  "file": "LanguageTools.cs",
+  "summary": "The LanguageTools object provides a means of determining the logical boolean value of iPart/iComponent table strings.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetiComponentStringValue",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "iComponentString"
+        }
+      ],
+      "summary": "Method that returns the logical value of the input iComponent string. For instance, if the input string is 'Include', a value of True is returned. The input string can be in any of the supported localized languages."
+    },
+    {
+      "kind": "method",
+      "name": "_IsValidMasterModelState",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "MasterName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IsValidPrimaryModelState",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PrimaryName"
+        }
+      ],
+      "summary": "Method that returns whether the input primary model state string is valid or not. The input primary model state string can be in any language that Inventor supports."
+    },
+    {
+      "kind": "property",
+      "name": "_CurrentMasterModelStateString",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CurrentPrimaryModelStateString",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the primary ModelState string in current language."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "FilletFullRoundSet",
+  "kind": "interface",
+  "file": "FilletFullRoundSet.cs",
+  "summary": "The FilletFullRoundSet object provides access to the inputs used to create a full round fillet feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "SideFacesOne",
+      "return_type": "FaceCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the first set of side faces for the full round fillet feature."
+    },
+    {
+      "kind": "property",
+      "name": "CenterFaces",
+      "return_type": "FaceCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the center faces for the full round fillet feature."
+    },
+    {
+      "kind": "property",
+      "name": "SideFacesTwo",
+      "return_type": "FaceCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the second set of side faces for the full round fillet feature."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeTangentFaces",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether to include faces that are tangential to the faces specified in the SideFacesOne, CenterFaces and SideFacesTwo properties for the fillet creation."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "HoleTableRow",
+  "kind": "interface",
+  "file": "HoleTableRow.cs",
+  "summary": "The HoleTableRow object defines a row within the hole table, including the row height.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "HoleTable",
+      "is_readonly": true,
+      "summary": "Property that returns the parent HoleTable."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "HoleTableCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the height of the HoleTable row."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTag",
+      "return_type": "HoleTag",
+      "is_readonly": true,
+      "summary": "Property that returns the hole tag associated with this hole in the table."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the HoleTableRow and the associated hole tag."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedHole",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the hole associated with this row."
+    }
+  ]
+}

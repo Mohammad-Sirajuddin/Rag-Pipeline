@@ -1,0 +1,58 @@
+{
+  "name": "ContentTreeViewNode",
+  "kind": "interface",
+  "file": "ContentTreeViewNode.cs",
+  "summary": "The ContentTreeViewNode object represents nodes within the Content Center tree structure.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ChildNodes",
+      "return_type": "ContentTreeViewNodesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns a collection containing the child ContentTreeViewNode objects of this node."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the display name of this node. This is the name that the end-user sees and is localized for different languages."
+    },
+    {
+      "kind": "property",
+      "name": "Families",
+      "return_type": "ContentFamiliesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the set of families associated with this node. The collection returned may have a count of zero indicating there aren't any families associated with this node."
+    },
+    {
+      "kind": "property",
+      "name": "FullTreeViewPath",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that provides the full path in the tree view for this node. For example, this can return 'Fasteners:Bolts:Countersunk:Oval Countersunk Head Metric Machine Screws' where a colon is used as the delimiter."
+    },
+    {
+      "kind": "property",
+      "name": "Icon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": true,
+      "summary": "Property that returns the icon used for this node."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of this node. This will be consistent regardless of the language version of Inventor."
+    },
+    {
+      "kind": "property",
+      "name": "ParentNode",
+      "return_type": "ContentTreeViewNode",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ContentTreeViewNode object. This property will return Nothing for the top node."
+    }
+  ]
+}

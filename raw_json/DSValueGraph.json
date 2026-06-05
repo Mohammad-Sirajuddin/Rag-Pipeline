@@ -1,0 +1,100 @@
+{
+  "name": "DSValueGraph",
+  "kind": "interface",
+  "file": "DSValueGraph.cs",
+  "summary": "The DSValueGraph object represents the graph that defines a value at various time steps.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetSegmentInterpolationType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "SegmentIndex"
+        },
+        {
+          "type": "DSGraphInterpolationTypeEnum",
+          "name": "InterpolationType"
+        },
+        {
+          "type": "NameValueMap",
+          "name": "AdditionalInfo"
+        }
+      ],
+      "summary": "Method that returns the interpolation method used for the specified curve segment.&amp;nbsp;A curve segment is defined as the curve between two of the value points.&amp;nbsp;There are PointCount-1 segments."
+    },
+    {
+      "kind": "method",
+      "name": "GetValueArray",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "TimeValueArray"
+        }
+      ],
+      "summary": "Gets the values in the graph.&amp;nbsp;The array consists of time-value pairs.&amp;nbsp;The unit type of the value will vary depending on the type of value this result represents."
+    },
+    {
+      "kind": "property",
+      "name": "PointCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of points in the graph."
+    },
+    {
+      "kind": "method",
+      "name": "SetSegmentInterpolationType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "SegmentIndex"
+        },
+        {
+          "type": "DSGraphInterpolationTypeEnum",
+          "name": "InterpolationType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "AdditionalInfo"
+        }
+      ],
+      "summary": "Sets the interpolation method used for the specified curve segment.&amp;nbsp;A curve segment is defined as the curve between two of the value points.&amp;nbsp;There are PointCount-1 segments."
+    },
+    {
+      "kind": "method",
+      "name": "SetValueUsingArray",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "TimeValueArray"
+        },
+        {
+          "type": "DSGraphInterpolationTypeEnum",
+          "name": "InterpolationType"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

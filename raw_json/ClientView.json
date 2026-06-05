@@ -1,0 +1,128 @@
+{
+  "name": "ClientView",
+  "kind": "interface",
+  "file": "ClientView.cs",
+  "summary": "The ClientView object represents a view of the document/drawing sheet attached to a user-specified window handle. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ClientViews",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the document object this is a view of."
+    },
+    {
+      "kind": "property",
+      "name": "Camera",
+      "return_type": "Camera",
+      "is_readonly": true,
+      "summary": "Property that returns the camera for the view."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayMode",
+      "return_type": "DisplayModeEnum",
+      "is_readonly": false,
+      "summary": "Rendering mode of view (shaded, hidden, hidden line)."
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that closes out the graphics context for the view. The hWnd is not affected."
+    },
+    {
+      "kind": "method",
+      "name": "Update",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Interactive"
+        }
+      ],
+      "summary": "Method that redraws the view."
+    },
+    {
+      "kind": "property",
+      "name": "HWND",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the hWnd (the handle assigned by Windows to the current window) of the view."
+    },
+    {
+      "kind": "property",
+      "name": "BackgroundDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Animate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "TargetTransform"
+        },
+        {
+          "type": "int",
+          "name": "NumberOfTransitions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetSubsetExtents",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Top"
+        },
+        {
+          "type": "int",
+          "name": "Left"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        }
+      ],
+      "summary": "Method that returns the extents of the client view within its assigned hWnd."
+    },
+    {
+      "kind": "property",
+      "name": "GroundShadow",
+      "return_type": "GroundShadowEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the ground shadow setting on the view!/s window."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayScaleFactor",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

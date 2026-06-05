@@ -1,0 +1,76 @@
+{
+  "name": "PublicationTweakPath",
+  "kind": "interface",
+  "file": "PublicationTweakPath.cs",
+  "summary": "PublicationTweakPath object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PublicationTweak",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Delete this object."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the publication tweak path is visible or not."
+    },
+    {
+      "kind": "property",
+      "name": "TrailSegments",
+      "return_type": "PublicationTrailSegmentsEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationTrailSegmentsEnumerator collection object."
+    },
+    {
+      "kind": "property",
+      "name": "PublicationComponent",
+      "return_type": "PublicationComponent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationComponent object this path is associative with."
+    },
+    {
+      "kind": "method",
+      "name": "SetTimeRange",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "StartTime"
+        },
+        {
+          "type": "double",
+          "name": "EndTime"
+        }
+      ],
+      "summary": "Method that sets start time and end time of the publication tweak path."
+    },
+    {
+      "kind": "method",
+      "name": "GetTimeRange",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "StartTime"
+        },
+        {
+          "type": "double",
+          "name": "EndTime"
+        }
+      ],
+      "summary": "Method that gets start time and end time of the publication tweak path."
+    }
+  ]
+}

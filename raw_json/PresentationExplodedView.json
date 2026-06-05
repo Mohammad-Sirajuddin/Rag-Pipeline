@@ -1,0 +1,255 @@
+{
+  "name": "PresentationExplodedView",
+  "kind": "interface",
+  "file": "PresentationExplodedView.cs",
+  "summary": "The PresentationExplodedView object represents an exploded view within a presentation document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name of the exploded view."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that activates the exploded view."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the exploded view."
+    },
+    {
+      "kind": "method",
+      "name": "GetTransform",
+      "return_type": "Matrix",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": "Method that returns the transform of a particular occurrence within the exploded view."
+    },
+    {
+      "kind": "method",
+      "name": "GetVisibility",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": "Method that returns the visibility of a particular occurrence or the entire document within the exploded view."
+    },
+    {
+      "kind": "method",
+      "name": "SetVisibility",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Occurrence"
+        },
+        {
+          "type": "bool",
+          "name": "Visible"
+        }
+      ],
+      "summary": "Object to set the visibility state of."
+    },
+    {
+      "kind": "method",
+      "name": "GetRenderStyle",
+      "return_type": "RenderStyle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetRenderStyle",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Occurrence"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RenderStyle",
+          "name": "RenderStyle"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_Trails",
+      "return_type": "TrailsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_Appearance",
+      "return_type": "Asset",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_Appearance",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Asset",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_AppearanceSourceType",
+      "return_type": "AppearanceSourceTypeEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_AppearanceSourceType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "AppearanceSourceTypeEnum",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Tasks",
+      "return_type": "PresentationTasks",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetAnimationParams",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Intervals"
+        },
+        {
+          "type": "int",
+          "name": "Repetitions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SavedCamera",
+      "return_type": "Camera",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

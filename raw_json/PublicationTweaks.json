@@ -1,0 +1,291 @@
+{
+  "name": "PublicationTweaks",
+  "kind": "interface",
+  "file": "PublicationTweaks.cs",
+  "summary": "PublicationTweaks collection object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PublicationTweak",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PublicationTweak",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PublicationTweakDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that adds a new PublicationTweak object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateTweakDefinition",
+      "return_type": "PublicationTweakDefinition",
+      "params": [
+        {
+          "type": "TweakTypeEnum",
+          "name": "TweakType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PublicationComponents"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DirectionOrAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RotationAngle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Transform"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DisplayTrails"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartTime"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndTime"
+        }
+      ],
+      "summary": "Method that creates a PublicationTweakDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "StartToMonitorTriadOriginSelection",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that starts to monitor the selection in an interaction events for triad origin."
+    },
+    {
+      "kind": "method",
+      "name": "EndToMonitorTriadOriginSelection",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that ends to monitor the selection in an interaction events for triad origin."
+    },
+    {
+      "kind": "property",
+      "name": "TriadOrigin",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets Origin Geometry Intent."
+    },
+    {
+      "kind": "property",
+      "name": "TriadAlignment",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets Alignment Geometry."
+    },
+    {
+      "kind": "property",
+      "name": "TriadMatrix",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Read-Only property that get triad matrix."
+    },
+    {
+      "kind": "property",
+      "name": "HasSelectedComponent",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether there is selected component."
+    },
+    {
+      "kind": "property",
+      "name": "SelectTriadOrigin",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets to select origin."
+    },
+    {
+      "kind": "property",
+      "name": "SelectTriadAlignment",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets to select alignment."
+    },
+    {
+      "kind": "property",
+      "name": "Local",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets Local/World."
+    },
+    {
+      "kind": "property",
+      "name": "SelectTrailAnchor",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets to select trail anchor."
+    },
+    {
+      "kind": "property",
+      "name": "SelectTrailSegment",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets to select trail segment."
+    },
+    {
+      "kind": "property",
+      "name": "TrailAnchors",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets trail anchor points."
+    },
+    {
+      "kind": "property",
+      "name": "TrailSegments",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets trail segments to delete."
+    },
+    {
+      "kind": "property",
+      "name": "FullTrailOperationMode",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to add or delete the full trail when edit."
+    },
+    {
+      "kind": "property",
+      "name": "SelectTweakPath",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets to select tweak path."
+    },
+    {
+      "kind": "property",
+      "name": "TweakForPreview",
+      "return_type": "PublicationTweak",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets tweak for preview."
+    },
+    {
+      "kind": "method",
+      "name": "ClearTrailInfo",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method to clear the trail info."
+    },
+    {
+      "kind": "method",
+      "name": "Add2",
+      "return_type": "PublicationTweak",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PublicationTweakDefinition",
+          "name": "Definition"
+        },
+        {
+          "type": "bool",
+          "name": "IsBrepUnattached"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

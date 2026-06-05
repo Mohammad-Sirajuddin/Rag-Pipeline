@@ -1,0 +1,70 @@
+{
+  "name": "TestProgram",
+  "kind": "interface",
+  "file": "TestProgram.cs",
+  "summary": "Test Program Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of the test program."
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the description of the test program."
+    },
+    {
+      "kind": "property",
+      "name": "Path",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the full path of the test program."
+    },
+    {
+      "kind": "method",
+      "name": "Run",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TestObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TestInputOutput",
+          "name": "TestIO"
+        },
+        {
+          "type": "bool",
+          "name": "bDebug"
+        }
+      ],
+      "summary": "Runs the test program using the given test object and TestIO object. Setting the debug flag, activates the pane in the debugger and sets a breakpoint."
+    },
+    {
+      "kind": "method",
+      "name": "ActivatePane",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "bDebug"
+        }
+      ],
+      "summary": "Activate the pane in the debugger and optionally set a breakpoint."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "name": "TransactionManager",
+  "kind": "interface",
+  "file": "TransactionManager.cs",
+  "summary": "The TransactionManager object encapsulates all of the transaction-based functionality. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "CommittedTransactions",
+      "return_type": "TransactionsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the collection of all committed transactions currently held by the system. These can be undone in reverse sequence."
+    },
+    {
+      "kind": "property",
+      "name": "UndoneTransactions",
+      "return_type": "TransactionsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the collection of all currently undone transactions. These can be redone in forward sequence."
+    },
+    {
+      "kind": "property",
+      "name": "CurrentTransaction",
+      "return_type": "Transaction",
+      "is_readonly": true,
+      "summary": "Gets the current transaction in progress."
+    },
+    {
+      "kind": "property",
+      "name": "TransactionEvents",
+      "return_type": "TransactionEvents",
+      "is_readonly": true,
+      "summary": "Gets the object that will fire transaction events."
+    },
+    {
+      "kind": "method",
+      "name": "StartTransaction",
+      "return_type": "Transaction",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "Document"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartGlobalTransaction",
+      "return_type": "Transaction",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "Document"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetCheckPoint",
+      "return_type": "CheckPoint",
+      "params": [],
+      "summary": "Sets a bookmark in the current transaction in progress."
+    },
+    {
+      "kind": "method",
+      "name": "UndoTransaction",
+      "return_type": "void",
+      "params": [],
+      "summary": "Undoes the current transaction."
+    },
+    {
+      "kind": "method",
+      "name": "GoToCheckPoint",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CheckPoint",
+          "name": "CheckPoint"
+        }
+      ],
+      "summary": "Aborts back up to the checkpoint specified."
+    },
+    {
+      "kind": "method",
+      "name": "RedoTransaction",
+      "return_type": "void",
+      "params": [],
+      "summary": "Redoes the transaction following the current (if that had been undone)."
+    },
+    {
+      "kind": "method",
+      "name": "_StartUnidentifiedTransaction",
+      "return_type": "Transaction",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartTransactionForDocumentOpen",
+      "return_type": "Transaction",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        }
+      ],
+      "summary": "Start a transaction that wraps a document open or new document operation."
+    },
+    {
+      "kind": "method",
+      "name": "ClearAllTransactions",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that clears all the transactions in the committed and undone stacks. After this method is called a user may no longer Undo/Redo until another transaction is committed. This method fails if an identified transaction is in progress."
+    },
+    {
+      "kind": "method",
+      "name": "StartTransactionWithOptions",
+      "return_type": "Transaction",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "Document"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "EndTransaction",
+      "return_type": "Transaction",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AbortTransaction",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "TransactionPointEnum",
+          "name": "TransactionPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TransactionObject"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

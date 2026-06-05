@@ -1,0 +1,257 @@
+{
+  "type_name": "TitleBlockDefinition",
+  "kind": "interface",
+  "summary": "The TitleBlockDefinition object represents a title block definition.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "TitleBlockDefinitions->TitleBlockDefinitions",
+    "[index]->TitleBlockDefinition"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "TitleBlockDefinition::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface TitleBlockDefinition. The TitleBlockDefinition object represents a title block definition. Properties: Parent, IsReferenced, Sketch, Name, AttributeSets. Methods: Delete, Edit, ExitEdit, CopyTo, GetReferenceKey. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on TitleBlockDefinition. Returns _DrawingDocument. Read-only.  Property returning the parent .",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "_DrawingDocument",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "TitleBlockDefinition.Parent: _DrawingDocument [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Parent",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Parent",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::IsReferenced",
+      "chunk_type": "member",
+      "text_for_embedding": "Property IsReferenced on TitleBlockDefinition. Returns bool. Read-only.  Property that specifies if the title block definition is being referenced or not. A title block definition is referenced whenever it is used on a sheet. A referenced title block definition cannot be deleted.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "IsReferenced",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "TitleBlockDefinition.IsReferenced: bool [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.IsReferenced",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.IsReferenced",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::Delete",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Delete on TitleBlockDefinition. Returns void. Parameters: no parameters. Method that deletes the TitleBlockDefinition object. This method will fail in the case where the definition is being referenced. This can be determined by using the IsReferenced property.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "Delete",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "TitleBlockDefinition.Delete(): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Delete",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Delete",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::Sketch",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Sketch on TitleBlockDefinition. Returns DrawingSketch. Read-only.  Property that returns the sketch associated with the title block definition. The DrawingSketch returned by the Sketch property supports all query functionality but cannot be edited. To edit the contents of a title block definition, use the Edit method. This creates a copy of the title block definition's sketch for edit. The ExitEdit method of the TitleBlockDefinition can then be used to save the edited sketch as the title block definition's sketch.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "Sketch",
+        "member_kind": "property",
+        "return_type": "DrawingSketch",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "TitleBlockDefinition.Sketch: DrawingSketch [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Sketch",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Sketch",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::Name",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Name on TitleBlockDefinition. Returns string. Read-write.  Gets and sets the name of the title block definition.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "Name",
+        "member_kind": "property",
+        "return_type": "string",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "TitleBlockDefinition.Name: string [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Name",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Name",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::Edit",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Edit on TitleBlockDefinition. Returns void. Parameters: DrawingSketch Result. Method that opens a copy of the title block definition's sketch for edit in the Sketch environment. Returns \\Output DrawingSketch created by copying the sketch associated with the title block definition.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "Edit",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "TitleBlockDefinition.Edit(DrawingSketch Result): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Edit",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.Edit",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::ExitEdit",
+      "chunk_type": "member",
+      "text_for_embedding": "Method ExitEdit on TitleBlockDefinition. Returns void. Parameters: bool SaveChanges, [MarshalAs(UnmanagedType.Struct), In, object SaveAsName. Method that closes the currently active sketch (see below for limitations) and depending on the input parameters, replaces the sketch of the title block definition with the edited sketch.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "ExitEdit",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "TitleBlockDefinition.ExitEdit(bool SaveChanges, [MarshalAs(UnmanagedType.Struct), In, object SaveAsName): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.ExitEdit",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.ExitEdit",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "4"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::CopyTo",
+      "chunk_type": "member",
+      "text_for_embedding": "Method CopyTo on TitleBlockDefinition. Returns TitleBlockDefinition. Parameters: [MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument, bool ReplaceExisting.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "CopyTo",
+        "member_kind": "method",
+        "return_type": "TitleBlockDefinition",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "TitleBlockDefinition.CopyTo([MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument, bool ReplaceExisting): TitleBlockDefinition",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.CopyTo",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.CopyTo",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::AttributeSets",
+      "chunk_type": "member",
+      "text_for_embedding": "Property AttributeSets on TitleBlockDefinition. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "AttributeSets",
+        "member_kind": "property",
+        "return_type": "AttributeSets",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "TitleBlockDefinition.AttributeSets: AttributeSets [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.AttributeSets",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.AttributeSets",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "TitleBlockDefinition::GetReferenceKey",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetReferenceKey on TitleBlockDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "metadata": {
+        "type_name": "TitleBlockDefinition",
+        "member_name": "GetReferenceKey",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "TitleBlockDefinition.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.GetReferenceKey",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > TitleBlockDefinitions->TitleBlockDefinitions > [index]->TitleBlockDefinition.GetReferenceKey",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "DragContext",
+  "kind": "interface",
+  "file": "DragContext.cs",
+  "summary": "The DragContext object provides methods that allow a user to move an object similar to the standard Inventor Assembly Drag.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Drag",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ModelPosition"
+        }
+      ],
+      "summary": "Method called to drag a part to the given position. The Point parameter is the current position of the mouse in model space. This is the same as ModelPosition in OnDrag."
+    },
+    {
+      "kind": "method",
+      "name": "StartDrag",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ModelPosition"
+        }
+      ],
+      "summary": "Method called at the beginning of the drag to initialize drag environment. This method must be called before any Drag or TryMove call."
+    },
+    {
+      "kind": "method",
+      "name": "EndDrag",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method called when the drag is finished. Use this call to commit the drag changes."
+    },
+    {
+      "kind": "method",
+      "name": "TryMove",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "NewPosition"
+        }
+      ],
+      "summary": "Method that tries to&amp;nbsp;position the object at the exact location given. Returns false if object could not be placed at the exact transform given."
+    },
+    {
+      "kind": "method",
+      "name": "CancelDrag",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method called when the user wants to cancel the drag operation."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": "ModelDatumProxy",
+  "kind": "interface",
+  "file": "ModelDatumProxy.cs",
+  "summary": "ModelDatumProxy Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Gets the Attribute Sets collection on this object."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "ModelDatumDefinition",
+      "is_readonly": false,
+      "summary": "Gets and sets the ModelDatumDefinition associated with this ModelDatum object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Deletes this object."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Returns the current health status of the model datum."
+    },
+    {
+      "kind": "property",
+      "name": "ModelDatumTargets",
+      "return_type": "ModelDatumTargets",
+      "is_readonly": true,
+      "summary": "Returns a ModelDatumTargets collection object providing access to the existing model datum targets in this model datum."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets or sets the name of this object."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "ModelDatum",
+      "is_readonly": true,
+      "summary": "Use F1 key to display help topic."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Use F1 key to display help topic."
+    }
+  ]
+}

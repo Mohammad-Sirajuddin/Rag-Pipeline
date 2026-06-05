@@ -1,0 +1,199 @@
+{
+  "name": "DerivedPartTransformDef",
+  "kind": "interface",
+  "file": "DerivedPartTransformDef.cs",
+  "summary": "The DerivedPartCoordinateSystemDef object allows you to define the transformation for a derived part, as well as to include and exclude elements from the base part to the part to be derived.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "IncludeAllSurfaces",
+      "return_type": "DerivedComponentOptionEnum",
+      "is_readonly": false,
+      "summary": "Property that defines whether all surfaces are included in the derived part. Valid input for this property is kDerivedIncludeAll, kDerivedExcludeAll, and kDerivedIndividualDefined."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeAllParameters",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that defines whether exported parameters are included in the derived part. This property is initialized to True when the DerivedPartDefinition object is created."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeBody",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "BodyAsSolidBody",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IncludeAll",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes all entities within the derived part component to be set to kDerivedIncludeAll."
+    },
+    {
+      "kind": "method",
+      "name": "ExcludeAll",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes all entities within the derived part component to be set to kDerivedExcludeAll. Description This method should exclude all solids, surfaces, sketches, 3d sketches, sketch blocks, sketch block definitions, workfeatures, parameters and iMate definitions."
+    },
+    {
+      "kind": "property",
+      "name": "Surfaces",
+      "return_type": "DerivedPartEntities",
+      "is_readonly": true,
+      "summary": "Property that gets the collection of surfaces available in the selected part along with the inclusion option for each surface."
+    },
+    {
+      "kind": "property",
+      "name": "iMateDefinitions",
+      "return_type": "DerivedPartEntities",
+      "is_readonly": true,
+      "summary": "Property that gets the collection of iMates available in the selected part along with the inclusion option for each iMate."
+    },
+    {
+      "kind": "property",
+      "name": "Parameters",
+      "return_type": "DerivedPartEntities",
+      "is_readonly": true,
+      "summary": "Property that gets the collection of parameters available in the selected part along with the inclusion option for each parameter."
+    },
+    {
+      "kind": "property",
+      "name": "DeriveStyle",
+      "return_type": "DerivedComponentStyleEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how bodies are derived. Valid options are kDeriveAsSingleBodyWithSeams, kDeriveAsSingleBodyNoSeams, kDeriveAsMultipleBodies and kDeriveAsWorkSurface."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeAllSolids",
+      "return_type": "DerivedComponentOptionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets whether all solids are included in the derived part.&amp;nbsp;Valid input for this property is kDerivedIncludeAll, kDerivedExcludeAll, and kDerivedIndividualDefined."
+    },
+    {
+      "kind": "property",
+      "name": "Solids",
+      "return_type": "DerivedPartEntities",
+      "is_readonly": true,
+      "summary": "Property that gets the collection of solids available in the selected part along with the inclusion option for each solid."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeAlliMateDefinitions",
+      "return_type": "DerivedComponentOptionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets whether all iMates are included in the derived part."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveDesignViewRepresentation",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the name of the active Design View Representation for the derived part. An empty string indicates the Master design view is used.&amp;nbsp;The IsAssociativeDesignView property indicates if an associate link to the design view is created or not."
+    },
+    {
+      "kind": "property",
+      "name": "IsAssociativeDesignView",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if there is an associative link to the specified design view."
+    },
+    {
+      "kind": "property",
+      "name": "ReducedMemoryMode",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the Reduced Memory Mode."
+    },
+    {
+      "kind": "property",
+      "name": "UseColorOverridesFromSource",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ActiveModelState",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets or sets the name of active model state for the derived part."
+    },
+    {
+      "kind": "property",
+      "name": "LinkFaceColorFromSource",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write Boolean property that specifies whether to link face color from source component or not."
+    },
+    {
+      "kind": "property",
+      "name": "LinkSheetMetalStyles",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "LinkSketchFormattingFromSource",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write Boolean property that specifies whether to link sketch formatting from source component or not."
+    },
+    {
+      "kind": "property",
+      "name": "UseOrientedMinimumBoundingBox",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write Boolean property that specifies whether to use the oriented minimum bounding box or orthogonal bounding box for the components that are included as bounding box."
+    },
+    {
+      "kind": "method",
+      "name": "SetTransformation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Transform"
+        },
+        {
+          "type": "bool",
+          "name": "Mirror"
+        }
+      ],
+      "summary": "Method that sets the matrix describing the transform that should be applied to the entities being derived. Operations allowed in the transform are: translation, rotation, non-uniform scale and mirror."
+    },
+    {
+      "kind": "method",
+      "name": "GetTransformation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Matrix",
+          "name": "Transform"
+        },
+        {
+          "type": "bool",
+          "name": "Mirror"
+        }
+      ],
+      "summary": "Method that gets the matrix describing the transform that should be applied to the entities being derived."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "name": "CornerChamferDefinition",
+  "kind": "interface",
+  "file": "CornerChamferDefinition.cs",
+  "summary": "The CornerChamferDefinition object is a utility object used for creating, querying, and editing sheet metal corner chamfer features.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ChamferDefinition",
+      "return_type": "ChamferDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the ChamferDefinition object that defines how the chamfer is defined."
+    },
+    {
+      "kind": "property",
+      "name": "ChamferDefinitionType",
+      "return_type": "ChamferDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating how the chamfer is defined."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "CornerChamferDefinition",
+      "params": [],
+      "summary": "Function that creates a copy of this CornerChamferDefinition object. The copy is independent of any other object and can be edited without affecting anything else. It can then be used as input to either modify an existing corner round or create a new corner round feature."
+    },
+    {
+      "kind": "property",
+      "name": "CornerEdges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Gets the edges used for this corner chamfer."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "CornerChamferFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent CornerChamferFeature object of this CornerChamferDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "SetDistance",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "CornerEdges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        }
+      ],
+      "summary": "Method that changes the way this corner chamfer is defined so that it is defined using an equal distance from the corner."
+    },
+    {
+      "kind": "method",
+      "name": "SetDistanceAndAngle",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "CornerEdges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        }
+      ],
+      "summary": "Method that changes the CornerChamferDefinition object to define a chamfer that is measured by an offset from the corner along one face and then ang chamfer feature where the chamfer is defined by a distance from an edge and an angle from a face."
+    },
+    {
+      "kind": "method",
+      "name": "SetTwoDistances",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "CornerEdge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DistanceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DistanceTwo"
+        }
+      ],
+      "summary": "Method that changes the CornerChamferDefinition object to define a chamfer that is measured by two offset distances."
+    }
+  ]
+}

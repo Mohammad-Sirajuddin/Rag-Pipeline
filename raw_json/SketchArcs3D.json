@@ -1,0 +1,192 @@
+{
+  "name": "SketchArcs3D",
+  "kind": "interface",
+  "file": "SketchArcs3D.cs",
+  "summary": "The SketchArcs3D object provides access to all the sketch arcs ( objects, including bends) in a 3D sketch and provides methods to create additional bends. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchArc3D",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddAsBend",
+      "return_type": "SketchArc3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "LineOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "LineTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BendRadius"
+        }
+      ],
+      "summary": "Method that creates a new bend feature based on the two input lines."
+    },
+    {
+      "kind": "method",
+      "name": "AddByCenterStartEndPoint",
+      "return_type": "SketchArc3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Normal"
+        },
+        {
+          "type": "bool",
+          "name": "CounterClockwise"
+        }
+      ],
+      "summary": "Method that creates a new sketch arc defined by a center point and two points defining the start and end. Method that creates a new sketch arc defined by a center point and two points defining the start and end."
+    },
+    {
+      "kind": "method",
+      "name": "AddByCenterStartSweepAngle",
+      "return_type": "SketchArc3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Normal"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "ReferenceVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Method that creates a new sketch arc using the input point and angles."
+    },
+    {
+      "kind": "method",
+      "name": "AddByThreePoints",
+      "return_type": "SketchArc3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MidPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndPoint"
+        }
+      ],
+      "summary": "Method that creates a new sketch arc that passes through the three input points. All the points must lie on the same plane."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "LineAndPointWorkAxisDef",
+  "kind": "interface",
+  "file": "LineAndPointWorkAxisDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work axis that is along a line and passes through a point.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkAxis",
+      "is_readonly": true,
+      "summary": "Property that returns the parent WorkAxis object."
+    },
+    {
+      "kind": "property",
+      "name": "Line",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the line used to define a work axis that is along a line and passes through a point. This object can be a linear Edge, WorkAxis, SketchLine, or SketchLine3D object."
+    },
+    {
+      "kind": "property",
+      "name": "Point",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the point used to define a work axis that is along a line and passes through a point.. This object can be a vertex, WorkPoint, SketchPoint, or SketchPoint3D object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work axis that is along a line and passes through a point."
+    }
+  ]
+}

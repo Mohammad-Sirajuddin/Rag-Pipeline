@@ -1,0 +1,92 @@
+{
+  "name": "DesignProjects",
+  "kind": "interface",
+  "file": "DesignProjects.cs",
+  "summary": "The DesignProjects collection object provides access to all the existing projects and provides methods to create additional projects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DesignProject",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DesignProject",
+      "params": [
+        {
+          "type": "MultiUserModeEnum",
+          "name": "ProjectType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ProjectPath"
+        }
+      ],
+      "summary": "Method that creates a new DesignProject. The newly created DesignProject is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddExisting",
+      "return_type": "DesignProject",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that adds an existing project file to the list of project files. This is equivalent of browsing to a specific ipj file on disk and choosing it in the Projects editor dialog. If the design project is already in the collection, the corresponding DesignProject object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemByName",
+      "return_type": "DesignProject",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "NameOrFileName"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

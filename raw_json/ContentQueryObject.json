@@ -1,0 +1,59 @@
+{
+  "name": "ContentQueryObject",
+  "kind": "interface",
+  "file": "ContentQueryObject.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ContentCenter",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartActiveQuery",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "QueryXML"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartWaitQuery",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "QueryXML"
+        },
+        {
+          "type": "bool",
+          "name": "IncludingSubCategories"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Stop",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

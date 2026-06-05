@@ -1,0 +1,138 @@
+{
+  "type_name": "PlaneAndTangentWorkPlaneDef",
+  "kind": "interface",
+  "summary": "Object that allows you to get and set the information that specifies a work plane that is parallel to a plane and tangent to a surface.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "PlaneAndTangentWorkPlaneDef"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "PlaneAndTangentWorkPlaneDef::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface PlaneAndTangentWorkPlaneDef. Object that allows you to get and set the information that specifies a work plane that is parallel to a plane and tangent to a surface. Properties: Parent, Plane, Face, ProximityPoint. Methods: GetData.",
+      "metadata": {
+        "type_name": "PlaneAndTangentWorkPlaneDef",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "PlaneAndTangentWorkPlaneDef::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on PlaneAndTangentWorkPlaneDef. Returns WorkPlane. Read-only.  Property returning the parent WorkPlane object.",
+      "metadata": {
+        "type_name": "PlaneAndTangentWorkPlaneDef",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "WorkPlane",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "PlaneAndTangentWorkPlaneDef.Parent: WorkPlane [get]",
+        "access_chain": "PlaneAndTangentWorkPlaneDef.Parent",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "PlaneAndTangentWorkPlaneDef::GetData",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetData on PlaneAndTangentWorkPlaneDef. Returns void. Parameters: object Plane, Face Face, Point ProximityPoint. Method that gets all of the data defining a work that is parallel to the plane and tangent to the input face.",
+      "metadata": {
+        "type_name": "PlaneAndTangentWorkPlaneDef",
+        "member_name": "GetData",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "PlaneAndTangentWorkPlaneDef.GetData(object Plane, Face Face, Point ProximityPoint): void",
+        "access_chain": "PlaneAndTangentWorkPlaneDef.GetData",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "PlaneAndTangentWorkPlaneDef::Plane",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Plane on PlaneAndTangentWorkPlaneDef. Returns object. Read-only.  Property that returns the plane of a work plane that is parallel to a plane and tangent to a surface. This object can be a planar Face, WorkPlane, or Sketch object. The work plane will be parallel to this plane.",
+      "metadata": {
+        "type_name": "PlaneAndTangentWorkPlaneDef",
+        "member_name": "Plane",
+        "member_kind": "property",
+        "return_type": "object",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "PlaneAndTangentWorkPlaneDef.Plane: object [get]",
+        "access_chain": "PlaneAndTangentWorkPlaneDef.Plane",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "PlaneAndTangentWorkPlaneDef::Face",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Face on PlaneAndTangentWorkPlaneDef. Returns Face. Read-only.  Property that returns the tangent of the work plane. This face must either be a cylinder whose axis is parallel to the line, a cone that is positioned such that a valid tangent exists, or a sphere.",
+      "metadata": {
+        "type_name": "PlaneAndTangentWorkPlaneDef",
+        "member_name": "Face",
+        "member_kind": "property",
+        "return_type": "Face",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "PlaneAndTangentWorkPlaneDef.Face: Face [get]",
+        "access_chain": "PlaneAndTangentWorkPlaneDef.Face",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "PlaneAndTangentWorkPlaneDef::ProximityPoint",
+      "chunk_type": "member",
+      "text_for_embedding": "Property ProximityPoint on PlaneAndTangentWorkPlaneDef. Returns Point. Read-only.  Property that returns the proximity point. The proximity point defines which of the two possible solutions is chosen when computing the tangent plane. This point is used for the initial computation and the specific point is not stored. During a recompute of the model the plane will remain on the same side of the tangent surface regardless of its position relative to the originally specified point. The point returned by this property is as an arbitrary point along the tangent between the face and plane.",
+      "metadata": {
+        "type_name": "PlaneAndTangentWorkPlaneDef",
+        "member_name": "ProximityPoint",
+        "member_kind": "property",
+        "return_type": "Point",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "PlaneAndTangentWorkPlaneDef.ProximityPoint: Point [get]",
+        "access_chain": "PlaneAndTangentWorkPlaneDef.ProximityPoint",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    }
+  ]
+}

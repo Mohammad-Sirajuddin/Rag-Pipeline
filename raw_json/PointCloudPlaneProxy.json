@@ -1,0 +1,61 @@
+{
+  "name": "PointCloudPlaneProxy",
+  "kind": "interface",
+  "file": "PointCloudPlaneProxy.cs",
+  "summary": "PointCloudPlaneProxy Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PointCloud",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "Plane",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a Plane object which provides the location and orientation of the inferred plane."
+    },
+    {
+      "kind": "method",
+      "name": "GetPlaneRectangle",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Plane",
+          "name": "Plane"
+        },
+        {
+          "type": "UnitVector",
+          "name": "LengthDirection"
+        },
+        {
+          "type": "double",
+          "name": "Length"
+        },
+        {
+          "type": "double",
+          "name": "Height"
+        }
+      ],
+      "summary": "Method that gets the full definition of a bounded rectangular plane."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "PointCloudPlane",
+      "is_readonly": true,
+      "summary": "Get the source object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Get the component occurrence context through which the native object is being seen through."
+    }
+  ]
+}

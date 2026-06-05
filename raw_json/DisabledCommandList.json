@@ -1,0 +1,60 @@
+{
+  "name": "DisabledCommandList",
+  "kind": "interface",
+  "file": "DisabledCommandList.cs",
+  "summary": "This object represents a list of commands that are disabled in the given context. For example, a DisabledCommandList collection in the document context lists all commands disabled at the document level, while a DisabledCommandList collection at the environment level list commands disabled in a given environment. This collection object compliments the Enabled property of the ControlDefinition object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read only property that returns the number of commands in the list."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ControlDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ControlDefinition",
+          "name": "Command"
+        }
+      ],
+      "summary": "Method that adds the specified command to the list."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes the specified command from the list."
+    }
+  ]
+}

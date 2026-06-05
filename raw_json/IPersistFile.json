@@ -1,0 +1,98 @@
+{
+  "name": "IPersistFile",
+  "kind": "interface",
+  "file": "IPersistFile.cs",
+  "summary": "",
+  "inherits": [
+    "IPersist"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetClassID",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Guid",
+          "name": "pClassID"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IsDirty",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Load",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPWStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "pszFileName"
+        },
+        {
+          "type": "uint",
+          "name": "dwMode"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Save",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPWStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "pszFileName"
+        },
+        {
+          "type": "int",
+          "name": "fRemember"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SaveCompleted",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPWStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "pszFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetCurFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "ppszFileName"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

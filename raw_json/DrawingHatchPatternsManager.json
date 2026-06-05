@@ -1,0 +1,123 @@
+{
+  "name": "DrawingHatchPatternsManager",
+  "kind": "interface",
+  "file": "DrawingHatchPatternsManager.cs",
+  "summary": "DrawingHatchPatternsManager Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ExportHatchPatterns",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DrawingHatchPatterns"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that exports hatch patterns to a PAT file.&amp;nbsp;If a file with the same name already exists, it will be overwritten."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DrawingHatchPattern",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetHatchPatternDefinitions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PatternDefinitionNames"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Descriptions"
+        }
+      ],
+      "summary": "Method that gets the hatch pattern definitions from a PAT file."
+    },
+    {
+      "kind": "method",
+      "name": "LoadHatchPatterns",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PatternDefinitionNames"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_DrawingDocument",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    }
+  ]
+}

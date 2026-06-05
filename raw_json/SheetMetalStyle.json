@@ -1,0 +1,270 @@
+{
+  "name": "SheetMetalStyle",
+  "kind": "interface",
+  "file": "SheetMetalStyle.cs",
+  "summary": "The SheetMetalStyle object contains all of the information about a particular sheet metal style (these are also referred to as sheet metal rules).",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes this sheet metal style to become the active sheet metal style for this document."
+    },
+    {
+      "kind": "property",
+      "name": "BendRadius",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expression that defines the value of the bend radius depth."
+    },
+    {
+      "kind": "property",
+      "name": "BendReliefShape",
+      "return_type": "BendReliefShapeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets BendReliefShape."
+    },
+    {
+      "kind": "property",
+      "name": "MinimumRemnant",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expression that defines the value of the corner relief size radius."
+    },
+    {
+      "kind": "property",
+      "name": "BendReliefWidth",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expression that defines the value of the bend relief width."
+    },
+    {
+      "kind": "property",
+      "name": "BendTransition",
+      "return_type": "BendTransitionEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets BendTransition."
+    },
+    {
+      "kind": "property",
+      "name": "BendReliefDepth",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expression that defines the value of the bend relief depth."
+    },
+    {
+      "kind": "property",
+      "name": "CornerReliefSize",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets CornerReliefSize."
+    },
+    {
+      "kind": "property",
+      "name": "CornerReliefShape",
+      "return_type": "CornerReliefShapeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the expression that defines the value of the corner relief size radius."
+    },
+    {
+      "kind": "property",
+      "name": "PunchRepresentationType",
+      "return_type": "PunchRepresentationTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the default punch representation type."
+    },
+    {
+      "kind": "property",
+      "name": "BendTransitionArcRadius",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expression that defines the value of the bend relief arc radius."
+    },
+    {
+      "kind": "property",
+      "name": "ThreeBendCornerReliefShape",
+      "return_type": "CornerReliefShapeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the expression that defines the value of the corner relief size radius."
+    },
+    {
+      "kind": "property",
+      "name": "ThreeBendCornerReliefSize",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Get the parameter that defines the three bend corner relief size for this style."
+    },
+    {
+      "kind": "property",
+      "name": "Material",
+      "return_type": "Material",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Thickness",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the expression that defines the value of the thickness."
+    },
+    {
+      "kind": "property",
+      "name": "UnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set the unfold method associated with the style."
+    },
+    {
+      "kind": "property",
+      "name": "BendAngleReportType",
+      "return_type": "BendAngleTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets which angle is to be reported in the flat pattern."
+    },
+    {
+      "kind": "property",
+      "name": "GapSize",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the expression that defines the value of the gap size for miters, seams, and rips."
+    },
+    {
+      "kind": "property",
+      "name": "CornerReliefPlacement",
+      "return_type": "CornerReliefPlacementEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets corner relief placement (valid only for square and round corners)."
+    }
+  ]
+}

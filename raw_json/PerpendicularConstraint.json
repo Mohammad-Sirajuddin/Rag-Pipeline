@@ -1,0 +1,93 @@
+{
+  "name": "PerpendicularConstraint",
+  "kind": "interface",
+  "file": "PerpendicularConstraint.cs",
+  "summary": "The PerpendicularConstraint object represents a perpendicular constraint within a sketch.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Deletable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this object is deletable."
+    },
+    {
+      "kind": "property",
+      "name": "EntityOne",
+      "return_type": "SketchEntity",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch entity being constrained. This will be a line, ellipse, or elliptical arc. In the case where an elliptical entity is returned, the UsesEllipseOneMajorAxis property indicates if the perpendicular constraint is between the major or minor axis of the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "EntityTwo",
+      "return_type": "SketchEntity",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch entity being constrained. This will be a line, ellipse, or elliptical arc. In the case where an elliptical entity is returned, the UsesEllipseTwoMajorAxis property indicates if the perpendicular constraint is between the major or minor axis of the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "UseEllipseOneMajorAxis",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property used in the case where the entity returned by the EntityOne property is an ellipse. This property specifies if the major or minor axis of the ellipse is perpendicular to EntityTwo. True if it is the major axis."
+    },
+    {
+      "kind": "property",
+      "name": "UseEllipseTwoMajorAxis",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property used in the case where the entity returned by the EntityTwo property is an ellipse. This property specifies if the major or minor axis of the ellipse is perpendicular to EntityOne. True if it is the major axis."
+    }
+  ]
+}

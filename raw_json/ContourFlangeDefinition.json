@@ -1,0 +1,515 @@
+{
+  "name": "ContourFlangeDefinition",
+  "kind": "interface",
+  "file": "ContourFlangeDefinition.cs",
+  "summary": "The ContourFlangeDefinition object represents all of the information that defines a contour flange feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ApplyAutoMitering",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Defines if auto mitering should be performed."
+    },
+    {
+      "kind": "property",
+      "name": "BendOptions",
+      "return_type": "BendOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend options associated with this contour flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "BendRadius",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend radius of a contour flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "CornerOptions",
+      "return_type": "CornerOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the CornerOptions object that defines how the corners of the contour flange are modeled."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the EdgeCollection object that contains the edges that are used to define the contour flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "ExtentDirection",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the extent direction which indicates which side of the sketch the projection of the flange is in."
+    },
+    {
+      "kind": "property",
+      "name": "MiterGap",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the miter gap size of the Contour flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ContourFlangeFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ContourFlangeFeature of this ContourFlangeDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Path",
+      "return_type": "Path",
+      "is_readonly": false,
+      "summary": "Gets and sets the Path object that defines the shape of the contour flange."
+    },
+    {
+      "kind": "property",
+      "name": "UnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "is_readonly": false,
+      "summary": "Gets and sets the UnfoldMethod object that defines how the bends associated with this contour flange feature are unfolded."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultWidthExtentType",
+      "return_type": "PartFeatureExtentEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the method used to define the width extent."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultWidthExtent",
+      "return_type": "PartFeatureExtent",
+      "is_readonly": true,
+      "summary": "Property that returns the PartFeatureExtent object that defines how the width extent of the contour flange feature is defined."
+    },
+    {
+      "kind": "property",
+      "name": "ExtendFaces",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies if the existing faces will be extended to the bend or if a perpendicular section should be created to connect to the bend."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ContourFlangeDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this ContourFlangeDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "SetCenteredWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that changes the ContourFlangeDefinition object to define a contour flange that's centered along the edge and has a defined width."
+    },
+    {
+      "kind": "method",
+      "name": "SetDistanceExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        }
+      ],
+      "summary": "Method that changes the ContourFlangeDefinition object to define a contour flange whose width is defined by a distance from the input Profile."
+    },
+    {
+      "kind": "method",
+      "name": "SetEdgeWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        }
+      ],
+      "summary": "Method that changes the ContourFlangeDefinition object to define a contour flange whose width is defined by the length of the input edge(s). These are the same edges that were specified to define the location of the contour flanges."
+    },
+    {
+      "kind": "method",
+      "name": "SetFromToWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FromEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToEntity"
+        }
+      ],
+      "summary": "Method that changes the ContourFlangeDefinition object to define a contour flange whose width is defined as being between two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetOffsetWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceTwo"
+        }
+      ],
+      "summary": "Method that changes the ContourFlangeDefinition object to define a contour flange whose width is defined with respect to two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetWidthOffsetWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntity"
+        },
+        {
+          "type": "bool",
+          "name": "PositiveDirection"
+        }
+      ],
+      "summary": "Method that changes the ContourFlangeDefinition object to define a contour flange whose width is defined relative to another entity."
+    },
+    {
+      "kind": "method",
+      "name": "SetCenteredDefaultWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that sets the default width extent to define a contour flange that\"s centered along the edge and has a defined width."
+    },
+    {
+      "kind": "method",
+      "name": "SetEdgeDefaultWidthExtent",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the default width extent to define a contour flange whose width is defined by the length of the input edge(s). These are the same edges that were specified to define the location of the contour flanges."
+    },
+    {
+      "kind": "method",
+      "name": "SetFromToDefaultWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FromEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToEntity"
+        }
+      ],
+      "summary": "Method that sets the default width extent to define a contour flange whose width is defined as being between two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetOffsetDefaultWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceTwo"
+        }
+      ],
+      "summary": "Method that sets the default width extent to define a contor flange whose width is defined with respect to two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetWidthOffsetDefaultWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntity"
+        },
+        {
+          "type": "bool",
+          "name": "PositiveDirection"
+        }
+      ],
+      "summary": "Method that sets the default width extent for the contor flange feature to define a contour flange whose width is defined relative to another entity."
+    },
+    {
+      "kind": "method",
+      "name": "GetWidthExtent",
+      "return_type": "PartFeatureExtent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        }
+      ],
+      "summary": "Property that returns the PartFeatureExtent object that defines how the width extent of the specified physical contour flange is defined."
+    },
+    {
+      "kind": "method",
+      "name": "GetWidthExtentType",
+      "return_type": "PartFeatureExtentEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "bool",
+          "name": "HasOverride"
+        }
+      ],
+      "summary": "Property that returns the method used to define the width extent. The valid values for this property are kWidthEdgeExtent, kWidthWidthExtent, kWidthOffsetExtent, and kWidthFromToExtent."
+    },
+    {
+      "kind": "property",
+      "name": "IsUnfoldMethodOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set whether the unfold method has been overridden for this feature. Setting this property to False clears the override.&amp;nbsp;Setting the property to True returns a failure."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the type of operation used to add the feature to the model.&amp;nbsp;Valid inputs are kNewBodyOperation, kJoinOperation."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body."
+    },
+    {
+      "kind": "property",
+      "name": "UseDefaultSheetMetalRule",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to use the document active sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body and this can only be set to True from False."
+    },
+    {
+      "kind": "property",
+      "name": "SheetMetalRule",
+      "return_type": "SheetMetalStyle",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body. When set this property the default sheet metal rule will be overridden and."
+    },
+    {
+      "kind": "property",
+      "name": "DistanceWidthExtentTwo",
+      "return_type": "PartFeatureExtent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PartFeatureExtent object that defines how the second distance width extent of the contour flange feature is defined."
+    },
+    {
+      "kind": "method",
+      "name": "SetDistanceWidthExtentTwo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        }
+      ],
+      "summary": "Method that sets the second direction extent(Distance B) for the distance width extent of the ContourFlangeDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "IsDistanceWidthExtentAsymmetric",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the distance width extent is asymmetric or not."
+    }
+  ]
+}

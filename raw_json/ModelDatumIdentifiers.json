@@ -1,0 +1,101 @@
+{
+  "name": "ModelDatumIdentifiers",
+  "kind": "interface",
+  "file": "ModelDatumIdentifiers.cs",
+  "summary": "ModelDatumIdentifiers Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelDatumIdentifier",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelDatumIdentifierDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a datum identifier symbol."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ModelDatumIdentifierDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "Intent"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "TextPosition"
+        }
+      ],
+      "summary": "Method that creates a datum identifier definition."
+    },
+    {
+      "kind": "property",
+      "name": "NextAvailableDatumText",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a string value that indicates an unused datum text."
+    },
+    {
+      "kind": "property",
+      "name": "ExcludedDatumTextCharacters",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns an array of characters with comma as delimiter which will be excluded from the datum text list."
+    }
+  ]
+}

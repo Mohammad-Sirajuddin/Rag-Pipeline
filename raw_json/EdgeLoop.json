@@ -1,0 +1,93 @@
+{
+  "name": "EdgeLoop",
+  "kind": "interface",
+  "file": "EdgeLoop.cs",
+  "summary": "The EdgeLoop object. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeUses",
+      "return_type": "EdgeUses",
+      "is_readonly": true,
+      "summary": "Gets the referenced by this EdgeLoop."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "Edges",
+      "is_readonly": true,
+      "summary": "Gets the referenced by this EdgeLoop."
+    },
+    {
+      "kind": "property",
+      "name": "Face",
+      "return_type": "Face",
+      "is_readonly": true,
+      "summary": "Gets the containing this EdgeLoop."
+    },
+    {
+      "kind": "property",
+      "name": "IsOuterEdgeLoop",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether this EdgeLoop is an external loop, or a loop that encloses material as opposed to a void."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "TransientKey",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview."
+    }
+  ]
+}

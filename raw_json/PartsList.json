@@ -1,0 +1,426 @@
+{
+  "name": "PartsList",
+  "kind": "interface",
+  "file": "PartsList.cs",
+  "summary": "The PartsList object represents a parts list in a drawing sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "PartsListColumns",
+      "return_type": "PartsListColumns",
+      "is_readonly": true,
+      "summary": "Gets the PartsListColumns collection object for this parts list table."
+    },
+    {
+      "kind": "property",
+      "name": "PartsListRows",
+      "return_type": "PartsListRows",
+      "is_readonly": true,
+      "summary": "Gets the PartsListRows collection object for this parts list table."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the title of the parts list."
+    },
+    {
+      "kind": "property",
+      "name": "ShowTitle",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the title is shown or not."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this PartsList."
+    },
+    {
+      "kind": "property",
+      "name": "ParentView",
+      "return_type": "DrawingView",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets and sets the origin position of the table."
+    },
+    {
+      "kind": "property",
+      "name": "WrapLeft",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets whether the parts list wraps to the left."
+    },
+    {
+      "kind": "property",
+      "name": "RowLineSpacing",
+      "return_type": "LineSpacingEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the line spacing of the rows."
+    },
+    {
+      "kind": "property",
+      "name": "TableDirection",
+      "return_type": "TableDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the vertical direction of the table."
+    },
+    {
+      "kind": "property",
+      "name": "HeadingPlacement",
+      "return_type": "HeadingPlacementEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the placement position of the table heading."
+    },
+    {
+      "kind": "property",
+      "name": "Level",
+      "return_type": "PartsListLevelEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of numbering for the parts list. Possible values are kFirstLevelComponents and kPartsOnly."
+    },
+    {
+      "kind": "property",
+      "name": "NumberOfSections",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of columns to wrap."
+    },
+    {
+      "kind": "property",
+      "name": "WrapAutomatically",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to split the table equally."
+    },
+    {
+      "kind": "method",
+      "name": "Export",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "PartsListFileFormatEnum",
+          "name": "FileFormat"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that saves the parts list to an external file."
+    },
+    {
+      "kind": "method",
+      "name": "Update",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Renumber",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that renumbers all rows in the parts list."
+    },
+    {
+      "kind": "property",
+      "name": "RowGap",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the row gap. This value is obtained from the parts list style."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer used by the parts list."
+    },
+    {
+      "kind": "method",
+      "name": "Sort",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PrimaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "PrimaryColumnAscending"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SecondaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "SecondaryColumnAscending"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TertiaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "TertiaryColumnAscending"
+        }
+      ],
+      "summary": "Method that changes the sort order of items in the parts list."
+    },
+    {
+      "kind": "property",
+      "name": "Converted",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that gets the document referenced by this parts list."
+    },
+    {
+      "kind": "property",
+      "name": "MaximumRows",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the maximum number of rows per section."
+    },
+    {
+      "kind": "property",
+      "name": "NumberingScheme",
+      "return_type": "NumberingSchemeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the numbering scheme used for a 'parts only' parts list. The property returns an error if this is not a 'parts only' parts list. Possible return values are kNumericNumbering, kLowercaseAlphaNumbering and kUppercaseAlphaNumbering."
+    },
+    {
+      "kind": "method",
+      "name": "SaveItemOverridesToBOM",
+      "return_type": "void",
+      "params": [],
+      "summary": "Saves any overrides to the item values in the balloon to the model BOM."
+    },
+    {
+      "kind": "property",
+      "name": "MembersToInclude",
+      "return_type": "string[]",
+      "is_readonly": false,
+      "summary": "Gets and sets the names of the iPart/iAssembly members to include as columns in the parts list."
+    },
+    {
+      "kind": "property",
+      "name": "HideZeroQuantityRows",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to hide rows of zero quantity."
+    },
+    {
+      "kind": "method",
+      "name": "CopyTo",
+      "return_type": "PartsList",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Sheet",
+          "name": "TargetSheet"
+        }
+      ],
+      "summary": "Method that copies the parts list to another sheet."
+    },
+    {
+      "kind": "property",
+      "name": "TitleTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the title of the parts list."
+    },
+    {
+      "kind": "property",
+      "name": "ColumnHeaderTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the column titles (headers)."
+    },
+    {
+      "kind": "property",
+      "name": "DataTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the contents of the parts list."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the absolute rotation angle of the parts list in radians."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "PartsListStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the associated PartsListStyle object."
+    },
+    {
+      "kind": "property",
+      "name": "FilterSettings",
+      "return_type": "PartsListFilterSettings",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the filter settings for the parts list."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFile",
+      "return_type": "ReferencedFileDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Sort2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PrimaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "PrimaryColumnAscending"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SecondaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "SecondaryColumnAscending"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TertiaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "TertiaryColumnAscending"
+        },
+        {
+          "type": "bool",
+          "name": "SortByString"
+        },
+        {
+          "type": "bool",
+          "name": "AutoSortOnUpdate"
+        }
+      ],
+      "summary": "Changes the sort order of items in the parts list."
+    }
+  ]
+}

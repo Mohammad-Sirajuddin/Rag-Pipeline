@@ -1,0 +1,142 @@
+{
+  "name": "BreakOperation",
+  "kind": "interface",
+  "file": "BreakOperation.cs",
+  "summary": "A BreakOperation object represents a break applied to a drawing view. Editing or deleting this BreakOperation object will modify all affected views.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AllAffectedViews",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the DrawingView objects affected by this break operation. Multiple drawing views can be affected by a break operation if children views inherit breaks or if the break is propagated up to the parent view."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "BreakStyle",
+      "return_type": "BreakStyleEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the break style."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the break operation from the drawing view. The break is deleted from all other affected drawing views as well."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayLevel",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the appearance of the break lines."
+    },
+    {
+      "kind": "property",
+      "name": "EndPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the end point of the break in sheet space."
+    },
+    {
+      "kind": "property",
+      "name": "Gap",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the gap (in centimeters) between the break lines."
+    },
+    {
+      "kind": "property",
+      "name": "IsSourceBreakOperation",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this break operation is the source for inherited break operations. The property returns True if there are no related break operations. If the property returns False, use the SourceBreakOperation property to find the source break."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "MidPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the midpoint of the break in sheet space."
+    },
+    {
+      "kind": "property",
+      "name": "NumberOfSymbols",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of break symbols to use for a structural style break."
+    },
+    {
+      "kind": "property",
+      "name": "Orientation",
+      "return_type": "BreakOrientationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns whether the orientation of the break is horizontal or vertical. Possible return values are kHorizontalBreakOrientation and kVerticalBreakOrientation."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DrawingView",
+      "is_readonly": true,
+      "summary": "Property that returns the parent drawing view from which this BreakOperation was retrieved."
+    },
+    {
+      "kind": "property",
+      "name": "SourceBreakOperation",
+      "return_type": "BreakOperation",
+      "is_readonly": true,
+      "summary": "Property that returns the source BreakOperation object. For instance, if a projected view inherits the break from the parent base view, this property on the BreakOperation retrieved from the projected view will return the corresponding BreakOperation from the base view. If this BreakOperation itself is the source, the property returns nothing."
+    },
+    {
+      "kind": "property",
+      "name": "StartPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the start point of the break in sheet space."
+    }
+  ]
+}

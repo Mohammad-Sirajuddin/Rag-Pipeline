@@ -1,0 +1,79 @@
+{
+  "name": "SearchBox",
+  "kind": "interface",
+  "file": "SearchBox.cs",
+  "summary": "Represents a search box in the browser.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "BrowserPane",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "SearchBoxEvents",
+      "return_type": "SearchBoxEvents",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a SearchBoxEvents object."
+    },
+    {
+      "kind": "property",
+      "name": "Enabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the search box is enabled or not."
+    },
+    {
+      "kind": "property",
+      "name": "SearchFilter",
+      "return_type": "SearchBoxFilterEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the search box filter. This could be a bit-mask defining various of filters. Set this to 0 will clear the search filter."
+    },
+    {
+      "kind": "property",
+      "name": "SearchText",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the search text."
+    },
+    {
+      "kind": "method",
+      "name": "Search",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SearchText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SearchOptions"
+        }
+      ],
+      "summary": "Method that start to search text."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the search box is displayed or hidden."
+    }
+  ]
+}

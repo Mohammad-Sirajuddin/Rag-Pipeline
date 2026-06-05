@@ -1,0 +1,201 @@
+{
+  "name": "EllipticalCone",
+  "kind": "interface",
+  "file": "EllipticalCone.cs",
+  "summary": "The EllipticalCone object. The object created is a transient mathematical object and is not displayed graphically.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetEllipticalConeData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        },
+        {
+          "type": "double",
+          "name": "HalfAngle"
+        },
+        {
+          "type": "bool",
+          "name": "IsExpanding"
+        }
+      ],
+      "summary": "Get the data defining this elliptical cone."
+    },
+    {
+      "kind": "method",
+      "name": "PutEllipticalConeData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        },
+        {
+          "type": "double",
+          "name": "HalfAngle"
+        },
+        {
+          "type": "bool",
+          "name": "IsExpanding"
+        }
+      ],
+      "summary": "Method that sets the data defining this elliptical cone."
+    },
+    {
+      "kind": "property",
+      "name": "BasePoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the base of the elliptical cone."
+    },
+    {
+      "kind": "property",
+      "name": "AxisVector",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Specifies the direction of the axis of the elliptical cone."
+    },
+    {
+      "kind": "property",
+      "name": "MajorAxisVector",
+      "return_type": "Vector",
+      "is_readonly": false,
+      "summary": "Specifies the direction of the major axis of the elliptical cone."
+    },
+    {
+      "kind": "property",
+      "name": "MinorMajorRatio",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the ratio of the minor and major axes of the elliptical cone."
+    },
+    {
+      "kind": "property",
+      "name": "HalfAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the taper angle of the elliptical cone. This is the angle measured from the axis to the side of the elliptical cone."
+    },
+    {
+      "kind": "property",
+      "name": "IsExpanding",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies whether the taper of the elliptical cone is expanding outwards or inwards in the direction of the axis vector. If True and the HalfAngle is positive, then the elliptical cone is expanding outward along the axis vector."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "SurfaceEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the surface evaluator for this elliptical cone."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "EllipticalCone",
+      "params": [],
+      "summary": "Creates a copy of this EllipticalCone object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original EllipticalCone object."
+    }
+  ]
+}

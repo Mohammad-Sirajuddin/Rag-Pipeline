@@ -1,0 +1,468 @@
+{
+  "name": "ApprenticeServer",
+  "kind": "interface",
+  "file": "ApprenticeServer.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Open",
+      "return_type": "ApprenticeServerDocument",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "OpenWithOptions",
+      "return_type": "ApprenticeServerDocument",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "ApprenticeServerDocument",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Close2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "ForceDependentsToClose"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileLocations",
+      "return_type": "FileLocations",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileSaveAs",
+      "return_type": "FileSaveAs",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ApplicationAddIns",
+      "return_type": "ApplicationAddIns",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MultiUsersEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MultiUserMode",
+      "return_type": "MultiUserModeEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MultiUserExternallyManaged",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SoftwareVersion",
+      "return_type": "SoftwareVersion",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "UserName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TransientGeometry",
+      "return_type": "TransientGeometry",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayAffinity",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileManager",
+      "return_type": "FileManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileOptions",
+      "return_type": "FileOptions",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Locale",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayOptions",
+      "return_type": "DisplayOptions",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "HardwareOptions",
+      "return_type": "HardwareOptions",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InstallPath",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DesignProjectManager",
+      "return_type": "DesignProjectManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CurrentUserAppDataPath",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AllUsersAppDataPath",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TransientObjects",
+      "return_type": "TransientObjects",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileAccessEvents",
+      "return_type": "FileAccessEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceKeyEvents",
+      "return_type": "ReferenceKeyEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get__IsRegistryEntry",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ValueName"
+        },
+        {
+          "type": "_RegistryHiveTypeEnum",
+          "name": "RegistryHive"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get__RegistryEntry",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ValueName"
+        },
+        {
+          "type": "_RegistryHiveTypeEnum",
+          "name": "RegistryHive"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SetRegistryEntry",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ValueName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Value"
+        },
+        {
+          "type": "_RegistryHiveTypeEnum",
+          "name": "RegistryHive"
+        },
+        {
+          "type": "bool",
+          "name": "RefreshWithEntry"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_DeleteRegistryEntry",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ValueName"
+        },
+        {
+          "type": "_RegistryHiveTypeEnum",
+          "name": "RegistryHive"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_DisplayHelpTopic",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TopicName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_DisplayHelpContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "int",
+          "name": "Context"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_DebugInstrumentation",
+      "return_type": "DebugInstrumentation",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_AppPerformanceMonitor",
+      "return_type": "_AppPerformanceMonitor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IndirectReferences",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TestManager",
+      "return_type": "TestManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_GetStylesLibraryLockStatus",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "StylesLibraryLocation"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SetStylesLibraryLockStatus",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "bool",
+          "name": "bLock"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "HelpManager",
+      "return_type": "HelpManager",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

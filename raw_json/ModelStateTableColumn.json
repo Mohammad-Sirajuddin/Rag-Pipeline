@@ -1,0 +1,88 @@
+{
+  "name": "ModelStateTableColumn",
+  "kind": "interface",
+  "file": "ModelStateTableColumn.cs",
+  "summary": "The ModelStateTableColumn Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelStateTableCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelStateTable",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the ModelStateTableColumn."
+    },
+    {
+      "kind": "property",
+      "name": "Heading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read - only property that returns the non - localized heading of the column."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayHeading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read - only property that returns the localized heading of the column."
+    },
+    {
+      "kind": "property",
+      "name": "FormattedHeading",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read - only property that returns the heading of the column in XML format."
+    },
+    {
+      "kind": "property",
+      "name": "Index",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the the index of this column within the ModelStateTableColumns collection where the first column has an index of 1."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDataType",
+      "return_type": "iComponentColumnTypeEnum",
+      "is_readonly": true,
+      "summary": "Read - only property that returns the data type contained in the column."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedObject",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read - only property that returns the object referenced by the column."
+    }
+  ]
+}

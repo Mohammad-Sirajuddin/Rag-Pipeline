@@ -1,0 +1,87 @@
+{
+  "name": "IRxComponentOccurrence",
+  "kind": "interface",
+  "file": "IRxComponentOccurrence.cs",
+  "summary": "",
+  "inherits": [
+    "IRxComponentOccurrenceOld"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ContextDefinition",
+      "return_type": "new IRxComponentDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "new IRxComponentDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ParentOccurrence",
+      "return_type": "new IRxComponentOccurrence",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SubOccurrences",
+      "return_type": "new IRxEnumComponentOccurrences",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "new IRxMatrix",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateGeometryProxy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "IRxReferenceKey",
+          "name": "pGeometry"
+        },
+        {
+          "type": "IRxGeometryProxy",
+          "name": "ppResult"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBodies",
+      "return_type": "IRxEnumSurfaceBodies",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_CurveBodies",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_Curve2dBodies",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

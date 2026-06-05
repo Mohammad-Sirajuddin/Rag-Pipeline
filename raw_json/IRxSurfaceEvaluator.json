@@ -1,0 +1,371 @@
+{
+  "name": "IRxSurfaceEvaluator",
+  "kind": "interface",
+  "file": "IRxSurfaceEvaluator.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "IRxBox",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ParamRangeRect",
+      "return_type": "IRxBox2d",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetParamAtPoint",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nPoints"
+        },
+        {
+          "type": "double",
+          "name": "pPoints"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pGuessParams"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pMaxDeviations"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "SolutionNatureEnum",
+          "name": "pSolTypes"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetPointAtParam",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "double",
+          "name": "pPoints"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetNormal",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "double",
+          "name": "pNormals"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetTangents",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "double",
+          "name": "pUTangents"
+        },
+        {
+          "type": "double",
+          "name": "pVTangents"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetCurvatures",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pMaxTangents"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pMaxCurvatures"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pMinCurvatures"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetDerivatives",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nParams"
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pUPartials"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pVPartials"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pUUPartials"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pUVPartials"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pVVPartials"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pUUUPartials"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pVVVPartials"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_IsParamOnFace",
+      "return_type": "sbyte",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pParams"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Area",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Continuity",
+      "return_type": "uint",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetParamAnomaly",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pPeriodicityU"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pPeriodicityV"
+        },
+        {
+          "type": "uint",
+          "name": "pnEndSingularityU"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pSingularityU"
+        },
+        {
+          "type": "uint",
+          "name": "pnEndSingularityV"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pSingularityV"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "sbyte",
+          "name": "pUnboundedParam"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsExtrudedShape",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsRevolvedShape",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "name": "RevisionTableRow",
+  "kind": "interface",
+  "file": "RevisionTableRow.cs",
+  "summary": "This object represents a row in the revision table.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "RevisionTable",
+      "is_readonly": true,
+      "summary": "Property that returns the parent RevisionTable."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RevisionTableCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the height of the RevisionTable row."
+    },
+    {
+      "kind": "property",
+      "name": "IsActiveRow",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether this is the active row of the revision table. When set this property it can only be set from False to True to make current RevisionTableRow the active row."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the RevisionTableRow and any associated revision tags."
+    },
+    {
+      "kind": "method",
+      "name": "Reposition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Method that repositions the row within the revision table."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the row is visible."
+    },
+    {
+      "kind": "property",
+      "name": "Custom",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether this is a custom row."
+    }
+  ]
+}

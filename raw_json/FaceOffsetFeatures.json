@@ -1,0 +1,107 @@
+{
+  "name": "FaceOffsetFeatures",
+  "kind": "interface",
+  "file": "FaceOffsetFeatures.cs",
+  "summary": "Part FaceOffset Features Collection Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "FaceOffsetFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "FaceOffsetFeature",
+      "params": [
+        {
+          "type": "uint",
+          "name": "simulationId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceOffsetDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_CreateFaceOffsetDefinition",
+      "return_type": "FaceOffsetDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Faces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "bool",
+          "name": "Direction"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticFaceChain"
+        },
+        {
+          "type": "bool",
+          "name": "IsOptimized"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ApproxTol"
+        },
+        {
+          "type": "FeatureApproximationTypeEnum",
+          "name": "approxType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_GetFaceOffsetPreview",
+      "return_type": "FaceOffsetPreview",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "DrawingSheetStatusBits",
+  "kind": "enum",
+  "file": "DrawingSheetStatusBits.cs",
+  "summary": "Bits indicating out-of-date status of Drawing Sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "enum_value",
+      "name": "kUpToDateDrawingSheet",
+      "value": "0",
+      "summary": "Check for equality with this enum to see if Sheet is fully up-to-date."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kGeomOutOfDateDrawingSheet",
+      "value": "1",
+      "summary": "Geometric content of a Part on the sheet has changed. And the Sheet rendition is out-of-date."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kAssyPositionOutOfDateDrawingSheet",
+      "value": "2",
+      "summary": "Assembly on the Sheet has undergone positional changes. And the Sheet rendition is out-of-date."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kAssyCompositionOutOfDateDrawingSheet",
+      "value": "4",
+      "summary": "Assembly on the Sheet has undergone some composition changes. And the Sheet rendition is out-of-date."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kStandardOutOfDateDrawingSheet",
+      "value": "8",
+      "summary": "Drafting Standard of the Sheet has changed. And the Sheet rendition is out-of-date."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kResourceTemplateOutOfDateDrawingSheet",
+      "value": "16",
+      "summary": "Resource Templates used on the Sheet have changed. And the Sheet rendition is out-of-date."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kParameterizedTextOutOfDateDrawingSheet",
+      "value": "32",
+      "summary": "Parameterized Text used on the Sheet has changed. And the Sheet rendition is out-of-date."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kUnknownOutOfDateDrawingSheet",
+      "value": "64",
+      "summary": "Up-to-date status of the rendition of this Sheet could not be fully determined."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kNoDataDrawingSheet",
+      "value": "128",
+      "summary": "Rendition of this Sheet is not available."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kProcessingPreciseDisplayDrawingSheet",
+      "value": "256",
+      "summary": "Hidden-line display in one or more views is in progress. Sheet may print with incomplete graphical representation."
+    }
+  ]
+}

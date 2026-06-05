@@ -1,0 +1,94 @@
+{
+  "name": "ModelFeatureControlFrames",
+  "kind": "interface",
+  "file": "ModelFeatureControlFrames.cs",
+  "summary": "The ModelFeatureControlFrames collection object provides access to all the model feature control frame symbols in a part or assembly and provides methods to create additional feature control frames.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelFeatureControlFrame",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelFeatureControlFrame",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelFeatureControlFrameDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a feature control frame symbol."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ModelFeatureControlFrameDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "Intent"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "LandingPosition"
+        }
+      ],
+      "summary": "Method that creates a feature control frame definition."
+    },
+    {
+      "kind": "property",
+      "name": "AvailableModifiers",
+      "return_type": "MaterialRemovalModifierEnum",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

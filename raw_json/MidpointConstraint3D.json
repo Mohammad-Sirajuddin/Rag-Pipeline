@@ -1,0 +1,79 @@
+{
+  "name": "MidpointConstraint3D",
+  "kind": "interface",
+  "file": "MidpointConstraint3D.cs",
+  "summary": "The MidpointConstraint3D object represents a constraint that connects a sketch point to the midpoint of a sketch line.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint. In the case of coincident constraint, all the connected lines are disconnected and the constraint is deleted."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Deletable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this object can be deleted."
+    },
+    {
+      "kind": "property",
+      "name": "Line",
+      "return_type": "SketchLine3D",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch line being constrained."
+    },
+    {
+      "kind": "property",
+      "name": "Point",
+      "return_type": "SketchPoint3D",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch point being constrained."
+    }
+  ]
+}

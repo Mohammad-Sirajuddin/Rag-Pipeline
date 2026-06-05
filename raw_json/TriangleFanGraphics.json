@@ -1,0 +1,289 @@
+{
+  "name": "TriangleFanGraphics",
+  "kind": "interface",
+  "file": "TriangleFanGraphics.cs",
+  "summary": "The TriangleFanGraphics object defines a set of connected triangles. The first three coordinates define a triangle and the next coordinate defines another triangle using two previous coordinates.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "GraphicsNode",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the graphics primitive."
+    },
+    {
+      "kind": "method",
+      "name": "GetViewSpaceAnchor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "Origin"
+        },
+        {
+          "type": "Point2d",
+          "name": "Anchor"
+        },
+        {
+          "type": "ViewLayoutEnum",
+          "name": "AnchorRelativeTo"
+        }
+      ],
+      "summary": "Method that gets the anchor information of the graphics object. This method returns an error if the 'Anchored' property returns False."
+    },
+    {
+      "kind": "method",
+      "name": "SetViewSpaceAnchor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Origin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Anchor"
+        },
+        {
+          "type": "ViewLayoutEnum",
+          "name": "AnchorRelativeTo"
+        }
+      ],
+      "summary": "Method that anchors the graphics object at the specified point in view space. The Anchored property is set to True."
+    },
+    {
+      "kind": "property",
+      "name": "Anchored",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates whether this graphics primitive is anchored in view space. This property can only be set to False. The Anchored property is automatically set to True by the SetViewSpaceAnchor method."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveViewSpaceAnchor",
+      "return_type": "void",
+      "params": [],
+      "summary": "The RemoveViewSpaceAnchor method removes the view space anchor from the object, and sets the Anchored property to false."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Id of the object."
+    },
+    {
+      "kind": "property",
+      "name": "CoordinateSet",
+      "return_type": "GraphicsCoordinateSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsCoordinateSet associated with the set."
+    },
+    {
+      "kind": "property",
+      "name": "CoordinateIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": false,
+      "summary": "Get and sets the GraphicsIndexSet that defines the indices within the coordinate set to use for the triangles of the set."
+    },
+    {
+      "kind": "method",
+      "name": "GetStripLengths",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "StripLengths"
+        }
+      ],
+      "summary": "Method that returns the current strip lengths. The strip lengths are defined by the number of coordinates used for each strip."
+    },
+    {
+      "kind": "method",
+      "name": "PutStripLengths",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "StripLengths"
+        }
+      ],
+      "summary": "Method that sets the current strip lengths. The strip lengths are defined by the number of coordinates used for each strip."
+    },
+    {
+      "kind": "property",
+      "name": "NormalSet",
+      "return_type": "GraphicsNormalSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsNormalSet associated with the set."
+    },
+    {
+      "kind": "property",
+      "name": "NormalIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsIndexSet that defines the indices within the normal set to use for the triangles of the set."
+    },
+    {
+      "kind": "property",
+      "name": "NormalBinding",
+      "return_type": "NormalBindingEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how the normals are defined for the triangles."
+    },
+    {
+      "kind": "property",
+      "name": "ColorSet",
+      "return_type": "GraphicsColorSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsColorSet associated with the set."
+    },
+    {
+      "kind": "property",
+      "name": "ColorIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsIndexSet that defines the indices within the GraphicsColorSet to use."
+    },
+    {
+      "kind": "property",
+      "name": "ColorBinding",
+      "return_type": "ColorBindingEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how the colors are defined for the triangle."
+    },
+    {
+      "kind": "property",
+      "name": "DepthPriority",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that allows you to specify a priority to a set."
+    },
+    {
+      "kind": "property",
+      "name": "BurnThrough",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies whether or not graphics are always visible even if they are blocked by other object."
+    },
+    {
+      "kind": "method",
+      "name": "SetTransformBehavior",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Anchor"
+        },
+        {
+          "type": "DisplayTransformBehaviorEnum",
+          "name": "BehaviorType"
+        },
+        {
+          "type": "double",
+          "name": "PixelScale"
+        }
+      ],
+      "summary": "Sets the view transformation settings (e.g. pixel scaling and front facing)."
+    },
+    {
+      "kind": "method",
+      "name": "GetTransformBehavior",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "TextAnchor"
+        },
+        {
+          "type": "DisplayTransformBehaviorEnum",
+          "name": "BehaviorType"
+        },
+        {
+          "type": "double",
+          "name": "PixelScale"
+        }
+      ],
+      "summary": "Returns the current view transformation settings (e.g. pixel scaling and front facing)."
+    },
+    {
+      "kind": "property",
+      "name": "ColorMapper",
+      "return_type": "GraphicsColorMapper",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the GraphicsColorMapper object associated with the set."
+    },
+    {
+      "kind": "property",
+      "name": "TextureCoordinateIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the GraphicsCoordinateIndexSet that defines the indices within the texture coordinate set to use for the triangles of the set."
+    },
+    {
+      "kind": "property",
+      "name": "TextureCoordinateSet",
+      "return_type": "GraphicsTextureCoordinateSet",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the GraphicsCoordinateSet associated with the set."
+    },
+    {
+      "kind": "property",
+      "name": "BackFaceCulling",
+      "return_type": "BackFaceCullingEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how the back face culling are defined for the triangles."
+    }
+  ]
+}

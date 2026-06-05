@@ -1,0 +1,70 @@
+{
+  "name": "FixedWorkAxisDef",
+  "kind": "interface",
+  "file": "FixedWorkAxisDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a fixed work axis.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkAxis",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkAxis object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a fixed work axis."
+    },
+    {
+      "kind": "method",
+      "name": "PutData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        }
+      ],
+      "summary": "Method that sets the data defining a fixed work axis."
+    },
+    {
+      "kind": "property",
+      "name": "OriginPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that indicates the origin point of the work axis."
+    },
+    {
+      "kind": "property",
+      "name": "Axis",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Property that returns the X-axis vector of the work plane."
+    }
+  ]
+}

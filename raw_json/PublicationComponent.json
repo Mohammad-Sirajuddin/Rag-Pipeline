@@ -1,0 +1,204 @@
+{
+  "name": "PublicationComponent",
+  "kind": "interface",
+  "file": "PublicationComponent.cs",
+  "summary": "PublicationComponent object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Publication",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the referenced DocumentDescriptor."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideVisible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the overridden visibility of the publication component."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the publication component name."
+    },
+    {
+      "kind": "property",
+      "name": "ParentComponent",
+      "return_type": "PublicationComponent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent PublicationComponent object."
+    },
+    {
+      "kind": "property",
+      "name": "SubComponents",
+      "return_type": "PublicationComponentsEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the collection of components for a PublicationComponent object."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideOpacity",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the opacity of a publication component."
+    },
+    {
+      "kind": "property",
+      "name": "InitialVisible",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the initial visibility of the publication component."
+    },
+    {
+      "kind": "property",
+      "name": "IsVisibleOverridden",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the visibility of the publication component is overridden or not."
+    },
+    {
+      "kind": "method",
+      "name": "ClearVisibleOverrides",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that clears the visible overrides of the publication component and its sub publication components."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the range box that represents the bounds of the component."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Matrix object indicating the transform of the component."
+    },
+    {
+      "kind": "method",
+      "name": "GetTweakTransformationAt",
+      "return_type": "Matrix",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Storyboard",
+          "name": "Storyboard"
+        },
+        {
+          "type": "double",
+          "name": "Time"
+        }
+      ],
+      "summary": "Method that gets the publication component tweak transformation in a storyboard at specified time."
+    },
+    {
+      "kind": "property",
+      "name": "InitialTransformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Matrix object indicating the transform of the component when it was placed in the publication."
+    },
+    {
+      "kind": "property",
+      "name": "InitialOpacity",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the initial opacity of this publication component."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBodies",
+      "return_type": "PublicationBodiesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns all the PublicationBody objects contained within the publication component."
+    },
+    {
+      "kind": "property",
+      "name": "IsLeaf",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether this component is leaf component or not."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayMode",
+      "return_type": "DisplayModeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the display mode for this object. property is valid when DisplayModeSourceTypeEnum equals to kOverrideDisplayMode."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayModeSourceType",
+      "return_type": "DisplayModeSourceTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the display mode source type for this object."
+    },
+    {
+      "kind": "property",
+      "name": "Appearance",
+      "return_type": "Asset",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the current appearance for this publication component."
+    },
+    {
+      "kind": "property",
+      "name": "AppearanceSourceType",
+      "return_type": "AppearanceSourceTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the source of the appearance for this publication component."
+    },
+    {
+      "kind": "property",
+      "name": "MeshFeatureSets",
+      "return_type": "MeshFeatureSets",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

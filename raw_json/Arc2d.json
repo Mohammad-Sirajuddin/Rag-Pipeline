@@ -1,0 +1,137 @@
+{
+  "name": "Arc2d",
+  "kind": "interface",
+  "file": "Arc2d.cs",
+  "summary": "The Arc2d object is a mathematical representation of a 2d arc.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetArcData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Get the data defining this arc."
+    },
+    {
+      "kind": "method",
+      "name": "PutArcData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Method that sets the data defining this arc."
+    },
+    {
+      "kind": "property",
+      "name": "Center",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Specifies the center point for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the radius for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "StartAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the starting angle for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "SweepAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the sweep angle from the start angle for this arc."
+    },
+    {
+      "kind": "property",
+      "name": "StartPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Property that gets the start point of the arc."
+    },
+    {
+      "kind": "property",
+      "name": "EndPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Property that returns the end point of the arc."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Property that returns the Curve2dEvaluator for this arc."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Arc2d",
+      "params": [],
+      "summary": "Creates a copy of this Arc2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Arc2d object."
+    }
+  ]
+}

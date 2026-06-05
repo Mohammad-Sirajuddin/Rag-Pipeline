@@ -1,0 +1,60 @@
+{
+  "name": "AuxiliaryFeatureIndicators",
+  "kind": "interface",
+  "file": "AuxiliaryFeatureIndicators.cs",
+  "summary": "The AuxiliaryFeatureIndicators object allows to access the auxiliary feature indicators within a feature control frame symbol.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "AuxiliaryFeatureIndicator",
+      "params": [
+        {
+          "type": "AuxiliaryFeatureIndicatorSymbolTypeEnum",
+          "name": "SymbolType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FieldOneText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FieldTwoText"
+        }
+      ],
+      "summary": "Method that creates a new AuxiliaryFeatureIndicator. The newly created AuxiliaryFeatureIndicator object is returned."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AuxiliaryFeatureIndicator",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

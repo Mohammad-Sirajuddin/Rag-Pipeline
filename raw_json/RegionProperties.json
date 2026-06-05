@@ -1,0 +1,188 @@
+{
+  "name": "RegionProperties",
+  "kind": "interface",
+  "file": "RegionProperties.cs",
+  "summary": "The RegionProperties object. This object provides information relating to a profile region, including centroid, perimeter, rotation angle, moments of inertia, and axes.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Accuracy",
+      "return_type": "AccuracyEnum",
+      "is_readonly": false,
+      "summary": "Get and sets the desired accuracy of calculations."
+    },
+    {
+      "kind": "property",
+      "name": "Area",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the area of the section in database units."
+    },
+    {
+      "kind": "property",
+      "name": "Perimeter",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the perimeter of the section in database units."
+    },
+    {
+      "kind": "property",
+      "name": "Centroid",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the centroid of the section."
+    },
+    {
+      "kind": "method",
+      "name": "PrincipalAxes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Vector",
+          "name": "XAxis"
+        },
+        {
+          "type": "Vector",
+          "name": "YAxis"
+        }
+      ],
+      "summary": "Method that returns the principal axes."
+    },
+    {
+      "kind": "method",
+      "name": "PrincipalMomentsOfInertia",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Ix"
+        },
+        {
+          "type": "double",
+          "name": "Iy"
+        },
+        {
+          "type": "double",
+          "name": "Iz"
+        }
+      ],
+      "summary": "Method that returns the moments of inertia about the principal axes."
+    },
+    {
+      "kind": "method",
+      "name": "MomentsOfInertia",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Ixx"
+        },
+        {
+          "type": "double",
+          "name": "Iyy"
+        },
+        {
+          "type": "double",
+          "name": "Izz"
+        },
+        {
+          "type": "double",
+          "name": "Ixy"
+        },
+        {
+          "type": "double",
+          "name": "Iyz"
+        },
+        {
+          "type": "double",
+          "name": "Ixz"
+        }
+      ],
+      "summary": "Method that returns the moments of inertia about the sketch origin."
+    },
+    {
+      "kind": "method",
+      "name": "RadiusOfGyration",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Kxx"
+        },
+        {
+          "type": "double",
+          "name": "Kyy"
+        },
+        {
+          "type": "double",
+          "name": "Kzz"
+        }
+      ],
+      "summary": "Method that returns the radius of gyration about the principal axes."
+    },
+    {
+      "kind": "property",
+      "name": "RotationAngle",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the angle of rotation of the principal axes."
+    },
+    {
+      "kind": "method",
+      "name": "GetTorsionProperties",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Torsion"
+        },
+        {
+          "type": "double",
+          "name": "WorstStressValue"
+        },
+        {
+          "type": "Point",
+          "name": "WorstStressPosition"
+        },
+        {
+          "type": "int",
+          "name": "FiniteElementNodeCount"
+        }
+      ],
+      "summary": "Method that returns torsion coefficients of sketch profile."
+    },
+    {
+      "kind": "method",
+      "name": "CentroidMomentsOfInertia",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Ixx"
+        },
+        {
+          "type": "double",
+          "name": "Iyy"
+        },
+        {
+          "type": "double",
+          "name": "Izz"
+        },
+        {
+          "type": "double",
+          "name": "Ixy"
+        },
+        {
+          "type": "double",
+          "name": "Iyz"
+        },
+        {
+          "type": "double",
+          "name": "Ixz"
+        }
+      ],
+      "summary": "Method that returns the moments of inertia about the centroid of the section."
+    }
+  ]
+}

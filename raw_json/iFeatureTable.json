@@ -1,0 +1,76 @@
+{
+  "name": "iFeatureTable",
+  "kind": "interface",
+  "file": "iFeatureTable.cs",
+  "summary": "The iFeatureTable object represents the table associated with a table driven iFeature. This object provides access to the contents of the table and provides information about the default and active rows.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DefaultRow",
+      "return_type": "iFeatureTableRow",
+      "is_readonly": false,
+      "summary": "Gets and sets the default row."
+    },
+    {
+      "kind": "property",
+      "name": "iFeatureTableColumns",
+      "return_type": "iFeatureTableColumns",
+      "is_readonly": true,
+      "summary": "Property returning the collection of columns in the table."
+    },
+    {
+      "kind": "property",
+      "name": "iFeatureTableRows",
+      "return_type": "iFeatureTableRows",
+      "is_readonly": true,
+      "summary": "Property returning the collection of rows in the table."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the iFeatureTable. This converts a table driven iFeature into a standard iFeature."
+    },
+    {
+      "kind": "property",
+      "name": "ExcelWorkSheet",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the Excel WorkSheet object representing the iFeature table. After making changes to the Excel sheet, save and close the parent WorkBook object of the sheet in order for Inventor to absorb the changes."
+    },
+    {
+      "kind": "method",
+      "name": "Export",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "FileFormatEnum",
+          "name": "FileFormat"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Exports the iFeatureTable to an external file."
+    }
+  ]
+}

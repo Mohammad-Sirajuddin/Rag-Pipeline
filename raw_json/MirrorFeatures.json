@@ -1,0 +1,136 @@
+{
+  "name": "MirrorFeatures",
+  "kind": "interface",
+  "file": "MirrorFeatures.cs",
+  "summary": "The MirrorFeatures object provides access to all of the objects in a component definition and provides methods to create additional MirrorFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "MirrorFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "MirrorFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ParentFeatures"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MirrorPlaneEntity"
+        },
+        {
+          "type": "bool",
+          "name": "AdjustToModel"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "MirrorFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ParentFeatures"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MirrorPlaneEntity"
+        },
+        {
+          "type": "bool",
+          "name": "RemoveOriginal"
+        },
+        {
+          "type": "PatternComputeTypeEnum",
+          "name": "ComputeType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByDefinition",
+      "return_type": "MirrorFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "MirrorFeatureDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new mirror feature."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "MirrorFeatureDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ParentFeatures"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MirrorPlaneEntity"
+        },
+        {
+          "type": "PatternComputeTypeEnum",
+          "name": "ComputeType"
+        }
+      ],
+      "summary": "Method that creates a new MirrorFeatureDefinition object."
+    }
+  ]
+}

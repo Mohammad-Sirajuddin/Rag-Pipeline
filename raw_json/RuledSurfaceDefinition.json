@@ -1,0 +1,157 @@
+{
+  "name": "RuledSurfaceDefinition",
+  "kind": "interface",
+  "file": "RuledSurfaceDefinition.cs",
+  "summary": "The RuledSurfaceDefinition Object represents the definition for a RuledSurfaceFeature Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "RuledSurfaceDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this RuledSurfaceDefinition Object.&amp;nbsp;The new RuledSurfaceDefinition Object is independent of any RuledSurfaceFeature Object."
+    },
+    {
+      "kind": "property",
+      "name": "RuledSurfaceType",
+      "return_type": "RuledSurfaceTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ruled surface type."
+    },
+    {
+      "kind": "property",
+      "name": "Distance",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the the extend distance of the ruled surface."
+    },
+    {
+      "kind": "property",
+      "name": "DraftAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the draft angle of the ruled surface."
+    },
+    {
+      "kind": "property",
+      "name": "GeneratrixCurves",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the generatrix curves base on which to create the ruled surface."
+    },
+    {
+      "kind": "property",
+      "name": "FlipExtendDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to flip the extend direction of the ruled surface."
+    },
+    {
+      "kind": "method",
+      "name": "SetToNormal",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RuledSurfaceEdgeFacePairs",
+          "name": "GeneratrixCurves"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "bool",
+          "name": "FlipExtendDirection"
+        }
+      ],
+      "summary": "Method that sets ruled surface to normal to face type."
+    },
+    {
+      "kind": "method",
+      "name": "SetToTangent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RuledSurfaceEdgeFacePairs",
+          "name": "GeneratrixCurves"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "bool",
+          "name": "FlipExtendDirection"
+        }
+      ],
+      "summary": "Method that sets ruled surface to tangent to face type."
+    },
+    {
+      "kind": "method",
+      "name": "SetToSweep",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "GeneratrixCurves"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Vector"
+        },
+        {
+          "type": "bool",
+          "name": "FlipExtendDirection"
+        }
+      ],
+      "summary": "Method that sets ruled surface to sweep type."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "RuledSurfaceFeature",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Vector",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the extend direction of the ruled surface."
+    }
+  ]
+}

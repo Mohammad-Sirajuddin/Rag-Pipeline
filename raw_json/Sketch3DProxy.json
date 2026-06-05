@@ -1,0 +1,390 @@
+{
+  "name": "Sketch3DProxy",
+  "kind": "interface",
+  "file": "Sketch3DProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets name of the 3D sketch."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the 3D sketch. This method will fail in the cases where the sketch is active, and when there are dependents on the sketch. In the cases where other geometry, besides a feature, is dependent on the sketch, the dependent geometry will be deleted or modified."
+    },
+    {
+      "kind": "property",
+      "name": "Dependents",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns a collection of the objects that are dependent on the 3D sketch. Examples of objects that can be returned are profiles, features, work features, other sketches, and assembly constraints."
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the Sketch environment to be invoked with this sketch available for interactive edit."
+    },
+    {
+      "kind": "method",
+      "name": "ExitEdit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the Sketch environment to be closed and the user interface to return to the previous environment. This is equivalent to the Return command. This method is only valid in the case where this sketch is open for edit within the user interface. Calling this method in other cases will not do anything."
+    },
+    {
+      "kind": "method",
+      "name": "Include",
+      "return_type": "SketchEntity3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that creates a new sketch entity by copying other entities into the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "_CrossPartInclude",
+      "return_type": "SketchEntity3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "DestinationOccurrence"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Profiles3D",
+      "return_type": "Profiles3D",
+      "is_readonly": true,
+      "summary": "Property that returns the Profiles3D collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEntities3D",
+      "return_type": "SketchEntities3DEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns a collection of all geometric entities on the sketch, regardless of their type."
+    },
+    {
+      "kind": "property",
+      "name": "SketchArcs3D",
+      "return_type": "SketchArcs3D",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchArcs3D collection object. This collection provides access to the existing arcs and bends in the sketch and provides functionality to create new bends."
+    },
+    {
+      "kind": "property",
+      "name": "SketchLines3D",
+      "return_type": "SketchLines3D",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchLines3D collection object. This collection provides access to the existing lines in the sketch and provides functionality to create new lines."
+    },
+    {
+      "kind": "property",
+      "name": "SketchPoints3D",
+      "return_type": "SketchPoints3D",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchPoints3D collection object. This collection provides access to the existing points in the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchCircles3D",
+      "return_type": "SketchCircles3D",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchCircles3D collection object. This collection provides access to the existing circles in the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEllipses3D",
+      "return_type": "SketchEllipses3D",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchEllipses3D collection object. This collection provides access to the existing ellipses in the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEllipticalArcs3D",
+      "return_type": "SketchEllipticalArcs3D",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchEllipticalArcs3D collection object. This collection provides access to the existing elliptical arcs in the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchSplines3D",
+      "return_type": "SketchSplines3D",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchSplines3D collection object. This collection provides access to the existing splines in the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedEntity",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the referenced 3D sketch, if there is one. Currently this property always returns 'Nothing'; it was implemented to support future functionality."
+    },
+    {
+      "kind": "property",
+      "name": "HasReferenceComponent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the object was created as the result of a derived part."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceComponent",
+      "return_type": "ReferenceComponent",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceComponent that resulted in the creation of this feature."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the visibility of the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "GeometricConstraints3D",
+      "return_type": "GeometricConstraints3D",
+      "is_readonly": true,
+      "summary": "Property that returns a collection of all geometric constraints on the 3D sketch."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature."
+    },
+    {
+      "kind": "property",
+      "name": "Consumed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the 3D Sketch is consumed or not."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Specifies the override color, if any, for this sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchFixedSplines3D",
+      "return_type": "SketchFixedSplines3D",
+      "is_readonly": true,
+      "summary": "Property that gets the collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SilhouetteCurves",
+      "return_type": "SilhouetteCurves",
+      "is_readonly": true,
+      "summary": "Gets the SilhouetteCurve collection Object."
+    },
+    {
+      "kind": "property",
+      "name": "DisabledActionTypes",
+      "return_type": "ActionTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the action types valid for this sketch."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionsVisible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the dimensions on the sketch are visible."
+    },
+    {
+      "kind": "property",
+      "name": "Shared",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the sketch is shared or not."
+    },
+    {
+      "kind": "property",
+      "name": "DeferUpdates",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to defer the solving of the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "Solve",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the sketch to solve."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionConstraints3D",
+      "return_type": "DimensionConstraints3D",
+      "is_readonly": true,
+      "summary": "Property that returns a collection of all dimension constraints on the 3D sketch."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "IsOwnedByFeature",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature."
+    },
+    {
+      "kind": "property",
+      "name": "OwnedBy",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False."
+    },
+    {
+      "kind": "property",
+      "name": "Exported",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived."
+    },
+    {
+      "kind": "property",
+      "name": "SketchControlPointSplines3D",
+      "return_type": "SketchControlPointSplines3D",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the SketchControlPointSplines3D collection object.&amp;nbsp;This collection provides access to the existing control point splines in the sketch and provides functionality to create new control point curves."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEquationCurves3D",
+      "return_type": "SketchEquationCurves3D",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the SketchEquationCurves3D collection object.&amp;nbsp;This collection provides access to the existing equation curves in the sketch and provides functionality to create new equation curves."
+    },
+    {
+      "kind": "property",
+      "name": "IntersectionCurves",
+      "return_type": "IntersectionCurves",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the IntersectionCurves collection object.&amp;nbsp;This collection provides access to the existing intersection curves in the sketch and provides functionality to create new intersection curves."
+    },
+    {
+      "kind": "property",
+      "name": "OnFaceCurves",
+      "return_type": "OnFaceCurves",
+      "is_readonly": true,
+      "summary": "Gets the 3D Sketch OnFaceCurves collection Object."
+    },
+    {
+      "kind": "property",
+      "name": "HelicalCurves",
+      "return_type": "HelicalCurves",
+      "is_readonly": true,
+      "summary": "Gets the HelicalCurves collection object."
+    },
+    {
+      "kind": "property",
+      "name": "CheckSumValue",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets sketch checksum value."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectToSurfaceCurves",
+      "return_type": "ProjectToSurfaceCurves",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ProjectToSurfaceCurves collection object. This object provides access to all the existing ProjectToSurfaceCurve objects in the sketch and also provides methods to create new ProjectToSurfaceCurve objects."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "ProjectAssetLibrary",
+  "kind": "interface",
+  "file": "ProjectAssetLibrary.cs",
+  "summary": "The ProjectAssetLibrary object represents a reference in this project to a material or appearance library.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the name of the library.&amp;nbsp;This is the name displayed in the Projects dialog."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DesignProject",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent DesignProject object."
+    },
+    {
+      "kind": "property",
+      "name": "LibraryFilename",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the full filename of the library file."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that activates this material or appearance library. The user can override this and specify another library as the currently active library using the check boxes at the bottom of the material drop-down, as shown below, which will not change the project settings."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this library reference from the collection."
+    }
+  ]
+}

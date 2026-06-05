@@ -1,0 +1,432 @@
+{
+  "name": "Matrix",
+  "kind": "interface",
+  "file": "Matrix.cs",
+  "summary": "A 4x4 Matrix object. For more information, see the Transient Geometry article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetMatrixData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Cells"
+        }
+      ],
+      "summary": "Get the data defining this matrix."
+    },
+    {
+      "kind": "method",
+      "name": "PutMatrixData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Cells"
+        }
+      ],
+      "summary": "Method that sets the data defining this matrix."
+    },
+    {
+      "kind": "method",
+      "name": "get_Cell",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "int",
+          "name": "Row"
+        },
+        {
+          "type": "int",
+          "name": "Col"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_Cell",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Row"
+        },
+        {
+          "type": "int",
+          "name": "Col"
+        },
+        {
+          "type": "double",
+          "name": "_param3"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Invert",
+      "return_type": "void",
+      "params": [],
+      "summary": "Invert this matrix."
+    },
+    {
+      "kind": "property",
+      "name": "Determinant",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Get the determinant of this matrix."
+    },
+    {
+      "kind": "property",
+      "name": "Translation",
+      "return_type": "Vector",
+      "is_readonly": true,
+      "summary": "Get the translation portion of the matrix."
+    },
+    {
+      "kind": "method",
+      "name": "GetCoordinateSystem",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "Origin"
+        },
+        {
+          "type": "Vector",
+          "name": "XAxis"
+        },
+        {
+          "type": "Vector",
+          "name": "YAxis"
+        },
+        {
+          "type": "Vector",
+          "name": "ZAxis"
+        }
+      ],
+      "summary": "Get the coordinate system that this matrix maps to from the standard coordinate system."
+    },
+    {
+      "kind": "method",
+      "name": "SetCoordinateSystem",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Origin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "XAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "YAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "ZAxis"
+        }
+      ],
+      "summary": "Sets this matrix to be the matrix that maps from the standard coordinate system to the specified coordinate system."
+    },
+    {
+      "kind": "method",
+      "name": "SetToAlignCoordinateSystems",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "FromOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "FromXAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "FromYAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "FromZAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ToOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "ToXAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "ToYAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "ToZAxis"
+        }
+      ],
+      "summary": "Sets this matrix to be the matrix that maps from the 'from' coordinate system to the 'to' coordinate system."
+    },
+    {
+      "kind": "method",
+      "name": "SetToIdentity",
+      "return_type": "void",
+      "params": [],
+      "summary": "Sets this matrix to the identity matrix."
+    },
+    {
+      "kind": "method",
+      "name": "SetToRotation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Angle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Axis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Center"
+        }
+      ],
+      "summary": "Sets this matrix to the matrix of rotation by the specified angle, through the specified origin, around the specified axis."
+    },
+    {
+      "kind": "method",
+      "name": "SetToRotateTo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "From"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "To"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Axis"
+        }
+      ],
+      "summary": "Sets to the matrix of rotation that would align the 'from' vector with the 'to' vector. The optional Axis argument may be used when the two vectors are parallel and in opposite directions to specify a specific solution, but is otherwise ignored."
+    },
+    {
+      "kind": "method",
+      "name": "SetTranslation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Translation"
+        },
+        {
+          "type": "bool",
+          "name": "ResetRotation"
+        }
+      ],
+      "summary": "Sets the translation portion of the matrix. If the optional ResetRotation flag is True, the rotation portion of the matrix is reset to identity."
+    },
+    {
+      "kind": "method",
+      "name": "IsEqualTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compares this matrix for equality with the specified matrix."
+    },
+    {
+      "kind": "method",
+      "name": "TransformBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        }
+      ],
+      "summary": "Method that sets this matrix to the result of this transformation followed by the specified transformation (a pre-multiplication of this matrix by the specified matrix)."
+    },
+    {
+      "kind": "method",
+      "name": "PreMultiplyBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        }
+      ],
+      "summary": "Method that post-multiplies this matrix by the specified matrix, setting this matrix to the result."
+    },
+    {
+      "kind": "method",
+      "name": "PostMultiplyBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        }
+      ],
+      "summary": "Method that post-multiplies this matrix by the specified matrix, setting this matrix to the result."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Matrix",
+      "params": [],
+      "summary": "Creates a copy of this Matrix object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Matrix object."
+    },
+    {
+      "kind": "method",
+      "name": "MultiplyBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "LoftSectionDimensions",
+  "kind": "interface",
+  "file": "LoftSectionDimensions.cs",
+  "summary": "The LoftSectionDimensions object is used to define the placed section dimensions for an area-graph type loft.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "LoftSectionDimension",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of LoftSectionDimension objects in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddDrivenSection",
+      "return_type": "LoftSectionDimension",
+      "params": [
+        {
+          "type": "double",
+          "name": "Position"
+        },
+        {
+          "type": "bool",
+          "name": "PositionAsAbsoluteDistance"
+        }
+      ],
+      "summary": "Method that creates a new LoftSectionDimension that represents a driven placed section for an area-graph type loft feature."
+    },
+    {
+      "kind": "method",
+      "name": "AddDrivingSection",
+      "return_type": "LoftSectionDimension",
+      "params": [
+        {
+          "type": "double",
+          "name": "Position"
+        },
+        {
+          "type": "double",
+          "name": "Size"
+        },
+        {
+          "type": "bool",
+          "name": "PositionAsAbsoluteDistance"
+        },
+        {
+          "type": "bool",
+          "name": "SizeAsScaleFactor"
+        }
+      ],
+      "summary": "Method that creates a new LoftSectionDimension that represents a driving placed section for an area-graph type loft feature."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "DesignProjectManager",
+  "kind": "interface",
+  "file": "DesignProjectManager.cs",
+  "summary": "The DesignProjectManager object provides access to project files related functionality in Inventor.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DesignProjects",
+      "return_type": "DesignProjects",
+      "is_readonly": true,
+      "summary": "Property that returns the DesignProjects collection object containing all the projects."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveDesignProject",
+      "return_type": "DesignProject",
+      "is_readonly": true,
+      "summary": "Property that returns the currently active design project. Use DesignProject.Activate method to activate a project."
+    },
+    {
+      "kind": "method",
+      "name": "IsFileInActiveProject",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "LocationTypeEnum",
+          "name": "ProjectPathType"
+        },
+        {
+          "type": "string",
+          "name": "ProjectPathName"
+        }
+      ],
+      "summary": "Method that returns whether the given file is located within the active project using the resolution rules of the project, and additionally returns the path type (library, workspace, workgroup) and its name."
+    },
+    {
+      "kind": "method",
+      "name": "ResolveFile",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SourcePath"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DestinationFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that runs the file resolver from the source path and attempts to find the destination file name, in the active project. The full file name of the resolved file is returned. A null string is returned if no file was resolved to."
+    },
+    {
+      "kind": "method",
+      "name": "AddOptionsButton",
+      "return_type": "ProjectOptionsButton",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StandardIcon"
+        }
+      ],
+      "summary": "Method that adds an options button to the Projects dialog. The returned button object can be used to receive an OnClick event fired when the user clicks the option button."
+    }
+  ]
+}

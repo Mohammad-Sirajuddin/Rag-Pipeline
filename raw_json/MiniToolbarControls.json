@@ -1,0 +1,518 @@
+{
+  "name": "MiniToolbarControls",
+  "kind": "interface",
+  "file": "MiniToolbarControls.cs",
+  "summary": "The MiniToolbarControls object contains the controls within a minitoolbar and methods to create new controls.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "MiniToolbarControl",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddButton",
+      "return_type": "MiniToolbarButton",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StandardIcon"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LargeIcon"
+        }
+      ],
+      "summary": "Method that creates a new button control within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddCheckBox",
+      "return_type": "MiniToolbarCheckBox",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "bool",
+          "name": "Checked"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StandardIcon"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LargeIcon"
+        }
+      ],
+      "summary": "Method that creates a new check box control within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddDropdown",
+      "return_type": "MiniToolbarDropdown",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "bool",
+          "name": "ShowIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "bool",
+          "name": "HasMRUBehavior"
+        },
+        {
+          "type": "bool",
+          "name": "IsSplitButton"
+        }
+      ],
+      "summary": "Method that creates a new dropdown control within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddComboBox",
+      "return_type": "MiniToolbarComboBox",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "bool",
+          "name": "ShowIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that creates a new combobox control within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddLabel",
+      "return_type": "MiniToolbarControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Text"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StandardIcon"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LargeIcon"
+        }
+      ],
+      "summary": "Method that creates a new label control within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddNewLine",
+      "return_type": "MiniToolbarControl",
+      "params": [],
+      "summary": "Method that creates a new line within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddSeparator",
+      "return_type": "MiniToolbarControl",
+      "params": [],
+      "summary": "Method that creates a new separator within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddValueEditor",
+      "return_type": "MiniToolbarValueEditor",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "ValueUnitsTypeEnum",
+          "name": "UnitsType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StandardIcon"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LargeIcon"
+        }
+      ],
+      "summary": "Method that creates a new value edit control within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddSlider",
+      "return_type": "MiniToolbarSlider",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "ValueTypeEnum",
+          "name": "ValueType"
+        },
+        {
+          "type": "double",
+          "name": "Maximum"
+        },
+        {
+          "type": "double",
+          "name": "Minimum"
+        },
+        {
+          "type": "int",
+          "name": "NumberOfTicks"
+        },
+        {
+          "type": "int",
+          "name": "StepsBetweenTicks"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that creates a new slider control within the MiniToolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddTextEditor",
+      "return_type": "MiniToolbarTextEditor",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TextValue"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StandardIcon"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LargeIcon"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddTextBox",
+      "return_type": "MiniToolbarTextBox",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TextValue"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ToolTipText"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "WeldBead",
+  "kind": "interface",
+  "file": "WeldBead.cs",
+  "summary": "The WeldBead object represents a weld bead within an assembly. The WeldBead object is derived from the Weld object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the name of the Weld."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainConsumedSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentFeaturesAndSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentWorkFeatures"
+        }
+      ],
+      "summary": "Method that deletes the weld. The arguments allow control over which dependent objects are also deleted."
+    },
+    {
+      "kind": "property",
+      "name": "SymbolAttachPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the coordinate where the weld symbol attached to the weld geometry."
+    },
+    {
+      "kind": "property",
+      "name": "SymbolBreakPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the coordinate where the weld symbol leader line break point is."
+    },
+    {
+      "kind": "property",
+      "name": "WeldInfo",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the weld description information as a String containing XML formatted data. For more information on XML formatting see More XML Weld Info..."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "BeadFaces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns the set of &lt;link Inventor::Faces, Faces&gt; that define the geometric result of the weld bead."
+    },
+    {
+      "kind": "property",
+      "name": "BeadLength",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the length of the weld bead."
+    },
+    {
+      "kind": "property",
+      "name": "EndFaces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Gets the set of faces that define the ends of the weld bead."
+    },
+    {
+      "kind": "property",
+      "name": "SideFaces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Gets the set of faces that define the sides of the weld bead."
+    },
+    {
+      "kind": "property",
+      "name": "FaceSetOne",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Returns the first set of faces the weld bead is on."
+    },
+    {
+      "kind": "property",
+      "name": "FaceSetTwo",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Returns the second set of faces the weld bead is on."
+    },
+    {
+      "kind": "property",
+      "name": "_IsLegacyWeldBead",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

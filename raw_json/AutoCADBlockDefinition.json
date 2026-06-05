@@ -1,0 +1,112 @@
+{
+  "name": "AutoCADBlockDefinition",
+  "kind": "interface",
+  "file": "AutoCADBlockDefinition.cs",
+  "summary": "The AutoCADBlockDefinition object represents an AutoCAD block definition.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "CopyTo",
+      "return_type": "AutoCADBlockDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_DrawingDocument",
+          "name": "TargetDocument"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the AutoCADBlockDefinition object. This method will fail in the case where the definition is being referenced. This can be determined by using the IsReferenced property."
+    },
+    {
+      "kind": "method",
+      "name": "GetPromptTags",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Tags"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Prompts"
+        }
+      ],
+      "summary": "Method that returns the tags and their corresponding prompts for field text (attributes) within the block definition."
+    },
+    {
+      "kind": "property",
+      "name": "IsReferenced",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the definition is being referenced or not. A definition is referenced when an instance of the definition has been placed on a sheet. A referenced definition cannot be deleted."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that indicates the name of this object or instance."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_DrawingDocument",
+      "is_readonly": true,
+      "summary": "Property returning the parent DrawingDocument object."
+    }
+  ]
+}

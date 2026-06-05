@@ -1,0 +1,44 @@
+{
+  "name": "WireEdgeDefinition",
+  "kind": "interface",
+  "file": "WireEdgeDefinition.cs",
+  "summary": "WireEdgeDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AssociativeID",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the associate ID of this edge.&amp;nbsp;This ID will be transferred to the corresponding edge when this SurfaceBodyDefinition is used to create a SurfaceBody.&amp;nbsp;It is used by Inventor as the identifier for the edge and is used for tracking this geometry f."
+    },
+    {
+      "kind": "property",
+      "name": "IsParamReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the orientation of this EdgeUse is in the same direction or not relative to the associated EdgeDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "ModelSpaceCurve",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the definition of the edge in model space.&amp;nbsp;This can be Nothing in the case where no model space geometry is specified for this edge."
+    },
+    {
+      "kind": "property",
+      "name": "StartVertex",
+      "return_type": "VertexDefinition",
+      "is_readonly": false,
+      "summary": "Gets and sets the starting vertex of the edge.&amp;nbsp;This can be Nothing where no start vertex is specifically defined."
+    },
+    {
+      "kind": "property",
+      "name": "EndVertex",
+      "return_type": "VertexDefinition",
+      "is_readonly": false,
+      "summary": "Gets and sets the end vertex of the edge.&amp;nbsp;This can be Nothing where no end vertex is specifically defined."
+    }
+  ]
+}

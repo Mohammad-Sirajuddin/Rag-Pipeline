@@ -1,0 +1,80 @@
+{
+  "name": "AutoCADBlocks",
+  "kind": "interface",
+  "file": "AutoCADBlocks.cs",
+  "summary": "The AutoCADBlocks collection object provides access to the instances of the blocks on a specific sheet. It also provides the ability to place blocks onto a sheet.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AutoCADBlock",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "AutoCADBlock",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AutoCADBlockDefinition",
+          "name": "Definition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Position"
+        },
+        {
+          "type": "double",
+          "name": "Rotation"
+        },
+        {
+          "type": "double",
+          "name": "Scale"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PromptStrings"
+        },
+        {
+          "type": "bool",
+          "name": "Static"
+        }
+      ],
+      "summary": "Method that places an AutoCAD block onto the sheet."
+    }
+  ]
+}

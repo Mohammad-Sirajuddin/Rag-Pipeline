@@ -1,0 +1,117 @@
+{
+  "name": "ModelLeaderNode",
+  "kind": "interface",
+  "file": "ModelLeaderNode.cs",
+  "summary": "The ModelLeaderNode represents the node in the leader of a model leader note.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainDependentNodes"
+        }
+      ],
+      "summary": "Method that deletes this leader node, optionally retaining any dependent nodes."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Gets and sets the leader node location on the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets and sets the attached entity of the leaf leader node."
+    },
+    {
+      "kind": "property",
+      "name": "ChildNodes",
+      "return_type": "ModelLeaderNodesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only that returns the child nodes under this node. The count will return 0 if the node is a leaf node."
+    },
+    {
+      "kind": "method",
+      "name": "AddLeader",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Points"
+        }
+      ],
+      "summary": "Method that adds a leader branch with the input points. This is the equivalent of the 'Add Leader' command in the user interface. This method will succeed only if the HasRootNode property returns False (i.e. there are no existing leader segments). If there are existing leader segments, you should use the ModelLeaderNode.AddLeader method instead."
+    },
+    {
+      "kind": "method",
+      "name": "InsertNode",
+      "return_type": "ModelLeaderNode",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelLeaderNode",
+          "name": "ChildNode"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Position"
+        }
+      ],
+      "summary": "Method that adds a leader node at the specified position between two existing leader nodes. This is the equivalent of the 'Add Vertex' command in the user interface. This method does not apply for leaf nodes."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "name": "Parameters",
+  "kind": "interface",
+  "file": "Parameters.cs",
+  "summary": "Provides access to the objects associated with the object the collection was obtained from. Using the properties supported by the collection you can access the all of the parameters as a set or by type.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ModelParameters",
+      "return_type": "ModelParameters",
+      "is_readonly": true,
+      "summary": "Property that returns the ModelParameters collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceParameters",
+      "return_type": "ReferenceParameters",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceParameters collection object."
+    },
+    {
+      "kind": "property",
+      "name": "UserParameters",
+      "return_type": "UserParameters",
+      "is_readonly": true,
+      "summary": "Property that returns the UserParameters collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ParameterTables",
+      "return_type": "ParameterTables",
+      "is_readonly": true,
+      "summary": "Property that returns the ParameterTables collection object."
+    },
+    {
+      "kind": "method",
+      "name": "_GetValueFromExpression",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetValueFromExpression",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": "Method that evaluates the input expression using the units specified and returns a value in database units."
+    },
+    {
+      "kind": "property",
+      "name": "AngularDimensionPrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the precision for angular dimensions in this document."
+    },
+    {
+      "kind": "method",
+      "name": "get_AngularStandardTolerance",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "int",
+          "name": "Precision"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_AngularStandardTolerance",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Precision"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "LinearDimensionPrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the precision for linear dimensions in this document."
+    },
+    {
+      "kind": "method",
+      "name": "get_LinearStandardTolerance",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "int",
+          "name": "Precision"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_LinearStandardTolerance",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Precision"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DimensionDisplayType",
+      "return_type": "DimensionDisplayTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the dimension display type for dimensions in this document."
+    },
+    {
+      "kind": "property",
+      "name": "UseStandardTolerances",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the boolean flag indicating whether to use standard tolerances for dimensions in this document."
+    },
+    {
+      "kind": "method",
+      "name": "SetAllToMax",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the values of all parameters to be the maximum value as defined by the parameter's tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetAllToMin",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the values of all parameters to be the minimum value as defined by the parameter's tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetAllToNominal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the values of all parameters to be the nominal value as defined by the parameter's tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetAllToMedian",
+      "return_type": "void",
+      "params": [],
+      "summary": "Sets the values of all parameters to be the median value as defined by the parameter's tolerance."
+    },
+    {
+      "kind": "property",
+      "name": "CustomParameterGroups",
+      "return_type": "CustomParameterGroups",
+      "is_readonly": true,
+      "summary": "Property that returns the CustomParameterGroups collection object."
+    },
+    {
+      "kind": "property",
+      "name": "DerivedParameterTables",
+      "return_type": "DerivedParameterTables",
+      "is_readonly": true,
+      "summary": "Property that returns the DerivedParameterTables collection object."
+    },
+    {
+      "kind": "method",
+      "name": "IsExpressionValid",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnitsSpecifier"
+        }
+      ],
+      "summary": "Returns whether the input expression is valid or not."
+    },
+    {
+      "kind": "property",
+      "name": "ExportStandardTolerances",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to export dimensions to drawings using the standard tolerance values."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayParameterAsExpression",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether parameters are displayed as values or expressions in edit boxes when a dimension or a feature is edited."
+    },
+    {
+      "kind": "property",
+      "name": "FinishParameters",
+      "return_type": "FinishParameters",
+      "is_readonly": true,
+      "summary": "Gets the collection of Finish Feature parameters."
+    }
+  ]
+}

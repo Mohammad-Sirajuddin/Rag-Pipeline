@@ -1,0 +1,376 @@
+{
+  "name": "CommandManager",
+  "kind": "interface",
+  "file": "CommandManager.cs",
+  "summary": "The CommandManager object provides functionality that interacts with the various user interaction events. See here for an overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Application",
+      "is_readonly": true,
+      "summary": "Property that returns the parent document of the object."
+    },
+    {
+      "kind": "method",
+      "name": "get_CommandEnabled",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "CommandIDEnum",
+          "name": "BuiltInCommandId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartCommand",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "CommandIDEnum",
+          "name": "BuiltInCommandId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_ActiveCommand",
+      "return_type": "CommandIDEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ActiveCommand",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the active command (one that is currently running)."
+    },
+    {
+      "kind": "method",
+      "name": "StopActiveCommand",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the currently running command to be terminated."
+    },
+    {
+      "kind": "method",
+      "name": "StopAllActiveCommands",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartExecutable",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ExecutableName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Parameters"
+        }
+      ],
+      "summary": "Method that causes the specified executable to be run. Using the Parameters argument you can also pass arguments to the executable."
+    },
+    {
+      "kind": "method",
+      "name": "PeekPrivateEvent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "PrivateEventTypeEnum",
+          "name": "DataType"
+        },
+        {
+          "type": "object",
+          "name": "Data"
+        }
+      ],
+      "summary": "Method that queries data contained by Autodesk Inventor's internal clipboard."
+    },
+    {
+      "kind": "method",
+      "name": "PostPrivateEvent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "PrivateEventTypeEnum",
+          "name": "DataType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Data"
+        }
+      ],
+      "summary": "Method that posts data onto Autodesk Inventor's internal clipboard. Certain commands that usually obtain information using a dialog, i.e. Open, Save, etc., look first to see if data is on the clipboard before displaying the dialog. If valid information is on the clipboard the command will use it instead of displaying the dialog and asking the user to specify the filename."
+    },
+    {
+      "kind": "method",
+      "name": "ClearPrivateEvents",
+      "return_type": "void",
+      "params": [],
+      "summary": "Clears the contents of Autodesk Inventor's internal clipboard."
+    },
+    {
+      "kind": "method",
+      "name": "_PostPrivateEvent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Tag"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Data"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateInteractionEvents",
+      "return_type": "InteractionEvents",
+      "params": [],
+      "summary": "Method that creates and returns a new InteractionEvents object. The InteractionEvents object is created for document that is currently active."
+    },
+    {
+      "kind": "property",
+      "name": "SelectionActive",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that informs the client if Autodesk Inventor is currently in selection mode or not. This may be used, for example, by clients to test if calling the DoSelect (and related) methods will have any effect or not."
+    },
+    {
+      "kind": "method",
+      "name": "DoPreSelect",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that causes Autodesk Inventor to go through the pre-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the pre-select notification just like a native pre-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects."
+    },
+    {
+      "kind": "method",
+      "name": "DoStopPreSelect",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that causes Autodesk Inventor to go through the stop pre-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the stop pre-select notification just like a native stop pre-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects."
+    },
+    {
+      "kind": "method",
+      "name": "DoSelect",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that causes Autodesk Inventor to go through the selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the select notification just like a native selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects."
+    },
+    {
+      "kind": "method",
+      "name": "DoUnSelect",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that causes Autodesk Inventor to go through the de-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the de-select notification just like a native de-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects."
+    },
+    {
+      "kind": "property",
+      "name": "UserInputEvents",
+      "return_type": "UserInputEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the object that fires events on all user input (commands, keyboard, mouse, etc.)."
+    },
+    {
+      "kind": "property",
+      "name": "CommandCategories",
+      "return_type": "CommandCategories",
+      "is_readonly": true,
+      "summary": "Property that returns the collection."
+    },
+    {
+      "kind": "property",
+      "name": "ControlDefinitions",
+      "return_type": "ControlDefinitions",
+      "is_readonly": true,
+      "summary": "Property that returns the ControlDefinitions collection."
+    },
+    {
+      "kind": "method",
+      "name": "PromptMessage",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Prompt"
+        },
+        {
+          "type": "int",
+          "name": "Buttons"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Title"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DefaultAnswer"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Restrictions"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PromptStrings"
+        }
+      ],
+      "summary": "This method allows the developer to put up prompt messages (unless the user has suppressed this prompt) much like the Visual Basic MsgBox functionality."
+    },
+    {
+      "kind": "method",
+      "name": "Pick",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "SelectionFilterEnum",
+          "name": "Filter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PromptText"
+        }
+      ],
+      "summary": "Method that allows the user to pick a single entity."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDragContext",
+      "return_type": "DragContext",
+      "params": [],
+      "summary": "Method that creates a new DragContext object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateMiniToolbar",
+      "return_type": "MiniToolbar",
+      "params": [],
+      "summary": "Method that creates a MiniToolbar object."
+    },
+    {
+      "kind": "method",
+      "name": "_PromptMessage",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "MessageID"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "DrawingCurveSegment",
+  "kind": "interface",
+  "file": "DrawingCurveSegment.cs",
+  "summary": "The DrawingCurveSegment object represents a single segment of a drawing curve.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DrawingCurve",
+      "is_readonly": true,
+      "summary": "Property that returns the parent drawing curve."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this object is graphically visible."
+    },
+    {
+      "kind": "property",
+      "name": "HiddenLine",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this segment represents the hidden portion of a line. This is only applicable for drawing views with hidden lines and always returns False otherwise."
+    },
+    {
+      "kind": "property",
+      "name": "StartPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Property that returns the start point of the curve segment in sheet space. This property returns Nothing for circular segments."
+    },
+    {
+      "kind": "property",
+      "name": "EndPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Property that returns the end point of the curve segment in sheet space. This property returns Nothing for circular segments."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a 2d geometry object that represents this drawing curve segment in sheet space.&amp;nbsp;The true drawing curve is 3d geometry and this is a flattened 2d version.&amp;nbsp;As a result the geometry type can be different.&amp;nbsp;For example a 3d circle can flatten to a 2d ellipse or a line if the circle is viewed completely on edge.&amp;nbsp;There isn’t any expected correlation between the parameterization of this curve and the original 3d curve."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryType",
+      "return_type": "Curve2dTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the type of the geometry object that will be returned by the Geometry property."
+    }
+  ]
+}

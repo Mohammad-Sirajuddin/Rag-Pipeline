@@ -1,0 +1,60 @@
+{
+  "name": "PresentationMeshFeatureSet",
+  "kind": "interface",
+  "file": "PresentationMeshFeatureSet.cs",
+  "summary": "PresentationMeshFeatureSet Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PresentationMeshFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the name of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PresentationComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "MeshFeaturesSuppressionEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether all of the mesh features within this set are suppressed or not."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "MeshFeaturesVisibilityEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether all of the mesh features within this set are visible."
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "name": "TranslatorAddIn",
+  "kind": "interface",
+  "file": "TranslatorAddIn.cs",
+  "summary": "Object that represents an Translator AddIn inside Autodesk Inventor.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ClassIdString",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the CLSID of the AddIn as the string used in the class moniker."
+    },
+    {
+      "kind": "property",
+      "name": "ProgId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the ProgID of the AddIn."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the displayable name of the AddIn."
+    },
+    {
+      "kind": "property",
+      "name": "ShortDisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the short display name of the Add-in. Used in places to succinctly identify the AddIn inside Inventor's UI."
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the description of the AddIn."
+    },
+    {
+      "kind": "property",
+      "name": "StartUpEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Version",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Hidden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the AddIn is hidden or not."
+    },
+    {
+      "kind": "property",
+      "name": "UserUnloadable",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the AddIn is allowed to be unloaded by the user."
+    },
+    {
+      "kind": "property",
+      "name": "AddInType",
+      "return_type": "ApplicationAddInTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the constant that indicates the type of this AddIn."
+    },
+    {
+      "kind": "property",
+      "name": "Activated",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets a Boolean flag indicating whether this AddIn is currently active in the session."
+    },
+    {
+      "kind": "property",
+      "name": "Automation",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the Add-in's automation interface (if any). Fails if the Add-in is currently inactive."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Creates and initializes the AddIn. No effect if AddIn already active."
+    },
+    {
+      "kind": "method",
+      "name": "Deactivate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Invokes the shutdown sequence on the AddIn. No effect if AddIn inactive."
+    },
+    {
+      "kind": "property",
+      "name": "DataVersion",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the current data version of the AddIn.&amp;nbsp;This value corresponds to the 'Data Version' registry entry in the AddIn's registry hive."
+    },
+    {
+      "kind": "property",
+      "name": "LicenseStatus",
+      "return_type": "AddInLicenseStatusEnum",
+      "is_readonly": true,
+      "summary": "Gets the license status of the AddIn."
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns a GUID in string format that uniquely identifies this Add-in. This GUID is used as an identifier when creating Add-in specific objects such as user interface elements, client features, etc."
+    },
+    {
+      "kind": "property",
+      "name": "Location",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the full file name of the dll associated with this Add-in."
+    },
+    {
+      "kind": "property",
+      "name": "UserInterfaceVersion",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the version of the user interface of the add-in. Incrementing this version results in all of the add-in\"s UI getting cleaned up during Inventor start-up."
+    },
+    {
+      "kind": "property",
+      "name": "LoadBehavior",
+      "return_type": "AddInLoadBehaviorEnum",
+      "is_readonly": true,
+      "summary": "Gets a constant indicating the load behavior (load time) of the add-in. This applies only if the LoadAutomatically property is set to True."
+    },
+    {
+      "kind": "property",
+      "name": "LoadAutomatically",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether the add-in loads automatically based on the load behavior specified for the add-in.&amp;nbsp;If set to False, the add-in needs to be manually loaded by the user."
+    },
+    {
+      "kind": "property",
+      "name": "SupportsOpen",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets whether this translator supports opening files."
+    },
+    {
+      "kind": "property",
+      "name": "SupportsSaveCopyAs",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets whether this translator supports saving data to a file."
+    },
+    {
+      "kind": "method",
+      "name": "DocumentTypesSupported",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "DocumentTypes"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileExtensions",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that gets the semicolon-separated list of the native file extensions that this translator reads from and/or writes to."
+    },
+    {
+      "kind": "property",
+      "name": "FilterText",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that gets the filter text string to be displayed in the file dialog for this translator."
+    },
+    {
+      "kind": "method",
+      "name": "get_HasOpenOptions",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "DefaultOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowOpenOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "ChosenOptions"
+        }
+      ],
+      "summary": "Show the open options for the specified data-source. This method is only called if True was returned from HasOpenOptions."
+    },
+    {
+      "kind": "method",
+      "name": "Open",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "object",
+          "name": "TargetObject"
+        }
+      ],
+      "summary": "Open the data specified by the data-source."
+    },
+    {
+      "kind": "method",
+      "name": "get_HasSaveCopyAsOptions",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "DefaultOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowSaveCopyAsOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "ChosenOptions"
+        }
+      ],
+      "summary": "Show the save options for the specified data-source. This method is only called if True was returned from HasSaveCopyAsOptions."
+    },
+    {
+      "kind": "method",
+      "name": "SaveCopyAs",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "TargetData"
+        }
+      ],
+      "summary": "Save the document to the specified data-source."
+    },
+    {
+      "kind": "property",
+      "name": "TranslatorAvailable",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets a Boolean flag indicating whether this Translator is available to Inventor, regardless of whether it is loaded or not."
+    },
+    {
+      "kind": "method",
+      "name": "GetThumbnail",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        }
+      ],
+      "summary": "Obtains the thumbnail, if any, for the given data-source. Could be a metafile handle (long) or the interface to a StdPicture object."
+    },
+    {
+      "kind": "property",
+      "name": "SupportsImportInto",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns semicolon-separated Inventor file types that this translator supports importing into. Example: \".iam;.ipt.\""
+    },
+    {
+      "kind": "property",
+      "name": "SupportsOpenInto",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns semicolon-separated Inventor file types that this translator supports opening into. Example: \".iam;.ipt.\""
+    },
+    {
+      "kind": "property",
+      "name": "SupportsSaveCopyAsFrom",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns semicolon-separated Inventor file types that this translator supports saving from. Example: \".iam;.ipt.\""
+    }
+  ]
+}

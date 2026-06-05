@@ -1,0 +1,255 @@
+{
+  "name": "_AppPerformanceMonitor",
+  "kind": "interface",
+  "file": "_AppPerformanceMonitor.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AllMemoryInUse",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetMemoryInUse",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Committed"
+        },
+        {
+          "type": "int",
+          "name": "Reserved"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetGraphicsLOD",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "LODTolerances"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetASMMemoryTotals",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "long",
+          "name": "Allocations"
+        },
+        {
+          "type": "long",
+          "name": "DeAllocations"
+        },
+        {
+          "type": "int",
+          "name": "BytesAllocated"
+        },
+        {
+          "type": "int",
+          "name": "HighWaterMark"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetASMFreeListMemory",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Blocks"
+        },
+        {
+          "type": "int",
+          "name": "EmptyBlocks"
+        },
+        {
+          "type": "int",
+          "name": "TotalBytes"
+        },
+        {
+          "type": "int",
+          "name": "AllocatedBytes"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetASMMemoryUtilizationRatios",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Gross"
+        },
+        {
+          "type": "double",
+          "name": "Capacity"
+        },
+        {
+          "type": "double",
+          "name": "Theoretical"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ASMActiveEntityMemory",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ASMHistoryMemory",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "InitStats",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "StartTimer",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TimerName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LogElapsedTime",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TimerName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LogMemoryStatistics",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "MemStatName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "OutputMetrics",
+      "return_type": "string",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "StatsActive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "OutputElapsedTime",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TimerName"
+        },
+        {
+          "type": "int",
+          "name": "ElapsedTime"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "OutputMemoryStatistics",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "EntryName"
+        },
+        {
+          "type": "string",
+          "name": "CommittedMem"
+        },
+        {
+          "type": "string",
+          "name": "ReservedMem"
+        },
+        {
+          "type": "string",
+          "name": "WastedMem"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

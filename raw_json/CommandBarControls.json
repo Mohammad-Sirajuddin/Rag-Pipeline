@@ -1,0 +1,292 @@
+{
+  "name": "CommandBarControls",
+  "kind": "interface",
+  "file": "CommandBarControls.cs",
+  "summary": "The CommandBarControls collection object provides access to all of the source objects in Autodesk Inventor, along with the ability to add new CommandBarControl objects. The command bars represent all of the menus and toolbars.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CommandBarControl",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of CommandBarControls in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "BarControlTypeEnum",
+          "name": "Type"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Command"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Before"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Temporary"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "BarControlTypeEnum",
+          "name": "Type"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ControlDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Before"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddButton",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ButtonDefinition",
+          "name": "ButtonDefinition"
+        },
+        {
+          "type": "int",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that creates a new button CommandBarControl object."
+    },
+    {
+      "kind": "method",
+      "name": "AddMacro",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "MacroControlDefinition",
+          "name": "MacroControlDefinition"
+        },
+        {
+          "type": "int",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that creates a new macro CommandBarControl object."
+    },
+    {
+      "kind": "method",
+      "name": "AddComboBox",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComboBoxDefinition",
+          "name": "ComboBoxDefinition"
+        },
+        {
+          "type": "int",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that creates a new combo-box CommandBarControl object."
+    },
+    {
+      "kind": "method",
+      "name": "AddButtonPopup",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CommandBar",
+          "name": "CommandBar"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DisplayedControl"
+        },
+        {
+          "type": "int",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that creates a new popup CommandBarControl object. An example of this type of control is the 'Display Mode' drop down (Shaded, Hidden Edge, Wireframe) available on the standard toolbar in part and assembly environments."
+    },
+    {
+      "kind": "method",
+      "name": "AddSplitButton",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CommandBar",
+          "name": "CommandBar"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DisplayedControl"
+        },
+        {
+          "type": "int",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that creates a new split button CommandBarControl object. An example of this type of control is the 'New File' split button drop down available on all standard toolbars."
+    },
+    {
+      "kind": "method",
+      "name": "AddSplitButtonMRU",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CommandBar",
+          "name": "CommandBar"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DisplayedControl"
+        },
+        {
+          "type": "int",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that creates a new split button MRU (Most Recently Used) CommandBarControl object. An example of this type of control is the 'Sketch Constraints' drop down in the Sketch toolbar/panel bar."
+    },
+    {
+      "kind": "method",
+      "name": "AddPopup",
+      "return_type": "CommandBarControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CommandBar",
+          "name": "CommandBar"
+        },
+        {
+          "type": "int",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that creates a new popup CommandBarControl object. An example of this type of control is the 'Help' control on the menu bar."
+    }
+  ]
+}

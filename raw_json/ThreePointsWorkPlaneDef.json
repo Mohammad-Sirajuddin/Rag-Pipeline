@@ -1,0 +1,57 @@
+{
+  "name": "ThreePointsWorkPlaneDef",
+  "kind": "interface",
+  "file": "ThreePointsWorkPlaneDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work plane defined by three points.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPlane",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkPlane object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Point1"
+        },
+        {
+          "type": "object",
+          "name": "Point2"
+        },
+        {
+          "type": "object",
+          "name": "Point3"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work planed defined by three points. Point1 to Point2 defines the positive X axis and Point3 defines the positive Y direction."
+    },
+    {
+      "kind": "property",
+      "name": "Point1",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the first point of a three point defined work plane. The first point defines the origin of the work plane. This object can be a WorkPoint, Vertex, or SketchPoint object."
+    },
+    {
+      "kind": "property",
+      "name": "Point2",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the second point of a three point defined work plane. The second point defines the X-axis in relation to the first point. This object can be a WorkPoint, Vertex, or SketchPoint object."
+    },
+    {
+      "kind": "property",
+      "name": "Point3",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the third point of a three point defined work plane. The third point defines the positive y-axis direction of the work plane. This object can be a WorkPoint, Vertex, or SketchPoint object."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "WireEdgeDefinitions",
+  "kind": "interface",
+  "file": "WireEdgeDefinitions.cs",
+  "summary": "Utility object used to create new WireEdgeDefinition objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "WireEdgeDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "WireEdgeDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "VertexDefinition",
+          "name": "StartVertex"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "VertexDefinition",
+          "name": "EndVertex"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ModelSpaceCurve"
+        }
+      ],
+      "summary": "Creates a new WireEdgeDefinition within the associated SurfaceBodyDefinition."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "PartsListFilterSettings",
+  "kind": "interface",
+  "file": "PartsListFilterSettings.cs",
+  "summary": "PartsListFilterSettings Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PartsListFilterItem",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PartsListFilterItem",
+      "params": [
+        {
+          "type": "PartsListFilterItemTypeEnum",
+          "name": "PartsListFilterItemType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that returns the specified PartsListFilterItem object from the collection."
+    },
+    {
+      "kind": "property",
+      "name": "Enabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the filter settings is enabled or not."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get__Item",
+      "return_type": "PartsListFilterItem",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

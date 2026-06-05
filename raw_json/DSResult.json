@@ -1,0 +1,57 @@
+{
+  "name": "DSResult",
+  "kind": "interface",
+  "file": "DSResult.cs",
+  "summary": "The DSResult object represents a specific result from a degree of freedom.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DSDegreeOfFreedom",
+      "is_readonly": true,
+      "summary": "Gets the parent degree of freedom that this results object is associated with."
+    },
+    {
+      "kind": "method",
+      "name": "GetResultValues",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "ResultValues"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetCurrentResultValue",
+      "return_type": "double",
+      "params": [],
+      "summary": "Returns the value of the current result."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of this result as it is displayed in the Output Grapher dialog."
+    },
+    {
+      "kind": "property",
+      "name": "ResultType",
+      "return_type": "DSResultTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of result this DSResult object represents."
+    }
+  ]
+}

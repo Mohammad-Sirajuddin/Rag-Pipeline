@@ -1,0 +1,76 @@
+{
+  "name": "TestManager",
+  "kind": "interface",
+  "file": "TestManager.cs",
+  "summary": "Test Manager Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "TestCases",
+      "return_type": "TestCases",
+      "is_readonly": true,
+      "summary": "Gets the collection of test cases."
+    },
+    {
+      "kind": "method",
+      "name": "get_TestPrograms",
+      "return_type": "TestPrograms",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TestProgramType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TestConfiguration",
+      "return_type": "TestConfiguration",
+      "is_readonly": true,
+      "summary": "Locations for test files for running test cases."
+    },
+    {
+      "kind": "property",
+      "name": "TestHost",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TestObject",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumType",
+      "return_type": "EnumType",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "EnumNameType"
+        }
+      ],
+      "summary": "Get a wrapper object for an enum type by name."
+    },
+    {
+      "kind": "method",
+      "name": "CreateTestIO",
+      "return_type": "TestInputOutput",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

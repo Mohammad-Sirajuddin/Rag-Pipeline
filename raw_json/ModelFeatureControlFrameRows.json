@@ -1,0 +1,140 @@
+{
+  "name": "ModelFeatureControlFrameRows",
+  "kind": "interface",
+  "file": "ModelFeatureControlFrameRows.cs",
+  "summary": "Object provides access to all rows of a feature control frame in a part or assembly.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelFeatureControlFrameRow",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelFeatureControlFrameRow",
+      "params": [
+        {
+          "type": "GeometricCharacteristicEnum",
+          "name": "GeometricCharacteristic"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "GDTSymbolEnum",
+          "name": "ToleranceModifierPrefix"
+        },
+        {
+          "type": "GDTSymbolEnum",
+          "name": "ToleranceMaterialCondition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PrimaryDatumIdentifier"
+        },
+        {
+          "type": "GDTSymbolEnum",
+          "name": "PrimaryDatumModifier"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SecondaryDatumIdentifier"
+        },
+        {
+          "type": "GDTSymbolEnum",
+          "name": "SecondaryDatumModifier"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TertiaryDatumIdentifier"
+        },
+        {
+          "type": "GDTSymbolEnum",
+          "name": "TertiaryDatumModifier"
+        }
+      ],
+      "summary": "Method that adds a row to the feature control frame."
+    },
+    {
+      "kind": "method",
+      "name": "Add2",
+      "return_type": "ModelFeatureControlFrameRow",
+      "params": [
+        {
+          "type": "GeometricCharacteristicEnum",
+          "name": "GeometricCharacteristic"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "GDTSymbolEnum",
+          "name": "ToleranceModifierPrefix"
+        },
+        {
+          "type": "GDTSymbolEnum",
+          "name": "ToleranceMaterialCondition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DatumReferenceFrame"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

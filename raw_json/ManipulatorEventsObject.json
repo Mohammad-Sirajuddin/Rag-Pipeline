@@ -1,0 +1,103 @@
+{
+  "name": "ManipulatorEventsObject",
+  "kind": "interface",
+  "file": "ManipulatorEventsObject.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "InteractionEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Enabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Transform",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ApplyDrag",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ManipulatorElementEnum",
+          "name": "ManipulatorElement"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DragValue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetAppearance",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ManipulatorElementEnum",
+          "name": "VisibleElements"
+        },
+        {
+          "type": "ManipulatorElementEnum",
+          "name": "EnabledElements"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SuggestedMiniToolbarPosition",
+      "return_type": "Point2d",
+      "params": [
+        {
+          "type": "int",
+          "name": "MiniToolbarHeight"
+        },
+        {
+          "type": "int",
+          "name": "MiniToolbarWidth"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SelectedElement",
+      "return_type": "ManipulatorElementEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ClearCurrentDragValue",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

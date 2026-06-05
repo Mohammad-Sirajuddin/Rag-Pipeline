@@ -1,0 +1,193 @@
+{
+  "name": "Line",
+  "kind": "interface",
+  "file": "Line.cs",
+  "summary": "The Line object. The object created is a transient mathematical object and is not displayed graphically. For more information, see the Transient Geometry article in the overview section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetLineData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Get the data defining this line."
+    },
+    {
+      "kind": "method",
+      "name": "PutLineData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that sets the data defining this line."
+    },
+    {
+      "kind": "property",
+      "name": "RootPoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the root point of the line."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Specifies the direction of the line."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the CurveEvaluator for the line."
+    },
+    {
+      "kind": "method",
+      "name": "get_IsColinearTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "DistanceTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        }
+      ],
+      "summary": "Method that returns the distance to the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "IntersectWithCurve",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Method that returns Point objects that represent the points at the intersection of the Line/LineSegment and the input curve. Returns Nothing if the curves overlap or are parallel."
+    },
+    {
+      "kind": "method",
+      "name": "IntersectWithSurface",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Surface"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Method that returns Point objects that represent the points at the intersection of the Line/LineSegment and the input surface. Returns Nothing if the Line/LineSegment lies on the surface or it is parallel to the surface."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Line",
+      "params": [],
+      "summary": "Creates a copy of this Line object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Line object."
+    }
+  ]
+}

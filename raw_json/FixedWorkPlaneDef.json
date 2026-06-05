@@ -1,0 +1,89 @@
+{
+  "name": "FixedWorkPlaneDef",
+  "kind": "interface",
+  "file": "FixedWorkPlaneDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a fixed work plane.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPlane",
+      "is_readonly": true,
+      "summary": "Property that returns the parent WorkPlane object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "UnitVector",
+          "name": "XAxis"
+        },
+        {
+          "type": "UnitVector",
+          "name": "YAxis"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a fixed work plane."
+    },
+    {
+      "kind": "method",
+      "name": "PutData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "XAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "YAxis"
+        }
+      ],
+      "summary": "Method that redefines the origin point, x, and y axes of the work plane."
+    },
+    {
+      "kind": "property",
+      "name": "OriginPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the origin point of the work plane."
+    },
+    {
+      "kind": "property",
+      "name": "XAxis",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Property that returns the X-axis vector of the work plane."
+    },
+    {
+      "kind": "property",
+      "name": "YAxis",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Property that returns the Y-axis vector of the work plane."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "UserCoordinateSystemDefinition",
+  "kind": "interface",
+  "file": "UserCoordinateSystemDefinition.cs",
+  "summary": "The UserCoordinateSystemDefinition object represents the information that defines a coordinate system. You can use this object as input to the UserCoordinateSystems.Add method to create the actual coordinate system.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DefinitionType",
+      "return_type": "UCSDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns how the inputs for the coordinate system are defined. This can return either kTransformationDefinitionType or kThreePointsDefinitionType."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "UserCoordinateSystem",
+      "is_readonly": true,
+      "summary": "Property that returns the parent UserCoordinateSystem of this definition. In the case where this is a newly created UserCoordinateSystemDefinition object, this property will return Nothing because there is not a logical parent for the object."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": "Gets and puts the transformation matrix."
+    },
+    {
+      "kind": "method",
+      "name": "GetByThreePoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Origin"
+        },
+        {
+          "type": "object",
+          "name": "XDirectionPoint"
+        },
+        {
+          "type": "object",
+          "name": "YDirectionPoint"
+        }
+      ],
+      "summary": "Method that gets the inputs that fully define the coordinate system. The objects returned will be Nothing if the coordinate system was not parametrically defined (i.e. if the DefinitionType property returns kTransformationDefinitionType). This method returns a failure in assembly documents."
+    },
+    {
+      "kind": "method",
+      "name": "SetByThreePoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Origin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "XDirectionPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "YDirectionPoint"
+        }
+      ],
+      "summary": "Method that sets the inputs that fully define the coordinate system. This method returns a failure in assembly documents."
+    }
+  ]
+}

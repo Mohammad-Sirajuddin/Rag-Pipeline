@@ -1,0 +1,53 @@
+{
+  "name": "InteractionGraphics",
+  "kind": "interface",
+  "file": "InteractionGraphics.cs",
+  "summary": "Inventor supports the creation of preview and overlay graphics.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "GraphicsDataSets",
+      "return_type": "GraphicsDataSets",
+      "is_readonly": true,
+      "summary": "The object that can be used with the preview and overlay graphics properties."
+    },
+    {
+      "kind": "property",
+      "name": "OverlayClientGraphics",
+      "return_type": "ClientGraphics",
+      "is_readonly": true,
+      "summary": "The top level object for graphics that are rendered independently from the main scene."
+    },
+    {
+      "kind": "property",
+      "name": "PreviewClientGraphics",
+      "return_type": "ClientGraphics",
+      "is_readonly": true,
+      "summary": "The top level object for graphics that are rendered with the main scene."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateOverlayGraphics",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "View",
+          "name": "TheView"
+        }
+      ],
+      "summary": "Redraw just the overlay graphics only in a specified view."
+    },
+    {
+      "kind": "method",
+      "name": "_EraseAll",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

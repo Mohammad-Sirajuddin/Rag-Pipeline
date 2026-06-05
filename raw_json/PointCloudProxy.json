@@ -1,0 +1,221 @@
+{
+  "name": "PointCloudProxy",
+  "kind": "interface",
+  "file": "PointCloudProxy.cs",
+  "summary": "PointCloudProxy Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the name of the point cloud. This is the name that’s visible in the browser."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Gets the Attribute Sets collection on this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "Scale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the scale of the point cloud."
+    },
+    {
+      "kind": "property",
+      "name": "SourceFullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the point cloud source full file name."
+    },
+    {
+      "kind": "property",
+      "name": "Transform",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the matrix that defines the translation, rotation of the point cloud in model space."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the visibility of this point cloud."
+    },
+    {
+      "kind": "property",
+      "name": "TotalPointCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the total number of points in the point cloud taking no account of the crops."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBoxInPointCloudSpace",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object in point cloud space."
+    },
+    {
+      "kind": "property",
+      "name": "Density",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the density of the points displayed. The range of this property is from 1 to 10."
+    },
+    {
+      "kind": "property",
+      "name": "MaximumPointCount",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the maximum point count that can be displayed in current point cloud."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayedPointCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the total number of cloud points currently being displayed.&amp;nbsp;This is the result of the density, MaximumPointCount and cropping."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainDependents"
+        }
+      ],
+      "summary": "Method that deletes the point cloud."
+    },
+    {
+      "kind": "method",
+      "name": "PointCloudToModelSpace",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointCloudCoordinate"
+        }
+      ],
+      "summary": "Method that takes a 3d coordinate in point cloud space and returns a Point object containing the coordinate point in model space."
+    },
+    {
+      "kind": "method",
+      "name": "ModelToPointCloudSpace",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ModelCoordinate"
+        }
+      ],
+      "summary": "Method that takes a 3d coordinate in model space and returns a Point object containing the coordinate point in point cloud space."
+    },
+    {
+      "kind": "property",
+      "name": "Regions",
+      "return_type": "PointCloudRegions",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the point cloud regions collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Scans",
+      "return_type": "PointCloudScans",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the point cloud scans collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Crops",
+      "return_type": "PointCloudCrops",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PointCloudCrops collection object."
+    },
+    {
+      "kind": "property",
+      "name": "UnitsFactor",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the units ratio between the point cloud source units and the Inventor database length unit(centimeters)."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "PointCloud",
+      "is_readonly": true,
+      "summary": "Get the source object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Get the component occurrence context through which the native object is being seen through."
+    }
+  ]
+}

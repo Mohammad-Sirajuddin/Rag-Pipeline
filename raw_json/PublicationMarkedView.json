@@ -1,0 +1,331 @@
+{
+  "name": "PublicationMarkedView",
+  "kind": "interface",
+  "file": "PublicationMarkedView.cs",
+  "summary": "PublicationMarkedView object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Publication",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Associative",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the PublicationMarkedView is associative with a Storyboard object."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Id of the PublicationMarkedView."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the publication marked view display name."
+    },
+    {
+      "kind": "property",
+      "name": "Time",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that get and sets the frame time."
+    },
+    {
+      "kind": "property",
+      "name": "RequireUpdate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the publication marked view requires update or not."
+    },
+    {
+      "kind": "property",
+      "name": "AssociativeStoryboard",
+      "return_type": "Storyboard",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the associative Storyboard object."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "PublicationMarkedView",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DisplayName"
+        }
+      ],
+      "summary": "Method that creates a copy of this PublicationMarkedView object, the newly copied PublicationMarkedView is returned."
+    },
+    {
+      "kind": "method",
+      "name": "BreakAssociativity",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StoryboardObjects"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MarkedViewObjects"
+        }
+      ],
+      "summary": "Method that breaks the associativity of PublicationMarkedView and Storyboard."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the publication marked view."
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that enters the publication marked view edit mode."
+    },
+    {
+      "kind": "method",
+      "name": "ExitEdit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that exits the publication marked view edit mode."
+    },
+    {
+      "kind": "method",
+      "name": "SetUpdateDataType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "MarkedViewDataTypeEnum",
+          "name": "MarkedViewDataType"
+        }
+      ],
+      "summary": "Method that sets which data in publication marked view should be updated."
+    },
+    {
+      "kind": "method",
+      "name": "Update",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates the publication marked view."
+    },
+    {
+      "kind": "property",
+      "name": "Camera",
+      "return_type": "Camera",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets camera for current publication marked view."
+    },
+    {
+      "kind": "method",
+      "name": "SetVisibility",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PublicationComponents"
+        },
+        {
+          "type": "bool",
+          "name": "Visible"
+        }
+      ],
+      "summary": "Method that sets override visibility."
+    },
+    {
+      "kind": "method",
+      "name": "GetVisibility",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PublicationComponent",
+          "name": "PublicationComponent"
+        }
+      ],
+      "summary": "Method that gets visibility of the specified publication component."
+    },
+    {
+      "kind": "method",
+      "name": "TransformComponents",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PublicationComponents"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Transform"
+        }
+      ],
+      "summary": "Method that transforms specified publication components."
+    },
+    {
+      "kind": "method",
+      "name": "GetComponentTransformation",
+      "return_type": "Matrix",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PublicationComponent",
+          "name": "PublicationComponent"
+        }
+      ],
+      "summary": "Method that gets the transformation for specified publication component."
+    },
+    {
+      "kind": "method",
+      "name": "SetOpacity",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PublicationComponents"
+        },
+        {
+          "type": "double",
+          "name": "Opacity"
+        }
+      ],
+      "summary": "Method that sets override opacity."
+    },
+    {
+      "kind": "method",
+      "name": "GetOpacity",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PublicationComponent",
+          "name": "PublicationComponent"
+        }
+      ],
+      "summary": "Method that gets opacity of specified publication component."
+    },
+    {
+      "kind": "property",
+      "name": "Tweaks",
+      "return_type": "PublicationTweaks",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationTweaks collection."
+    },
+    {
+      "kind": "property",
+      "name": "Trails",
+      "return_type": "PublicationTrails",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationTrails collection."
+    },
+    {
+      "kind": "method",
+      "name": "Rollback",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PublicationTweak",
+          "name": "Tweak"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that rollbacks the marked view to a publication tweak."
+    },
+    {
+      "kind": "method",
+      "name": "SetAppearance",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PublicationComponents"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Asset",
+          "name": "pAsset"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

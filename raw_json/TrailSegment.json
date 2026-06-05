@@ -1,0 +1,37 @@
+{
+  "name": "TrailSegment",
+  "kind": "interface",
+  "file": "TrailSegment.cs",
+  "summary": "The TrailSegment object represents a portion of a trail created by one particular tweak operation.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Trail",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Linear",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates whether the trail segment is linear or circular. The property returns True if the segment is linear."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the snapshot of the geometry of the trail segment. The object returned can either be a LineSegment or an Arc3d."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the TrailSegment is visible."
+    }
+  ]
+}

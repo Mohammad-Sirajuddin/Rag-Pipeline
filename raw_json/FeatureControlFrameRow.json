@@ -1,0 +1,79 @@
+{
+  "name": "FeatureControlFrameRow",
+  "kind": "interface",
+  "file": "FeatureControlFrameRow.cs",
+  "summary": "The FeatureControlFrameRow object represents a row within a feature control frame symbol.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "FeatureControlFrame",
+      "is_readonly": true,
+      "summary": "Property that returns the parent FeatureControlFrame object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "The row of the feature control frame."
+    },
+    {
+      "kind": "property",
+      "name": "GeometricCharacteristic",
+      "return_type": "GeometricCharacteristicEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the geometric characteristic symbol for the row."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the tolerance associated with this geometric characteristic. The string can contain symbols specified using the StyleOverride tag. E.g. use 'm' to specify (M)."
+    },
+    {
+      "kind": "property",
+      "name": "LowerTolerance",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the lower tolerance associated with this geometric characteristic. Applies to ANSI standard only. The string can contain symbols specified using the StyleOverride tag. E.g. use 'm' to specify (M)."
+    },
+    {
+      "kind": "property",
+      "name": "DatumOne",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the first datum that affects the tolerance. Returns a null string if the datum is not specified. The string can contain symbols specified using the StyleOverride tag. E.g. use 'm' to specify (M)."
+    },
+    {
+      "kind": "property",
+      "name": "DatumTwo",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the second datum that affects the tolerance. Returns a null string if the datum is not specified. The string can contain symbols specified using the StyleOverride tag. E.g. use 'm' to specify (M)."
+    },
+    {
+      "kind": "property",
+      "name": "DatumThree",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the third datum that affects the tolerance. Returns a null string if the datum is not specified. The string can contain symbols specified using the StyleOverride tag. E.g. use 'm'to specify (M)."
+    },
+    {
+      "kind": "property",
+      "name": "InlineNote",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the inline note. This is applicable only when the FeatureControlFrameStyle.EnableInlineNotes is set to True when the style is applied to this FeatureControlFrame object."
+    },
+    {
+      "kind": "property",
+      "name": "AuxiliaryFeatureIndicators",
+      "return_type": "AuxiliaryFeatureIndicators",
+      "is_readonly": true,
+      "summary": "Gets the AuxiliaryFeatureIndicators collection object."
+    }
+  ]
+}

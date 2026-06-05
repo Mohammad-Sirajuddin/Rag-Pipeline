@@ -1,0 +1,264 @@
+{
+  "name": "DimensionConstraints3D",
+  "kind": "interface",
+  "file": "DimensionConstraints3D.cs",
+  "summary": "The DimensionConstraints3D object provides access to all the dimension sketch constraints in a 3D sketch and provides methods to create additional dimension sketch constraints.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DimensionConstraint3D",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetDimensionPlane",
+      "return_type": "Plane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Entities"
+        }
+      ],
+      "summary": "Method that gets the transient dimension plane used to place and position the dimension text when a dimension constraint is applied to the specified input entities."
+    },
+    {
+      "kind": "method",
+      "name": "AddTwoLineAngle",
+      "return_type": "TwoLineAngleDimConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "LineOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "LineTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new angular dimension constraint between two 3D sketch lines. This method will fail if the two input 3D sketch lines that need to be constrained are not co-planar. This method will also fail in the case where a driving dimension is specified and it will overconstrain the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddPointAndPlaneDistance",
+      "return_type": "PointAndPlaneDistanceDimConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint3D",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new linear dimension constraint between a 3D sketch point and a planar face or workplane. This method will fail if the input 3D sketch point lies on the input plane specified by the face or workplane. This method will also fail in the case where a driving dimension is specified and it will overconstrain the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddTwoPointDistance",
+      "return_type": "TwoPointDistanceDimConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new linear dimension constraint between a 3D sketch point and another 3D sketch point, vertex or workpoint. This method will fail in the case where a driving dimension is specified and it will overconstrain the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddLineLength",
+      "return_type": "LineLengthDimConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new linear dimension constraint that defines the length of a 3D sketch line. This method will fail in the case where a driving dimension is specified and it will overconstrain the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddRadius",
+      "return_type": "RadiusDimConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new radius dimension constraint on the input circle or arc."
+    },
+    {
+      "kind": "method",
+      "name": "AddSplineLength",
+      "return_type": "SplineLengthDimConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "SketchSpline"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new spline length dimension constraint that defines the length of a 3D sketch spline."
+    }
+  ]
+}

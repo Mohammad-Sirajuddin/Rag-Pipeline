@@ -1,0 +1,282 @@
+{
+  "name": "ApplicationAddInSite",
+  "kind": "interface",
+  "file": "ApplicationAddInSite.cs",
+  "summary": "The ApplicationAddInSite object is an object that is only available through the Activate method of the ApplicationAddInServer interface.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ApplicationAddIn",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ApplicationAddIn object."
+    },
+    {
+      "kind": "property",
+      "name": "InventorServer",
+      "return_type": "InventorServer",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateCommand",
+      "return_type": "Command",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "CommandName"
+        },
+        {
+          "type": "int",
+          "name": "CommandID"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InstallInTools"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "DeleteCommand",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "CommandID"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "License",
+      "return_type": "AddInLicenseStatusEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LicenseCode"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LicenseChallenge",
+      "return_type": "string",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LicenseResponse",
+      "return_type": "AddInLicenseStatusEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Response"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateButtonDefinitionHandler",
+      "return_type": "ButtonDefinitionHandler",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "CommandTypesEnum",
+          "name": "Classification"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DescriptionText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StandardIcon"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LargeIcon"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateEnvironmentBaseHandler",
+      "return_type": "EnvironmentBaseHandler",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "EnvironmentID"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EnvironmentBase",
+          "name": "CopyFrom"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateDocumentSubTypeHandler",
+      "return_type": "DocumentSubTypeHandler",
+      "params": [
+        {
+          "type": "DocumentTypeEnum",
+          "name": "DocumentType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubTypeID"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ApplicationName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EnvironmentBase",
+          "name": "EnvironmentBase"
+        },
+        {
+          "type": "CommandTypesEnum",
+          "name": "MissingBehavior"
+        },
+        {
+          "type": "[ComAliasName(\"stdole.IPictureDisp\")",
+          "name": ""
+        },
+        {
+          "type": "MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "stdole.IPictureDisp",
+          "name": "LargeIcon"
+        },
+        {
+          "type": "[ComAliasName(\"stdole.IPictureDisp\")",
+          "name": ""
+        },
+        {
+          "type": "MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "stdole.IPictureDisp",
+          "name": "SmallIcon"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "ViewFrame",
+  "kind": "interface",
+  "file": "ViewFrame.cs",
+  "summary": "ViewFrame Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Application",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Arrange",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ViewTileTypeEnum",
+          "name": "Value"
+        }
+      ],
+      "summary": "Method that tiles the views in the view frame window."
+    },
+    {
+      "kind": "method",
+      "name": "RestorePreviousLayout",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that restores the previous layout for this view frame window."
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that closes this view frame."
+    },
+    {
+      "kind": "method",
+      "name": "Close2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "SaveDocuments"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DocumentsToSave"
+        }
+      ],
+      "summary": "Method that closes this view frame. Close a ViewFrame may cause documents to close, use the argument to specify the documents to save if necessary. This does nothing if try to close the default ViewFrame."
+    },
+    {
+      "kind": "property",
+      "name": "ViewTabs",
+      "return_type": "ViewTabsEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the view tabs that are located in this view frame."
+    },
+    {
+      "kind": "property",
+      "name": "ViewTabGroups",
+      "return_type": "ViewTabGroupsEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ViewTabGroupsEnumerator collection object."
+    },
+    {
+      "kind": "property",
+      "name": "IsDefault",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether this view frame is the default one."
+    },
+    {
+      "kind": "property",
+      "name": "Caption",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the caption of this view frame."
+    },
+    {
+      "kind": "property",
+      "name": "Top",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the distance between the top edge of the screen and top edge of the view frame."
+    },
+    {
+      "kind": "property",
+      "name": "Left",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the distance between the left edge of the screen and left edge of the view frame."
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the height of the view frame."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the width of the view frame."
+    },
+    {
+      "kind": "method",
+      "name": "Move",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Top"
+        },
+        {
+          "type": "int",
+          "name": "Left"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "WindowState",
+      "return_type": "WindowsSizeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the window state of this view frame."
+    }
+  ]
+}

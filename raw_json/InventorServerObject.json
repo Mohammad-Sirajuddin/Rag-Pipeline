@@ -1,0 +1,1135 @@
+{
+  "name": "InventorServerObject",
+  "kind": "interface",
+  "file": "InventorServerObject.cs",
+  "summary": "InventorServer Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Documents",
+      "return_type": "Documents",
+      "is_readonly": true,
+      "summary": "Gets all the in-memory documents in a collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetTemplateFile",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "DocumentTypeEnum",
+          "name": "DocumentType"
+        },
+        {
+          "type": "SystemOfMeasureEnum",
+          "name": "SystemOfMeasure"
+        },
+        {
+          "type": "DraftingStandardEnum",
+          "name": "DraftingStandard"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DocumentSubType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SoftwareVersion",
+      "return_type": "SoftwareVersion",
+      "is_readonly": true,
+      "summary": "Gets the object that encapsulates the version of the current software."
+    },
+    {
+      "kind": "property",
+      "name": "ApplicationEvents",
+      "return_type": "ApplicationEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the ApplicationEvents object. This object supports a set of events that are application-centric."
+    },
+    {
+      "kind": "property",
+      "name": "ModelingEvents",
+      "return_type": "ModelingEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the ModelingEvents object. This object supports a set of events that are common to parts and assemblies."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEvents",
+      "return_type": "SketchEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchEvents object. This object supports a set of 2d and 3d sketch-related events that are common to parts, assemblies and drawings."
+    },
+    {
+      "kind": "property",
+      "name": "StyleEvents",
+      "return_type": "StyleEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the StyleEvents object. This object supports a set of events that relate to styles."
+    },
+    {
+      "kind": "property",
+      "name": "RepresentationEvents",
+      "return_type": "RepresentationEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the RepresentationEvents object. This object supports a set of events related to design view and positional representations that are assembly centric."
+    },
+    {
+      "kind": "property",
+      "name": "AssemblyEvents",
+      "return_type": "AssemblyEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the AssemblyEvents object. This object supports a set of events that are assembly centric."
+    },
+    {
+      "kind": "property",
+      "name": "_PublicationEvents",
+      "return_type": "PublicationEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileAccessEvents",
+      "return_type": "FileAccessEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the FileAccessEvents object. This object supports a set of events that are fired as a result of a file being accessed."
+    },
+    {
+      "kind": "property",
+      "name": "ModelStateEvents",
+      "return_type": "ModelStateEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Preferences",
+      "return_type": "ObjectsEnumeratorByVariant",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ApplicationAddIns",
+      "return_type": "ApplicationAddIns",
+      "is_readonly": true,
+      "summary": "Property that returns the ApplicationAddIns object. This object provides access to the Add-Ins currently installed."
+    },
+    {
+      "kind": "property",
+      "name": "FileLocations",
+      "return_type": "FileLocations",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TransactionManager",
+      "return_type": "TransactionManager",
+      "is_readonly": true,
+      "summary": "Gets the TransactionManager object that controls all the database transactions taking place in the system."
+    },
+    {
+      "kind": "property",
+      "name": "ChangeManager",
+      "return_type": "ChangeManager",
+      "is_readonly": true,
+      "summary": "Gets the ChangeManager object. The ChangeManager object manages the processes involved in making changes to data and recording the change process."
+    },
+    {
+      "kind": "method",
+      "name": "_ConstructInternalNameAndFileVersion",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Number"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Custom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Revision"
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "string",
+          "name": "FileVersion"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateInternalName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Number"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Custom"
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Locale",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the Locale Id currently in use in Autodesk Inventor, along with a string name of the language. Calling GetLocaleInfo with the LocaleId should give you further information."
+    },
+    {
+      "kind": "property",
+      "name": "LanguageName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the language currently in use in Autodesk Inventor."
+    },
+    {
+      "kind": "property",
+      "name": "TransientGeometry",
+      "return_type": "TransientGeometry",
+      "is_readonly": true,
+      "summary": "Gets the object through which all transient geometry objects can be constructed."
+    },
+    {
+      "kind": "property",
+      "name": "TransientObjects",
+      "return_type": "TransientObjects",
+      "is_readonly": true,
+      "summary": "Gets the object through which all general transient objects are created."
+    },
+    {
+      "kind": "property",
+      "name": "UserName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/sets the string that identifies the current user. Autodesk Inventor saves its own copy of this name per user and can thus be manipulated without affecting the rest of the OS."
+    },
+    {
+      "kind": "property",
+      "name": "VBE",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Gets the top-level automation pointer to VBA's IDE."
+    },
+    {
+      "kind": "property",
+      "name": "VBAProjects",
+      "return_type": "InventorVBAProjects",
+      "is_readonly": true,
+      "summary": "Property that returns Autodesk Inventor's VBA projects collection."
+    },
+    {
+      "kind": "property",
+      "name": "FileManager",
+      "return_type": "FileManager",
+      "is_readonly": true,
+      "summary": "Property that returns the FileManager object."
+    },
+    {
+      "kind": "method",
+      "name": "GetInterfaceObject",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ProgIDorCLSID"
+        }
+      ],
+      "summary": "Constructs and returns the IUnknown object for the specified ProgID or CLSID."
+    },
+    {
+      "kind": "method",
+      "name": "GetInterfaceObject32",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ProgIDorCLSID"
+        }
+      ],
+      "summary": "In 32-bit Autodesk Inventor, this method always returns the same object as GetInterfaceObject."
+    },
+    {
+      "kind": "property",
+      "name": "AssemblyOptions",
+      "return_type": "AssemblyOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the AssemblyOptions object. The AssemblyOptions object provides access to various assembly related application level options. This is somewhat equivalent to the Assembly tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "GeneralOptions",
+      "return_type": "GeneralOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the GeneralOptions object. The GeneralOptions object provides access to various application level options. This is somewhat equivalent to the General tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "SketchOptions",
+      "return_type": "SketchOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchOptions object. The SketchOptions object provides access to various 2D sketch related application level options. This is somewhat equivalent to the 2D Sketch portion on the Sketch tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "PartOptions",
+      "return_type": "PartOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the PartOptions object. The PartOptions object provides access to various part related application level options. This is somewhat equivalent to the Part tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "Sketch3DOptions",
+      "return_type": "Sketch3DOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the Sketch3DOptions object. The Sketch3DOptions object provides access to various 3D sketch related application level options. This is somewhat equivalent to the 3D Sketch portion on the Sketch tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "DrawingOptions",
+      "return_type": "DrawingOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the DrawingOptions object. The DrawingOptions object provides access to various drawing related application level options. This is somewhat equivalent to the Drawing tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "SaveOptions",
+      "return_type": "SaveOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the SaveOptions object. The SaveOptions object provides access to various save related application level options. This is somewhat equivalent to the Save tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "FileOptions",
+      "return_type": "FileOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the FileOptions object. The FileOptions object provides access to various file related application level options. This is somewhat equivalent to the File tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "HardwareOptions",
+      "return_type": "HardwareOptions",
+      "is_readonly": true,
+      "summary": "Gets the Hardware Options."
+    },
+    {
+      "kind": "property",
+      "name": "ContentCenter",
+      "return_type": "ContentCenter",
+      "is_readonly": true,
+      "summary": "Property that returns the ContentCenter object."
+    },
+    {
+      "kind": "property",
+      "name": "iFeatureOptions",
+      "return_type": "iFeatureOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the iFeatureOptions object. The iFeatureOptions object provides access to various iFeature related application level options. This is somewhat equivalent to the iFeature tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "NotebookOptions",
+      "return_type": "NotebookOptions",
+      "is_readonly": true,
+      "summary": "Property that returns the NotebookOptions object. The NotebookOptions object provides access to various notebook related application level options. This is somewhat equivalent to the Notebook tab of the Application Options dialog."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayOptions",
+      "return_type": "DisplayOptions",
+      "is_readonly": true,
+      "summary": "Gets the Display Options."
+    },
+    {
+      "kind": "property",
+      "name": "MeasureTools",
+      "return_type": "MeasureTools",
+      "is_readonly": true,
+      "summary": "Returns the MeasureTools object."
+    },
+    {
+      "kind": "method",
+      "name": "ConstructInternalNameAndRevisionId",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalNameToken"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "RevisionIdToken"
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "string",
+          "name": "RevisionId"
+        }
+      ],
+      "summary": "Constructs and returns the Internal Name and Revision Identifier"
+    },
+    {
+      "kind": "property",
+      "name": "InstallPath",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the full path where Inventor/Apprentice is installed."
+    },
+    {
+      "kind": "property",
+      "name": "CurrentUserAppDataPath",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AllUsersAppDataPath",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "LanguageTools",
+      "return_type": "LanguageTools",
+      "is_readonly": true,
+      "summary": "Property that returns the LanguageTools object."
+    },
+    {
+      "kind": "property",
+      "name": "Ready",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Boolean property indicating whether Inventor has completed its initialization. This includes initialization of all the Add-ins loaded at startup.This property should be used in conjunction with the ApplicationEvents.OnReady event."
+    },
+    {
+      "kind": "property",
+      "name": "UnitsOfMeasure",
+      "return_type": "UnitsOfMeasure",
+      "is_readonly": true,
+      "summary": "Property that returns the UnitsOfMeasure object."
+    },
+    {
+      "kind": "property",
+      "name": "TransientBRep",
+      "return_type": "TransientBRep",
+      "is_readonly": true,
+      "summary": "Property that returns the TransientBRep object."
+    },
+    {
+      "kind": "method",
+      "name": "ReserveLicense",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": "Informs Inventor/Apprentice that a license should be retained for this instance of the application. Used to prevent idle detection from returning the seat license to the license pool. Requires a call to UnreserveLicense with the same ClientID to allow license reclamation to resume."
+    },
+    {
+      "kind": "method",
+      "name": "UnreserveLicense",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": "Informs Inventor/Apprentice that normal seat license reclamation can resume. Use this method when extended processing for which a license was reserved completes. Do not use without a previous call to ReserveLicense using the same ClientID."
+    },
+    {
+      "kind": "property",
+      "name": "SupportsFileManagement",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether a file management AddIn is present."
+    },
+    {
+      "kind": "property",
+      "name": "ErrorManager",
+      "return_type": "ErrorManager",
+      "is_readonly": true,
+      "summary": "Property that returns the ErrorManager object. This object can be used to get errors that occurred during an API call, add to Inventor's errors or to display them."
+    },
+    {
+      "kind": "property",
+      "name": "ContentCenterOptions",
+      "return_type": "ContentCenterOptions",
+      "is_readonly": true,
+      "summary": "Returns the ContentCenterOptions object."
+    },
+    {
+      "kind": "property",
+      "name": "StylesManager",
+      "return_type": "StylesManager",
+      "is_readonly": true,
+      "summary": "Gets the StylesManager object."
+    },
+    {
+      "kind": "method",
+      "name": "get__IsRegistryEntry",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ValueName"
+        },
+        {
+          "type": "_RegistryHiveTypeEnum",
+          "name": "RegistryHive"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get__RegistryEntry",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ValueName"
+        },
+        {
+          "type": "_RegistryHiveTypeEnum",
+          "name": "RegistryHive"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SetRegistryEntry",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ValueName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Value"
+        },
+        {
+          "type": "_RegistryHiveTypeEnum",
+          "name": "RegistryHive"
+        },
+        {
+          "type": "bool",
+          "name": "RefreshWithEntry"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_DeleteRegistryEntry",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SubKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ValueName"
+        },
+        {
+          "type": "_RegistryHiveTypeEnum",
+          "name": "RegistryHive"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_CanReplayTranscript",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_ReplayTranscript",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TranscriptFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_TranscriptAPIChanges",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_DebugInstrumentation",
+      "return_type": "DebugInstrumentation",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_TestIO",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_AppPerformanceMonitor",
+      "return_type": "_AppPerformanceMonitor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_ForceMigrationOnOpen",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_UpdateAnnotationsOnSheetActivate",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_HarvestStylesOnOpen",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_MigrateStylesLibrary",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryPath"
+        },
+        {
+          "type": "string",
+          "name": "Result"
+        },
+        {
+          "type": "int",
+          "name": "NumLibraries"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_PurgeStylesOnOpen",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_LogExceptionDump",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Value"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TestManager",
+      "return_type": "TestManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DesignProjectManager",
+      "return_type": "DesignProjectManager",
+      "is_readonly": true,
+      "summary": "Gets the design project manager object."
+    },
+    {
+      "kind": "property",
+      "name": "PresentationOptions",
+      "return_type": "PresentationOptions",
+      "is_readonly": true,
+      "summary": "Gets the Presentation Options."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveAppearanceLibrary",
+      "return_type": "AssetLibrary",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the library whose contents is listed in the appearances drop-down list in the QAT (Quick Access Toolbar)_at the top of the Inventor window.&amp;nbsp;The initial active appearance is defined by the active project.&amp;nbsp;Using this property you can override the project appearance.&amp;nbsp;When a new project is activated the active appearance will be determined by the activated project."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveMaterialLibrary",
+      "return_type": "AssetLibrary",
+      "is_readonly": false,
+      "summary": "Gets and sets the library whose contents is listed in the materials drop-down list in the QAT(Quick Access Toolbar) at the top of the Inventor window."
+    },
+    {
+      "kind": "property",
+      "name": "AssetLibraries",
+      "return_type": "AssetLibraries",
+      "is_readonly": true,
+      "summary": "Gets AssetLibraries collection object. This collection provides access to the all of the appearance and material libraries."
+    },
+    {
+      "kind": "property",
+      "name": "FavoriteAssets",
+      "return_type": "AssetsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the set of favorite assets. This includes both appearance and material assets."
+    },
+    {
+      "kind": "property",
+      "name": "MaterialDisplayUnits",
+      "return_type": "MaterialDisplayUnitsEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the units that are used in the user interface when working with materials."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveColorScheme",
+      "return_type": "ColorScheme",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ColorSchemes",
+      "return_type": "ColorSchemes",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "iLogicOptions",
+      "return_type": "iLogicOptions",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_GetShapeManagerVersion",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "MajorVersion"
+        },
+        {
+          "type": "int",
+          "name": "MinorVersion"
+        },
+        {
+          "type": "int",
+          "name": "PointVersion"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_SuppressFileDirtyEvents",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LicenseChallenge",
+      "return_type": "string",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LicenseResponse",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Response"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_TranscriptFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceKeyEvents",
+      "return_type": "ReferenceKeyEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_DefaultPrinter3DName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get__IsFileVersionSupported",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_IsReplayingTranscript",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get__IsInventorFile",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get__DefaultDocType",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "DocumentTypeEnum",
+          "name": "Result"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_IsTranscriptingOn",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_CanMigrateCustomSettings",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "CustomSettingsTypeEnum",
+          "name": "CustomSettingsType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FromBuildIdentifier"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_MigrateCustomSettings",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "CustomSettingsTypeEnum",
+          "name": "CustomSettingsType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FromBuildIdentifier"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_CustomDataEvents",
+      "return_type": "CustomDataEvents",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_LibraryDocumentModifiable",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetPluginLicenseManager",
+      "return_type": "PluginLicenseManager",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ProductKey"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ProductVersion"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BrandingImagePath"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetPluginLicenseManager2",
+      "return_type": "PluginLicenseManager",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FeatureId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

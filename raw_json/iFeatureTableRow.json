@@ -1,0 +1,67 @@
+{
+  "name": "iFeatureTableRow",
+  "kind": "interface",
+  "file": "iFeatureTableRow.cs",
+  "summary": "The iFeatureTableRow object represents a single row of a table associated with a table driven iFeature.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "iFeatureTable",
+      "is_readonly": true,
+      "summary": "Property that returns the parent iFeatureTable."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "iFeatureTableCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of columns in the row."
+    },
+    {
+      "kind": "property",
+      "name": "MemberName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name that identifies this row."
+    },
+    {
+      "kind": "property",
+      "name": "Index",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the index of this row within the iFeatureTableRows collection where the first row has an index of 1."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the row from the table."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "iFeatureTableRow",
+      "params": [],
+      "summary": "Method that creates a new row with all cell values equal to the original row with the exception of columns whose values must be unique for each row. These are automatically modified to be unique using the same behavior that you see when inserting a new row in the user-interface."
+    }
+  ]
+}

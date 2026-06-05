@@ -1,0 +1,774 @@
+{
+  "name": "PositionalRepresentation",
+  "kind": "interface",
+  "file": "PositionalRepresentation.cs",
+  "summary": "The PositionalRepresentation object represents a positional representation in the assembly.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "RepresentationsManager",
+      "is_readonly": true,
+      "summary": "Property that returns the parent RepresentationsManager object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the name of the PositionalRepresentation. The name must be unique with respect to all other PositionalRepresentation objects in the document. Cannot be set if this is the master positional representation."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Master",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Primary",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether this is the primary positional representation."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that activates the positional representation."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "PositionalRepresentation",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "NewName"
+        }
+      ],
+      "summary": "Method that creates a copy of the PositionalRepresentation. The new created PositionalRepresentation is returned. The method returns an error if this is the 'master' positional representation."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the PositionalRepresentation. The method returns an error if this is the 'master' positional representation."
+    },
+    {
+      "kind": "method",
+      "name": "IsConstraintValueOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AssemblyConstraint",
+          "name": "Constraint"
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetConstraintValueOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AssemblyConstraint",
+          "name": "Constraint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RemoveConstraintValueOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AssemblyConstraint",
+          "name": "Constraint"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IsConstraintSuppressionOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AssemblyConstraint",
+          "name": "Constraint"
+        },
+        {
+          "type": "bool",
+          "name": "Suppressed"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetConstraintSuppressionOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AssemblyConstraint",
+          "name": "Constraint"
+        },
+        {
+          "type": "bool",
+          "name": "Suppressed"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RemoveConstraintSuppressionOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AssemblyConstraint",
+          "name": "Constraint"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IsTransformOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "Matrix",
+          "name": "Transform"
+        }
+      ],
+      "summary": "Method that returns whether the transform of the input occurrence is overridden for the positional representation and returns the transform."
+    },
+    {
+      "kind": "method",
+      "name": "SetTransformOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Transform"
+        }
+      ],
+      "summary": "Method that sets an override transform on the input occurrence. If not already overridden, the method has the effect of setting the 'Override' flag for the transform (offset)."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveTransformOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": "Method that removes the transform override for the input occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "IsGroundingOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "bool",
+          "name": "Grounded"
+        }
+      ],
+      "summary": "Method that returns whether the grounded state of the input occurrence is overridden for the positional representation and returns the state."
+    },
+    {
+      "kind": "method",
+      "name": "SetGroundingOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "bool",
+          "name": "Grounded"
+        }
+      ],
+      "summary": "Method that sets an override grounding state on the input occurrence. If not already overridden, the method has the effect of setting the 'Override' flag for grounding."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveGroundingOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": "Method that removes the grounding override for the input occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "IsFlexibleOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "bool",
+          "name": "Flexible"
+        }
+      ],
+      "summary": "Method that returns whether the flexible state of the input occurrence is overridden for the positional representation and returns the state."
+    },
+    {
+      "kind": "method",
+      "name": "SetFlexibleOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "bool",
+          "name": "Flexible"
+        }
+      ],
+      "summary": "Method that sets an override flexible state on the input occurrence. If not already overridden, the method has the effect of setting the 'Override' flag for flexible."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveFlexibleOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": "Method that removes the flexible override for the input occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "IsPositionalRepresentationOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "string",
+          "name": "Representation"
+        }
+      ],
+      "summary": "Method that returns whether the positional representation of the input occurrence is overridden for the positional representation and returns the representation."
+    },
+    {
+      "kind": "method",
+      "name": "SetPositionalRepresentationOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Representation"
+        }
+      ],
+      "summary": "Method that sets an override positional representation on the input occurrence. If not already overridden, the method has the effect of setting the 'Override' flag for positional representation."
+    },
+    {
+      "kind": "method",
+      "name": "RemovePositionalRepresentationOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": "Method that removes the positional representation override for the input occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "IsPatternColumnOffsetOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RectangularOccurrencePattern",
+          "name": "Pattern"
+        },
+        {
+          "type": "string",
+          "name": "ColumnOffset"
+        }
+      ],
+      "summary": "Method that returns whether the column offset of the input rectangular pattern is overridden for the positional representation and returns the offset value."
+    },
+    {
+      "kind": "method",
+      "name": "SetPatternColumnOffsetOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RectangularOccurrencePattern",
+          "name": "Pattern"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ColumnOffset"
+        }
+      ],
+      "summary": "Method that sets an override column offset on the input rectangular pattern. If not already overridden, the method has the effect of setting the 'Override' flag for the column offset."
+    },
+    {
+      "kind": "method",
+      "name": "RemovePatternColumnOffsetOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RectangularOccurrencePattern",
+          "name": "Pattern"
+        }
+      ],
+      "summary": "Method that removes the column offset override for the input pattern."
+    },
+    {
+      "kind": "method",
+      "name": "IsPatternRowOffsetOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RectangularOccurrencePattern",
+          "name": "Pattern"
+        },
+        {
+          "type": "string",
+          "name": "RowOffset"
+        }
+      ],
+      "summary": "Method that returns whether the row offset of the input rectangular pattern is overridden for the positional representation and returns the offset value."
+    },
+    {
+      "kind": "method",
+      "name": "SetPatternRowOffsetOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RectangularOccurrencePattern",
+          "name": "Pattern"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "RowOffset"
+        }
+      ],
+      "summary": "Method that sets an override row offset on the input rectangular pattern. If not already overridden, the method has the effect of setting the 'Override' flag for the row offset."
+    },
+    {
+      "kind": "method",
+      "name": "RemovePatternRowOffsetOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RectangularOccurrencePattern",
+          "name": "Pattern"
+        }
+      ],
+      "summary": "Method that removes the row offset override for the input pattern."
+    },
+    {
+      "kind": "method",
+      "name": "IsPatternAngleOffsetOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CircularOccurrencePattern",
+          "name": "Pattern"
+        },
+        {
+          "type": "string",
+          "name": "AngleOffset"
+        }
+      ],
+      "summary": "Method that returns whether the angle offset of the input circular pattern is overridden for the positional representation and returns the offset value."
+    },
+    {
+      "kind": "method",
+      "name": "SetPatternAngleOffsetOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CircularOccurrencePattern",
+          "name": "Pattern"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AngleOffset"
+        }
+      ],
+      "summary": "Method that sets an override angle offset on the input circular pattern. If not already overridden, the method has the effect of setting the 'Override' flag for the angle offset."
+    },
+    {
+      "kind": "method",
+      "name": "RemovePatternAngleOffsetOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CircularOccurrencePattern",
+          "name": "Pattern"
+        }
+      ],
+      "summary": "Method that removes the angle offset override for the input pattern."
+    },
+    {
+      "kind": "method",
+      "name": "ClearRelationshipOverrides",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Relationship"
+        }
+      ],
+      "summary": "Method that clears all the overrides applied to the assembly constraint or joint object."
+    },
+    {
+      "kind": "method",
+      "name": "IsRelationshipSuppressionOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Relationship"
+        },
+        {
+          "type": "bool",
+          "name": "Suppressed"
+        }
+      ],
+      "summary": "Function that returns whether the suppression state of the input assembly relationship is overridden for the positional representation.&amp;nbsp;It also returns the current state."
+    },
+    {
+      "kind": "method",
+      "name": "SetRelationshipSuppressionOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Relationship"
+        },
+        {
+          "type": "bool",
+          "name": "Suppressed"
+        }
+      ],
+      "summary": "Method that sets an overridden suppression state for the input assembly relationship."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveRelationshipSuppressionOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Relationship"
+        }
+      ],
+      "summary": "Method that removes the overridden suppression state of the input assembly relationship."
+    },
+    {
+      "kind": "method",
+      "name": "IsRelationshipValueOverridden",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Relationship"
+        },
+        {
+          "type": "RelationshipValueTypeEnum",
+          "name": "RelationShipValueType"
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        }
+      ],
+      "summary": "Function that returns whether the value of the input assembly relationship is overridden for the positional representation.&amp;nbsp;It also returns the values expression."
+    },
+    {
+      "kind": "method",
+      "name": "SetRelationshipValueOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Relationship"
+        },
+        {
+          "type": "RelationshipValueTypeEnum",
+          "name": "RelationShipValueType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        }
+      ],
+      "summary": "Method that sets an overridden value for the input assembly relationship."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveRelationshipValueOverride",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Relationship"
+        },
+        {
+          "type": "RelationshipValueTypeEnum",
+          "name": "RelationShipValueType"
+        }
+      ],
+      "summary": "Method that removes an overridden value of the input assembly relationship."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "AssemblyJoints",
+  "kind": "interface",
+  "file": "AssemblyJoints.cs",
+  "summary": "The AssemblyJoints object is a collection that provides access to all of the existing assembly joints in the document and provided access to the functions to create new joints.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AssemblyJoint",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "AssemblyJoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AssemblyJointDefinition",
+          "name": "AssemblyJointDef"
+        }
+      ],
+      "summary": "Method that creates a new AssemblyJoint. The new created AssemblyJoint is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateAssemblyJointDefinition",
+      "return_type": "AssemblyJointDefinition",
+      "params": [
+        {
+          "type": "AssemblyJointTypeEnum",
+          "name": "JointType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "OriginOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "OriginTwo"
+        }
+      ],
+      "summary": "Method that creates a new AssemblyJointDefinition object."
+    }
+  ]
+}

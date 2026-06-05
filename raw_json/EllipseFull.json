@@ -1,0 +1,171 @@
+{
+  "name": "EllipseFull",
+  "kind": "interface",
+  "file": "EllipseFull.cs",
+  "summary": "The EllipseFull object. The object created is a transient mathematical object and is not displayed graphically",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetEllipseFullData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        }
+      ],
+      "summary": "Get the data defining this ellipse."
+    },
+    {
+      "kind": "method",
+      "name": "PutEllipseFullData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        }
+      ],
+      "summary": "Method that sets the data defining this ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "Center",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the center of the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "Normal",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Specifies the axis of the ellipse. The axis extends out of the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "MajorAxisVector",
+      "return_type": "Vector",
+      "is_readonly": false,
+      "summary": "Specifies the direction of the major axis of the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "MinorMajorRatio",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the ratio of the minor and major axes of the ellipse."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the CurveEvaluator for this ellipse."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "EllipseFull",
+      "params": [],
+      "summary": "Creates a copy of this EllipseFull object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original EllipseFull object."
+    }
+  ]
+}

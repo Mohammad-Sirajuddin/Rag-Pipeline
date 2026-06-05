@@ -1,0 +1,140 @@
+{
+  "name": "OrientedBox",
+  "kind": "interface",
+  "file": "OrientedBox.cs",
+  "summary": "The OrientedBox object is a mathematical utility object that represents a rectangular box. Not like the Box object, the OrientedBox faces are not necessarily parallel to the model XY/XZ/YZ planes.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetOrientedBoxData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "CornerPoint"
+        },
+        {
+          "type": "Vector",
+          "name": "DirectionOne"
+        },
+        {
+          "type": "Vector",
+          "name": "DirectionTwo"
+        },
+        {
+          "type": "Vector",
+          "name": "DirectionThree"
+        }
+      ],
+      "summary": "Method that returns the corner point and edges data that define this OrientedBox."
+    },
+    {
+      "kind": "method",
+      "name": "PutOrientedBoxData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "CornerPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "DirectionOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "DirectionTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "DirectionThree"
+        }
+      ],
+      "summary": "Method that sets the corner point and edges data that define this OrientedBox."
+    },
+    {
+      "kind": "property",
+      "name": "CornerPoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the corner point for the OrientedBox object."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionOne",
+      "return_type": "Vector",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the vector that defines the first direction and length of the OrientedBox object. When set this value, the new vector should be parallel to the current vector, otherwise an error will occur."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionTwo",
+      "return_type": "Vector",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the vector that defines the second direction and length of the OrientedBox object. When set this value, the new vector should be parallel to the current vector, otherwise an error will occur."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionThree",
+      "return_type": "Vector",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the vector that defines the third direction and length of the OrientedBox object. When set this value, the new vector should be parallel to the current vector, otherwise an error will occur."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "OrientedBox",
+      "params": [],
+      "summary": "Creates a copy of this OrientedBox object."
+    },
+    {
+      "kind": "method",
+      "name": "Contains",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        }
+      ],
+      "summary": "Determines whether the specified point is contained within this oriented box."
+    },
+    {
+      "kind": "method",
+      "name": "IsDisjoint",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "OrientedBox",
+          "name": "OrientedBox"
+        }
+      ],
+      "summary": "Determines whether this box does not intersect with the specified oriented box."
+    }
+  ]
+}

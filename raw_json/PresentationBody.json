@@ -1,0 +1,519 @@
+{
+  "name": "PresentationBody",
+  "kind": "interface",
+  "file": "PresentationBody.cs",
+  "summary": "PresentationBody Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "PresentationEdgesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns all the PresentationEdge objects contained within the Presentation body."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "PresentationFacesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns all the PresentationFace objects contained within the presentation body."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the presentation body name."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the range box that represents the bounds of the presentation body."
+    },
+    {
+      "kind": "property",
+      "name": "Vertices",
+      "return_type": "PresentationVerticesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns all the PresentationVertex objects contained within the presentation body."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PresentationComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "CalculateFacets",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "FacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "NormalVectors"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        }
+      ],
+      "summary": "Obtain the facetted representation for the given chord-height tolerance. If stored facets available for this tolerance, then those are returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingFacets",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ToleranceIndex"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "FacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "NormalVectors"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        }
+      ],
+      "summary": "Obtain the facetted representation for the given chord-height tolerance as. Fails if the tolerance supplied is not pre-existing."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingFacetTolerances",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "ToleranceCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "ExistingTolerances"
+        }
+      ],
+      "summary": "Obtain the set of chord-height tolerances for which this object already stores facets."
+    },
+    {
+      "kind": "method",
+      "name": "CalculateFacetsAndTextureMap",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "FacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "NormalVectors"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "TextureCoordinates"
+        }
+      ],
+      "summary": "Obtain the facetted representation for the given chord-height tolerance. If stored facets available for this tolerance, then those are returned."
+    },
+    {
+      "kind": "method",
+      "name": "CalculateFacetsWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "FacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "NormalVectors"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextureCoordinates"
+        }
+      ],
+      "summary": "Method that creates a new set of facets within the specified conditions."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingFacetsAndTextureMap",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ToleranceIndex"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "FacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "NormalVectors"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "TextureCoordinates"
+        }
+      ],
+      "summary": "Obtain the facetted representation for the given chord-height tolerance as. Fails if the tolerance supplied is not pre-existing."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingFacetsAndTextureMap2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalTolerance"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "FacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "NormalVectors"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "TextureCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "IndexCountPerFace"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "SegmentCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        }
+      ],
+      "summary": "Obtain the stroked or polygonal representation for the given chord-height tolerance. Client to deallocate pointers with CoTaskMemFree."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ToleranceIndex"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": "Obtain the stroked or polygonal representation for the given chord-height tolerance. Fails if the tolerance supplied is not pre-existing."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokeTolerances",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "ToleranceCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "ExistingTolerances"
+        }
+      ],
+      "summary": "Obtain the set of chord-height tolerances for which this object already stores strokes."
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokesWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": "Method that creates a new set of strokes within the specified conditions."
+    }
+  ]
+}

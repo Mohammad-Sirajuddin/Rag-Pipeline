@@ -1,0 +1,104 @@
+{
+  "name": "FlatBendResult",
+  "kind": "interface",
+  "file": "FlatBendResult.cs",
+  "summary": "The FlatBendResult object represents a single bend instance in the flat. A bend instance can result from a feature placed either in the folded model or in the flat pattern. A bend feature may define multiple bends, and every one of the resulting bend instances is represented by a FlatBendResult object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "FlatPattern",
+      "is_readonly": true,
+      "summary": "Property that returns the parent FlatPattern object."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns a string that uniquely identifies a bend instance within the flat pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Edge",
+      "return_type": "Edge",
+      "is_readonly": true,
+      "summary": "Property that returns the edge in the flat pattern that belongs to the bend result."
+    },
+    {
+      "kind": "property",
+      "name": "IsDirectionUp",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the direction of the bend is up or down."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the angle of the bend."
+    },
+    {
+      "kind": "property",
+      "name": "InnerRadius",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the inner radius of the bend."
+    },
+    {
+      "kind": "property",
+      "name": "IsOnBottomFace",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this bend result is on the bottom face of the flat pattern. Every bend has two coresponding bend results on the flat pattern one on the top face and one on the bottom face."
+    },
+    {
+      "kind": "property",
+      "name": "kFactor",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the K-Factor value associated with this bend."
+    },
+    {
+      "kind": "property",
+      "name": "Bend",
+      "return_type": "Bend",
+      "is_readonly": true,
+      "summary": "Property that returns the Bend object associated with this bend result."
+    },
+    {
+      "kind": "method",
+      "name": "GetBendOrder",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "BenderOrder"
+        },
+        {
+          "type": "BendOrderSourceTypeEnum",
+          "name": "BendOrderSourceType"
+        }
+      ],
+      "summary": "Method that gets the bend order for this bend result."
+    },
+    {
+      "kind": "method",
+      "name": "SetBendOrder",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "BenderOrder"
+        },
+        {
+          "type": "bool",
+          "name": "AllowDuplicate"
+        }
+      ],
+      "summary": "Method that sets the bend order for this bend result. This will define a bend order override for this bend result."
+    }
+  ]
+}

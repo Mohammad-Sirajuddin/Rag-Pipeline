@@ -1,0 +1,46 @@
+{
+  "name": "LineAndFaceWorkPointDef",
+  "kind": "interface",
+  "file": "LineAndFaceWorkPointDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work point defined by the intersection of a line and face.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPoint",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        }
+      ],
+      "summary": "Gets all of the data defining a work point at the intersection of a line and face."
+    },
+    {
+      "kind": "property",
+      "name": "Line",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Specifies the line of a work point that is defined by the intersection of a line and face."
+    },
+    {
+      "kind": "property",
+      "name": "Face",
+      "return_type": "Face",
+      "is_readonly": true,
+      "summary": "Specifies the face of a work point that is defined by the intersection of a line and face."
+    }
+  ]
+}

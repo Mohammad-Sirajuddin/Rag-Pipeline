@@ -1,0 +1,65 @@
+{
+  "name": "MirrorFeatureDefinition",
+  "kind": "interface",
+  "file": "MirrorFeatureDefinition.cs",
+  "summary": "Part Rectangular Pattern Definition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body.&amp;nbsp;This property applies only to features in a part. This is only ap."
+    },
+    {
+      "kind": "property",
+      "name": "ComputeType",
+      "return_type": "PatternComputeTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that that indicates the method of solution for the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of operation used to add the feature to the model. This is only applied when MirrorOfBody is True. Valid values are kNewBodyOperation and kJoinOperation."
+    },
+    {
+      "kind": "property",
+      "name": "ParentFeatures",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the parent features of the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "MirrorOfBody",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether this mirror feature resulted from mirroring the SurfaceBody objects."
+    },
+    {
+      "kind": "property",
+      "name": "MirrorPlaneEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the mirror plane.&amp;nbsp;This can be either a planar face or work plane."
+    },
+    {
+      "kind": "property",
+      "name": "RemoveOriginal",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to remove the original portion after the mirror operation. This property only applies if&amp;nbsp;MirrorOfBody is True."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "MirrorFeatureDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this MirrorFeatureDefinition object."
+    }
+  ]
+}

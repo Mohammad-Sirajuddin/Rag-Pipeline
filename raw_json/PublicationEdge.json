@@ -1,0 +1,250 @@
+{
+  "name": "PublicationEdge",
+  "kind": "interface",
+  "file": "PublicationEdge.cs",
+  "summary": "PublicationFace object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PublicationBody",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the CurveEvaluator for this publication edge."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "PublicationFacesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationFace objects that are adjacent to this edge."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the underlying geometry of the edge."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryForm",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the form of the underlying geometry as a combination of one or more CurveGeometryFormEnum values."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryType",
+      "return_type": "CurveTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the curve type of the curve that will be returned from the Geometry property."
+    },
+    {
+      "kind": "property",
+      "name": "IsParamReversed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether the parameterization of the geometry obtained from the Geometry property is aligned or opposed to the topological sense of this edge."
+    },
+    {
+      "kind": "property",
+      "name": "PointOnEdge",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a characteristic somewhere in the middle of the edge."
+    },
+    {
+      "kind": "property",
+      "name": "StartVertex",
+      "return_type": "PublicationVertex",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationVertex object referenced at the start of this publication edge."
+    },
+    {
+      "kind": "property",
+      "name": "StopVertex",
+      "return_type": "PublicationVertex",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationVertex object referenced at the end of this publication edge."
+    },
+    {
+      "kind": "property",
+      "name": "Component",
+      "return_type": "PublicationComponent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns PublicationComponent object."
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "SegmentCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ToleranceIndex"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokeTolerances",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "ToleranceCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "ExistingTolerances"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokesWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

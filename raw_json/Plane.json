@@ -1,0 +1,273 @@
+{
+  "name": "Plane",
+  "kind": "interface",
+  "file": "Plane.cs",
+  "summary": "The Plane object. A plane object is infinite. The object created is a transient mathematical object and is not displayed graphically. For more information, see the Transient Geometry article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetPlaneData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Normal"
+        }
+      ],
+      "summary": "Method that gets the data defining this plane."
+    },
+    {
+      "kind": "method",
+      "name": "PutPlaneData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Normal"
+        }
+      ],
+      "summary": "Method that sets the data defining this plane."
+    },
+    {
+      "kind": "property",
+      "name": "RootPoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Gets the root point for this plane."
+    },
+    {
+      "kind": "property",
+      "name": "Normal",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Property that indicates the vector for a specific normal in the set."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "SurfaceEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the surface evaluator for this plane."
+    },
+    {
+      "kind": "method",
+      "name": "get_IsCoplanarTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Plane",
+          "name": "Plane"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_IsParallelTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LineOrPlane"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_IsPerpendicularTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LineOrPlane"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IntersectWithLine",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compute the intersection point of this Plane and the specified Line. If the Plane and the Line are parallel, this method will fail."
+    },
+    {
+      "kind": "method",
+      "name": "IntersectWithPlane",
+      "return_type": "Line",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Plane",
+          "name": "Plane"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compute the intersection line of this Plane and the specified Plane. If the two Planes are parallel, this method will fail."
+    },
+    {
+      "kind": "method",
+      "name": "DistanceTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        }
+      ],
+      "summary": "Determine the distance between this plane and the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "IntersectWithCurve",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Gets the intersection points of the Plane and the input curve. Note that 3D transient geometry should be supplied. Obtain 3D transient geometry from any sktech entities or 2D geometry before calling this method (for example, by calling the Geometry method of the entity)."
+    },
+    {
+      "kind": "method",
+      "name": "IntersectWithSurface",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Surface"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Gets the intersection curves and points between the plane and the input surface."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Plane",
+      "params": [],
+      "summary": "Creates a copy of this Plane object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Plane object."
+    }
+  ]
+}

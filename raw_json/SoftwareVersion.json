@@ -1,0 +1,121 @@
+{
+  "name": "SoftwareVersion",
+  "kind": "interface",
+  "file": "SoftwareVersion.cs",
+  "summary": "Object that encapsulates a given software version. Used in various contexts.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Major",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the Major release number (e.g.: Release '1', '2', ...)."
+    },
+    {
+      "kind": "property",
+      "name": "Minor",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the Minor release number. If none, a zero is returned. (e.g.: the '5' in release 1.5)."
+    },
+    {
+      "kind": "property",
+      "name": "ServicePack",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of the Service Pack if this software has been updated with such. If none, a zero is returned. (e.g.: the '3' in Release 2.5 Service Pack 3)."
+    },
+    {
+      "kind": "property",
+      "name": "BetaVersion",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the Beta version. If this is not a Beta version software, this value will be zero."
+    },
+    {
+      "kind": "property",
+      "name": "NotProduction",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets a Boolean flag indicating whether this software is intended for purely internal purposes or not. Beta is considered external."
+    },
+    {
+      "kind": "property",
+      "name": "BuildIdentifier",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number that completely identifies a particular build of Autodesk Inventor."
+    },
+    {
+      "kind": "property",
+      "name": "_InternalBuildIdentifier",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_DebugBuildIdentifier",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_PatchBuildIdentifier",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the human-readable, displayable name designating this particular version (e.g.: 'Autodesk Inventor (tm) Release 2.5 Service Pack 3')."
+    },
+    {
+      "kind": "property",
+      "name": "Is64BitVersion",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Always false in 32-bit Inventor. Use this property to find out whether your code is connected to a 64-bit version of Inventor."
+    },
+    {
+      "kind": "property",
+      "name": "ProductEdition",
+      "return_type": "ProductEditionEnum",
+      "is_readonly": true,
+      "summary": "Gets the product edition. Only valid when SoftwareVersion is obtained from the Application."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayVersion",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Returns the release version displayed to users. (e.g.: '2009' for Major version 13 or '2010' for Major version 14)"
+    },
+    {
+      "kind": "property",
+      "name": "IsEducationVersion",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Returns whether this is an educational versions of Inventor."
+    },
+    {
+      "kind": "property",
+      "name": "ProductName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the product name.&amp;nbsp;Only valid when SoftwareVersion is obtained from the Application."
+    },
+    {
+      "kind": "property",
+      "name": "VersionInfoLabel",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

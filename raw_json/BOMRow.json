@@ -1,0 +1,142 @@
+{
+  "name": "BOMRow",
+  "kind": "interface",
+  "file": "BOMRow.cs",
+  "summary": "The BOMRow object represents an item in the BOM based on the parent BOMView.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Merged",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this row is a result of a merging multiple rows. If true, the ComponentDefinitions property returns all the associated component definitions. This property will return False for all rows in the data BOMView."
+    },
+    {
+      "kind": "property",
+      "name": "Promoted",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this row was promoted (for instance, as a result of the parent subassembly being marked phantom). This property will return False for all rows in the data BOMView."
+    },
+    {
+      "kind": "property",
+      "name": "RolledUp",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this row is a result of rolling up multiple promoted rows of the same ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "ComponentDefinitions",
+      "return_type": "ComponentDefinitionsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentDefinitions associated with this row in the BOM. These could be part, sheet metal, assembly, weldment or a virtual component definitions. This enumerator will return just one component definition unless this row is a merged one, in which case all associated component definitions are returned. The first component definition in the enumerator is always the primary component definition."
+    },
+    {
+      "kind": "property",
+      "name": "BOMStructure",
+      "return_type": "BOMStructureEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how the BOM item represented by this row is used/viewed relating to design."
+    },
+    {
+      "kind": "property",
+      "name": "ItemNumber",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the item number of the BOM item."
+    },
+    {
+      "kind": "property",
+      "name": "ItemQuantity",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that gets the number of instances not marked as phantom or reference represented by this BOM row."
+    },
+    {
+      "kind": "property",
+      "name": "TotalQuantity",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the total quantity of the BOM item.&amp;nbsp;Overrides cannot be set for parts only views."
+    },
+    {
+      "kind": "property",
+      "name": "TotalQuantityOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the TotalQuantity property has been overridden.&amp;nbsp;This property can only be set to False, in which case the override on the value will be removed."
+    },
+    {
+      "kind": "property",
+      "name": "ChildRows",
+      "return_type": "BOMRowsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that gets the BOMRowsEnumerator object containing the locally-stored rows under this BOMRow. This property will return Nothing for BOMRows in a parts-only view and if there are no sub-rows for this BOMRow."
+    },
+    {
+      "kind": "property",
+      "name": "ItemNumberLocked",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the item identifier can be edited."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrencePropertySets",
+      "return_type": "PropertySets",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a PropertySets object associated with this BOMRow. This only applies to non merged component rows with Instance Properties."
+    },
+    {
+      "kind": "property",
+      "name": "ComponentOccurrences",
+      "return_type": "ComponentOccurrencesEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the ComponentOccurrences associated with this row in the BOM."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileDescriptor",
+      "return_type": "FileDescriptor",
+      "is_readonly": true,
+      "summary": "Gets the FileDescriptor for the component referenced by this row. This only applies to non merged component rows and non local components and immediately referenced components. Therefore this would only be useful in the data view."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "name": "PresentationSnapshotView",
+  "kind": "interface",
+  "file": "PresentationSnapshotView.cs",
+  "summary": "PresentationSnapshotView object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PresentationScene",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the presentation snapshot view name."
+    },
+    {
+      "kind": "property",
+      "name": "SavedCamera",
+      "return_type": "Camera",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the saved camera for current presentation snapshot view."
+    },
+    {
+      "kind": "property",
+      "name": "StoryboardAssociative",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write&amp;nbsp;property that gets and sets whether the PresentationSnapshotView is associative with a PresentationStoryboard object. This is only writable when you set it to False to break the associativity between the storyboard and snapshot view. This shoud be set to False to break the associativity between the snapshot view and sotryboard for editing the snapshot view, otherwise the edit will fail."
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that enters the presentation snapshot view edit mode. Currently the edit(or even for some query functions) out of edit mode for snapshot view is not allowed."
+    },
+    {
+      "kind": "method",
+      "name": "ExitEdit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that exits the presentation snapshot view edit mode."
+    },
+    {
+      "kind": "property",
+      "name": "Trails",
+      "return_type": "PresentationTrails",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PresentationTrails collection object."
+    },
+    {
+      "kind": "method",
+      "name": "SetAppearance",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PresentationComponents"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Asset",
+          "name": "Appearance"
+        }
+      ],
+      "summary": "Method that sets override appearance. This is applicable to the leaf component."
+    },
+    {
+      "kind": "method",
+      "name": "SetOpacity",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PresentationComponents"
+        },
+        {
+          "type": "double",
+          "name": "Opacity"
+        }
+      ],
+      "summary": "Method that sets override opacity to PresentationComponent objects."
+    },
+    {
+      "kind": "method",
+      "name": "SetVisibility",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "PresentationComponents"
+        },
+        {
+          "type": "bool",
+          "name": "Visible"
+        }
+      ],
+      "summary": "Method that sets override visibility to PresentationComponent objects."
+    }
+  ]
+}

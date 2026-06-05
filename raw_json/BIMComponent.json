@@ -1,0 +1,84 @@
+{
+  "name": "BIMComponent",
+  "kind": "interface",
+  "file": "BIMComponent.cs",
+  "summary": "BIMComponent object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ComponentDescription",
+      "return_type": "BIMComponentDescription",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the BIMComponentDescription object associated this document."
+    },
+    {
+      "kind": "property",
+      "name": "Connectors",
+      "return_type": "BIMConnectors",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the collection of connectors for this document. Through the returned object you can access all existing connectors and create new connectors."
+    },
+    {
+      "kind": "property",
+      "name": "ConnectorLinks",
+      "return_type": "BIMConnectorLinks",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the collection of connector links for this document. Through the returned object you can access all existing links between connectors and create new links between connectors."
+    },
+    {
+      "kind": "method",
+      "name": "ExportBuildingComponent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that exports the BIM component as an adsk, ifc or rfa file."
+    },
+    {
+      "kind": "property",
+      "name": "ComponentDefinition",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Inventor PartComponentDefinition or AssemblyComponentDefinition that this BIMComponent object is associated with."
+    },
+    {
+      "kind": "method",
+      "name": "ExportBuildingComponentWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "pOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "LiveUpdate",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

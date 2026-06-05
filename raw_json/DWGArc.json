@@ -1,0 +1,44 @@
+{
+  "name": "DWGArc",
+  "kind": "interface",
+  "file": "DWGArc.cs",
+  "summary": "DWGArc Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "HandleID",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the HandleID for the DWGEntity."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ImportedDWGComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "ParentEntity",
+      "return_type": "DWGEntity",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent DWGEntity of the entity."
+    },
+    {
+      "kind": "property",
+      "name": "Center",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns center of the arc in model space."
+    },
+    {
+      "kind": "property",
+      "name": "Normal",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the UnitVector indicating the normal of the arc."
+    }
+  ]
+}

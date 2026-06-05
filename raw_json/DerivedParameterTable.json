@@ -1,0 +1,86 @@
+{
+  "name": "DerivedParameterTable",
+  "kind": "interface",
+  "file": "DerivedParameterTable.cs",
+  "summary": "The DerivedParameterTable object represents the connection to an Inventor document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DerivedParameters",
+      "return_type": "DerivedParameters",
+      "is_readonly": true,
+      "summary": "Property that returns the DerivedParameters collection object."
+    },
+    {
+      "kind": "property",
+      "name": "HasReferenceComponent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the object was created as the result of a derived part."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceComponent",
+      "return_type": "ReferenceComponent",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceComponent that resulted in the creation of this feature."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the referenced Inventor document."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the DerivedParameterTable object. This method will fail if the HasReferenceComponent property returns true."
+    },
+    {
+      "kind": "property",
+      "name": "LinkedParameters",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the collection of parameters that have been linked from the referenced document."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "name": "CustomTable",
+  "kind": "interface",
+  "file": "CustomTable.cs",
+  "summary": "The CustomTable object allows the creation of user-defined tables with the specified number of rows and columns, headings, content, and so on. See the Custom Tables overview for more information.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Columns",
+      "return_type": "Columns",
+      "is_readonly": true,
+      "summary": "Property that returns the Columns collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Rows",
+      "return_type": "Rows",
+      "is_readonly": true,
+      "summary": "Property that returns the Rows collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Specifies the position of the table."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Specifies the title of the table."
+    },
+    {
+      "kind": "property",
+      "name": "HeadingPlacement",
+      "return_type": "HeadingPlacementEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the placement position of the table heading."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideFormat",
+      "return_type": "TableFormat",
+      "is_readonly": false,
+      "summary": "Gets and sets the table format."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the CustomTable."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer used by the table."
+    },
+    {
+      "kind": "method",
+      "name": "AddLink",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that adds a link to the specified document. If a link to a foreign file type already exists, the link is replaced if the input is also a foreign file."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns either a DocumentDescriptor object (for Inventor references) or a FileDescriptor object (for foreign file references). The property returns Nothing if no links have been specified for the table."
+    },
+    {
+      "kind": "property",
+      "name": "ShowTitle",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to show the title of the table."
+    },
+    {
+      "kind": "property",
+      "name": "TableSource",
+      "return_type": "TableSourceTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the source type for this table."
+    },
+    {
+      "kind": "method",
+      "name": "Renumber",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that renumbers all rows in the table. This method applies only to bend tables and returns an error for all other tables."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the absolute rotation angle of the table in radians."
+    },
+    {
+      "kind": "property",
+      "name": "TitleTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the title of the table."
+    },
+    {
+      "kind": "property",
+      "name": "ColumnHeaderTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the column titles (headers)."
+    },
+    {
+      "kind": "property",
+      "name": "DataTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the contents of the table."
+    },
+    {
+      "kind": "property",
+      "name": "RowGap",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the row gap."
+    },
+    {
+      "kind": "property",
+      "name": "RowLineSpacing",
+      "return_type": "LineSpacingEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the spacing between the rows."
+    },
+    {
+      "kind": "property",
+      "name": "WrapAutomatically",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to split the table equally."
+    },
+    {
+      "kind": "property",
+      "name": "WrapLeft",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the sections of the table are moved to the left or right when the number of rows increase."
+    },
+    {
+      "kind": "property",
+      "name": "MaximumRows",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the maximum number of rows per section."
+    },
+    {
+      "kind": "property",
+      "name": "NumberOfSections",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of columns to wrap."
+    },
+    {
+      "kind": "property",
+      "name": "TableDirection",
+      "return_type": "TableDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the vertical direction of the table."
+    },
+    {
+      "kind": "method",
+      "name": "Sort",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PrimaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "PrimaryColumnAscending"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SecondaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "SecondaryColumnAscending"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TertiaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "TertiaryColumnAscending"
+        }
+      ],
+      "summary": "Method that sorts the table."
+    },
+    {
+      "kind": "method",
+      "name": "Export",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "FileFormatEnum",
+          "name": "FileFormat"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that saves the custom table to an external file."
+    },
+    {
+      "kind": "property",
+      "name": "BendDirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the bend direction is reversed."
+    },
+    {
+      "kind": "method",
+      "name": "Update",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates the custom table if it is out of date with respect to its linked files. The method returns a success and returns trivially if no update is required."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "TableStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the style associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "CopyTo",
+      "return_type": "CustomTable",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Sheet",
+          "name": "TargetSheet"
+        }
+      ],
+      "summary": "Method that copies the table to another sheet, either within the same document or in another document."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "RadialMarkingMenu",
+  "kind": "interface",
+  "file": "RadialMarkingMenu.cs",
+  "summary": "The RadialMarkingMenu object provides access to the contents of the radial marking menu (displayed when the user right clicks).",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateRadialSubMenu",
+      "return_type": "RadialMarkingMenu",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a transient RadialMarkingMenu.&amp;nbsp;This object can then be assigned to any of the radial menu controls to create a sub-menu.&amp;nbsp;Controls within the sub-menu can be left un-assigned to indicate the absence of those controls."
+    },
+    {
+      "kind": "property",
+      "name": "EastControl",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the command to display in the east control."
+    },
+    {
+      "kind": "property",
+      "name": "NorthControl",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the command to display in the north control."
+    },
+    {
+      "kind": "property",
+      "name": "NortheastControl",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the command to display in the north-east control."
+    },
+    {
+      "kind": "property",
+      "name": "NorthwestControl",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the command to display in the north-west control."
+    },
+    {
+      "kind": "property",
+      "name": "SouthControl",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the command to display in the south control."
+    },
+    {
+      "kind": "property",
+      "name": "SoutheastControl",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the command to display in the south-east control."
+    },
+    {
+      "kind": "property",
+      "name": "SouthwestControl",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the command to display in the south-west control."
+    },
+    {
+      "kind": "property",
+      "name": "WestControl",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the command to display in the west control."
+    },
+    {
+      "kind": "property",
+      "name": "BuiltIn",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that indicates if this radial marking menu is a standard Inventor marking menu or one created by an add-in.&amp;nbsp;Returns True in the case where it’s an Inventor marking menu."
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the string that uniquely identifies the client that created this radial marking menu. This is the CLSID of the AddIn in a string form, e.g. \"{C9A6C580-3817-11D0-BE4E-080036E87B02}\". If the menu is built-in, an empty string is returned."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this radial marking menu.&amp;nbsp;Standard Inventor radial marking menus cannot be deleted, so this method is only valid for radial marking menus where the BuiltIn property returns False."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the internal name of the radial marking menu.&amp;nbsp;This is a unique name with respect to all other radial marking menus and can be used to access a specific radial marking menu."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the name of the radial marking menu."
+    },
+    {
+      "kind": "method",
+      "name": "Clear",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that clears the all of the controls for this radial marking menu.&amp;nbsp;This is equivalent to assigning Nothing to each control. When no controls are defined, the radial marking menu is not displayed."
+    }
+  ]
+}

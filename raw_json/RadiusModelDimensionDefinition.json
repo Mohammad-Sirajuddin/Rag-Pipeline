@@ -1,0 +1,220 @@
+{
+  "name": "RadiusModelDimensionDefinition",
+  "kind": "interface",
+  "file": "RadiusModelDimensionDefinition.cs",
+  "summary": "The RadiusModelDimensionDefinition provides access to all of the information that defines a radius model dimension. It is derived from the ModelDimensionDefinition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsInspectionDimension",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether this is an inspection dimension.&amp;nbsp;Inspection dimensions are used during the quality control process. They are formatted specifically to indicate which dimensions must be checked before accepting a part. The dimens."
+    },
+    {
+      "kind": "property",
+      "name": "IsModelValueOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the model value is overridden for the dimension.&amp;nbsp;Setting the OverrideModelValue property automatically toggles this property to True."
+    },
+    {
+      "kind": "property",
+      "name": "IsValueHidden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to display the dimension value."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlane",
+      "return_type": "AnnotationPlane",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the annotation plane for the dimension.&amp;nbsp;Will return nothing in the case where the ModelDimensionDefinition object is transient and not associated with a dimension."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlaneDefinition",
+      "return_type": "AnnotationPlaneDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the annotation plane definition for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideModelValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the display value for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelDimension",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent model annotation that the definition is associated with.&amp;nbsp;This property will return Nothing in the case where the definition is not associated with any annotation.&amp;nbsp;This is the case when it’s been created using one of the create definition methods and when it’s been copied from another definition object."
+    },
+    {
+      "kind": "property",
+      "name": "Precision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of decimal places displayed for this dimension. Values are truncated and rounded to the specified precision.&amp;nbsp;Valid range of values is 0 to 8."
+    },
+    {
+      "kind": "property",
+      "name": "TolerancePrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of decimal places displayed for this dimension tolerance. Values are truncated and rounded to the specified precision.&amp;nbsp;Valid range of values is 0 to 8."
+    },
+    {
+      "kind": "property",
+      "name": "Text",
+      "return_type": "ModelAnnotationText",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the text of the dimension.&amp;nbsp;Properties on the returned ModelAnnotationText object can be edited to change the displayed text."
+    },
+    {
+      "kind": "property",
+      "name": "TextPosition",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Read-write property that controls the position of the dimension text.&amp;nbsp;When being set, the input point will be projected onto the orientation plane."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "Tolerance",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Tolerance object associated with this dimension. Methods and properties on the returned Tolerance object can be used to add/edit tolerance information for the dimension."
+    },
+    {
+      "kind": "method",
+      "name": "GetInspectionDimensionData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "InspectionDimensionShapeEnum",
+          "name": "Shape"
+        },
+        {
+          "type": "string",
+          "name": "Label"
+        },
+        {
+          "type": "string",
+          "name": "Rate"
+        }
+      ],
+      "summary": "Method that returns the data associated with an inspection dimension. This method returns an error if the IsInspectionDimension property returns False."
+    },
+    {
+      "kind": "method",
+      "name": "SetInspectionDimensionData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "InspectionDimensionShapeEnum",
+          "name": "Shape"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Label"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Rate"
+        }
+      ],
+      "summary": "Method that sets the data associated with an inspection dimension. This method automatically sets the IsInspectionDimension property to True, if it isn’t already."
+    },
+    {
+      "kind": "property",
+      "name": "PromoteParameter",
+      "return_type": "Parameter",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IsValidAnnotationPlane",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "pPlane"
+        }
+      ],
+      "summary": "Method that returns the wheather a planer object is valid to be used as an annotation plane for this model dimension."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of the first arrowhead. This is a style override."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the geometric entity associated with the dimension.&amp;nbsp;For a radius dimension this must be a circular edge, circular sketch entity, or a cylindrical face."
+    },
+    {
+      "kind": "property",
+      "name": "IsArrowheadInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the&amp;nbsp;arrowhead is inside or not."
+    },
+    {
+      "kind": "property",
+      "name": "IsLeaderFromCenter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the leader starts from the center of the arc or the circle."
+    },
+    {
+      "kind": "property",
+      "name": "IsJogged",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the dimension is jogged."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "RadiusModelDimensionDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this RadiusModelDimensionDefinition object. The new RadiusModelDimensionDefinition object is independent of any dimension. It can edited and used as input to edit an existing dimension or to create a new dimension."
+    },
+    {
+      "kind": "property",
+      "name": "LandingPosition",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the landing position of the dimension. The point is projected onto the orientation plane."
+    }
+  ]
+}

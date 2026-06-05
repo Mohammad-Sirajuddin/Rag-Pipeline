@@ -1,0 +1,44 @@
+{
+  "name": "InterferenceResult",
+  "kind": "interface",
+  "file": "InterferenceResult.cs",
+  "summary": "In an assembly, two or more components cannot occupy the same space at the same time. To detect such errors, you can analyze assemblies for interference.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Centroid",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the centroid of the volume of interference."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrenceOne",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the first interfering ."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrenceTwo",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the second interfering ."
+    },
+    {
+      "kind": "property",
+      "name": "Volume",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the volume of interference in cubic centimeters."
+    },
+    {
+      "kind": "property",
+      "name": "InterferenceBody",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Gets the transient body representing the interference volume."
+    }
+  ]
+}

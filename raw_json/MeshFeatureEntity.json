@@ -1,0 +1,107 @@
+{
+  "name": "MeshFeatureEntity",
+  "kind": "interface",
+  "file": "MeshFeatureEntity.cs",
+  "summary": "MeshFeatureEntity Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Gets the Attribute Sets collection on this object."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "MeshFeature",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "CoordinateSet",
+      "return_type": "GraphicsCoordinateSet",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the coordinate set of the mesh feature entity."
+    },
+    {
+      "kind": "property",
+      "name": "CoordinateIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the coordinate index set of the mesh feature entity."
+    },
+    {
+      "kind": "property",
+      "name": "ColorSet",
+      "return_type": "GraphicsColorSet",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the color set of the mesh feature entity."
+    },
+    {
+      "kind": "property",
+      "name": "ColorIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the color index set of the mesh feature entity."
+    },
+    {
+      "kind": "property",
+      "name": "NormalSet",
+      "return_type": "GraphicsNormalSet",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the normal set of the mesh feature entity."
+    },
+    {
+      "kind": "property",
+      "name": "NormalIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the normal index set of the mesh feature entity."
+    },
+    {
+      "kind": "property",
+      "name": "ColorBinding",
+      "return_type": "ColorBindingEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the color binding of the mesh feature entity."
+    },
+    {
+      "kind": "property",
+      "name": "NormalBinding",
+      "return_type": "NormalBindingEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the normal binding of the mesh feature entity."
+    }
+  ]
+}

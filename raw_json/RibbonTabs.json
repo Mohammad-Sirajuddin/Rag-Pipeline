@@ -1,0 +1,80 @@
+{
+  "name": "RibbonTabs",
+  "kind": "interface",
+  "file": "RibbonTabs.cs",
+  "summary": "The RibbonTabs collection object provides access to all existing tabs within a ribbon and provides methods to create additional tabs.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RibbonTab",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "RibbonTab",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetTabInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetTab"
+        },
+        {
+          "type": "bool",
+          "name": "Contextual"
+        }
+      ],
+      "summary": "Method that creates a new RibbonTab within a ribbon. The newly created RibbonTab is returned."
+    }
+  ]
+}

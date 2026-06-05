@@ -1,0 +1,301 @@
+{
+  "name": "ModelDatumIdentifierProxy",
+  "kind": "interface",
+  "file": "ModelDatumIdentifierProxy.cs",
+  "summary": "ModelDatumIdentifierProxy Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent component definition of the object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the ModelDimension."
+    },
+    {
+      "kind": "method",
+      "name": "GetDisplayGeometry",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Camera",
+          "name": "Camera"
+        },
+        {
+          "type": "int",
+          "name": "GroupCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylinesPerGroup"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "bool",
+          "name": "FilledGroups"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        }
+      ],
+      "summary": "Method that returns simple linear geometry that represents the display geometry of the annotation.&amp;nbsp;The result is returned as groups of connected lines (polylines).&amp;nbsp;Groups can optionally be filled with internal voids."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the visibility of the annotation."
+    },
+    {
+      "kind": "method",
+      "name": "GetFilledAreaFacetsInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Camera",
+          "name": "Camera"
+        },
+        {
+          "type": "int",
+          "name": "TextVertexCount"
+        },
+        {
+          "type": "int",
+          "name": "TextFacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "TextVertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "TextVertexIndices"
+        },
+        {
+          "type": "int",
+          "name": "SymbolVertexCount"
+        },
+        {
+          "type": "int",
+          "name": "SymbolFacetCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "SymbolVertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "SymbolVertexIndices"
+        }
+      ],
+      "summary": "Returns facets’ coordinates of the filled areas of the annotation."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the name of the annotation."
+    },
+    {
+      "kind": "property",
+      "name": "IsMemberOfCompositeAnnotation",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Returns whether this annotation is a member of a ModelCompositeAnnotation."
+    },
+    {
+      "kind": "property",
+      "name": "CompositeAnnotation",
+      "return_type": "ModelCompositeAnnotation",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelCompositeAnnotation object if this annotation is a member of it. This returns Nothing if the IsMemberOfCompositeAnnotation returns False."
+    },
+    {
+      "kind": "property",
+      "name": "IsOwnedByToleranceFeature",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Returns whether this annotation is owned by a ModelToleranceFeature."
+    },
+    {
+      "kind": "property",
+      "name": "OwnedByToleranceFeature",
+      "return_type": "ModelToleranceFeature",
+      "is_readonly": true,
+      "summary": "Returns the owning ModelToleranceFeature object."
+    },
+    {
+      "kind": "property",
+      "name": "TopToleranceFeature",
+      "return_type": "ModelToleranceFeature",
+      "is_readonly": true,
+      "summary": "Returns the top ModelToleranceFeature object."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the internal name (GUID) of the model annotation."
+    },
+    {
+      "kind": "method",
+      "name": "GenerateInternalName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InternalName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "ModelDatumIdentifierDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the definition associated with this symbol."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

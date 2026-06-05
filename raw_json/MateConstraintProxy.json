@@ -1,0 +1,976 @@
+{
+  "name": "MateConstraintProxy",
+  "kind": "interface",
+  "file": "MateConstraintProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Boolean flag indicating whether this constraint is suppressed."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the displayable name of this constraint."
+    },
+    {
+      "kind": "property",
+      "name": "EntityOne",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that indicates the first of the geometric entities (Face, Axis, Edge, etc.) being constrained."
+    },
+    {
+      "kind": "property",
+      "name": "EntityTwo",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that indicates the second of the geometric entities (Face, Axis, Edge, etc.) being constrained."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrenceOne",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the first of the two objects this constraint is between."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrenceTwo",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the second of the two objects this constraint is between."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedOccurrenceOne",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the first of the two objects affected by this constraint. This is the same as the owning occurrence obtained from the OccurrenceOne property in the case where the owning assembly is not adaptive. Else, this is the first non-adaptive occurrence in the path leading from the owning occurrence to the occurrence that contains the first of the two geometries that this constraint is between."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedOccurrenceTwo",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the second of the two objects affected by this constraint. This is the same as the owning occurrence obtained from the OccurrenceTwo property in the case where the owning assembly is not adaptive. Else, this is the first non-adaptive occurrence in the path leading from the owning occurrence to the occurrence that contains the second of the two geometries that this constraint is between."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryOne",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the geometry of the first of the two entities that this constraint is between. The geometry returned is in the space of the assembly and for face or work plane geometries it accounts for the orientation of the face or work plane."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryTwo",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the geometry of the second of the two entities that this constraint is between. The geometry returned is in the space of the assembly and for face or work plane geometries it accounts for the orientation of the face or work plane."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "ResultOfiMate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this iMateResult represents a composite iMate."
+    },
+    {
+      "kind": "property",
+      "name": "iMateResult",
+      "return_type": "iMateResult",
+      "is_readonly": true,
+      "summary": "Property that returns the iMateResult object that resulted in the creation of this constraint."
+    },
+    {
+      "kind": "property",
+      "name": "ResultOfLayoutConstraint",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this constraint is a member of a layout constraint. If True then it is a member of a layout constraint. The layout constraint can be obtained by using the LayoutConstraint property."
+    },
+    {
+      "kind": "property",
+      "name": "LayoutConstraint",
+      "return_type": "LayoutConstraint",
+      "is_readonly": true,
+      "summary": "Property that returns the layout constraint this constraint is a member of. Returns Nothing in the case where this constraint is not a member of a layout constraint. You can also determine if a constraint is a member of a layout constraint by using the ResultOfLayoutConstraint property."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToAngleConstraint",
+      "return_type": "AngleConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "AngleConstraintSolutionTypeEnum",
+          "name": "SolutionType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ReferenceVectorEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that converts the constraint to an angle constraint, and returns the AngleConstraint object. This method can also be used to edit the geometries associated with an angle constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToCustomConstraint",
+      "return_type": "CustomConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": "Method that converts the constraint to a custom constraint, and returns the CustomConstraint object. This method can also be used to edit the geometries associated with a custom constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToFlushConstraint",
+      "return_type": "FlushConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that converts the constraint to a flush constraint, and returns the FlushConstraint object. This method can also be used to edit the geometries associated with a flush constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToInsertConstraint",
+      "return_type": "InsertConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "AxesOpposed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that converts the constraint to an insert constraint, and returns the InsertConstraint object. This method can also be used to edit the geometries associated with an insert constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToMateConstraint",
+      "return_type": "MateConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that converts the constraint to a mate constraint, and returns the MateConstraint object. This method can also be used to edit the geometries associated with a mate constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToRotateRotateConstraint",
+      "return_type": "RotateRotateConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Ratio"
+        },
+        {
+          "type": "bool",
+          "name": "ForwardDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that converts the constraint to a rotate-rotate constraint, and returns the RotateRotateConstraint object. This method can also be used to edit the geometries associated with a rotate-rotate constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToRotateTranslateConstraint",
+      "return_type": "RotateTranslateConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Ratio"
+        },
+        {
+          "type": "bool",
+          "name": "ForwardDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that converts the constraint to a rotate-translate constraint, and returns the RotateTranslateConstraint object. This method can also be used to edit the geometries associated with a rotate-translate constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToTangentConstraint",
+      "return_type": "TangentConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "InsideTangency"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that converts the constraint to a tangent constraint, and returns the TangentConstraint object. This method can also be used to edit the geometries associated with a tangent constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToTransitionalConstraint",
+      "return_type": "TransitionalConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "FaceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "FaceTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Method that converts the constraint to a transitional constraint, and returns the TransitionalConstraint object. This method can also be used to edit the geometries associated with a transitional constraint without changing its type, in which case the same object is returned by the method."
+    },
+    {
+      "kind": "property",
+      "name": "DriveConstraintSettings",
+      "return_type": "DriveConstraintSettings",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DriveSettings",
+      "return_type": "DriveSettings",
+      "is_readonly": true,
+      "summary": "Returns the DriveSettings object for the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "IsDefaultName",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates if the name of this constraint is the original default name or if the user has changed the name.&amp;nbsp;A value of True indicates the name is the original default name."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Visible indicating whether this constraint is visible."
+    },
+    {
+      "kind": "method",
+      "name": "_ConvertToSymmetryConstraint",
+      "return_type": "AssemblySymmetryConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SymmetryPlane"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToSymmetryConstraint",
+      "return_type": "AssemblySymmetryConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SymmetryPlane"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        },
+        {
+          "type": "bool",
+          "name": "NormalsOpposed"
+        }
+      ],
+      "summary": "Converts the constraint to a symmetry constraint, and returns the AssemblySymmetryConstraint object."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToMateConstraint2",
+      "return_type": "MateConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        },
+        {
+          "type": "MateConstraintSolutionTypeEnum",
+          "name": "SolutionType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Converts the constraint to a mate constraint, and returns the MateConstraint object."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToInsertConstraint2",
+      "return_type": "InsertConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "AxesOpposed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LockRotation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BiasPointTwo"
+        }
+      ],
+      "summary": "Converts the constraint to an insert constraint, and returns the InsertConstraint object."
+    },
+    {
+      "kind": "property",
+      "name": "Offset",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the Parameter object that controls the offset distance of the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "EntityOneInferredType",
+      "return_type": "InferredTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating how the geometry of entity one is interpreted."
+    },
+    {
+      "kind": "property",
+      "name": "EntityTwoInferredType",
+      "return_type": "InferredTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating how the geometry of entity two is interpreted."
+    },
+    {
+      "kind": "property",
+      "name": "ConstraintLimits",
+      "return_type": "ConstraintLimits",
+      "is_readonly": true,
+      "summary": "Property that returns the ConstraintLimits object that provides access to various limits related settings for the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "SolutionType",
+      "return_type": "MateConstraintSolutionTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the solution type for the mate constraint."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "MateConstraint",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

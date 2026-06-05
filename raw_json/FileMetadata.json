@@ -1,0 +1,72 @@
+{
+  "name": "FileMetadata",
+  "kind": "interface",
+  "file": "FileMetadata.cs",
+  "summary": "A container object for defining the name and file properties for an Inventor file.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the full file name (with the extension and the path)."
+    },
+    {
+      "kind": "property",
+      "name": "FileName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets just the file name portion (no extension and no path) of the FullFileName string."
+    },
+    {
+      "kind": "property",
+      "name": "FileNameOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the file name has been overridden. This property should be set by the (PDM) application that overrides the file name to indicate that the overridden file name should not be changed by the command or the user. Defaults to False."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets name of the file."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayNameOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the display name has been overridden. This property should be set by the (PDM) application that overrides the display name to indicate that the overridden display name should not be changed by the command or the user. Defaults to False."
+    },
+    {
+      "kind": "property",
+      "name": "FileProperties",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets an XML string containing the values for file properties."
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "_Document",
+      "is_readonly": false,
+      "summary": "Gets and sets the document object for which the file name and properties are being requested. This can be set to Nothing if the document hasn’t yet been created."
+    },
+    {
+      "kind": "property",
+      "name": "TemplateFileName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the full filename of the file used as the template when create a new file."
+    },
+    {
+      "kind": "property",
+      "name": "BOMStructure",
+      "return_type": "BOMStructureEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the default BOM structure."
+    }
+  ]
+}

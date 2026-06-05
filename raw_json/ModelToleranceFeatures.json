@@ -1,0 +1,171 @@
+{
+  "name": "ModelToleranceFeatures",
+  "kind": "interface",
+  "file": "ModelToleranceFeatures.cs",
+  "summary": "ModelToleranceFeatures Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelToleranceFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelToleranceFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelToleranceFeatureDefinition",
+          "name": "Definition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ClientId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Rebuild",
+      "return_type": "ModelToleranceFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelToleranceFeatureDefinition",
+          "name": "Definition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelToleranceFeature",
+          "name": "__MIDL__ModelToleranceFeatures0000"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ClientId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ModelToleranceFeatureDefinition",
+      "params": [
+        {
+          "type": "ModelToleranceFeatureTypeEnum",
+          "name": "FeatureType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Faces"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetToleranceFeatureFromFace",
+      "return_type": "ModelToleranceFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        }
+      ],
+      "summary": "Gets the model tolerance feature that consumes the face."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateStatusVisualization",
+      "return_type": "void",
+      "params": [],
+      "summary": "Updates the status face coloring if it is switched on."
+    },
+    {
+      "kind": "method",
+      "name": "CreateStatusVisualization",
+      "return_type": "void",
+      "params": [],
+      "summary": "Creates the status face coloring."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveStatusVisualization",
+      "return_type": "void",
+      "params": [],
+      "summary": "Removes the status face coloring if it is switched on."
+    },
+    {
+      "kind": "method",
+      "name": "StatusVisualized",
+      "return_type": "bool",
+      "params": [],
+      "summary": "Indicates whether the status face coloring is switched on."
+    }
+  ]
+}

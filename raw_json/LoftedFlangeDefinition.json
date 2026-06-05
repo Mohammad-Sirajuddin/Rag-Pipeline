@@ -1,0 +1,138 @@
+{
+  "name": "LoftedFlangeDefinition",
+  "kind": "interface",
+  "file": "LoftedFlangeDefinition.cs",
+  "summary": "The LoftedFlangeDefinition object represents all of the information that defines a lofted flange feature. The LoftedFlangeDefinition object is used in two ways. First it is used as input when creating a lofted flange feature. Second it is used to query and edit existing lofted flange features.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "BendRadius",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that provides access to the bend radius of a lofted flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "Converge",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that defines whether the corner of the lofted flange should converge."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "LoftedFlangeDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this LoftedFlangeDefinition object. The new LoftedFlangeDefinition object is independent of any feature. It can edited and used as input to edit an existing feature or to create a new lofted flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "ExtentDirection",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the which side of the sketch entities is the direction for the material to be added."
+    },
+    {
+      "kind": "property",
+      "name": "FacetTolerance",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the tolerance used to calculate the lofted flange. This will return Nothing in the case where the OutputType property returns kDieFormedLoftedFlange and where the LoftedFlangeDefinition object is not associated with an existing lofted flange."
+    },
+    {
+      "kind": "property",
+      "name": "OutputType",
+      "return_type": "LoftedFlangeOutputTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the technique being used to calculate the shape of the lofted flange. To set the output type use the SetOutputType method."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "LoftedFlangeFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent LoftedFlangeFeature object."
+    },
+    {
+      "kind": "property",
+      "name": "ProfileOne",
+      "return_type": "Path",
+      "is_readonly": false,
+      "summary": "Gets and sets the first of two profiles defining the lofted flange."
+    },
+    {
+      "kind": "property",
+      "name": "ProfileTwo",
+      "return_type": "Path",
+      "is_readonly": false,
+      "summary": "Gets and sets the second of two profiles defining the lofted flange."
+    },
+    {
+      "kind": "method",
+      "name": "SetOutputType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "LoftedFlangeOutputTypeEnum",
+          "name": "OutputType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FacetTolerance"
+        }
+      ],
+      "summary": "Method that sets the technique that will be used to calculate the lofted flange."
+    },
+    {
+      "kind": "property",
+      "name": "UnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "is_readonly": false,
+      "summary": "Gets and set the UnfoldMethod object that defines how the bends associated with this lofted flange feature are unfolded."
+    },
+    {
+      "kind": "property",
+      "name": "IsUnfoldMethodOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set whether the unfold method has been overridden for this feature. Setting this property to False clears the override.&amp;nbsp;Setting the property to True returns a failure."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the type of operation used to add the feature to the model.&amp;nbsp;Valid inputs are kNewBodyOperation, kJoinOperation."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body."
+    },
+    {
+      "kind": "property",
+      "name": "UseDefaultSheetMetalRule",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to use the document active sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body and this can only be set to True from False."
+    },
+    {
+      "kind": "property",
+      "name": "SheetMetalRule",
+      "return_type": "SheetMetalStyle",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body. When set this property the default sheet metal rule will be overridden and."
+    }
+  ]
+}

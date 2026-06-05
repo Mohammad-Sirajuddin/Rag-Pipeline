@@ -1,0 +1,164 @@
+{
+  "name": "SketchedSymbols",
+  "kind": "interface",
+  "file": "SketchedSymbols.cs",
+  "summary": "The SketchedSymbols collection object provides access to the objects on a specific sheet. It also provides the ability to place sketched symbols onto a sheet. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchedSymbol",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "SketchedSymbol",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SketchedSymbolDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Position"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PromptStrings"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SketchedSymbol",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SketchedSymbolDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Position"
+        },
+        {
+          "type": "double",
+          "name": "Rotation"
+        },
+        {
+          "type": "double",
+          "name": "Scale"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PromptStrings"
+        }
+      ],
+      "summary": "Method that places a sketched symbol onto the sheet."
+    },
+    {
+      "kind": "method",
+      "name": "AddWithLeader",
+      "return_type": "SketchedSymbol",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SketchedSymbolDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "LeaderPoints"
+        },
+        {
+          "type": "double",
+          "name": "Rotation"
+        },
+        {
+          "type": "double",
+          "name": "Scale"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PromptStrings"
+        },
+        {
+          "type": "bool",
+          "name": "SymbolClipping"
+        },
+        {
+          "type": "bool",
+          "name": "Static"
+        }
+      ],
+      "summary": "Method that places a sketched symbol with a leader."
+    }
+  ]
+}

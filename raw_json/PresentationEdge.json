@@ -1,0 +1,215 @@
+{
+  "name": "PresentationEdge",
+  "kind": "interface",
+  "file": "PresentationEdge.cs",
+  "summary": "PresentationEdge Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the CurveEvaluator for this presentation edge."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "PresentationFacesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PresentationFace objects that are adjacent to this edge."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the underlying geometry of the edge (e.g. Arc2D, Circle, Cone etc.)."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryForm",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the form of the underlying geometry as a combination of one or more CurveGeometryFormEnum values."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryType",
+      "return_type": "CurveTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the curve type of the curve that will be returned from the Geometry property."
+    },
+    {
+      "kind": "property",
+      "name": "IsParamReversed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether the parameterization of the geometry obtained from the Geometry property is aligned or opposed to the topological sense of this edge."
+    },
+    {
+      "kind": "property",
+      "name": "PointOnEdge",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a characteristic somewhere in the middle of the edge."
+    },
+    {
+      "kind": "property",
+      "name": "StartVertex",
+      "return_type": "PresentationVertex",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PresentationVertex object referenced at the start of this presentation edge."
+    },
+    {
+      "kind": "property",
+      "name": "StopVertex",
+      "return_type": "PresentationVertex",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PresentationVertex object referenced at the end of this presentation edge."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PresentationBody",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "SegmentCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        }
+      ],
+      "summary": "Obtain the stroked or polygonal representation for the given chord-height tolerance. Client to deallocate pointers with CoTaskMemFree."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ToleranceIndex"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": "Obtain the stroked or polygonal representation for the given chord-height tolerance. Fails if the tolerance supplied is not pre-existing."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokeTolerances",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "ToleranceCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "ExistingTolerances"
+        }
+      ],
+      "summary": "Obtain the set of chord-height tolerances for which this object already stores strokes."
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokesWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": "Method that creates a new set of strokes within the specified conditions."
+    }
+  ]
+}

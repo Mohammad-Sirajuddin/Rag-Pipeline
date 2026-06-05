@@ -1,0 +1,78 @@
+{
+  "name": "IRxSphere",
+  "kind": "interface",
+  "file": "IRxSphere.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetSphereData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pCenterPoint"
+        },
+        {
+          "type": "double",
+          "name": "pRadius"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutSphereData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pCenterPoint"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CenterPoint",
+      "return_type": "IRxPoint",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "IRxSurfaceEvaluator",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

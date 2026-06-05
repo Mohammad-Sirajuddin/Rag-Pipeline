@@ -1,0 +1,54 @@
+{
+  "name": "SurfaceBodyDefinition",
+  "kind": "interface",
+  "file": "SurfaceBodyDefinition.cs",
+  "summary": "The SurfaceBodyDefinition represents a transient definition of a B-Rep object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateTransientSurfaceBody",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "NameValueMap",
+          "name": "Errors"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that creates a transient SurfaceBody object based on the B-Rep defined within this SurfaceBodyDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeDefinitions",
+      "return_type": "EdgeDefinitions",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of EdgeDefinition objects associated with this SurfaceBodyDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "LumpDefinitions",
+      "return_type": "LumpDefinitions",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of LumpDefinition objects associated with this SurfaceBodyDefinition object. The primary use of the LumpDefinitions collection is to create new LumpDefinition objects."
+    },
+    {
+      "kind": "property",
+      "name": "VertexDefinitions",
+      "return_type": "VertexDefinitions",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of VertexlDefinition objects associated with this SurfaceBodyDefinition object. The primary use of the VertexDefinitions collection is to create new VertexDefinition objects."
+    }
+  ]
+}

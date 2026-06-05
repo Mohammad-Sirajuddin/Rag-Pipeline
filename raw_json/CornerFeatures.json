@@ -1,0 +1,68 @@
+{
+  "name": "CornerFeatures",
+  "kind": "interface",
+  "file": "CornerFeatures.cs",
+  "summary": "The CornerFeatures collection object provides access to all of the objects in a sheet metal component definition.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CornerFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "CornerFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CornerDefinition",
+          "name": "CornerDefinition"
+        }
+      ],
+      "summary": "Method that creates a new sheet metal corner feature."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCornerDefinition",
+      "return_type": "CornerDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "Edges"
+        },
+        {
+          "type": "bool",
+          "name": "RippedCorner"
+        }
+      ],
+      "summary": "Method that creates a new sheet metal corner feature."
+    }
+  ]
+}

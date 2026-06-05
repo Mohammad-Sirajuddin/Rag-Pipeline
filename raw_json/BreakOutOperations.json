@@ -1,0 +1,64 @@
+{
+  "name": "BreakOutOperations",
+  "kind": "interface",
+  "file": "BreakOutOperations.cs",
+  "summary": "The BreakOutOperations collection object contains information about all the break out operations applied to a drawing view as well as methods to add break outs to the view.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "BreakOutOperation",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DepthSource"
+        },
+        {
+          "type": "double",
+          "name": "DepthValue"
+        },
+        {
+          "type": "bool",
+          "name": "SectionAllParts"
+        }
+      ],
+      "summary": "Method that adds a break out to a drawing view. The newly created BreakOutOperation object is returned."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "BreakOutOperation",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

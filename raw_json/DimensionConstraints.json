@@ -1,0 +1,404 @@
+{
+  "name": "DimensionConstraints",
+  "kind": "interface",
+  "file": "DimensionConstraints.cs",
+  "summary": "The DimensionConstraints object provides access to all the dimension sketch constraints ( objects) in a sketch and provides methods to create additional dimension sketch constraints.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DimensionConstraint",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddOffset",
+      "return_type": "OffsetDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "LinearDiameter"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new offset dimension constraint between two entities."
+    },
+    {
+      "kind": "method",
+      "name": "AddTwoPointDistance",
+      "return_type": "TwoPointDistanceDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointTwo"
+        },
+        {
+          "type": "DimensionOrientationEnum",
+          "name": "Orientation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new linear dimension constraint between two points."
+    },
+    {
+      "kind": "method",
+      "name": "AddTwoLineAngle",
+      "return_type": "TwoLineAngleDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "LineOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "LineTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new angular dimension constraint between two lines."
+    },
+    {
+      "kind": "method",
+      "name": "AddThreePointAngle",
+      "return_type": "ThreePointAngleDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint",
+          "name": "PointThree"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new angular dimension constraint between three points."
+    },
+    {
+      "kind": "method",
+      "name": "AddDiameter",
+      "return_type": "DiameterDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new diameter dimension constraint on the input circle or arc."
+    },
+    {
+      "kind": "method",
+      "name": "AddRadius",
+      "return_type": "RadiusDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new radius dimension constraint on the input circle or arc."
+    },
+    {
+      "kind": "method",
+      "name": "AddArcLength",
+      "return_type": "ArcLengthDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new arc length dimension on the input arc.&amp;nbsp;This method will fail in the case where a driving dimension is specified and it will overconstrain the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddTangentDistance",
+      "return_type": "TangentDistanceDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "ProximityPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "ProximityPointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "LinearDiameter"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new tangent distance dimension constraint between the two input entities. The input entities can consist of two circles or a line and a circle. Arcs can also be used in place of the circles."
+    },
+    {
+      "kind": "method",
+      "name": "AddEllipseRadius",
+      "return_type": "EllipseRadiusDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "Entity"
+        },
+        {
+          "type": "bool",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PositiveSide"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Method that creates a new dimension constraint defining the major or minor radius of the ellipse. This method will fail in the case where a driving dimension is specified and it will overconstrain the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddOffsetSpline",
+      "return_type": "OffsetSplineDimConstraint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchOffsetSpline",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Driven"
+        }
+      ],
+      "summary": "Creates a new offsetSpline dimension constraint between offset spline and the original spline."
+    }
+  ]
+}

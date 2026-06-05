@@ -1,0 +1,88 @@
+{
+  "name": "DraftAnalyses",
+  "kind": "interface",
+  "file": "DraftAnalyses.cs",
+  "summary": "The DraftAnalyses collection object provides access to existing draft analyses and supports the ability to create new draft analysis.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DraftAnalysis",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DraftAnalysis",
+      "params": [
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "EndAngle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PullDirection"
+        },
+        {
+          "type": "bool",
+          "name": "Reversed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Faces"
+        },
+        {
+          "type": "bool",
+          "name": "GradientDisplay"
+        },
+        {
+          "type": "int",
+          "name": "DisplayQuality"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new draft analysis. If the draft analysis is created successfully, a DraftAnalysis object corresponding to the newly created draft analysis is returned from this method."
+    }
+  ]
+}

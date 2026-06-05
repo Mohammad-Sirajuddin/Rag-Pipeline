@@ -1,0 +1,46 @@
+{
+  "name": "CurveAndEntityWorkPointDef",
+  "kind": "interface",
+  "file": "CurveAndEntityWorkPointDef.cs",
+  "summary": "The CurveAndEntityWorkPointDefinition object that allows you to get and set the information that specifies a work point defined by a curve and another entity.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPoint",
+      "is_readonly": true,
+      "summary": "Property that returns the parent WorkPoint object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "CurveEntity"
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that returns all of the data defining a work point defined by the intersection of a curve and an entity."
+    },
+    {
+      "kind": "property",
+      "name": "CurveEntity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the curve of a curve and entity defined work point. . This object can be an Edge or any 2d or 3d sketch object."
+    },
+    {
+      "kind": "property",
+      "name": "Entity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the Face or WorkPlane object used in defining a work at the intersection of a curve and entity."
+    }
+  ]
+}

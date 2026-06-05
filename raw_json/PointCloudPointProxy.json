@@ -1,0 +1,37 @@
+{
+  "name": "PointCloudPointProxy",
+  "kind": "interface",
+  "file": "PointCloudPointProxy.cs",
+  "summary": "PointCloudPointProxy Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PointCloud",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent point cloud of this point."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a Point object which provides the coordinates of this point."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "PointCloudPoint",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "name": "BSplineCurve",
+  "kind": "interface",
+  "file": "BSplineCurve.cs",
+  "summary": "The BSplineCurve object is a mathematical utility object that represents a NURBS curve. It is a transient object that is never shown graphically or saved in the Inventor document",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetBSplineInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Order"
+        },
+        {
+          "type": "int",
+          "name": "NumPoles"
+        },
+        {
+          "type": "int",
+          "name": "NumKnots"
+        },
+        {
+          "type": "bool",
+          "name": "IsRational"
+        },
+        {
+          "type": "bool",
+          "name": "IsPeriodic"
+        },
+        {
+          "type": "bool",
+          "name": "IsClosed"
+        },
+        {
+          "type": "bool",
+          "name": "IsPlanar"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "PlaneVector"
+        }
+      ],
+      "summary": "Gets general information about the definition of the spline, including its order, number of poles and knots, and its rational, periodic, closed, and planar states."
+    },
+    {
+      "kind": "method",
+      "name": "GetBSplineData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Poles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Knots"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Weights"
+        }
+      ],
+      "summary": "Get the data defining this B-spline."
+    },
+    {
+      "kind": "method",
+      "name": "PutBSplineInfoAndData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Order"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Poles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Knots"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Weights"
+        },
+        {
+          "type": "bool",
+          "name": "IsPeriodic"
+        }
+      ],
+      "summary": "Sets the definition data of the spline."
+    },
+    {
+      "kind": "method",
+      "name": "get_PoleAtIndex",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_PoleAtIndex",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Property that returns an evaluator object for the curve. The evaluator supports general curve evaluation functions."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "BSplineCurve",
+      "params": [],
+      "summary": "Creates a copy of this BSplineCurve object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original BSplineCurve object."
+    },
+    {
+      "kind": "method",
+      "name": "ExtractPartial",
+      "return_type": "BSplineCurve",
+      "params": [
+        {
+          "type": "double",
+          "name": "StartParam"
+        },
+        {
+          "type": "double",
+          "name": "EndParam"
+        }
+      ],
+      "summary": "Creates a new curve by extracting a portion of an existing curve."
+    },
+    {
+      "kind": "method",
+      "name": "Split",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "SplitParam"
+        },
+        {
+          "type": "BSplineCurve",
+          "name": "CurveOne"
+        },
+        {
+          "type": "BSplineCurve",
+          "name": "CurveTwo"
+        }
+      ],
+      "summary": "Creates two new curves that are the result of splitting this curve at the specified point. The original curve is left unchanged."
+    }
+  ]
+}

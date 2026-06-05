@@ -1,0 +1,105 @@
+{
+  "name": "CustomParameterGroup",
+  "kind": "interface",
+  "file": "CustomParameterGroup.cs",
+  "summary": "The CustomParameterGroup object represents a grouping of certain parameters in the parameters dialog. These groups serve as a logical grouping of parameters to allow the user to more easily find a specific parameter.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Parameter",
+          "name": "Parameter"
+        }
+      ],
+      "summary": "Method that adds a parameter to the group. Adding a parameter to a group does not remove it from group(s) that it currently resides in."
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the string that uniquely identifies the client. This is the CLSID of the AddIn in a string form, e.g. \"{C9A6C580-3817-11D0-BE4E-080036E87B02}\"."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of parameters in this group."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "DeleteParameters"
+        }
+      ],
+      "summary": "Method that deletes the group and optionally deletes the parameters that it contains."
+    },
+    {
+      "kind": "property",
+      "name": "DisabledActionTypes",
+      "return_type": "ActionTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the disabling of certain user actions on this object."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets the display name of the Custom Parameter Group."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name of the custom group. The name is the internal English name of the group. This name will remain constant and is not affected by locale. The name is never displayed to the user. The display name is what's shown to the user."
+    },
+    {
+      "kind": "method",
+      "name": "get_Item",
+      "return_type": "Parameter",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes a parameter from the group. This does not delete the parameter."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

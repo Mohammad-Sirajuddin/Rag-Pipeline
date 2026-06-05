@@ -1,0 +1,111 @@
+{
+  "name": "AnnotationPlaneDefinition",
+  "kind": "interface",
+  "file": "AnnotationPlaneDefinition.cs",
+  "summary": "The AnnotationPlaneDefinition object represents the information used to define an annotation plane. It’s not the actual annotation plane, but only the definition of a plane.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AnnotationPlane",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent annotation plane this definition is associated with.&amp;nbsp;This property can be Nothing in the case the definition was created using either the CreateAnnotationPlaneDefinitionUsingIntents or CreateAnnotationPlaneDefinitionUsingPlane methods of the ModelAnnotations object."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns origin of the annotation plane in model space."
+    },
+    {
+      "kind": "property",
+      "name": "XAxis",
+      "return_type": "Line",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the orientation of the x axis of the annotation plane in model space."
+    },
+    {
+      "kind": "property",
+      "name": "XAxisEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that sets and gets the entity that defines the x axis of the annotation plane."
+    },
+    {
+      "kind": "property",
+      "name": "XAxisRotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the rotation of the x-axis in radians against the XAxisEntity. Valid value is in (-Pi, Pi]."
+    },
+    {
+      "kind": "property",
+      "name": "Plane",
+      "return_type": "Plane",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the plane geometry indicating the position and orientation of the annotation plane in model space."
+    },
+    {
+      "kind": "property",
+      "name": "PlanarEntity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the planar entity the annotation plane is associated with.&amp;nbsp;This property can return Nothing in the case it’s not associated with a planar entity."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a matrix indicating the position and orientation of the annotation plane in model space."
+    },
+    {
+      "kind": "method",
+      "name": "AnnotationPlaneToModel",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "AnnotationPlaneCoordinate"
+        }
+      ],
+      "summary": "Method that takes a 2d coordinate in annotation plane space, and returns a Point3d containing the coordinates of the point in model space."
+    },
+    {
+      "kind": "method",
+      "name": "ModelToAnnotationPlane",
+      "return_type": "Point2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ModelCoordinate"
+        }
+      ],
+      "summary": "Method that takes a 3d coordinate in model space, projects it onto the annotation plane along the normal of the plane and returns a Point2d object containing the resulting coordinate point in annotation plane space."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "AnnotationPlaneDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this AnnotationPlaneDefinition object. The new AnnotationPlaneDefinition object is independent any annotation plane. It can edited and used as input to edit an existing annotation plane or to create a new annotation plane."
+    }
+  ]
+}

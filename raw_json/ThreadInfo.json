@@ -1,0 +1,93 @@
+{
+  "name": "ThreadInfo",
+  "kind": "interface",
+  "file": "ThreadInfo.cs",
+  "summary": "This is a common base object from which the rest of the concrete objects that hold thread information are derived. It contains the generally applicable properties of threads.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ThreadType",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the thread type."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadTypeIdentifier",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the string that identifies the thread type. This string is not localized and should not be changed by the user. The thread type is the name of the sheet in the Thread.xls file."
+    },
+    {
+      "kind": "property",
+      "name": "Metric",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this thread is metric or not."
+    },
+    {
+      "kind": "property",
+      "name": "Internal",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this is an internal thread or external (False)."
+    },
+    {
+      "kind": "property",
+      "name": "RightHanded",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this is a right handed thread or left handed (False)."
+    },
+    {
+      "kind": "property",
+      "name": "_NominalSizeDescription",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ThreadDesignation",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns a string that contains the thread designation. This is the full thread designation that is used in a drawing for the thread callout."
+    },
+    {
+      "kind": "property",
+      "name": "CustomThreadDesignation",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Indicates the custom thread designation from the Custom Thread Designation column of the thread data spreadsheet."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadBasePoints",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns an enumerator of Point objects indicating the base points for the thread. Typically, there is only one item in the collection. The exception is a hole feature based on multiple sketch points, in which case there are as many Point objects returned as there are sketch points. The point accounts for any offsets applied to the thread. The property returns a point only when the ThreadInfo object is obtained from a feature and returns Nothing in the forward create scenario."
+    },
+    {
+      "kind": "property",
+      "name": "_ThreadDirection",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ThreadDirection",
+      "return_type": "Vector",
+      "is_readonly": true,
+      "summary": "Property that returns the direction of the thread. The property returns a vector only when the ThreadInfo object is obtained from a feature and returns Nothing in the forward create scenario."
+    },
+    {
+      "kind": "property",
+      "name": "FullThreadDepth",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets whether this thread is the full length of the cylinder or cone."
+    }
+  ]
+}

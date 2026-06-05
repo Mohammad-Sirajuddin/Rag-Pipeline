@@ -1,0 +1,189 @@
+{
+  "name": "DataIO",
+  "kind": "interface",
+  "file": "DataIO.cs",
+  "summary": "Generic object that handles input and output of formatted data. IDataObject-style functionality that's IDispatch-compatible and simplified.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "WriteDataToFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Format"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Writes out the contents of the supporting object in the specified format onto a file."
+    },
+    {
+      "kind": "method",
+      "name": "WriteDataToStream",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Format"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IUnknown)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Stream"
+        }
+      ],
+      "summary": "Writes out the contents of the supporting object in the specified format onto a Stream (IStream). If once-dereferenced Stream pointer is NULL, then a Stream is allocated and must be 'Release-d()' by caller."
+    },
+    {
+      "kind": "method",
+      "name": "ReadDataFromFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Format"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Reads in the specifically formatted contents of a file into the supporting object."
+    },
+    {
+      "kind": "method",
+      "name": "ReadDataFromStream",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Format"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IUnknown)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Stream"
+        }
+      ],
+      "summary": "Reads in the specifically formatted contents of a Stream (IStream) into the supporting object."
+    },
+    {
+      "kind": "method",
+      "name": "GetOutputFormats",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Formats"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "StorageTypeEnum",
+          "name": "StorageTypes"
+        }
+      ],
+      "summary": "Obtains all the formats that can be output, paired with the storage-mediums into which they can possibly be presented."
+    },
+    {
+      "kind": "method",
+      "name": "GetInputFormats",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Formats"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "StorageTypeEnum",
+          "name": "StorageTypes"
+        }
+      ],
+      "summary": "Obtains all the formats that can be accepted, paired with the storage-mediums on which they can possibly be received."
+    }
+  ]
+}

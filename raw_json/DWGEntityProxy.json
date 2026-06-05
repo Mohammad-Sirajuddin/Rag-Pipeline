@@ -1,0 +1,44 @@
+{
+  "name": "DWGEntityProxy",
+  "kind": "interface",
+  "file": "DWGEntityProxy.cs",
+  "summary": "DWGEntityProxy Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "HandleID",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the HandleID for the DWGEntity."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ImportedDWGComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "ParentEntity",
+      "return_type": "DWGEntity",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent DWGEntity of the entity."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "DWGEntity",
+      "is_readonly": true,
+      "summary": "Get the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Get the component occurrence context through which the native object is being seen through."
+    }
+  ]
+}

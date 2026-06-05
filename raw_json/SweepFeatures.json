@@ -1,0 +1,436 @@
+{
+  "name": "SweepFeatures",
+  "kind": "interface",
+  "file": "SweepFeatures.cs",
+  "summary": "The SweepFeatures collection object provides access to all of the objects in a component definition and provides methods to create additional SweepFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SweepFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreatePath",
+      "return_type": "Path",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SketchCurve"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "SweepFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "Path"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TaperAngle"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddUsingPath",
+      "return_type": "SweepFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "SweepPath"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        },
+        {
+          "type": "SweepProfileOrientationEnum",
+          "name": "ProfileOrientation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TaperAngle"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddUsingPathAndGuideRail",
+      "return_type": "SweepFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "SweepPath"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "GuideRail"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        },
+        {
+          "type": "SweepProfileScalingEnum",
+          "name": "ProfileScaling"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddUsingPathAndGuideSurface",
+      "return_type": "SweepFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "SweepPath"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "GuideSurface"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddUsingPathAndSectionTwists",
+      "return_type": "SweepFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "SweepPath"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistVectors"
+        },
+        {
+          "type": "SweepProfileOrientationEnum",
+          "name": "ProfileOrientation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TaperAngle"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetProfileOrientationAtParam",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PathCurve"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "StartProfileOrientation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "StartProfileNormal"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Params"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetTruePath",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PathCurves"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "TrueStartPoint"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateSweepDefinition",
+      "return_type": "SweepDefinition",
+      "params": [
+        {
+          "type": "SweepTypeEnum",
+          "name": "SweepType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "Path"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": "Method that creates the SweepDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSolidSweepDefinition",
+      "return_type": "SolidSweepDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "ToolBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Path",
+          "name": "Path"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "AffectedBodies"
+        },
+        {
+          "type": "bool",
+          "name": "KeepToolbody"
+        }
+      ],
+      "summary": "Method that creates the SolidSweepDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SweepFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SweepDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new SweepFeature object."
+    },
+    {
+      "kind": "method",
+      "name": "AddSolidSweep",
+      "return_type": "SweepFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SolidSweepDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new SweepFeature object based on a surfacebody."
+    }
+  ]
+}

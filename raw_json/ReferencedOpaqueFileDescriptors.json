@@ -1,0 +1,64 @@
+{
+  "name": "ReferencedOpaqueFileDescriptors",
+  "kind": "interface",
+  "file": "ReferencedOpaqueFileDescriptors.cs",
+  "summary": "Object that holds a collection of Opaquely-Referenced File Descriptor objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ReferencedOpaqueFileDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemByName",
+      "return_type": "ReferencedOpaqueFileDescriptor",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ReferencedOpaqueFileDescriptor",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Creates an Opaque reference to the specified file."
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "name": "FileManager",
+  "kind": "interface",
+  "file": "FileManager.cs",
+  "summary": "The FileManager object provides access to file-related utility functions.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "DeleteFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "FileManagementEnum",
+          "name": "FileManagementOption"
+        }
+      ],
+      "summary": "Method that deletes the specified file."
+    },
+    {
+      "kind": "method",
+      "name": "CopyFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SourceFullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DestinationFullFileName"
+        },
+        {
+          "type": "FileManagementEnum",
+          "name": "FileManagementOption"
+        }
+      ],
+      "summary": "Method that copies the specified Autodesk Inventor file (.ipt, .idw, .ipt etc.) from one location to another."
+    },
+    {
+      "kind": "method",
+      "name": "MoveFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SourceFullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DestinationFullFileName"
+        },
+        {
+          "type": "FileManagementEnum",
+          "name": "FileManagementOption"
+        }
+      ],
+      "summary": "Method that moves the specified file from one location to another."
+    },
+    {
+      "kind": "method",
+      "name": "GetTemplateFile",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "DocumentTypeEnum",
+          "name": "DocumentType"
+        },
+        {
+          "type": "SystemOfMeasureEnum",
+          "name": "SystemOfMeasure"
+        },
+        {
+          "type": "DraftingStandardEnum",
+          "name": "DraftingStandard"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DocumentSubType"
+        }
+      ],
+      "summary": "Method that specifies the template to use when creating a file."
+    },
+    {
+      "kind": "method",
+      "name": "GetIdentifierFromFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "Identifier"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AbsolutePath"
+        }
+      ],
+      "summary": "Creates and returns a unique, persistent identifier for the specified file."
+    },
+    {
+      "kind": "method",
+      "name": "GetFileNameFromIdentifier",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "Identifier"
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AbsolutePath"
+        }
+      ],
+      "summary": "Property that returns the fully qualified name of a file using its unique identifier. The identifier must have been obtained from the GetIdentifierFromFileName method."
+    },
+    {
+      "kind": "property",
+      "name": "FileManagerEvents",
+      "return_type": "FileManagerEvents",
+      "is_readonly": true,
+      "summary": "Property that gets the object that fires the File Manager related events."
+    },
+    {
+      "kind": "property",
+      "name": "Files",
+      "return_type": "FilesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the FilesEnumerator object"
+    },
+    {
+      "kind": "method",
+      "name": "GetFullDocumentName",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ModelStateName"
+        }
+      ],
+      "summary": "Returns the full document name which is a unique identifier for an open Document. The returned string is the full file name concatenated with the model state name for a part or assembly document."
+    },
+    {
+      "kind": "method",
+      "name": "GetLevelOfDetailName",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetFullFileName",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": "Returns the full file name given its full document name."
+    },
+    {
+      "kind": "method",
+      "name": "GetDesignViewRepresentations",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns the names of all the design view representations contained within the input file (either *.iam, *.ipt or *.idv)."
+    },
+    {
+      "kind": "method",
+      "name": "GetPositionalRepresentations",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns the names of all the positional representations contained within the input assembly file."
+    },
+    {
+      "kind": "method",
+      "name": "GetLevelOfDetailRepresentations",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetLastActiveLevelOfDetailRepresentation",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IsFileNameValid",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "string",
+          "name": "ValidFileName"
+        }
+      ],
+      "summary": "Validate the input filename and replace illegal filename characters with something more appropriate."
+    },
+    {
+      "kind": "method",
+      "name": "GetDWGDocumentReferences",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DocumentOrFileName"
+        }
+      ],
+      "summary": "Gets the set of direct file references from a DWG file."
+    },
+    {
+      "kind": "method",
+      "name": "IsInventorDWG",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns whether the input file is an Inventor DWG file."
+    },
+    {
+      "kind": "property",
+      "name": "FileSystemObject",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Gets the Scripting.FileSystemObject in Inventor process."
+    },
+    {
+      "kind": "method",
+      "name": "RefreshAllDocuments",
+      "return_type": "void",
+      "params": [],
+      "summary": "Refreshes all documents in memory to the latest version on disk."
+    },
+    {
+      "kind": "method",
+      "name": "GetLastActiveDesignViewRepresentation",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns the name of the design view representation that was active when the file was last saved."
+    },
+    {
+      "kind": "method",
+      "name": "SoftwareVersionSaved",
+      "return_type": "SoftwareVersion",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Returns the object that encapsulates the version of the software with which this file was last saved."
+    },
+    {
+      "kind": "method",
+      "name": "GetAutoCADBlockDefinitions",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns the names of all the AutoCAD block definitions contained within the input DWG file. The input file can be an AutoCAD DWG or an Inventor DWG."
+    },
+    {
+      "kind": "method",
+      "name": "GetExpressGraphicsStatus",
+      "return_type": "CachedGraphicsStatusEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AssemblyFullFilename"
+        }
+      ],
+      "summary": "Returns a value indicating the current state of the express graphics in the specified assembly."
+    },
+    {
+      "kind": "method",
+      "name": "ReferencedDocumentCount",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Returns the number of uniquely referenced documents the input document had at the time it was last saved. This is the number that is used in determining whether or not an assembly will open in Express mode or Full mode."
+    },
+    {
+      "kind": "method",
+      "name": "WillOpenExpressDefault",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Returns whether the input assembly will open in Express mode by default."
+    },
+    {
+      "kind": "method",
+      "name": "CanCADFileBeAssociativelyImported",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that checks whether a foreign CAD file can be associatively imported into Inventor document or not."
+    },
+    {
+      "kind": "method",
+      "name": "IsInventorComponent",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Returns whether the input file is an Inventor Component (part or assembly)."
+    },
+    {
+      "kind": "method",
+      "name": "IsFutureCADFile",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns whether the input CAD file is a future CAD file. If an invalid CAD filename is provided an error would occur."
+    },
+    {
+      "kind": "method",
+      "name": "GetCADFileStructure",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ResultXML"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "IsEmbeddedDocumentPath",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns whether the input string indicates an embedded document path."
+    },
+    {
+      "kind": "method",
+      "name": "GetEmbeddedDocumentShortName",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns the short filename of an embedded document path."
+    },
+    {
+      "kind": "method",
+      "name": "GetSHXFontList",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BigFont"
+        }
+      ],
+      "summary": "Method that gets the array of strings containing the SHX font name list."
+    },
+    {
+      "kind": "method",
+      "name": "GetModelStates",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns the names of all the model states contained within the input file."
+    },
+    {
+      "kind": "method",
+      "name": "GetModelStateName",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": "Method that returns the name of the model state given its full document name."
+    },
+    {
+      "kind": "method",
+      "name": "GetLastActiveModelState",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that returns the name of the model state that was active when the file was last saved."
+    }
+  ]
+}

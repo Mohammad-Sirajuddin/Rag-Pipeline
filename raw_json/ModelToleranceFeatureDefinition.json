@@ -1,0 +1,129 @@
+{
+  "name": "ModelToleranceFeatureDefinition",
+  "kind": "interface",
+  "file": "ModelToleranceFeatureDefinition.cs",
+  "summary": "ModelToleranceFeatureDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelToleranceFeature",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Annotations",
+      "return_type": "ModelAnnotationsEnumerator",
+      "is_readonly": true,
+      "summary": "Returns the ModelAnnotationsEnumerator collection that contains all the ModelAnnotation objects consumed by the tolerance annotation."
+    },
+    {
+      "kind": "method",
+      "name": "AddAnnotation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelAnnotation",
+          "name": "ModelAnnotation"
+        }
+      ],
+      "summary": "Adds a new member to the model tolerance feature."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveAnnotation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelAnnotation",
+          "name": "ModelAnnotation"
+        }
+      ],
+      "summary": "Removes a member from the model tolerance feature."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ModelToleranceFeatureDefinition",
+      "params": [],
+      "summary": "Creates a copy of this ModelToleranceFeatureDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "FaceCollection",
+      "is_readonly": false,
+      "summary": "Gets or sets the faces the model tolerance feature is associative with."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureType",
+      "return_type": "ModelToleranceFeatureTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets or sets the model tolerance feature type."
+    },
+    {
+      "kind": "property",
+      "name": "SubFeatures",
+      "return_type": "ModelToleranceFeaturesEnumerator",
+      "is_readonly": true,
+      "summary": "Returns the subfeatures in the model tolerance feature."
+    },
+    {
+      "kind": "method",
+      "name": "AddSubFeature",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelToleranceFeature",
+          "name": "ModelToleranceFeature"
+        }
+      ],
+      "summary": "Adds a new subfeature to the model tolerance feature."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveSubFeature",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelToleranceFeature",
+          "name": "ModelToleranceFeature"
+        }
+      ],
+      "summary": "Removes a subfeature from the model tolerance feature."
+    },
+    {
+      "kind": "property",
+      "name": "ModelDatum",
+      "return_type": "ModelDatum",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

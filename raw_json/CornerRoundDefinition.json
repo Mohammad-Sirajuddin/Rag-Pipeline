@@ -1,0 +1,78 @@
+{
+  "name": "CornerRoundDefinition",
+  "kind": "interface",
+  "file": "CornerRoundDefinition.cs",
+  "summary": "The CornerRoundDefinition object is a utility object used for creating, querying, and editing sheet metal corner round features.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "EdgeSetCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of edge sets defined within this CornerRoundDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "get_EdgeSetItem",
+      "return_type": "CornerRoundEdgeSet",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "CornerRoundFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent CornerRoundFeature of this CornerRoundDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "AddEdgeSet",
+      "return_type": "CornerRoundEdgeSet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "CornerEdges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that creates a new edge set within the corner round definition."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveEdgeSet",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes the specified CornerRoundEdgeSet object from this CornerRoundDefinition object. This results in all the corner round being removed from the edges in this edge set."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "CornerRoundDefinition",
+      "params": [],
+      "summary": "Function that creates a copy of this CornerRoundDefinition object. The copy is independent of any other object and can be edited without affecting anything else. It can then be used as input to either modify an existing corner round or create a new corner round feature."
+    }
+  ]
+}

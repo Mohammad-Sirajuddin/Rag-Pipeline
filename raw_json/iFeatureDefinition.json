@@ -1,0 +1,51 @@
+{
+  "name": "iFeatureDefinition",
+  "kind": "interface",
+  "file": "iFeatureDefinition.cs",
+  "summary": "The iFeatureDefinition object represents the positional and parameter information of an iFeature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "iFeatureInputs",
+      "return_type": "iFeatureInputs",
+      "is_readonly": true,
+      "summary": "Property that indicates the input information of the iFeature."
+    },
+    {
+      "kind": "property",
+      "name": "iFeatureTable",
+      "return_type": "iFeatureTable",
+      "is_readonly": true,
+      "summary": "Property that returns the table information associated with this iFeature."
+    },
+    {
+      "kind": "property",
+      "name": "IsTableDriven",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if this iFeature is driven by a table."
+    },
+    {
+      "kind": "property",
+      "name": "IsPunchTool",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if this iFeature has been defined to be used as a punch tool."
+    },
+    {
+      "kind": "property",
+      "name": "PunchId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the PunchID associated with this iFeature."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveTableRow",
+      "return_type": "iFeatureTableRow",
+      "is_readonly": false,
+      "summary": "Gets and sets the row from the table that should be used to specify the sizes for the iFeature instances."
+    }
+  ]
+}

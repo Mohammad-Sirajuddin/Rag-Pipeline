@@ -1,0 +1,482 @@
+{
+  "name": "WorkAxis",
+  "kind": "interface",
+  "file": "WorkAxis.cs",
+  "summary": "Represents a work axis. See here for an overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Adaptive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies whether the work axis is adaptive."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object."
+    },
+    {
+      "kind": "property",
+      "name": "Construction",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Boolean property that returns whether the work axis is a construction work axis or not. A construction work axis is hidden from the user and is not displayed graphically or listed in the browser. Some properties and methods of the WorkAxis object will behave differently for a construction work axis. These are Adaptive, Name, and Visible."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns one of the work axis definition objects. Which definition object returned will depend on how the work axis is defined. The DefinitionType property can be used to determine the type of definition the Definition property will return."
+    },
+    {
+      "kind": "property",
+      "name": "DefinitionType",
+      "return_type": "WorkAxisDefinitionEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of definition that is used to define the work axis. This can be kLineWorkAxis, kTwoPlanesWorkAxis, kTwoPointsWorkAxis, kRevolvedFaceWorkAxis, kNormalToSurfaceWorkAxis, kLineAndPlaneWorkAxis, kLineAndPointWorkAxis, kAnalyticEdgeWorkAxis, kFixedWorkAxis, or kAssemblyWorkAxis."
+    },
+    {
+      "kind": "property",
+      "name": "Dependents",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of objects that have a direct dependency on the work axis."
+    },
+    {
+      "kind": "property",
+      "name": "DrivenBy",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of objects that the work axis is dependent on."
+    },
+    {
+      "kind": "property",
+      "name": "Grounded",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Boolean flag that specifies whether this work axis is grounded or not."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Specifies the name of the work axis."
+    },
+    {
+      "kind": "property",
+      "name": "Line",
+      "return_type": "Line",
+      "is_readonly": true,
+      "summary": "Property that returns a Line geometry. The Line object returned provides information about the position and direction of the work axis."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies the visibility of the work axis."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainDependents"
+        }
+      ],
+      "summary": "Method that deletes the work axis. Optionally the dependent objects will be deleted. This method will fail in the case where this object was created as a result of a derived part. The HasReferenceComponent property can be used to determine when this is the case."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "method",
+      "name": "SetByLine",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        }
+      ],
+      "summary": "Method that redefines the work axis to be based on the input line. This method is not valid when the work axis exists in an Assembly component definition."
+    },
+    {
+      "kind": "method",
+      "name": "SetByTwoPlanes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane2"
+        }
+      ],
+      "summary": "Method that redefines the work axis to be at the intersection of the two input planes."
+    },
+    {
+      "kind": "method",
+      "name": "SetByTwoPoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point2"
+        }
+      ],
+      "summary": "Method that redefines the work axis to go between the two input points."
+    },
+    {
+      "kind": "method",
+      "name": "SetByRevolvedFace",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        }
+      ],
+      "summary": "Method that redefines the work axis to be at the axis of the input revolved face."
+    },
+    {
+      "kind": "method",
+      "name": "SetByLineAndPlane",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        }
+      ],
+      "summary": "Method that redefines the work axis so that it is along a line defined by projecting the input line onto the input plane along the plane normal."
+    },
+    {
+      "kind": "method",
+      "name": "SetFixed",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        }
+      ],
+      "summary": "Method that redefines the work axis so it passes through the input point in the direction of the input vector."
+    },
+    {
+      "kind": "method",
+      "name": "SetByAnalyticEdge",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        }
+      ],
+      "summary": "Method that redefines the work axis to be based on the input edge."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedEntity",
+      "return_type": "WorkAxis",
+      "is_readonly": true,
+      "summary": "Property indicating the object this entity is dependent on."
+    },
+    {
+      "kind": "property",
+      "name": "HasReferenceComponent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the object was created as the result of a derived part."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceComponent",
+      "return_type": "ReferenceComponent",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceComponent that resulted in the creation of this feature."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature."
+    },
+    {
+      "kind": "property",
+      "name": "IsPatternElement",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets whether the work axis was created by a pattern. If so, edits and delete are not allowed."
+    },
+    {
+      "kind": "property",
+      "name": "Shared",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the work axis is shared or not."
+    },
+    {
+      "kind": "property",
+      "name": "Consumed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the WorkAxis is consumed or not."
+    },
+    {
+      "kind": "property",
+      "name": "ConsumeInputs",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the inputs to this feature should be nested under this feature in the browser."
+    },
+    {
+      "kind": "method",
+      "name": "SetByLineAndPoint",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        }
+      ],
+      "summary": "Method that redefines the work axis so that it is parallel to a line and passes through the input point."
+    },
+    {
+      "kind": "method",
+      "name": "SetByNormalToSurface",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Surface"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        }
+      ],
+      "summary": "Method that redefines the work axis to pass through the input point and be normal to the input surface."
+    },
+    {
+      "kind": "property",
+      "name": "IsParentSketch",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates whether the work axis belongs to a 3d sketch."
+    },
+    {
+      "kind": "property",
+      "name": "ParentSketch",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ComponentDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "AutoResize",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets or sets whether this work axis should be resized automatically based on the component size."
+    },
+    {
+      "kind": "method",
+      "name": "GetSize",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "Point1"
+        },
+        {
+          "type": "Point",
+          "name": "Point2"
+        }
+      ],
+      "summary": "Method that gets the current size of the displayed graphics for the work axis. The returned points are in model coordinate space."
+    },
+    {
+      "kind": "method",
+      "name": "SetSize",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point2"
+        }
+      ],
+      "summary": "Method that sets the current size of the displayed graphics for the work axis."
+    },
+    {
+      "kind": "property",
+      "name": "IsOwnedByFeature",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature."
+    },
+    {
+      "kind": "property",
+      "name": "OwnedBy",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False."
+    },
+    {
+      "kind": "property",
+      "name": "IsCoordinateSystemElement",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the work axis belongs to a coordinate system. If so, edits and delete are not allowed."
+    },
+    {
+      "kind": "property",
+      "name": "Exported",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived."
+    }
+  ]
+}

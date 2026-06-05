@@ -1,0 +1,726 @@
+{
+  "name": "PartComponentDefinition",
+  "kind": "interface",
+  "file": "PartComponentDefinition.cs",
+  "summary": "The PartComponentDefinition object that provides access to the Part.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "SurfaceBodies",
+      "return_type": "SurfaceBodies",
+      "is_readonly": true,
+      "summary": "Property that returns all of the result SurfaceBody objects contained within this ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "Occurrences",
+      "return_type": "ComponentOccurrences",
+      "is_readonly": true,
+      "summary": "Property that returns the collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the containing Document object."
+    },
+    {
+      "kind": "property",
+      "name": "DataIO",
+      "return_type": "DataIO",
+      "is_readonly": true,
+      "summary": "Gets the object that directly deals with I/O to and from a storage-medium, including Streams(IStream)."
+    },
+    {
+      "kind": "property",
+      "name": "ClientGraphicsCollection",
+      "return_type": "ClientGraphicsCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the ClientGraphicsCollection object."
+    },
+    {
+      "kind": "property",
+      "name": "ModelGeometryVersion",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns a string that can be used to determine if the document has been modified. This version string is changed every time the assembly is modified. By saving a previous version string, you can compare the current version string to see if the assembly has been modified."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "BOMStructure",
+      "return_type": "BOMStructureEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how the component is used/viewed in a BOM."
+    },
+    {
+      "kind": "property",
+      "name": "BOMQuantity",
+      "return_type": "BOMQuantity",
+      "is_readonly": true,
+      "summary": "Property that returns the BOMQuantity object."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "PreciseRangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Gets a bounding box that tightly encloses all the solid and surface bodies under the ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "OrientedMinimumRangeBox",
+      "return_type": "OrientedBox",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the oriented minimum range box for this object."
+    },
+    {
+      "kind": "method",
+      "name": "FindUsingPoint",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "SelectionFilterEnum",
+          "name": "ObjectTypes"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityTolerance"
+        },
+        {
+          "type": "bool",
+          "name": "VisibleObjectsOnly"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ImmediateReferencedDefinitions",
+      "return_type": "ComponentDefinitionReferences",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_InvalidateSketchNodes",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "FindUsingVector",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Direction"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "SelectionFilterEnum",
+          "name": "ObjectTypes"
+        },
+        {
+          "type": "bool",
+          "name": "UseCylinder"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityTolerance"
+        },
+        {
+          "type": "bool",
+          "name": "VisibleObjectsOnly"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LocationPoints"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetUnusedGeometries",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ObjectCollection",
+          "name": "UnusedGeometries"
+        }
+      ],
+      "summary": "Method that gets the unused sketches and work features."
+    },
+    {
+      "kind": "method",
+      "name": "PurgeUnusedGeometries",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UnusedGeometries"
+        }
+      ],
+      "summary": "Method that purges unused sketches and work features."
+    },
+    {
+      "kind": "property",
+      "name": "Features",
+      "return_type": "PartFeatures",
+      "is_readonly": true,
+      "summary": "Property that returns the PartFeatures collection object."
+    },
+    {
+      "kind": "property",
+      "name": "RolledBackForEdit",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets whether the model is currently rolled back to a previous point in the feature history."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceComponents",
+      "return_type": "ReferenceComponents",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceComponents collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Sketches",
+      "return_type": "PlanarSketches",
+      "is_readonly": true,
+      "summary": "Gets the PlanarSketches collection object that encapsulates all of the planar sketches defined in this ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "Sketches3D",
+      "return_type": "Sketches3D",
+      "is_readonly": true,
+      "summary": "Property that returns the Sketches3D collection object that encapsulates all of the 3D sketches defined in this ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "Parameters",
+      "return_type": "Parameters",
+      "is_readonly": true,
+      "summary": "Gets the Parameters collection object that encapsulates all of the parameters defined in this ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "WorkAxes",
+      "return_type": "WorkAxes",
+      "is_readonly": true,
+      "summary": "Property that returns the WorkAxes collection object."
+    },
+    {
+      "kind": "property",
+      "name": "WorkPlanes",
+      "return_type": "WorkPlanes",
+      "is_readonly": true,
+      "summary": "Property that returns the WorkPlanes collection object."
+    },
+    {
+      "kind": "property",
+      "name": "WorkPoints",
+      "return_type": "WorkPoints",
+      "is_readonly": true,
+      "summary": "Property that returns the WorkPoints collection object."
+    },
+    {
+      "kind": "property",
+      "name": "WorkSurfaces",
+      "return_type": "WorkSurfaces",
+      "is_readonly": true,
+      "summary": "Property that returns the collection object that encapsulates all of the work surfaces defined in this PartComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "PartEvents",
+      "return_type": "PartEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the PartEvents source object."
+    },
+    {
+      "kind": "property",
+      "name": "Material",
+      "return_type": "Material",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MassProperties",
+      "return_type": "MassProperties",
+      "is_readonly": true,
+      "summary": "Mass properties for this ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "CompactModelHistoryOnNextSave",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the flag that decides whether the BRep's modifications through its history are saved explicitly in the next save or not (independent of CompactModelHistory setting)."
+    },
+    {
+      "kind": "method",
+      "name": "_AutoStitchAndPromote",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "FindUsingRay",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "RayStartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "RayDirection"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "ObjectsEnumerator",
+          "name": "FoundEntities"
+        },
+        {
+          "type": "ObjectsEnumerator",
+          "name": "LocationPoints"
+        },
+        {
+          "type": "bool",
+          "name": "FindFirstOnly"
+        }
+      ],
+      "summary": "Method that fires a ray through the part or assembly and returns the entities intersected by the ray. The objects intersected by the ray are returned in the order in which they are intersected, with the first entities returned being those closest to the clipping plane."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFactory",
+      "return_type": "iPartFactory",
+      "params": [],
+      "summary": "Converts a part to an iPart factory."
+    },
+    {
+      "kind": "property",
+      "name": "iPartFactory",
+      "return_type": "iPartFactory",
+      "is_readonly": true,
+      "summary": "Property that returns the iPartFactory object. This property will fail in the case where the part is not an iPart Factory. You can determine this by using the IsiPartFactory property."
+    },
+    {
+      "kind": "property",
+      "name": "iPartMember",
+      "return_type": "iPartMember",
+      "is_readonly": true,
+      "summary": "Property that returns the iPartMember object."
+    },
+    {
+      "kind": "property",
+      "name": "IsiPartFactory",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns if the part is an iPart Factory or not. It returns True in the case where the part is a factory. If True, the factory can be obtained using the iPartFactory property."
+    },
+    {
+      "kind": "property",
+      "name": "IsiPartMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns the iPartMember object. This property will fail in the case where the part is not an iPart Member. You can determine this by using the IsiPartMember property."
+    },
+    {
+      "kind": "property",
+      "name": "iMateDefinitions",
+      "return_type": "iMateDefinitions",
+      "is_readonly": true,
+      "summary": "Property that returns the iMateDefinitions collection object associated with this part."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPartToTopOrBottom",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "SetToTop"
+        }
+      ],
+      "summary": "Method that positions the end-of-part marker at the top or bottom of the browser."
+    },
+    {
+      "kind": "method",
+      "name": "DeleteObjects",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Objects"
+        },
+        {
+          "type": "bool",
+          "name": "RetainConsumedSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDepFeatsAndSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDepWorkFeats"
+        }
+      ],
+      "summary": "Method that deletes a collection of objects that belong to the part."
+    },
+    {
+      "kind": "property",
+      "name": "AnalysisManager",
+      "return_type": "AnalysisManager",
+      "is_readonly": true,
+      "summary": "Property that returns the AnalysisManager object."
+    },
+    {
+      "kind": "property",
+      "name": "CompactModelHistory",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SuppressFeatures",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Features"
+        }
+      ],
+      "summary": "Method that suppresses the specified features."
+    },
+    {
+      "kind": "method",
+      "name": "UnsuppressFeatures",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Features"
+        }
+      ],
+      "summary": "Method that unsuppresses the specified features."
+    },
+    {
+      "kind": "method",
+      "name": "GetEndOfPartPosition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "After"
+        },
+        {
+          "type": "object",
+          "name": "Before"
+        }
+      ],
+      "summary": "Gets the current end of part position in the browser (in parts)."
+    },
+    {
+      "kind": "property",
+      "name": "SketchBlockDefinitions",
+      "return_type": "SketchBlockDefinitions",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchBlockDefinitions collection object."
+    },
+    {
+      "kind": "property",
+      "name": "UserCoordinateSystems",
+      "return_type": "UserCoordinateSystems",
+      "is_readonly": true,
+      "summary": "Property that returns the UserCoordinateSystems collection object."
+    },
+    {
+      "kind": "property",
+      "name": "HasMultipleSolidBodies",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Determines whether the part contains multiple solid bodies or not."
+    },
+    {
+      "kind": "property",
+      "name": "IsContentMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this part is a Content Center part or not. A value of True indicates it is a Content Center part."
+    },
+    {
+      "kind": "method",
+      "name": "ExportObjects",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Objects"
+        }
+      ],
+      "summary": "Marks all the input objects as exported."
+    },
+    {
+      "kind": "property",
+      "name": "RepresentationsManager",
+      "return_type": "RepresentationsManager",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the RepresentationsManager object."
+    },
+    {
+      "kind": "property",
+      "name": "BIMComponent",
+      "return_type": "BIMComponent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the BIMComponent object associated with this component definition."
+    },
+    {
+      "kind": "property",
+      "name": "AppearanceOverridesObjects",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the objects that have appearance overrides in the active design view. The objects can include faces, features, work surfaces and surface bodies."
+    },
+    {
+      "kind": "method",
+      "name": "ClearAppearanceOverrides",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AppearanceOverrideObjects"
+        }
+      ],
+      "summary": "Clears the appearance overrides on the provided objects. The objects can include faces, features, work surfaces, surface bodies and occurrences."
+    },
+    {
+      "kind": "property",
+      "name": "ModelAnnotations",
+      "return_type": "ModelAnnotations",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelAnnotations collection object.&amp;nbsp;This object provides access to all of the model annotations in the part."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlanes",
+      "return_type": "AnnotationPlanes",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the AnnotationPlanes collection object.&amp;nbsp;This object provides access to all of the annotation planes in the part."
+    },
+    {
+      "kind": "method",
+      "name": "CreateGeometryIntent",
+      "return_type": "GeometryIntent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Geometry"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Intent"
+        }
+      ],
+      "summary": "Method that creates a GeometryIntent object.&amp;nbsp;GeometryIntent objects are used as input when creating annotations in the model.&amp;nbsp;They are used to identify geometry and optionally specific locations on that geometry."
+    },
+    {
+      "kind": "property",
+      "name": "PointClouds",
+      "return_type": "PointClouds",
+      "is_readonly": true,
+      "summary": "Gets the PointClouds collection object that encapsulates all of the point clouds defined in this Component Definition."
+    },
+    {
+      "kind": "property",
+      "name": "MeshFeatureSets",
+      "return_type": "MeshFeatureSets",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the MeshFeatureSets collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ModelToleranceFeatures",
+      "return_type": "ModelToleranceFeatures",
+      "is_readonly": true,
+      "summary": "Returns the ModelToleranceFeatures collection object.&amp;nbsp;This object provides access to all of the model annotations in the part."
+    },
+    {
+      "kind": "property",
+      "name": "ModelDatumReferenceFrames",
+      "return_type": "ModelDatumReferenceFrames",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ModelStates",
+      "return_type": "ModelStates",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelStates object."
+    },
+    {
+      "kind": "property",
+      "name": "IsModelStateFactory",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the document is a model state factory document or not."
+    },
+    {
+      "kind": "property",
+      "name": "IsModelStateMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the document is a model state member document or not."
+    },
+    {
+      "kind": "property",
+      "name": "FactoryDocument",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the model state factory document when IsModelStateMember returns True."
+    },
+    {
+      "kind": "property",
+      "name": "ModelDatumFeatures",
+      "return_type": "ModelDatumFeaturesEnumerator",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

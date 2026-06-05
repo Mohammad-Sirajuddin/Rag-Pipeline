@@ -1,0 +1,185 @@
+{
+  "name": "iPartFactory",
+  "kind": "interface",
+  "file": "iPartFactory.cs",
+  "summary": "The iPartFactory object provides access to the iPart table and provides methods to create additional iPart members ( objects).",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateMember",
+      "return_type": "iPartMember",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Row"
+        }
+      ],
+      "summary": "Method that creates an iPart member using the parameter values in a row. The created iPartMember is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCustomMember",
+      "return_type": "iPartMember",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Row"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CustomInput"
+        }
+      ],
+      "summary": "Method that creates an iPart member for a custom factory using the parameter values in a row. The created iPartMember is returned."
+    },
+    {
+      "kind": "property",
+      "name": "CustomFactory",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies whether this iPartFactory object represents a custom factory or a standard factory. This property is True in the case where it represents a custom factory."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultRow",
+      "return_type": "iPartTableRow",
+      "is_readonly": false,
+      "summary": "Gets and sets the default row for this iPart factory."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that converts an iPart factory to a regular part. When an iPart factory is converted to a regular part, all of the iPart members created from the factory become sick."
+    },
+    {
+      "kind": "property",
+      "name": "TableColumns",
+      "return_type": "iPartTableColumns",
+      "is_readonly": true,
+      "summary": "Property that returns the iPartTableColumns collection object."
+    },
+    {
+      "kind": "property",
+      "name": "TableRows",
+      "return_type": "iPartTableRows",
+      "is_readonly": true,
+      "summary": "Property that returns the iPartTableRows collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ExcelWorkSheet",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the Excel spreadsheet that represents the iPart table."
+    },
+    {
+      "kind": "property",
+      "name": "MemberCacheDir",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the directory location for the newly created iPart members."
+    },
+    {
+      "kind": "property",
+      "name": "MemberEditScope",
+      "return_type": "MemberEditScopeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the edits to a member should affect just the active member or all members within the factory."
+    },
+    {
+      "kind": "property",
+      "name": "FactoryOptions",
+      "return_type": "FactoryOptions",
+      "is_readonly": true,
+      "summary": "Property that gets the options for the factory."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayStyleColumn",
+      "return_type": "iPartTableColumn",
+      "is_readonly": false,
+      "summary": "Gets and sets the column to use as the display (render) style&amp;nbsp;column."
+    },
+    {
+      "kind": "property",
+      "name": "FileNameColumn",
+      "return_type": "iPartTableColumn",
+      "is_readonly": false,
+      "summary": "Gets and sets the column to use as the file name column."
+    },
+    {
+      "kind": "property",
+      "name": "MaterialColumn",
+      "return_type": "iPartTableColumn",
+      "is_readonly": false,
+      "summary": "Gets and sets the column to use as the material&amp;nbsp;column."
+    },
+    {
+      "kind": "method",
+      "name": "Export",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "FileFormatEnum",
+          "name": "FileFormat"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Exports the iPartFactory to an external file."
+    }
+  ]
+}

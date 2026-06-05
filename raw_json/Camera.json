@@ -1,0 +1,322 @@
+{
+  "name": "Camera",
+  "kind": "interface",
+  "file": "Camera.cs",
+  "summary": "The Camera defines the view of the model shown within the window.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ViewOrientationType",
+      "return_type": "ViewOrientationTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the type of orientation of the camera (Top, Iso, etc. or arbitrary)."
+    },
+    {
+      "kind": "property",
+      "name": "WorldToView",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ViewToWorld",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Eye",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the position of the observer's 'Eye' (View's center)."
+    },
+    {
+      "kind": "method",
+      "name": "Fit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that fits all the contents of the Document into the view."
+    },
+    {
+      "kind": "property",
+      "name": "Target",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the position of the Target point the observer's viewing in the scene (View's Z-axis)."
+    },
+    {
+      "kind": "property",
+      "name": "UpVector",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Specifies the vector defining what is 'up' for the observer."
+    },
+    {
+      "kind": "method",
+      "name": "Apply",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the changes made to the Camera object to be applied to the actual camera of the view. This will also cause the view to update."
+    },
+    {
+      "kind": "method",
+      "name": "ApplyWithoutTransition",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that applies the current camera to the View without transition."
+    },
+    {
+      "kind": "property",
+      "name": "Perspective",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets a boolean flag indicating whether Perpspective viewing is on/off."
+    },
+    {
+      "kind": "method",
+      "name": "SetExtents",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Width"
+        },
+        {
+          "type": "double",
+          "name": "Height"
+        }
+      ],
+      "summary": "Method that sets the current extents of the camera. The camera extents define the area within the model that is visible in the view. Setting the extents results in the camera zooming in or out. The Apply method of the camera must be called before any changes are shown in the view."
+    },
+    {
+      "kind": "method",
+      "name": "GetExtents",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Width"
+        },
+        {
+          "type": "double",
+          "name": "Height"
+        }
+      ],
+      "summary": "Method that gets the current extents of the camera. The camera extents define the area within the model that is visible in the view."
+    },
+    {
+      "kind": "property",
+      "name": "PerspectiveAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Perspective Angle."
+    },
+    {
+      "kind": "method",
+      "name": "ComputeWithMouseInput",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "FromPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "ToPoint"
+        },
+        {
+          "type": "int",
+          "name": "WheelDelta"
+        },
+        {
+          "type": "ViewOperationTypeEnum",
+          "name": "ViewOperation"
+        }
+      ],
+      "summary": "Method that changes the view according mouse movement and view operation."
+    },
+    {
+      "kind": "method",
+      "name": "ModelToViewSpace",
+      "return_type": "Point2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ModelCoordinate"
+        }
+      ],
+      "summary": "Method that converts a point in model space to the equivalent point on the view."
+    },
+    {
+      "kind": "method",
+      "name": "ViewToModelSpace",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "ViewCoordinate"
+        }
+      ],
+      "summary": "Method that converts a point in view space to the equivalent point in the model."
+    },
+    {
+      "kind": "method",
+      "name": "SaveAsBitmap",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "topColor"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "bottomColor"
+        }
+      ],
+      "summary": "Method that saves the current camera view to the specified file. The width and height arguments define the aspect ratio and the number of pixels in the output image. The CreateImage method is similar to this but instead of writing the image to a file it creates it in memory, which is more efficient than writing and reading if from disk if you need to use the image immediately."
+    },
+    {
+      "kind": "method",
+      "name": "CreateImage",
+      "return_type": "stdole.IPictureDisp",
+      "params": [
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "topColor"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "bottomColor"
+        }
+      ],
+      "summary": "Creates an image based on the current camera view."
+    },
+    {
+      "kind": "method",
+      "name": "CreateImageWithOptions",
+      "return_type": "stdole.IPictureDisp",
+      "params": [
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        }
+      ],
+      "summary": "Creates an image based on the current camera view with options."
+    },
+    {
+      "kind": "property",
+      "name": "SceneObject",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Get/Set the contents of the scene for a camera. This is applicable only when the Camera is created from the TransientObjects.CreateCamera. Valid objects that can be set to this property are: ComponentDefinition, Sheet, and PresentationScene."
+    },
+    {
+      "kind": "property",
+      "name": "ModelToViewTransformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the transformation matrix from model space to view space."
+    },
+    {
+      "kind": "property",
+      "name": "Animating",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DumpingNodeCount",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

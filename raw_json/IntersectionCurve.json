@@ -1,0 +1,117 @@
+{
+  "name": "IntersectionCurve",
+  "kind": "interface",
+  "file": "IntersectionCurve.cs",
+  "summary": "The IntersectionCurve object represents the results of creating an intersection curve calculation. It consists of one or more sketch entities that represent the intersection of the original input entities.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "BreakLink",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the link between the intersection curve and the model.&amp;nbsp;This breaks the associativity to the model, allowing you to edit the individual sketch entities."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the intersection curve. This will delete all of the related sketch entities."
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "IntersectionCurve",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": "Method that edits all of the inputs used to compute the intersection curve.&amp;nbsp;This method is more efficient than setting each of the individual properties since this will result in a single compute rather than computing after each property edit."
+    },
+    {
+      "kind": "property",
+      "name": "EntityOne",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the first entity involved in the intersection."
+    },
+    {
+      "kind": "property",
+      "name": "EntityTwo",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the second entity(s) involved in the intersection."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets name of the intersection curve."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent 3D sketch of the intersection curve."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEntities",
+      "return_type": "SketchEntities3DEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection of sketch entities that belong to the intersection curve. The sketch entities returned by this property cannot be edited or deleted because they are associated with the intersection curve in the model.&amp;nbsp;The BreakLink method can be used to break this association so they are individually editable."
+    }
+  ]
+}

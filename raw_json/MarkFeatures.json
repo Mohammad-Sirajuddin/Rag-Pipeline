@@ -1,0 +1,68 @@
+{
+  "name": "MarkFeatures",
+  "kind": "interface",
+  "file": "MarkFeatures.cs",
+  "summary": "Part Mark Features Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "MarkFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "MarkFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "MarkDefinition",
+          "name": "pDefinition"
+        }
+      ],
+      "summary": "Method that creates a new mark feature."
+    },
+    {
+      "kind": "method",
+      "name": "CreateMarkDefinition",
+      "return_type": "MarkDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "pGeoms"
+        },
+        {
+          "type": "MarkStyle",
+          "name": "pStyle"
+        }
+      ],
+      "summary": "Method that creates a new MarkDefinition objec."
+    }
+  ]
+}

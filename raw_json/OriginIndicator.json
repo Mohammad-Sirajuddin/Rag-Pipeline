@@ -1,0 +1,85 @@
+{
+  "name": "OriginIndicator",
+  "kind": "interface",
+  "file": "OriginIndicator.cs",
+  "summary": "The OriginIndicator object represents an origin indicator for ordinate dimensions and hole tables placed on a drawing view.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Attached",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "&lt;P; tab-stops: 40.5pt\"&gt;Property that specifies whether the origin indicator is attached to an origin point."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the origin indicator should be hidden."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets and sets the origin point to which the origin indicator is attached. Valid intent values are points that specify geometry to which the origin indicator can be attached."
+    },
+    {
+      "kind": "property",
+      "name": "LeaderStyle",
+      "return_type": "LeaderStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the leader style associated with the origin indicator. The line format properties are the only properties of the leader style that are applicable to the origin indicator; other leader style properties have no effect on the origin indicator."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer associated with the origin indicator."
+    },
+    {
+      "kind": "property",
+      "name": "RelativeX",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the relative X coordinate of the origin indicator, this property will return a double value in centimeter units. When setting a value, the units of the specified value will be assumed to be centimeters."
+    },
+    {
+      "kind": "property",
+      "name": "RelativeY",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the relative Y coordinate of the origin indicator, this property will return a double value in centimeter units. When setting a value, the units of the specified value will be assumed to be centimeters."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the origin indicator is used by any dimensions or tables."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ForceToDelete"
+        }
+      ],
+      "summary": "Method that deletes this origin indicator. This fails if this origin indicator is referenced by ordinate dimensions or hole tables."
+    }
+  ]
+}

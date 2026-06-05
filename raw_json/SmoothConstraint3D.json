@@ -1,0 +1,79 @@
+{
+  "name": "SmoothConstraint3D",
+  "kind": "interface",
+  "file": "SmoothConstraint3D.cs",
+  "summary": "The SmoothConstraint3D object represents a smooth (G2-continuous) constraint within a 3d sketch.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint. In the case of coincident constraint, all the connected lines are disconnected and the constraint is deleted."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Deletable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this object can be deleted."
+    },
+    {
+      "kind": "property",
+      "name": "EntityOne",
+      "return_type": "SketchEntity3D",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch entity that is constrained to be smooth (G2-continuous) to entity two."
+    },
+    {
+      "kind": "property",
+      "name": "EntityTwo",
+      "return_type": "SketchEntity3D",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch entity that is constrained to be smooth (G2-continuous) to entity one."
+    }
+  ]
+}

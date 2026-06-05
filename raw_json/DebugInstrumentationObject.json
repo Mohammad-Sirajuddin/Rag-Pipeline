@@ -1,0 +1,185 @@
+{
+  "name": "DebugInstrumentationObject",
+  "kind": "interface",
+  "file": "DebugInstrumentationObject.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetLiveObjects",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "Cookies"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ObjectDescription",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "int",
+          "name": "Cookie"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_Object",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "int",
+          "name": "Cookie"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetObjectCookie",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IUnknown)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Object"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ObjectReferenceCount",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "int",
+          "name": "Cookie"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ObjectInstanceNumber",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "int",
+          "name": "Cookie"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ObjectWatchType",
+      "return_type": "DebugWatchType",
+      "params": [
+        {
+          "type": "int",
+          "name": "Cookie"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_ObjectWatchType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Cookie"
+        },
+        {
+          "type": "DebugWatchType",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetTrace",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Enable"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TraceFilename"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetTraceInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Enabled"
+        },
+        {
+          "type": "string",
+          "name": "TraceFilename"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetProfileInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Enable"
+        },
+        {
+          "type": "bool",
+          "name": "WriteToFileOnStop"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

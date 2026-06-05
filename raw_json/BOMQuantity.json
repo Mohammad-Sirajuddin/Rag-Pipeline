@@ -1,0 +1,86 @@
+{
+  "name": "BOMQuantity",
+  "kind": "interface",
+  "file": "BOMQuantity.cs",
+  "summary": "This object provides methods and properties allowing the BOM row unit quantity to be computed.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ComponentDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "GetBaseQuantity",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "BOMQuantityTypeEnum",
+          "name": "QuantityType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Quantity"
+        }
+      ],
+      "summary": "Method that retrieves the base quantity for the component."
+    },
+    {
+      "kind": "method",
+      "name": "SetBaseQuantity",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "BOMQuantityTypeEnum",
+          "name": "QuantityType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Quantity"
+        }
+      ],
+      "summary": "Method that sets the base quantity for the component."
+    },
+    {
+      "kind": "property",
+      "name": "BaseUnits",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the true unit that the component is quantified in.&amp;nbsp;This property only applies if the BaseQuantity is set to a parameter."
+    },
+    {
+      "kind": "property",
+      "name": "UnitQuantity",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the unit quantity derived from two other properties, the BaseQuantity and the BaseUnits."
+    },
+    {
+      "kind": "method",
+      "name": "GetEvaluatedBaseQuantity",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "BOMQuantityTypeEnum",
+          "name": "QuantityType"
+        }
+      ],
+      "summary": "Method that retrieves the stored base quantity for the component."
+    }
+  ]
+}

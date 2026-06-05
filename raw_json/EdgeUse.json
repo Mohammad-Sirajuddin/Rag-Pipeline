@@ -1,0 +1,147 @@
+{
+  "name": "EdgeUse",
+  "kind": "interface",
+  "file": "EdgeUse.cs",
+  "summary": "The EdgeUse object. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Edge",
+      "return_type": "Edge",
+      "is_readonly": true,
+      "summary": "Gets the that this EdgeUse references."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeLoop",
+      "return_type": "EdgeLoop",
+      "is_readonly": true,
+      "summary": "Gets the that contains this EdgeUse."
+    },
+    {
+      "kind": "property",
+      "name": "Wire",
+      "return_type": "Wire",
+      "is_readonly": true,
+      "summary": "Get the Wire containing this EdgeUse. Returns Nothing if this EdgeUse does not belong to a Wire."
+    },
+    {
+      "kind": "property",
+      "name": "Partner",
+      "return_type": "EdgeUse",
+      "is_readonly": true,
+      "summary": "In a solid, Face objects are connected to other Face objects by virtue of sharing at least one Edge. The shared Edge is the same object. objects, however ,are unique to a particular face. The Partner property returns the corresponding EdgeUse that belongs to the connected face."
+    },
+    {
+      "kind": "property",
+      "name": "Next",
+      "return_type": "EdgeUse",
+      "is_readonly": true,
+      "summary": "Gets the next in the connected list of EdgeUses in the EdgeLoop."
+    },
+    {
+      "kind": "property",
+      "name": "Previous",
+      "return_type": "EdgeUse",
+      "is_readonly": true,
+      "summary": "Gets the previous ."
+    },
+    {
+      "kind": "property",
+      "name": "IsOpposedToEdge",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether this EdgeUse is opposed to or aligned with the orientation of the referenced Edge."
+    },
+    {
+      "kind": "property",
+      "name": "IsParamReversed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the parameterization of the geometry obtained from the Curve property is aligned or opposed to the topological sense of this EdgeUse."
+    },
+    {
+      "kind": "property",
+      "name": "CurveType",
+      "return_type": "Curve2dTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the underlying curve geometry that this EdgeUse is defined by."
+    },
+    {
+      "kind": "method",
+      "name": "get_Curve",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "Curve2dTypeEnum",
+          "name": "Type"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the underlying geometry of the edge use."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryForm",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the form of the underlying geometry as a combination of one or more CurveGeometryFormEnum values."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the Curve2dEvaluator for this edge use."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "TransientKey",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview."
+    }
+  ]
+}

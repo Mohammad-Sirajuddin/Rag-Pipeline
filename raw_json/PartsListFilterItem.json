@@ -1,0 +1,44 @@
+{
+  "name": "PartsListFilterItem",
+  "kind": "interface",
+  "file": "PartsListFilterItem.cs",
+  "summary": "PartsListFilterItem Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartsListFilterSettings",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that delete this item."
+    },
+    {
+      "kind": "property",
+      "name": "Options",
+      "return_type": "NameValueMap",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets options for the filter item."
+    },
+    {
+      "kind": "property",
+      "name": "Enabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether this filter item is enabled or not. This is applicable when the filter item is from a parts list style."
+    },
+    {
+      "kind": "property",
+      "name": "FilterItemType",
+      "return_type": "PartsListFilterItemTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the filter item type."
+    }
+  ]
+}

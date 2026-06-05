@@ -1,0 +1,63 @@
+{
+  "name": "AssetTexture",
+  "kind": "interface",
+  "file": "AssetTexture.cs",
+  "summary": "The AssetTexture object represents a texture that’s associated with an asset value.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the number of asset values associated with this texture."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AssetValue",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TextureType",
+      "return_type": "AssetTextureTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the current texture type."
+    },
+    {
+      "kind": "method",
+      "name": "ChangeTextureType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "AssetTextureTypeEnum",
+          "name": "TextureType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ImageFileName"
+        }
+      ],
+      "summary": "Method that changes the type of of this texture."
+    }
+  ]
+}

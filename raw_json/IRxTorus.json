@@ -1,0 +1,124 @@
+{
+  "name": "IRxTorus",
+  "kind": "interface",
+  "file": "IRxTorus.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetTorusData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pCenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "pMajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "pMinorRadius"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutTorusData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pCenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.LPArray",
+          "name": ""
+        },
+        {
+          "type": "SizeConst",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "MinorRadius"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "CenterPoint",
+      "return_type": "IRxPoint",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AxisVector",
+      "return_type": "IRxUnitVector",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MajorRadius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MinorRadius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "IRxSurfaceEvaluator",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

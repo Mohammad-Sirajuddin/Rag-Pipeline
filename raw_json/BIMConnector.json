@@ -1,0 +1,86 @@
+{
+  "name": "BIMConnector",
+  "kind": "interface",
+  "file": "BIMConnector.cs",
+  "summary": "BIMConnector object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "BIMComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "BIMConnectorDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the definition object associated with this connector."
+    },
+    {
+      "kind": "property",
+      "name": "DefinitionType",
+      "return_type": "BIMConnectorDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the type of definition associated with this connector.&amp;nbsp;This property lets you determine what type of connector this object represents."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the connector."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the displayed name of the connector.&amp;nbsp;This is the name that is visible in the browser and is editable by the end-user."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that defines whether the connector is suppressed or not.&amp;nbsp;A value of True indicates the connector is suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "MissingAttachment",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the attachment is missing or not."
+    }
+  ]
+}

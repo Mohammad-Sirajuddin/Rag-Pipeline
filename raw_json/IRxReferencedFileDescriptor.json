@@ -1,0 +1,143 @@
+{
+  "name": "IRxReferencedFileDescriptor",
+  "kind": "interface",
+  "file": "IRxReferencedFileDescriptor.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DocumentType",
+      "return_type": "DocumentTypeEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetLogicalFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "pbstrRelativeFileName"
+        },
+        {
+          "type": "string",
+          "name": "pbstrLibraryName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_PutLogicalFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrRelativeFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrLibraryName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutLogicalFileNameUsingFull",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "bstrFullFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLogicalFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "pnSize"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppCustomLogicalFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutCustomLogicalFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "nSize"
+        },
+        {
+          "type": "byte",
+          "name": "pCustomLogicalFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileSaveCounter",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileVersion",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocument",
+      "return_type": "IRxFileAndReferences",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

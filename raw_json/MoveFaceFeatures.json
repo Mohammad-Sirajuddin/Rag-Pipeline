@@ -1,0 +1,64 @@
+{
+  "name": "MoveFaceFeatures",
+  "kind": "interface",
+  "file": "MoveFaceFeatures.cs",
+  "summary": "The MoveFaceFeatures object provides access to all of the objects in a component definition and provides methods to create additional MoveFaceFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "MoveFaceFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "MoveFaceFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "MoveFaceDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new Move Face feature. The newly created MoveFaceFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "MoveFaceDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "Faces"
+        }
+      ],
+      "summary": "Method that creates a new MoveFaceDefinition object"
+    }
+  ]
+}

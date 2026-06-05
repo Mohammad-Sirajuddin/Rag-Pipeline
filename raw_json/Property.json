@@ -1,0 +1,65 @@
+{
+  "name": "Property",
+  "kind": "interface",
+  "file": "Property.cs",
+  "summary": "Object that represents a Property. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PropertySet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "PropId",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the identifier (PROPID) of this Property."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the human-readable name of this Property, if any."
+    },
+    {
+      "kind": "property",
+      "name": "Value",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets/Sets the value of this Property."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this Property from its PropertySet."
+    },
+    {
+      "kind": "property",
+      "name": "Dirty",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns a Boolean flag that indicates whether this property has been edited or created."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the human-readable name associated with this Property."
+    },
+    {
+      "kind": "property",
+      "name": "Expression",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets expression that defines the value of this property."
+    }
+  ]
+}

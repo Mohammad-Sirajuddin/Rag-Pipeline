@@ -1,0 +1,853 @@
+{
+  "name": "ObjectDefaultsStyle",
+  "kind": "interface",
+  "file": "ObjectDefaultsStyle.cs",
+  "summary": "The Object Defaults style is a sub-style of the active standard style. In a drawing document, after a standard is selected, the active Object Default style specifies which layer and object style provides the format definition for a particular object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "property",
+      "name": "AngularDimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for angular dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "LinearDimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for linear dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterDimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for diameter dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "RadialDimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for radial dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "BaselineDimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for baseline dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateDimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for ordinate dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateSetDimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for ordinate set dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "SketchTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default text style for sketches."
+    },
+    {
+      "kind": "property",
+      "name": "LeaderTextStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default text style for leader text."
+    },
+    {
+      "kind": "property",
+      "name": "AngularDimensionLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for angular dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "BalloonStyle",
+      "return_type": "BalloonStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for balloons."
+    },
+    {
+      "kind": "property",
+      "name": "BalloonLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for balloons."
+    },
+    {
+      "kind": "property",
+      "name": "BaselineDimensionLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for baseline dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "BendNoteStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for bend notes."
+    },
+    {
+      "kind": "property",
+      "name": "BendNoteLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for bend notes."
+    },
+    {
+      "kind": "property",
+      "name": "BorderGeometryLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for border geometries."
+    },
+    {
+      "kind": "property",
+      "name": "BorderTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default text style for border texts."
+    },
+    {
+      "kind": "property",
+      "name": "BorderTextLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for border texts."
+    },
+    {
+      "kind": "property",
+      "name": "ChamferNoteStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for chamfer notes."
+    },
+    {
+      "kind": "property",
+      "name": "ChamferNoteLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for chamfer notes."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterDimensionLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for diameter dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureControlFrameStyle",
+      "return_type": "FeatureControlFrameStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for feature control frames."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureControlFrameLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for feature control frames."
+    },
+    {
+      "kind": "property",
+      "name": "HoleNoteStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for hole notes."
+    },
+    {
+      "kind": "property",
+      "name": "HoleNoteLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for hole notes."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTableStyle",
+      "return_type": "HoleTableStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for hole tables."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTableLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for hole tables."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTagStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for hole tags."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTagLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for hole tags."
+    },
+    {
+      "kind": "property",
+      "name": "LeaderTextLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for leader texts."
+    },
+    {
+      "kind": "property",
+      "name": "LinearDimensionLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for linear dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateDimensionLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for ordinate dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateDimensionSetLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for ordinate dimension sets."
+    },
+    {
+      "kind": "property",
+      "name": "OriginIndicatorStyle",
+      "return_type": "LeaderStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default leader style for origin indicators."
+    },
+    {
+      "kind": "property",
+      "name": "OriginIndicatorLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for origin indicators."
+    },
+    {
+      "kind": "property",
+      "name": "PartsListLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for parts lists."
+    },
+    {
+      "kind": "property",
+      "name": "PunchNoteStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for punch notes."
+    },
+    {
+      "kind": "property",
+      "name": "PunchNoteLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for punch notes."
+    },
+    {
+      "kind": "property",
+      "name": "RadialDimensionLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for radial dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "SketchGeometryLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for sketch geometries."
+    },
+    {
+      "kind": "property",
+      "name": "Sketch3DGeometryLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for 3D sketch geometries."
+    },
+    {
+      "kind": "property",
+      "name": "SketchTextLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for sketch texts."
+    },
+    {
+      "kind": "property",
+      "name": "SketchedSymbolLeaderStyle",
+      "return_type": "LeaderStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default leader style for user defined symbols."
+    },
+    {
+      "kind": "property",
+      "name": "SketchedSymbolLeaderLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for user defined symbols."
+    },
+    {
+      "kind": "property",
+      "name": "SketchedSymbolGeometryLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for user defined symbol sketch geometries."
+    },
+    {
+      "kind": "property",
+      "name": "SketchedSymbolTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default text style for user defined symbol sketch texts."
+    },
+    {
+      "kind": "property",
+      "name": "SketchedSymbolTextLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for user defined symbol sketch texts."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceTextureStyle",
+      "return_type": "SurfaceTextureStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for surface textures."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceTextureLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for surface textures."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadNoteStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default dimension style for thread notes."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadNoteLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for thread notes."
+    },
+    {
+      "kind": "property",
+      "name": "TitleBlockGeometryLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for title block geometries."
+    },
+    {
+      "kind": "property",
+      "name": "TitleBlockTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default text style for title block texts."
+    },
+    {
+      "kind": "property",
+      "name": "TitleBlockTextLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for title block texts."
+    },
+    {
+      "kind": "property",
+      "name": "GeneralNoteStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default text style for general notes."
+    },
+    {
+      "kind": "property",
+      "name": "GeneralNoteLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for general notes."
+    },
+    {
+      "kind": "property",
+      "name": "ViewLabelStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default text style for view labels."
+    },
+    {
+      "kind": "property",
+      "name": "ViewLabelLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for view labels."
+    },
+    {
+      "kind": "property",
+      "name": "CenterlineLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for center lines."
+    },
+    {
+      "kind": "property",
+      "name": "CenterlineStyle",
+      "return_type": "CentermarkStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for center lines."
+    },
+    {
+      "kind": "property",
+      "name": "CentermarkLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for center marks."
+    },
+    {
+      "kind": "property",
+      "name": "CentermarkStyle",
+      "return_type": "CentermarkStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for center marks."
+    },
+    {
+      "kind": "property",
+      "name": "CenterOfGravityLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for center mark identifying the center of gravity."
+    },
+    {
+      "kind": "property",
+      "name": "CenterOfGravityStyle",
+      "return_type": "CentermarkStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for center mark identifying the center of gravity."
+    },
+    {
+      "kind": "property",
+      "name": "SheetMetalPunchLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for a center mark identifying a sheet metal punch origin."
+    },
+    {
+      "kind": "property",
+      "name": "SheetMetalPunchStyle",
+      "return_type": "CentermarkStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for a center mark identifying a sheet metal punch origin."
+    },
+    {
+      "kind": "property",
+      "name": "WorkAxisLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for a centerline or center mark identifying a work axis."
+    },
+    {
+      "kind": "property",
+      "name": "WorkAxisStyle",
+      "return_type": "CentermarkStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for a centerline or center mark identifying a work axis."
+    },
+    {
+      "kind": "property",
+      "name": "WorkPlaneLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for a centerline identifying a work plane."
+    },
+    {
+      "kind": "property",
+      "name": "WorkPlaneStyle",
+      "return_type": "CentermarkStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for a centerline identifying a work plane."
+    },
+    {
+      "kind": "property",
+      "name": "WorkPointLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for a center mark identifying a work point."
+    },
+    {
+      "kind": "property",
+      "name": "WorkPointStyle",
+      "return_type": "CentermarkStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for a center mark identifying a work point."
+    },
+    {
+      "kind": "method",
+      "name": "_Copy",
+      "return_type": "ObjectDefaultsStyle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_ConvertToLocal",
+      "return_type": "ObjectDefaultsStyle",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ChainDimensionLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the default layer for chain dimension sets."
+    },
+    {
+      "kind": "property",
+      "name": "ChainDimensionStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the default style for chain dimension sets."
+    },
+    {
+      "kind": "property",
+      "name": "BendTableLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for bend tables."
+    },
+    {
+      "kind": "property",
+      "name": "BendTableStyle",
+      "return_type": "TableStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for bend tables."
+    },
+    {
+      "kind": "property",
+      "name": "BendTagLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for bend tags."
+    },
+    {
+      "kind": "property",
+      "name": "BendTagStyle",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for bend tags."
+    },
+    {
+      "kind": "property",
+      "name": "ConfigurationTableLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for configuration tables."
+    },
+    {
+      "kind": "property",
+      "name": "ConfigurationTableStyle",
+      "return_type": "TableStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for configuration tables."
+    },
+    {
+      "kind": "property",
+      "name": "PartsListStyle",
+      "return_type": "PartsListStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for parts lists."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionTableLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for revision tables."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionTableStyle",
+      "return_type": "RevisionTableStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for revision tables."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionTagLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for revision tags."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionTagStyle",
+      "return_type": "RevisionTableStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for revision tags."
+    },
+    {
+      "kind": "property",
+      "name": "TableLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for general (custom) tables."
+    },
+    {
+      "kind": "property",
+      "name": "TableStyle",
+      "return_type": "TableStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for general (custom) tables."
+    },
+    {
+      "kind": "property",
+      "name": "WeldSymbolLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the default layer for weld symbols."
+    },
+    {
+      "kind": "property",
+      "name": "WeldSymbolStyle",
+      "return_type": "WeldSymbolStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the default style for weld symbols."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeSymbolLayer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the default layer for edge symbols."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeSymbolStyle",
+      "return_type": "EdgeSymbolStyle",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the default style for edge symbols."
+    }
+  ]
+}

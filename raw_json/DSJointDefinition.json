@@ -1,0 +1,86 @@
+{
+  "name": "DSJointDefinition",
+  "kind": "interface",
+  "file": "DSJointDefinition.cs",
+  "summary": "DSJointDefinition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DSJoint",
+      "is_readonly": true,
+      "summary": "Gets the parent DSJoint object this definition is associated with.&amp;nbsp;This can return Nothing in the case where the definition is not associated with any joint."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "DSJointDefinition",
+      "params": [],
+      "summary": "Creates a copy of this DSJointDefinition object. The new DSJointDefinition object is independent of any joint. It can edited and used as input to edit an existing joint or to create a new joint.&amp;nbsp;Creating a copy of a definition, editing it, and then assigning it back to the joint can be a more efficient way of editing multiple inputs because it results in a single recompute."
+    },
+    {
+      "kind": "property",
+      "name": "DegreesOfFreedom",
+      "return_type": "DSDegreesOfFreedom",
+      "is_readonly": true,
+      "summary": "Gets the DSDegreesOfFreedom collection object&amp;nbsp;provides access to the degrees of freedom associated with this joint."
+    },
+    {
+      "kind": "property",
+      "name": "ForceGlyphColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets the color of the force glyph as seen during the playback of the simulation."
+    },
+    {
+      "kind": "property",
+      "name": "ForceGlyphScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the scale of the force glyph."
+    },
+    {
+      "kind": "property",
+      "name": "IsDOFsLocked",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the degrees of freedom are locked."
+    },
+    {
+      "kind": "property",
+      "name": "IsForceDisplayed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the force glyph is displayd."
+    },
+    {
+      "kind": "property",
+      "name": "IsSuppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the joint is suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "IsLoadDisplayed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the load glyph is displayed."
+    },
+    {
+      "kind": "property",
+      "name": "LoadGlyphColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets the color of the load glyph as seen during the playback of the simulation."
+    },
+    {
+      "kind": "property",
+      "name": "LoadGlyphScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the scale of the load glyph."
+    }
+  ]
+}

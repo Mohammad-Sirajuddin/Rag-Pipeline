@@ -1,0 +1,84 @@
+{
+  "name": "ShellFeatures",
+  "kind": "interface",
+  "file": "ShellFeatures.cs",
+  "summary": "The ShellFeatures collection object provides access to all of the objects in a component definition and provides methods to create additional ShellFeatures.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ShellFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ShellFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ShellDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new ShellFeature. The new created ShellFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateShellDefinition",
+      "return_type": "ShellDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InputFaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Thickness"
+        },
+        {
+          "type": "ShellDirectionEnum",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that creates a new ShellDefinition object. The object returned by this method is used to define the inputs for a shell feature and is provided as the argument to the Add method of the ShellFeatures collection."
+    }
+  ]
+}

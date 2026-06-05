@@ -1,0 +1,92 @@
+{
+  "name": "BIMConduitConnectorDefinition",
+  "kind": "interface",
+  "file": "BIMConduitConnectorDefinition.cs",
+  "summary": "BIMConduitConnectorDefinition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "BIMConnector",
+      "is_readonly": true,
+      "summary": "Property that returns the parent BIMConnector that this definition is associated with.&amp;nbsp;If the definition was created using one of the Create methods this property will return Nothing since the definition isn’t associated with a connector yet."
+    },
+    {
+      "kind": "property",
+      "name": "ConnectorShape",
+      "return_type": "BIMConnectorShapeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that specifies the shape of the connector.&amp;nbsp;To change the shape, use the SetShape method."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Read-only property that indicates the direction of the connection.&amp;nbsp;This property will return Nothing in the case where a valid set of referenced geometries have not yet been defined."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the geometry that defines the shape of the connection.&amp;nbsp;The returned collection is independent of the connector and any changes made to the contents of the collection will not affect the connector.&amp;nbsp;To change the geometry or the shape of the connector use the SetShape method."
+    },
+    {
+      "kind": "method",
+      "name": "ReverseDirection",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that will reverse the direction of the connection."
+    },
+    {
+      "kind": "method",
+      "name": "SetShape",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        },
+        {
+          "type": "BIMConnectorShapeEnum",
+          "name": "ConnectorShape"
+        }
+      ],
+      "summary": "Method that used to set the shape of the connector."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the origin of the connector."
+    },
+    {
+      "kind": "property",
+      "name": "ConnectionType",
+      "return_type": "BIMConduitConnectionTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the connection type for this connector."
+    },
+    {
+      "kind": "property",
+      "name": "Diameter",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that provides access to the connector diameter. When the BIMConduitConnectorDefinition object has been created using the CreateConduitConnectorDefinition method, this property returns a Double indicating the diameter, (in centimeters), of the connector as defined by the input geometry. After the definition object has been used to create a connector, this property returns a parameter that defines the diameter of the connector. To change the diameter of an existing connector you can either edit the geometry that’s controlling the diameter or set the override diameter using the DiameterOverride property."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterOverride",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the diameter override for this connector."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "name": "HighlightSet",
+  "kind": "interface",
+  "file": "HighlightSet.cs",
+  "summary": "The HighlightSet object defines a set of objects and an associated color to display them with.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of objects in the highlight set."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes the specified object from the highlight set."
+    },
+    {
+      "kind": "method",
+      "name": "Clear",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes all objects from the highlight set."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the HighlightSet object."
+    },
+    {
+      "kind": "method",
+      "name": "AddItem",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that adds an entity to the highlight set."
+    },
+    {
+      "kind": "method",
+      "name": "GetColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Red"
+        },
+        {
+          "type": "int",
+          "name": "Green"
+        },
+        {
+          "type": "int",
+          "name": "Blue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Red"
+        },
+        {
+          "type": "int",
+          "name": "Green"
+        },
+        {
+          "type": "int",
+          "name": "Blue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets/Sets the color of the highlight set."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddMultipleItems",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Entities"
+        }
+      ],
+      "summary": "Adds multiple entities to the highlight set."
+    }
+  ]
+}

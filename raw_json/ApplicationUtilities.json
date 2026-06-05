@@ -1,0 +1,209 @@
+{
+  "name": "ApplicationUtilities",
+  "kind": "interface",
+  "file": "ApplicationUtilities.cs",
+  "summary": "ApplicationUtilities Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateMoldDefinition",
+      "return_type": "MoldDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "PartBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "WorkpieceBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "RunoffSurfaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "PullDirection"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "HolePatches"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Inserts"
+        }
+      ],
+      "summary": "Method that creates a MoldDefinition object that can be used for analyzing and creating core/cavity geometry."
+    },
+    {
+      "kind": "method",
+      "name": "CreateHolePatch",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "HoleEdges"
+        },
+        {
+          "type": "bool",
+          "name": "PatchSpecifiedHoles"
+        }
+      ],
+      "summary": "Modifies a surface body by removing the specified holes have been removed."
+    },
+    {
+      "kind": "method",
+      "name": "CreateHolePatch2",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "EdgeUseLoop"
+        }
+      ],
+      "summary": "Creates a new body that represents the patch of the defined hole."
+    },
+    {
+      "kind": "method",
+      "name": "CreateHolePatch3",
+      "return_type": "SurfaceBody",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        }
+      ],
+      "summary": "Creates a new body that represents the patch of the defined hole."
+    },
+    {
+      "kind": "method",
+      "name": "CreateRunoffSurfaceDefinition",
+      "return_type": "RunoffSurfaceDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Box",
+          "name": "RangeBox"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ExportMoldCoolingAnalysisData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "MoldBlocks"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "BlockAttributes"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "CoolingCurves"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "CoolingAttributes"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "RunnerCurves"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "RunnerAttributes"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

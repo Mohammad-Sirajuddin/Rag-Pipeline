@@ -1,0 +1,46 @@
+{
+  "name": "TwoPlanesWorkPlaneDef",
+  "kind": "interface",
+  "file": "TwoPlanesWorkPlaneDef.cs",
+  "summary": "The TwoPlanesWorkPlaneDef object that allows you to get and set the information that specifies a work a work plane defined by two planes.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPlane",
+      "is_readonly": true,
+      "summary": "Property that returns the parent WorkPlane object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Plane1"
+        },
+        {
+          "type": "object",
+          "name": "Plane2"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work plane defined by a two planes. Plane1 defines the X-axis."
+    },
+    {
+      "kind": "property",
+      "name": "Plane1",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the first plane of the two-plane-defined work plane This object can be a planar Face or a WorkPlane object."
+    },
+    {
+      "kind": "property",
+      "name": "Plane2",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the second plane of the two plane defined work plane This object can be a planar Face or a WorkPlane object."
+    }
+  ]
+}

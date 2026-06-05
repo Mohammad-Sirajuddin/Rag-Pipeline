@@ -1,0 +1,101 @@
+{
+  "name": "PublisherServer",
+  "kind": "interface",
+  "file": "PublisherServer.cs",
+  "summary": "PublisherServer Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetXMLData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DocumentName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ControlData"
+        },
+        {
+          "type": "string",
+          "name": "OutputData"
+        },
+        {
+          "type": "string",
+          "name": "Status"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetActivePresentationScene",
+      "return_type": "PresentationScene",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_PresentationDocument",
+          "name": "Document"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetPresentationScenes",
+      "return_type": "PresentationScenes",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_PresentationDocument",
+          "name": "Document"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetStoryboardName",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_PresentationDocument",
+          "name": "Document"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "publicationInternalName"
+        },
+        {
+          "type": "int",
+          "name": "StoryboardId"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

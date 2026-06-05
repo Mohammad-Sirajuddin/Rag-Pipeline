@@ -1,0 +1,44 @@
+{
+  "name": "MoveAlongRayMoveOperation",
+  "kind": "interface",
+  "file": "MoveAlongRayMoveOperation.cs",
+  "summary": "The MoveAlongRayMoveOperation object represents the definition of a move along a specified direction within a move feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this operation from the feature."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "MoveDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property returning the associated MoveDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the entity used to define the direction of the move."
+    },
+    {
+      "kind": "property",
+      "name": "EntityNaturalDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write Boolean property that specifies if the movement direction of the bodies is in the natural direction of the direction entity."
+    },
+    {
+      "kind": "property",
+      "name": "Offset",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that provides access to the offset of a move along ray operation on a move body feature."
+    }
+  ]
+}

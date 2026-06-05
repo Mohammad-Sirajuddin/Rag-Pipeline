@@ -1,0 +1,44 @@
+{
+  "name": "NonParametricBaseFeatureDefinition",
+  "kind": "interface",
+  "file": "NonParametricBaseFeatureDefinition.cs",
+  "summary": "The NonParametricBaseFeatureDefinition is a utility object used for creating, querying, and editing non-parametric base features. A NonParametricBaseFeatureDefinition object can be created using the CreateDefinition method of the NonParametricBaseFeatures collection object. They can also be obtained from existing NonParametricBaseFeature objects.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "BRepEntities",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the geometry to be used for creating the non-parametric base feature."
+    },
+    {
+      "kind": "property",
+      "name": "DeleteOriginal",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that defines if the original geometry in the construction environment is deleted."
+    },
+    {
+      "kind": "property",
+      "name": "IsAssociative",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that defines if the copied geometry should be associative to the original geometry."
+    },
+    {
+      "kind": "property",
+      "name": "OutputType",
+      "return_type": "BaseFeatureOutputTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies the desired result type."
+    },
+    {
+      "kind": "property",
+      "name": "TargetOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies the desired target Occurrence."
+    }
+  ]
+}

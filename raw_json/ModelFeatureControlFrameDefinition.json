@@ -1,0 +1,135 @@
+{
+  "name": "ModelFeatureControlFrameDefinition",
+  "kind": "interface",
+  "file": "ModelFeatureControlFrameDefinition.cs",
+  "summary": "ModelFeatureControlFrameDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelFeatureControlFrame",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlane",
+      "return_type": "AnnotationPlane",
+      "is_readonly": false,
+      "summary": "Gets and sets the annotation plane for the feature control frame."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlaneDefinition",
+      "return_type": "AnnotationPlaneDefinition",
+      "is_readonly": false,
+      "summary": "Gets and sets the annotation plane definition for the feature control frame."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureControlFrameRows",
+      "return_type": "ModelFeatureControlFrameRows",
+      "is_readonly": true,
+      "summary": "Gets the ModelFeatureControlFrameRows object associated with this definition."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets and sets the geometric entity the note is attached to."
+    },
+    {
+      "kind": "property",
+      "name": "LandingPosition",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Gets and sets the landing position of the note in the part or assembly."
+    },
+    {
+      "kind": "property",
+      "name": "TextPosition",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the frame in the part or assembly. The point is projected onto the orientation plane first and then projected onto the landing line to locate the text."
+    },
+    {
+      "kind": "property",
+      "name": "AllAround",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ProfileType",
+      "return_type": "FeatureControlFrameProfileTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the profile type for the feature control frame."
+    },
+    {
+      "kind": "property",
+      "name": "Notes",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets any notes associated with this feature control frame."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the type of the arrowhead."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ModelFeatureControlFrameDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this LinearModelDimensionDefinition object. The new LinearModelDimensionDefinition object is independent of any dimension. It can edited and used as input to edit an existing dimension or to create a new dimension."
+    },
+    {
+      "kind": "property",
+      "name": "TopNotes",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets top notes associated with this feature control frame."
+    },
+    {
+      "kind": "property",
+      "name": "MergeSymbolOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets whether the OverrideMergeSymbol is set to override the MergeSymbol setting in FeatureControlFrameStyle. Set this to False will clear the override setting."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideMergeSymbol",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the merge symbol override value. Set this property will set the MergeSymbolOverridden to True."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the absolute rotation angle of the symbol in radians. The value can either be positive (counter-clockwise rotation) or negative (clockwise rotation)."
+    },
+    {
+      "kind": "property",
+      "name": "Leader",
+      "return_type": "ModelLeader",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the leader associated with the feature control frame."
+    }
+  ]
+}

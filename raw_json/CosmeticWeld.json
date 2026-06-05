@@ -1,0 +1,78 @@
+{
+  "name": "CosmeticWeld",
+  "kind": "interface",
+  "file": "CosmeticWeld.cs",
+  "summary": "The CosmeticWeld object represents a cosmetic weld within an assembly. The CosmeticWeld object is derived from the Weld object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the name of the Weld."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainConsumedSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentFeaturesAndSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentWorkFeatures"
+        }
+      ],
+      "summary": "Method that deletes the weld. The arguments allow control over which dependent objects are also deleted."
+    },
+    {
+      "kind": "property",
+      "name": "SymbolAttachPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the coordinate where the weld symbol attached to the weld geometry."
+    },
+    {
+      "kind": "property",
+      "name": "SymbolBreakPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the coordinate where the weld symbol leader line break point is."
+    },
+    {
+      "kind": "property",
+      "name": "WeldInfo",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the weld description information as a String containing XML formatted data. For more information on XML formatting see More XML Weld Info..."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "Edges",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "CosmeticWeldDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the definition object which defines the various inputs that were used to create the cosmetic weld."
+    }
+  ]
+}

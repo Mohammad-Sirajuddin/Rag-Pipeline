@@ -1,0 +1,680 @@
+{
+  "name": "GeneralDimensions",
+  "kind": "interface",
+  "file": "GeneralDimensions.cs",
+  "summary": "The GeneralDimensions collection object provides access to all of the general dimensions ( objects) on the sheet.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "GeneralDimension",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Retrieve",
+      "return_type": "GeneralDimensionsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewOrSketch"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionsToRetrieve"
+        }
+      ],
+      "summary": "Method that retrieves sketch and/or model dimensions into the drawing."
+    },
+    {
+      "kind": "method",
+      "name": "AddLinear",
+      "return_type": "LinearGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "DimensionTypeEnum",
+          "name": "DimensionType"
+        },
+        {
+          "type": "bool",
+          "name": "ArrowheadsInside"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Method that creates a linear dimension. Valid intent combinations are: Two points, Two curves, Point and a curve, One linear curve, One arc curve (with DimensionType set to kAlignedDimensionType for chord length and kArcLengthDimensionType for arc length)."
+    },
+    {
+      "kind": "method",
+      "name": "AddAngular",
+      "return_type": "AngularGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentThree"
+        },
+        {
+          "type": "bool",
+          "name": "ArrowheadsInside"
+        },
+        {
+          "type": "bool",
+          "name": "UseQuadrant"
+        },
+        {
+          "type": "bool",
+          "name": "OppositeAngle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Method that creates an angular dimension. Valid intent combinations are Three points, Two non-parallel linear curves, One arc curve."
+    },
+    {
+      "kind": "method",
+      "name": "AddRadius",
+      "return_type": "RadiusGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "Intent"
+        },
+        {
+          "type": "bool",
+          "name": "ArrowheadsInside"
+        },
+        {
+          "type": "bool",
+          "name": "LeaderFromCenter"
+        },
+        {
+          "type": "bool",
+          "name": "Jogged"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Method that creates a radius dimension."
+    },
+    {
+      "kind": "method",
+      "name": "AddDiameter",
+      "return_type": "DiameterGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "Intent"
+        },
+        {
+          "type": "bool",
+          "name": "ArrowheadsInside"
+        },
+        {
+          "type": "bool",
+          "name": "LeaderFromCenter"
+        },
+        {
+          "type": "bool",
+          "name": "SingleDimensionLine"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Method that creates a diameter dimension."
+    },
+    {
+      "kind": "method",
+      "name": "GetRetrievableDimensions",
+      "return_type": "ObjectCollection",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DrawingView",
+          "name": "View"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ModelObject"
+        }
+      ],
+      "summary": "Method that returns a collection of objects that represent the valid set of model dimensions that can be retrieved into the input drawing view."
+    },
+    {
+      "kind": "method",
+      "name": "AddLinearForeshortened",
+      "return_type": "LinearGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "bool",
+          "name": "HideSecondArrowhead"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Creates a linear foreshortened dimension on the drawing sheet."
+    },
+    {
+      "kind": "method",
+      "name": "AddArcLengthForeshortened",
+      "return_type": "LinearGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentThree"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "VirtualArcPosition"
+        },
+        {
+          "type": "bool",
+          "name": "HideSecondArrowhead"
+        },
+        {
+          "type": "bool",
+          "name": "UseQuadrant"
+        },
+        {
+          "type": "bool",
+          "name": "OppositeAngle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Creates an arc length foreshortened dimension on the drawing sheet."
+    },
+    {
+      "kind": "method",
+      "name": "AddAngularForeshortened",
+      "return_type": "AngularGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentThree"
+        },
+        {
+          "type": "bool",
+          "name": "HideSecondArrowhead"
+        },
+        {
+          "type": "bool",
+          "name": "UseQuadrant"
+        },
+        {
+          "type": "bool",
+          "name": "OppositeAngle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Creates an angular foreshortened dimension on the drawing sheet."
+    },
+    {
+      "kind": "method",
+      "name": "AddLinear2",
+      "return_type": "LinearGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "TextOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "DimensionTypeEnum",
+          "name": "DimensionType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AlignmentGeometry"
+        },
+        {
+          "type": "bool",
+          "name": "ArrowheadsInside"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Creates a linear dimension on the drawing sheet."
+    }
+  ]
+}

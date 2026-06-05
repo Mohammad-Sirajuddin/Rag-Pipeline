@@ -1,0 +1,68 @@
+{
+  "name": "FoldFeatures",
+  "kind": "interface",
+  "file": "FoldFeatures.cs",
+  "summary": "The FoldFeatures collection object provides access to all of the objects in a sheet metal component definition.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "FoldFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "FoldFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FoldDefinition",
+          "name": "FoldDefinition"
+        }
+      ],
+      "summary": "Method that creates a new fold feature. The newly created CutFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFoldDefinition",
+      "return_type": "FoldDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine",
+          "name": "BendLine"
+        },
+        {
+          "type": "object",
+          "name": "BendAngle"
+        }
+      ],
+      "summary": "Method that creates a new FoldDefinition object."
+    }
+  ]
+}

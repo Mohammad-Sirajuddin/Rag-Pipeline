@@ -1,0 +1,37 @@
+{
+  "name": "ReplaceFaceDefinition",
+  "kind": "interface",
+  "file": "ReplaceFaceDefinition.cs",
+  "summary": "Replace Face Definition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ReplaceFaceFeature",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ReplaceFaceDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this ReplaceFaceDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "ExistingFaces",
+      "return_type": "FaceCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the faces that are being replaced."
+    },
+    {
+      "kind": "property",
+      "name": "NewFaces",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the new faces that are replacing the other faces."
+    }
+  ]
+}

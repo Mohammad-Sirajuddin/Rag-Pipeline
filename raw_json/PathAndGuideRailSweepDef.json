@@ -1,0 +1,30 @@
+{
+  "name": "PathAndGuideRailSweepDef",
+  "kind": "interface",
+  "file": "PathAndGuideRailSweepDef.cs",
+  "summary": "The PathAndGuideRailSweepDef object provides access to the information that defines the variables for a sweep feature defined by a path and a guide rail.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SweepFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent SweepFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "ProfileScaling",
+      "return_type": "SweepProfileScalingEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the scaling direction for sweep profile. This property is applicable when the SweepType is kPathAndGuideRailSweepType."
+    },
+    {
+      "kind": "property",
+      "name": "GuideRail",
+      "return_type": "Path",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the guide rail for the sweep which is the guide curve that controls the scaling and twist of the sweep profile. This property is applicable when the SweepType is kPathAndGuideRailSweepType."
+    }
+  ]
+}

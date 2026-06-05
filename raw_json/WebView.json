@@ -1,0 +1,164 @@
+{
+  "name": "WebView",
+  "kind": "interface",
+  "file": "WebView.cs",
+  "summary": "WebView Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that makes this web view the active one."
+    },
+    {
+      "kind": "property",
+      "name": "Caption",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set the caption of web view."
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that close the web view."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets either control identifier or the internal identifier depending on whether this browser pane is a ActiveX control identifier or an Inventor tree browser."
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the height of the web view."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the width of the web view."
+    },
+    {
+      "kind": "property",
+      "name": "HWND",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Returns the HWND."
+    },
+    {
+      "kind": "property",
+      "name": "Left",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the left edge of the web view window."
+    },
+    {
+      "kind": "property",
+      "name": "Top",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the top of the web view window."
+    },
+    {
+      "kind": "method",
+      "name": "Move",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Top"
+        },
+        {
+          "type": "int",
+          "name": "Left"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that moves this web view window."
+    },
+    {
+      "kind": "method",
+      "name": "StartAction",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ActionType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ActionData"
+        }
+      ],
+      "summary": "Method that start an action onto the web view."
+    },
+    {
+      "kind": "method",
+      "name": "Navigate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "Url"
+        }
+      ],
+      "summary": "Method that navigates to the url in the web view."
+    },
+    {
+      "kind": "property",
+      "name": "WindowState",
+      "return_type": "WindowsSizeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the web view window state."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the visibility of this web view."
+    },
+    {
+      "kind": "property",
+      "name": "Icon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the icon of the web view."
+    },
+    {
+      "kind": "property",
+      "name": "ViewTab",
+      "return_type": "ViewTab",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

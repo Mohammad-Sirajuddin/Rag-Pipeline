@@ -1,0 +1,1104 @@
+{
+  "name": "HoleFeatures",
+  "kind": "interface",
+  "file": "HoleFeatures.cs",
+  "summary": "The HoleFeatures object provides access to all of the objects in a component definition and provides methods to create additional HoleFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "HoleFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_CreateTapInfo",
+      "return_type": "HoleTapInfo",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Metric"
+        },
+        {
+          "type": "bool",
+          "name": "Internal"
+        },
+        {
+          "type": "bool",
+          "name": "RightHanded"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "NominalSizeDescription"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PitchDesignation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Class"
+        },
+        {
+          "type": "ModelDiameterFromThreadEnum",
+          "name": "DiameterInModel"
+        },
+        {
+          "type": "bool",
+          "name": "FullTapDepth"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ThreadDepth"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MajorDiameterMin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MajorDiameterMax"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MinorDiameterMin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MinorDiameterMax"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PitchDiameterMin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PitchDiameterMax"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TapDrillDiameter"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddDrilledByDistanceExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Depth"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "bool",
+          "name": "FlatBottom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomTipAngle"
+        }
+      ],
+      "summary": "Method that creates a new drilled HoleFeature using distance extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddCSinkByDistanceExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Depth"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CSinkDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CSinkAngle"
+        },
+        {
+          "type": "bool",
+          "name": "FlatBottom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomTipAngle"
+        }
+      ],
+      "summary": "Method that creates a new countersink HoleFeature using distance extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddCBoreByDistanceExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Depth"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CBoreDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CBoreDepth"
+        },
+        {
+          "type": "bool",
+          "name": "FlatBottom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomTipAngle"
+        }
+      ],
+      "summary": "Method that creates a new counterbore HoleFeature using distance extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddSpotFaceByDistanceExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Depth"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SpotFaceDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SpotFaceDepth"
+        },
+        {
+          "type": "bool",
+          "name": "FlatBottom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomTipAngle"
+        }
+      ],
+      "summary": "Method that creates a new spotface HoleFeature using distance extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddDrilledByToFaceExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendToFace"
+        },
+        {
+          "type": "bool",
+          "name": "FlatBottom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomTipAngle"
+        }
+      ],
+      "summary": "Method that creates a new drilled HoleFeature using 'to face' extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddCSinkByToFaceExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendToFace"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CSinkDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CSinkAngle"
+        },
+        {
+          "type": "bool",
+          "name": "FlatBottom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomTipAngle"
+        }
+      ],
+      "summary": "Method that creates a new countersink HoleFeature using 'to face' extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddCBoreByToFaceExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendToFace"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CBoreDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CBoreDepth"
+        },
+        {
+          "type": "bool",
+          "name": "FlatBottom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomTipAngle"
+        }
+      ],
+      "summary": "Method that creates a new counterbore HoleFeature using 'to face' extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddSpotFaceByToFaceExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        },
+        {
+          "type": "bool",
+          "name": "ExtendToFace"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SpotFaceDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SpotFaceDepth"
+        },
+        {
+          "type": "bool",
+          "name": "FlatBottom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomTipAngle"
+        }
+      ],
+      "summary": "Method that creates a new spotface HoleFeature using 'to face' extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddDrilledByThroughAllExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        }
+      ],
+      "summary": "Method that creates a new drilled HoleFeature using 'through all' extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddCSinkByThroughAllExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CSinkDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CSinkAngle"
+        }
+      ],
+      "summary": "Method that creates a new counter sink HoleFeature using 'through all' extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddCBoreByThroughAllExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CBoreDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CBoreDepth"
+        }
+      ],
+      "summary": "Method that creates a new counterbore HoleFeature using 'through all' extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddSpotFaceByThroughAllExtent",
+      "return_type": "HoleFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlacementDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DiameterOrTapInfo"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SpotFaceDiameter"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SpotFaceDepth"
+        }
+      ],
+      "summary": "Method that creates a new spotface HoleFeature using 'through all' extents. The new HoleFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateTapInfo",
+      "return_type": "HoleTapInfo",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RightHanded"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadDesignation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Class"
+        },
+        {
+          "type": "bool",
+          "name": "FullTapDepth"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ThreadDepth"
+        }
+      ],
+      "summary": "Method that creates a new HoleTapInfo object that can be used in creating threads for Hole features. See the Thread.xls file that is delivered with Autodesk Inventor for examples of valid input for these arguments."
+    },
+    {
+      "kind": "method",
+      "name": "CreateTaperedTapInfo",
+      "return_type": "TaperedThreadInfo",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RightHanded"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ThreadDesignation"
+        }
+      ],
+      "summary": "Method that creates a new TaperedThreadInfo object that can be used in creating HoleFeature objects. See the Thread.xls file that is delivered with Inventor for examples of valid input for these arguments. The spreadsheet columns match one for one with these arguments."
+    },
+    {
+      "kind": "method",
+      "name": "CreateSketchPlacementDefinition",
+      "return_type": "SketchHolePlacementDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "HoleCenterPoints"
+        }
+      ],
+      "summary": "Method that creates a new SketchHolePlacementDefinition object that can be used for defining the placement of Hole features using sketch points."
+    },
+    {
+      "kind": "method",
+      "name": "CreateLinearPlacementDefinition",
+      "return_type": "LinearHolePlacementDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ReferenceEntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DistanceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ReferenceEntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DistanceTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "BiasPoint"
+        }
+      ],
+      "summary": "Method that creates a new LinearHolePlacementDefinition object that can be used for defining the placement of Hole features with respect to two linear edges."
+    },
+    {
+      "kind": "method",
+      "name": "CreateConcentricPlacementDefinition",
+      "return_type": "ConcentricHolePlacementDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ConcentricReference"
+        }
+      ],
+      "summary": "Method that creates a new ConcentricHolePlacementDefinition object that can be used for defining the placement of Hole features concentric with a circular edge or a cylindrical face."
+    },
+    {
+      "kind": "method",
+      "name": "CreatePointPlacementDefinition",
+      "return_type": "PointHolePlacementDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that creates a new PointHolePlacementDefinition object that can be used for defining the placement of Hole features coincident with a work point and positioned with respect to an axis, edge or work plane."
+    },
+    {
+      "kind": "method",
+      "name": "CreateClearanceInfo",
+      "return_type": "HoleClearanceInfo",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FastenerStandard"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FastenerType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FastenerSize"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FastenerFitType"
+        }
+      ],
+      "summary": "Creates a new ClearanceInfo object."
+    }
+  ]
+}

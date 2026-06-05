@@ -1,0 +1,181 @@
+{
+  "name": "MeasureTools",
+  "kind": "interface",
+  "file": "MeasureTools.cs",
+  "summary": "The MeasureTools object provides methods for various measurement related utilities.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetMinimumDistance",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityOneInferredType"
+        },
+        {
+          "type": "InferredTypeEnum",
+          "name": "EntityTwoInferredType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "Out",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Context"
+        }
+      ],
+      "summary": "Method that returns the minimum distance between the two input entities and also returns the closest points associated with both entities (not necessarily on the entity)."
+    },
+    {
+      "kind": "method",
+      "name": "GetAngle",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityThree"
+        }
+      ],
+      "summary": "Method that returns the angle between the input entities. The input entities must all belong to the same document, unless they are transient objects."
+    },
+    {
+      "kind": "method",
+      "name": "GetLoopLength",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curves"
+        }
+      ],
+      "summary": "Method that returns the total length of a loop."
+    },
+    {
+      "kind": "method",
+      "name": "GetAnglePrecision",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "Document"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetAnglePrecision",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "Document"
+        },
+        {
+          "type": "int",
+          "name": "Precision"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetLengthPrecision",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "Document"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetLengthPrecision",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "Document"
+        },
+        {
+          "type": "int",
+          "name": "Precision"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "name": "TranslatorAddInServer",
+  "kind": "interface",
+  "file": "TranslatorAddInServer.cs",
+  "summary": "Object required to be supported by Server to qualify as an Autodesk Inventor Translator AddIn.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ApplicationAddInSite",
+          "name": "AddInSiteObject"
+        },
+        {
+          "type": "bool",
+          "name": "FirstTime"
+        }
+      ],
+      "summary": "Invoked by Autodesk Inventor after creating the AddIn. AddIn should initialize within this call."
+    },
+    {
+      "kind": "method",
+      "name": "Deactivate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Invoked by Autodesk Inventor to shut down the AddIn. AddIn should complete shutdown within this call."
+    },
+    {
+      "kind": "method",
+      "name": "ExecuteCommand",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "CommandID"
+        }
+      ],
+      "summary": "Invoked by Autodesk Inventor in response to user requesting the execution of an AddIn-supplied command. AddIn must perform the command within this call."
+    },
+    {
+      "kind": "property",
+      "name": "Automation",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Gets the IUnknown of the object implemented inside the AddIn that supports AddIn-specific API."
+    },
+    {
+      "kind": "method",
+      "name": "get_HasOpenOptions",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "DefaultOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowOpenOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "ChosenOptions"
+        }
+      ],
+      "summary": "Show the open options for the specified data-source. This method is only called if True was returned from HasOpenOptions."
+    },
+    {
+      "kind": "method",
+      "name": "Open",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TargetObject"
+        }
+      ],
+      "summary": "Open the data specified by the data-source."
+    },
+    {
+      "kind": "method",
+      "name": "get_HasSaveCopyAsOptions",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "DefaultOptions"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ShowSaveCopyAsOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "ChosenOptions"
+        }
+      ],
+      "summary": "Show the save options for the specified data-source. This method is only called if True was returned from HasSaveCopyAsOptions."
+    },
+    {
+      "kind": "method",
+      "name": "SaveCopyAs",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SourceObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TranslationContext",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "TargetData"
+        }
+      ],
+      "summary": "Save the specified document to the specified data-source."
+    },
+    {
+      "kind": "method",
+      "name": "GetThumbnail",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DataMedium",
+          "name": "SourceData"
+        }
+      ],
+      "summary": "Obtains the thumbnail, if any, for the given data-source. Could be a metafile handle (long) or the interface to a StdPicture object."
+    }
+  ]
+}

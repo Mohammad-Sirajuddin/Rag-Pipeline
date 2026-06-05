@@ -1,0 +1,65 @@
+{
+  "name": "FromToExtent",
+  "kind": "interface",
+  "file": "FromToExtent.cs",
+  "summary": "The FromToExtent object provides access to the information that defines the extent for a feature using 'from' and 'to' faces to define the extent.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "ToFace",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the face that defines the 'to' extents of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "ExtendToFace",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether the 'to face' should be extended to contain the extents of the feature. This property is not valid for every surface type."
+    },
+    {
+      "kind": "property",
+      "name": "FromFace",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the face that defines the 'from' extents of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "ExtendFromFace",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether the 'from face' should be extended to contain the extents of the feature. This property is not valid for every surface type."
+    },
+    {
+      "kind": "property",
+      "name": "MinimumSolution",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the feature terminates on the nearest valid face when there are multiple options for valid termination faces."
+    },
+    {
+      "kind": "property",
+      "name": "SolutionDirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the direction of the feature."
+    }
+  ]
+}

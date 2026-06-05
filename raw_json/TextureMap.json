@@ -1,0 +1,65 @@
+{
+  "name": "TextureMap",
+  "kind": "interface",
+  "file": "TextureMap.cs",
+  "summary": "Each TextureMap references a TextureCoordinateSet that defines the coordinates of the map on the face. Several TextureMaps could reference a single TextureCoordinateSet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Image",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": true,
+      "summary": "Gets the image for the texture map."
+    },
+    {
+      "kind": "method",
+      "name": "GenerateImage",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Generates an image at the specified location."
+    },
+    {
+      "kind": "method",
+      "name": "GetTextureCoordinateSet",
+      "return_type": "TextureCoordinateSet",
+      "params": [
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Gets the TextureCoordinateSet for the input tolerance."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "A matrix that defines how the coordinates map to the actual face coordinates."
+    },
+    {
+      "kind": "property",
+      "name": "UseMask",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the texture map mask is in use."
+    },
+    {
+      "kind": "property",
+      "name": "MaskColor",
+      "return_type": "Color",
+      "is_readonly": true,
+      "summary": "Gets the mask color for the texture map image."
+    }
+  ]
+}

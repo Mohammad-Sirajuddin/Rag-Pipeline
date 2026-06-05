@@ -1,0 +1,80 @@
+{
+  "name": "PartsLists",
+  "kind": "interface",
+  "file": "PartsLists.cs",
+  "summary": "The PartsLists collection object provides access to all existing objects on the sheet.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PartsList",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PartsList",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewOrModel"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PlacementPoint"
+        },
+        {
+          "type": "PartsListLevelEnum",
+          "name": "Level"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "NumberingScheme"
+        },
+        {
+          "type": "int",
+          "name": "NumberOfSections"
+        },
+        {
+          "type": "bool",
+          "name": "WrapLeft"
+        }
+      ],
+      "summary": "Method that creates a new PartsList. The newly created PartsList is returned. Currently, this method will fail if the sheet from which this collection was obtained is not active."
+    }
+  ]
+}

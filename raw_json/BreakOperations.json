@@ -1,0 +1,80 @@
+{
+  "name": "BreakOperations",
+  "kind": "interface",
+  "file": "BreakOperations.cs",
+  "summary": "The BreakOperations collection object contains information about all the break operations applied to a drawing view as well as methods to add breaks to the view.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "BreakOperation",
+      "params": [
+        {
+          "type": "BreakOrientationEnum",
+          "name": "Orientation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "EndPoint"
+        },
+        {
+          "type": "BreakStyleEnum",
+          "name": "BreakStyle"
+        },
+        {
+          "type": "int",
+          "name": "DisplayLevel"
+        },
+        {
+          "type": "double",
+          "name": "Gap"
+        },
+        {
+          "type": "int",
+          "name": "NumberOfSymbols"
+        },
+        {
+          "type": "bool",
+          "name": "PropagateToParentView"
+        }
+      ],
+      "summary": "Method that adds a break to a drawing view. The newly created BreakOperation object is returned."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "BreakOperation",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

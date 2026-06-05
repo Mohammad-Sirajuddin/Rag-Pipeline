@@ -1,0 +1,88 @@
+{
+  "name": "CoreCavityFeatures",
+  "kind": "interface",
+  "file": "CoreCavityFeatures.cs",
+  "summary": "This CoreCavityFeatures collection provides access to existing CoreCavityFeature objects. It's also through the CoreCavityFeatures object that you create new CoreCavityFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CoreCavityFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "CoreCavityFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CoreCavityDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new CoreCavityFeature object. The newly created CoreCavityFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "CoreCavityDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "PartBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "WorkpieceBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "RunoffSurfaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "PullDirection"
+        }
+      ],
+      "summary": "Method that creates a new CoreCavityDefinition object. This object is not a core-cavity feature but contains the information that defines a core-cavity feature and can be used to create a new core-cavity feature. Properties on the returned CoreCavityDefinition object can be used to define additional inputs for the core-cavity feature."
+    }
+  ]
+}

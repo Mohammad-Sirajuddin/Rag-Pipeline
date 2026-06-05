@@ -1,0 +1,97 @@
+{
+  "name": "IRxPropertySets",
+  "kind": "interface",
+  "file": "IRxPropertySets.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Create",
+      "return_type": "IRxPropertySet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "Guid",
+          "name": "InternalName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetByName",
+      "return_type": "IRxPropertySet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetByFMTID",
+      "return_type": "IRxPropertySet",
+      "params": [
+        {
+          "type": "Guid",
+          "name": "InternalName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetByIndex",
+      "return_type": "IRxPropertySet",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RefreshFromFile",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "FlushToFile",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Dirty",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "name": "DiameterModelDimensions",
+  "kind": "interface",
+  "file": "DiameterModelDimensions.cs",
+  "summary": "The DiameterModelDimensions collection object provides access to all of the diameter model dimensions in a part or assembly and provides functionality to create new diameter dimensions.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DiameterModelDimension",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DiameterModelDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DiameterModelDimensionDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a diameter dimension."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "DiameterModelDimensionDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "Intent"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "LandingPosition"
+        }
+      ],
+      "summary": "Method that creates a diameter dimension definition.&amp;nbsp;This is a not a diameter dimension but an object that encapsulates all of the information that defines a dimension.&amp;nbsp;You use the methods and properties of this object to define the dimension you want to create and then provide it as input to the Add method."
+    }
+  ]
+}

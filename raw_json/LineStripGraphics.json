@@ -1,0 +1,312 @@
+{
+  "name": "LineStripGraphics",
+  "kind": "interface",
+  "file": "LineStripGraphics.cs",
+  "summary": "The LineStripGraphics Object. The LineStripGraphics object defines a set of connected lines.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "GraphicsNode",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the graphics primitive."
+    },
+    {
+      "kind": "method",
+      "name": "GetViewSpaceAnchor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "Origin"
+        },
+        {
+          "type": "Point2d",
+          "name": "Anchor"
+        },
+        {
+          "type": "ViewLayoutEnum",
+          "name": "AnchorRelativeTo"
+        }
+      ],
+      "summary": "Method that gets the anchor information of the graphics object. This method returns an error if the 'Anchored' property returns False."
+    },
+    {
+      "kind": "method",
+      "name": "SetViewSpaceAnchor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Origin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Anchor"
+        },
+        {
+          "type": "ViewLayoutEnum",
+          "name": "AnchorRelativeTo"
+        }
+      ],
+      "summary": "Method that anchors the graphics object at the specified point in view space. The Anchored property is set to True."
+    },
+    {
+      "kind": "property",
+      "name": "Anchored",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates whether this graphics primitive is anchored in view space. This property can only be set to False. The Anchored property is automatically set to True by the SetViewSpaceAnchor method."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveViewSpaceAnchor",
+      "return_type": "void",
+      "params": [],
+      "summary": "The RemoveViewSpaceAnchor method removes the view space anchor from the object, and sets the Anchored property to false."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Id of the object."
+    },
+    {
+      "kind": "property",
+      "name": "CoordinateSet",
+      "return_type": "GraphicsCoordinateSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsCoordinateSet associated with the set."
+    },
+    {
+      "kind": "property",
+      "name": "CoordinateIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsCoordinateIndexSet that defines the indices within the coordinate set to use for the lines of the set."
+    },
+    {
+      "kind": "method",
+      "name": "GetStripLengths",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "StripLengths"
+        }
+      ],
+      "summary": "Method that returns the current strip lengths. The strip lengths are defined by the number of coordinates used for each strip."
+    },
+    {
+      "kind": "method",
+      "name": "PutStripLengths",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "StripLengths"
+        }
+      ],
+      "summary": "Method that sets the current strip lengths. The strip lengths are defined by the number of coordinates used for each strip."
+    },
+    {
+      "kind": "property",
+      "name": "ColorSet",
+      "return_type": "GraphicsColorSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsColorSet associated with the set."
+    },
+    {
+      "kind": "property",
+      "name": "ColorIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsIndexSet that defines the indices within the GraphicsColorSet to use."
+    },
+    {
+      "kind": "property",
+      "name": "ColorBinding",
+      "return_type": "ColorBindingEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how colors are defined for the line."
+    },
+    {
+      "kind": "property",
+      "name": "DepthPriority",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that allows you to specify a display priority to the set."
+    },
+    {
+      "kind": "property",
+      "name": "BurnThrough",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies whether or not graphics are always visible even if they are blocked by other objects."
+    },
+    {
+      "kind": "method",
+      "name": "SetTransformBehavior",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Anchor"
+        },
+        {
+          "type": "DisplayTransformBehaviorEnum",
+          "name": "BehaviorType"
+        },
+        {
+          "type": "double",
+          "name": "PixelScale"
+        }
+      ],
+      "summary": "Sets the view transformation settings (e.g. pixel scaling and front facing)."
+    },
+    {
+      "kind": "method",
+      "name": "GetTransformBehavior",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "TextAnchor"
+        },
+        {
+          "type": "DisplayTransformBehaviorEnum",
+          "name": "BehaviorType"
+        },
+        {
+          "type": "double",
+          "name": "PixelScale"
+        }
+      ],
+      "summary": "Returns the current view transformation settings (e.g. pixel scaling and front facing)."
+    },
+    {
+      "kind": "property",
+      "name": "LineType",
+      "return_type": "LineTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the line type override. Setting the property to kDefaultLineType restores the default line type. If the property returns kCustomLineType, the GetCustomLineType method can be used to get further details about the line type."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "string",
+          "name": "LineTypeDescription"
+        }
+      ],
+      "summary": "Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that sets a custom line type to the curve from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType."
+    },
+    {
+      "kind": "property",
+      "name": "LineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the LineWeight applied to this line strip graphics."
+    },
+    {
+      "kind": "property",
+      "name": "LineScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the LineScale applied to this line strip graphics."
+    },
+    {
+      "kind": "property",
+      "name": "LineDefinitionSpace",
+      "return_type": "LineDefinitionSpaceEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the LineDefinitionSpace applied to this line strip graphics."
+    }
+  ]
+}

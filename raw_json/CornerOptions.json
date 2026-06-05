@@ -1,0 +1,44 @@
+{
+  "name": "CornerOptions",
+  "kind": "interface",
+  "file": "CornerOptions.cs",
+  "summary": "The CornerOptions object defines the settings that influence the creation of a corner in a sheet metal part.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "CornerReliefShape",
+      "return_type": "CornerReliefShapeEnum",
+      "is_readonly": false,
+      "summary": "Defines the type of two bend relief shape to use for the associated sheet metal feature."
+    },
+    {
+      "kind": "property",
+      "name": "CornerReliefSize",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Provides access to the two bend corner relief size of a sheet metal feature."
+    },
+    {
+      "kind": "property",
+      "name": "IsTwoBend",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if the corner this CornerOptions object is associated with is a two or three bend corner."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "CornerOptions",
+      "params": [],
+      "summary": "Function that creates a copy of this CornerOptions object."
+    },
+    {
+      "kind": "property",
+      "name": "CornerReliefPlacement",
+      "return_type": "CornerReliefPlacementEnum",
+      "is_readonly": false,
+      "summary": "Defines the two bend relief placement to use for the associated sheet metal feature (valid only for round and square corners)."
+    }
+  ]
+}

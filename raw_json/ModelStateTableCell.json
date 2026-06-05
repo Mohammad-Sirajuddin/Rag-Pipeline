@@ -1,0 +1,51 @@
+{
+  "name": "ModelStateTableCell",
+  "kind": "interface",
+  "file": "ModelStateTableCell.cs",
+  "summary": "The ModelStateTableCell Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelStateTable",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Column",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the index of this cell within the parent ModelStatesTableColumn."
+    },
+    {
+      "kind": "property",
+      "name": "Row",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the index of this cell within the parent ModelStatesTableRow."
+    },
+    {
+      "kind": "property",
+      "name": "HasFormula",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether a formula(equation) was input into this cell via Excel."
+    },
+    {
+      "kind": "property",
+      "name": "IsValid",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the contents of this cell are valid or not."
+    },
+    {
+      "kind": "property",
+      "name": "Value",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the value of the cell."
+    }
+  ]
+}

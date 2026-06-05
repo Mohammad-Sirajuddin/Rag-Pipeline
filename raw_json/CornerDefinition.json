@@ -1,0 +1,86 @@
+{
+  "name": "CornerDefinition",
+  "kind": "interface",
+  "file": "CornerDefinition.cs",
+  "summary": "The CornerDefinition object represents all of the information that defines a corner feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "CornerFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent CornerFeature object of this CornerDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "GapWidth",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets the width of the gap of a sheet metal corner feature."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Gets the EdgeCollection object that specifies either the two edges that represent the two faces to create the seam between or the set of the create a ripped edge seam on."
+    },
+    {
+      "kind": "property",
+      "name": "IsRippedCorner",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets if this corner is a seam or ripped corner."
+    },
+    {
+      "kind": "property",
+      "name": "CornerType",
+      "return_type": "CornerTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets how the corner seam or miter is defined."
+    },
+    {
+      "kind": "property",
+      "name": "BendOptions",
+      "return_type": "BendOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the BendOptions object that defines the bend options for this bend feature."
+    },
+    {
+      "kind": "property",
+      "name": "CornerOptions",
+      "return_type": "CornerOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the CornerDefinition object that defines how the corners are modeled."
+    },
+    {
+      "kind": "property",
+      "name": "AlignedCornerExtension",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets how the corner is extened."
+    },
+    {
+      "kind": "property",
+      "name": "PercentOverlap",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that specifies the overlap as a percentage of the flange thickness."
+    },
+    {
+      "kind": "property",
+      "name": "CornerDefinitionType",
+      "return_type": "CornerDefinitionTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that specifies the geometry that is used to measure the corner seam or miter gap."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "CornerDefinition",
+      "params": [],
+      "summary": "Function that creates a copy of this CornerDefinition object."
+    }
+  ]
+}

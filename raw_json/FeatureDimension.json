@@ -1,0 +1,79 @@
+{
+  "name": "FeatureDimension",
+  "kind": "interface",
+  "file": "FeatureDimension.cs",
+  "summary": "A FeatureDimension object represents a dimension associated with a feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature object."
+    },
+    {
+      "kind": "property",
+      "name": "Parameter",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter associated with the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "TextPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the position of the dimension text."
+    },
+    {
+      "kind": "property",
+      "name": "AnchorPoints",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Gets the anchor points of dimension."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionType",
+      "return_type": "FeatureDimensionTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of dimension."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    }
+  ]
+}

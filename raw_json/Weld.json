@@ -1,0 +1,64 @@
+{
+  "name": "Weld",
+  "kind": "interface",
+  "file": "Weld.cs",
+  "summary": "The Weld object represents a weld within an assembly. The Weld object is a base class of the CosmeticWeld and WeldBead objects.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the name of the Weld."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainConsumedSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentFeaturesAndSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentWorkFeatures"
+        }
+      ],
+      "summary": "Method that deletes the weld. The arguments allow control over which dependent objects are also deleted."
+    },
+    {
+      "kind": "property",
+      "name": "SymbolAttachPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the coordinate where the weld symbol attached to the weld geometry."
+    },
+    {
+      "kind": "property",
+      "name": "SymbolBreakPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the coordinate where the weld symbol leader line break point is."
+    },
+    {
+      "kind": "property",
+      "name": "WeldInfo",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the weld description information as a String containing XML formatted data. For more information on XML formatting see More XML Weld Info..."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

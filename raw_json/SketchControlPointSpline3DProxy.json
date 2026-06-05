@@ -1,0 +1,241 @@
+{
+  "name": "SketchControlPointSpline3DProxy",
+  "kind": "interface",
+  "file": "SketchControlPointSpline3DProxy.cs",
+  "summary": "The proxy representation of a SketchControlPointSpline3D object. This represents a part SketchControlPointSpline3D object within an assembly.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the entity."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Constraints3D",
+      "return_type": "SketchConstraints3DEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns a collection of sketch constraints that are tied directly to this entity. This collection consists of geometric and bend constraints."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the sketch entity."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "HasReferenceComponent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the object was created as the result of a derived part."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "Reference",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this entity is a reference entity or not."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedEntity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the object this entity is dependent on. When sketch entities are created by projecting model edges or intersecting the model, the resulting entities are driven by the original model entities and cannot be modified. This property returns the model entity the sketch entity is dependent on. The Reference property indicates whether the sketch entity is driven by a model entity or not. If the sketch entity is not referencing a model entity, this property will return Nothing. This property can also return nothing even when the sketch entity is referencing a model entity in the case where the model entity has been consumed by some subsequent modeling operation."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceComponent",
+      "return_type": "ReferenceComponent",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceComponent that resulted in the creation of this feature."
+    },
+    {
+      "kind": "property",
+      "name": "Construction",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets / sets the Sketch3D Construction Property."
+    },
+    {
+      "kind": "property",
+      "name": "OwnedBy",
+      "return_type": "SketchEntities3DEnumerator",
+      "is_readonly": true,
+      "summary": "Property indicating entity or entities that own this object."
+    },
+    {
+      "kind": "property",
+      "name": "ConstraintStatus",
+      "return_type": "ConstraintStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the constraint status of the sketch entity, signifying whether it is fully constrained, over constrained, or under constrained."
+    },
+    {
+      "kind": "property",
+      "name": "AssociativeID",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_GeometryMoveableStatus",
+      "return_type": "GeometryMoveableStatusEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ControlPoint",
+      "return_type": "SketchPoint3D",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ControlPointCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the number of control points defining the control point spline."
+    },
+    {
+      "kind": "method",
+      "name": "get_ControlPolygonSide",
+      "return_type": "SketchLine3D",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToSpline",
+      "return_type": "SketchSpline3D",
+      "params": [],
+      "summary": "Method that inserts a new control point into the existing control point spline."
+    },
+    {
+      "kind": "property",
+      "name": "CurvatureDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies whether curvature information is displayed for the spline."
+    },
+    {
+      "kind": "property",
+      "name": "EndSketchPoint",
+      "return_type": "SketchPoint3D",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the sketch point that defines the position of the end of the spline."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "BSplineCurve",
+      "is_readonly": true,
+      "summary": "Read-only property that gets a BSplineCurve2d geometry object.&amp;nbsp;The object returned represents a 'snapshot' view of the current state of the spline."
+    },
+    {
+      "kind": "method",
+      "name": "InsertKnot",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "double",
+          "name": "Position"
+        }
+      ],
+      "summary": "Method that inserts a knot into the existing control point spline. The effect of this will be that the shape of the curve is maintained, but the control polygon will change shape and one additional point will be added."
+    },
+    {
+      "kind": "property",
+      "name": "IsClosed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the curve is closed."
+    },
+    {
+      "kind": "property",
+      "name": "Length",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the length of the entity in centimeters."
+    },
+    {
+      "kind": "property",
+      "name": "StartSketchPoint",
+      "return_type": "SketchPoint3D",
+      "is_readonly": true,
+      "summary": "Returns the sketch point that defines the position of the start of the spline."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "SketchControlPointSpline3D",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

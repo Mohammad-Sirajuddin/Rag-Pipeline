@@ -1,0 +1,193 @@
+{
+  "name": "FileDialog",
+  "kind": "interface",
+  "file": "FileDialog.cs",
+  "summary": "The FileDialog object represents the Inventor dialogs that are displayed when the user invokes the Place Component or Save As command. In the API, the FileDialog object provides the ability to use these same dialogs when a filename is needed from the user. It is very similar in concept to the Microsoft common file control.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "CancelError",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Generate error when user cancels dialog if true."
+    },
+    {
+      "kind": "property",
+      "name": "DialogTitle",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "The string displayed in the dialog's title bar."
+    },
+    {
+      "kind": "property",
+      "name": "FileName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "The selected filename.&amp;nbsp;Can be pre-set to initialize the selected filename in the dialog."
+    },
+    {
+      "kind": "property",
+      "name": "Filter",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "The filter used to limit the types of files displayed in the dialog."
+    },
+    {
+      "kind": "property",
+      "name": "FilterIndex",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "The index of the default filter in the filter string (first index is 1)."
+    },
+    {
+      "kind": "property",
+      "name": "InitialDirectory",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "The initial directory displayed in the file dialog.&amp;nbsp;This can also be set with the filename property."
+    },
+    {
+      "kind": "method",
+      "name": "ShowSave",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that displays the Save As dialog. If the user selects an existing file a warning message is displayed notifying them that the file already exists and the file will be overwritten if they continue. The use of this method does not actually perform a save but only returns the filename the user has specified through the dialog."
+    },
+    {
+      "kind": "method",
+      "name": "ShowOpen",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that displays the open dialog. The existence of the specified file is checked for by the dialog, so only valid filenames will be returned. This does not actually open the file but only returns the filename the user has specified through the dialog."
+    },
+    {
+      "kind": "method",
+      "name": "SetHelpContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "int",
+          "name": "Context"
+        }
+      ],
+      "summary": "Method that sets the HTML Help Context to display when the help button is pressed in the FileDialog."
+    },
+    {
+      "kind": "method",
+      "name": "SetHelpTopic",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TopicName"
+        }
+      ],
+      "summary": "Method that sets the HTML Help Topic to display when the help button is pressed in the FileDialog."
+    },
+    {
+      "kind": "property",
+      "name": "SuppressResolutionWarnings",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies whether or not to warn that a file is being saved outside of a project resolvable location."
+    },
+    {
+      "kind": "property",
+      "name": "OptionsEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the 'Options' button on the dialog is enabled. If the button is enabled and the user clicks it, the OnOptions event is fired."
+    },
+    {
+      "kind": "property",
+      "name": "FileDialogEvents",
+      "return_type": "FileDialogEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the FileDialogEvents object."
+    },
+    {
+      "kind": "property",
+      "name": "MultiSelectEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the 'Open' dialog should allow the selection of multiple files.&amp;nbsp;If multiple files are selected by the user, the FileName property returns a string containing all selected file names delimited by a vertical bar ('|')."
+    },
+    {
+      "kind": "property",
+      "name": "InsertMode",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the FileDialog is being used for inserting a file (as opposed to opening one). If set to True, the OnFileInsertDialog event is fired by the ShowOpen method; if set to False, the OnFileOpenDialog event is fired. This defaults to True when a FileDialog is created."
+    },
+    {
+      "kind": "property",
+      "name": "OptionValues",
+      "return_type": "NameValueMap",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the settings the user specified in the options dialog when a file type known to Inventor was selected. This includes the standard Inventor types (.ipt, .iam, .idw, etc.) and also any files types supported by any translator add-ins. In the case where it’s an unknown type (i.e. .txt, .xml), or if no options were specified this property will return Nothing. The NameValueMap that’s returned can be used directly as the NameValueMap for the corresponding translator add-in."
+    },
+    {
+      "kind": "property",
+      "name": "ShowQuickLaunch",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the quick launch controls on the dialog are visible or not. When the dialog is in insert mode the quick launch controls will be always hidden, so to show the quick launch controls the InsertMode should be set to False also."
+    },
+    {
+      "kind": "property",
+      "name": "EnableSkipAllUnresolvedFilesOption",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "EnableLODRepresentationOption",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DesignViewAssociative",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ShowExistingDesignViewsOnlyInDropdown",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ShowExistingLevelOfDetailsOnlyInDropdown",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "name": "iPartTableRow",
+  "kind": "interface",
+  "file": "iPartTableRow.cs",
+  "summary": "The iPartTableRow object represents a row in the iPart factory table.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "iPartTableCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "iPartFactory",
+      "is_readonly": true,
+      "summary": "Property that returns the parent iPartFactory object."
+    },
+    {
+      "kind": "property",
+      "name": "PartIdentifier",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PartName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets the filename corresponding to this row in the iPart table."
+    },
+    {
+      "kind": "property",
+      "name": "Index",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the index of this row within the iPart factory table."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PartNameModifiable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the name of the document corresponding to this member can be modified. This property also returns False if the corresponding cell in Excel contains a formula."
+    },
+    {
+      "kind": "property",
+      "name": "IsPartNameBasedOnMemberName",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the member's filename is based on the member name or an explicitly set filename."
+    },
+    {
+      "kind": "property",
+      "name": "MemberName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the member name corresponding to this row in the iPart table."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this row in the factory."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "iPartTableRow",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "NewMemberName"
+        }
+      ],
+      "summary": "Method that creates a new row with all values equal to the original row."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    }
+  ]
+}

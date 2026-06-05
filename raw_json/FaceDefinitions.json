@@ -1,0 +1,52 @@
+{
+  "name": "FaceDefinitions",
+  "kind": "interface",
+  "file": "FaceDefinitions.cs",
+  "summary": "The FaceDefinitions collection provides access to exisitng FaceDefinition objects and allows creation of new FaceDefinition objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "FaceDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "FaceDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SurfaceGeometry"
+        },
+        {
+          "type": "bool",
+          "name": "IsParamReversed"
+        }
+      ],
+      "summary": "Method that creates a new FaceDefinition within the associated SurfaceBodyDefinition."
+    }
+  ]
+}

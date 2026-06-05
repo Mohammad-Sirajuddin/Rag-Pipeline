@@ -1,0 +1,68 @@
+{
+  "name": "ReferencedOLEFileDescriptors",
+  "kind": "interface",
+  "file": "ReferencedOLEFileDescriptors.cs",
+  "summary": "The ReferencedOLEFileDescriptors collection object contains information about all linked and embedded files within a document. Embeddings are not accessible in Apprentice.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ReferencedOLEFileDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ReferencedOLEFileDescriptor",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "OLEDocumentTypeEnum",
+          "name": "Type"
+        }
+      ],
+      "summary": "Method that creates a new ReferencedOLEFileDescriptor by linking/embedding a file. The newly created ReferencedOLEFileDescriptor is returned."
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemByName",
+      "return_type": "ReferencedOLEFileDescriptor",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

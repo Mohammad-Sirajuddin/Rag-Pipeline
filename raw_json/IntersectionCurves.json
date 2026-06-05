@@ -1,0 +1,56 @@
+{
+  "name": "IntersectionCurves",
+  "kind": "interface",
+  "file": "IntersectionCurves.cs",
+  "summary": "The IntersectionCurves object provides access to all the intersection curve results in a 3D sketch and supports the ability to create new intersection curves.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "IntersectionCurve",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "IntersectionCurve",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": "Creates a new intersection curve."
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "name": "AssemblyJointDefinition",
+  "kind": "interface",
+  "file": "AssemblyJointDefinition.cs",
+  "summary": "The AssemblyJointDefinition is not an assembly joint but is an object that contains all of the information that defines an assembly joint. It is used to create new joints and to edit existing joints.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "JointType",
+      "return_type": "AssemblyJointTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of AssemblyJoint."
+    },
+    {
+      "kind": "property",
+      "name": "OriginOne",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the first origin associated with the assembly joint object."
+    },
+    {
+      "kind": "property",
+      "name": "OriginTwo",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the second origin associated with the assembly joint object."
+    },
+    {
+      "kind": "property",
+      "name": "FlipOriginDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether flip the origin direction defined by OriginOne."
+    },
+    {
+      "kind": "property",
+      "name": "FlipAlignmentDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether flip the alignment direction defined by AlignmentOne."
+    },
+    {
+      "kind": "property",
+      "name": "Gap",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the translation between the first and second origins along the Z-axis."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyJoint",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent AssemblyJoint object. This returns Nothing when the AssemblyJointDefinition is not associated with an AssemblyJoint object."
+    },
+    {
+      "kind": "property",
+      "name": "LinearPosition",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the linear position of the first occurrence relative to the second occurrence that the assembly joint object."
+    },
+    {
+      "kind": "property",
+      "name": "HasLinearPositionEndLimit",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that indicates if the assembly joint has linear position end limit that the linear position value should not exceed to be valid."
+    },
+    {
+      "kind": "property",
+      "name": "HasLinearPositionStartLimit",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that indicates if the assembly joint has linear position start limit that the linear position value should not be less than it to be valid."
+    },
+    {
+      "kind": "property",
+      "name": "LinearPositionEndLimit",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the linear position end limit for the assembly joint object."
+    },
+    {
+      "kind": "property",
+      "name": "LinearPositionStartLimit",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the linear position start limit for the assembly joint object."
+    },
+    {
+      "kind": "property",
+      "name": "AngularPosition",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the angular position around the origin direction of the first occurrence the assembly joint object is between with."
+    },
+    {
+      "kind": "property",
+      "name": "HasAngularPositionLimits",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that indicates if the assembly joint has angular position start and end limits that the angular position value should not exceed to be valid."
+    },
+    {
+      "kind": "property",
+      "name": "AngularPositionEndLimit",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the angular position end limit for the assembly joint object."
+    },
+    {
+      "kind": "property",
+      "name": "AngularPositionStartLimit",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the angular position start limit for the assembly joint object."
+    },
+    {
+      "kind": "property",
+      "name": "AlignmentOne",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the geometry object that defines the first alignment for the assembly joint."
+    },
+    {
+      "kind": "property",
+      "name": "AlignmentTwo",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the geometry object that defines the alignment for the second component."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "AssemblyJointDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this AssemblyJointDefinition object. The new AssemblyJointDefinition is independent of any assembly joint. It can be edited and used as input to edit an existing joint or to create a new assembly joint."
+    },
+    {
+      "kind": "property",
+      "name": "OriginOneDefinitionType",
+      "return_type": "AssemblyJointOriginDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the definition type of the first joint origin."
+    },
+    {
+      "kind": "property",
+      "name": "OriginOneXOffset",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the offset of the OriginOne along origin X-axis direction. This returns Empty if the OriginOneDefinitonType is not equal to kOffsetOriginDefinitionType."
+    },
+    {
+      "kind": "property",
+      "name": "OriginOneXOffsetReferencedGeometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the referenced geometry that used to define the offset of the OriginOne along X-axis direction. This returns Nothing if the offset is not referencing any geometry."
+    },
+    {
+      "kind": "property",
+      "name": "OriginOneYOffset",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the offset of the OriginOne along origin Y-axis direction. This returns Empty if the OriginOneDefinitonType is not equal to kOffsetOriginDefinitionType."
+    },
+    {
+      "kind": "property",
+      "name": "OriginOneYOffsetReferencedGeometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the referenced geometry that used to define the offset of the OriginOne along Y-axis direction. This returns Nothing if the offset is not referencing any geometry."
+    },
+    {
+      "kind": "property",
+      "name": "OriginOneReferencedFaces",
+      "return_type": "FaceCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the two referenced planar faces to define the projecting plane for OriginOne. This returns Nothing if the OriginOneDefinitonType is not equal to kBetweenTwoFacesOriginDefinitionType."
+    },
+    {
+      "kind": "method",
+      "name": "SetOriginOneAsInfer",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets assembly joint origin as infer origin for OriginOne."
+    },
+    {
+      "kind": "method",
+      "name": "SetOriginOneAsOffset",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "XOffset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "YOffset"
+        }
+      ],
+      "summary": "Method that sets assembly joint origin as offset origin for OriginOne."
+    },
+    {
+      "kind": "method",
+      "name": "SetOriginOneAsBetweenTwoFaces",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "ReferencedFaces"
+        }
+      ],
+      "summary": "Method that sets assembly joint origin as between two faces origin for OriginOne."
+    },
+    {
+      "kind": "property",
+      "name": "OriginTwoDefinitionType",
+      "return_type": "AssemblyJointOriginDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the definition type of the second joint origin."
+    },
+    {
+      "kind": "property",
+      "name": "OriginTwoXOffset",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the offset of the OriginTwo along origin X-axis direction. This returns Empty if the OriginTwoDefinitonType is not equal to kOffsetOriginDefinitionType."
+    },
+    {
+      "kind": "property",
+      "name": "OriginTwoXOffsetReferencedGeometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the referenced geometry that used to define the offset of the OriginTwo along X-axis direction. This returns Nothing if the offset is not referencing any geometry."
+    },
+    {
+      "kind": "property",
+      "name": "OriginTwoYOffset",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the offset of the OriginTwo along origin Y-axis direction. This returns Empty if the OriginTwoDefinitonType is not equal to kOffsetOriginDefinitionType."
+    },
+    {
+      "kind": "property",
+      "name": "OriginTwoYOffsetReferencedGeometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the referenced geometry that used to define the offset of the OriginTwo along Y-axis direction. This returns Nothing if the offset is not referencing any geometry."
+    },
+    {
+      "kind": "property",
+      "name": "OriginTwoReferencedFaces",
+      "return_type": "FaceCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the two referenced planar faces to define the projecting plane for OriginTwo. This returns Nothing if the OriginTwoDefinitonType is not equal to kBetweenTwoFacesOriginDefinitionType."
+    },
+    {
+      "kind": "method",
+      "name": "SetOriginTwoAsInfer",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets assembly joint origin as infer origin for OriginTwo."
+    },
+    {
+      "kind": "method",
+      "name": "SetOriginTwoAsOffset",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "XOffset"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "YOffset"
+        }
+      ],
+      "summary": "Method that sets assembly joint origin as offset origin for OriginTwo."
+    },
+    {
+      "kind": "method",
+      "name": "SetOriginTwoAsBetweenTwoFaces",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FaceCollection",
+          "name": "ReferencedFaces"
+        }
+      ],
+      "summary": "Method that sets assembly joint origin as between two faces origin for OriginTwo."
+    }
+  ]
+}

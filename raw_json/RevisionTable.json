@@ -1,0 +1,311 @@
+{
+  "name": "RevisionTable",
+  "kind": "interface",
+  "file": "RevisionTable.cs",
+  "summary": "This object represent a revision table.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object of this RevisionTable."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the title of the RevisionTable."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets/Sets the position of the RevisionTable on the sheet."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the RevisionTable."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionTableColumns",
+      "return_type": "RevisionTableColumns",
+      "is_readonly": true,
+      "summary": "Property that returns the RevisionTableColumns collection object."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionTableRows",
+      "return_type": "RevisionTableRows",
+      "is_readonly": true,
+      "summary": "Property that returns the RevisionTableRows collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer used by the revision table."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "RevisionTableStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the style associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "IsSheetScope",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the scope of the revision table is the entire drawing or the parent sheet."
+    },
+    {
+      "kind": "property",
+      "name": "ColumnHeaderTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the column titles (headers)."
+    },
+    {
+      "kind": "property",
+      "name": "DataTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the contents of the revision table."
+    },
+    {
+      "kind": "method",
+      "name": "Export",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "FileFormatEnum",
+          "name": "FileFormat"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Saves the revision table to an external file."
+    },
+    {
+      "kind": "property",
+      "name": "HeadingGap",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the heading gap."
+    },
+    {
+      "kind": "property",
+      "name": "HeadingPlacement",
+      "return_type": "HeadingPlacementEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the location of the heading."
+    },
+    {
+      "kind": "property",
+      "name": "MaximumRows",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the maximum number of rows per section."
+    },
+    {
+      "kind": "property",
+      "name": "NumberOfSections",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of columns to wrap."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the absolute rotation angle of the revision table in radians."
+    },
+    {
+      "kind": "property",
+      "name": "RowGap",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the row gap."
+    },
+    {
+      "kind": "property",
+      "name": "RowLineSpacing",
+      "return_type": "LineSpacingEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the spacing between the rows."
+    },
+    {
+      "kind": "property",
+      "name": "ShowTitle",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to show the title of the revision table."
+    },
+    {
+      "kind": "method",
+      "name": "Sort",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PrimaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "PrimaryColumnAscending"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "SecondaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "SecondaryColumnAscending"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TertiaryColumnTitle"
+        },
+        {
+          "type": "bool",
+          "name": "TertiaryColumnAscending"
+        }
+      ],
+      "summary": "Changes the sort order of rows in the revision table."
+    },
+    {
+      "kind": "property",
+      "name": "TableDirection",
+      "return_type": "TableDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the direction of the table."
+    },
+    {
+      "kind": "property",
+      "name": "TitleTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the title of the revision table."
+    },
+    {
+      "kind": "property",
+      "name": "WrapAutomatically",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to split the table equally."
+    },
+    {
+      "kind": "property",
+      "name": "WrapLeft",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the sections of the revision table are moved to the left or right when the number of rows increase."
+    },
+    {
+      "kind": "property",
+      "name": "UpdatePropertyToRevisionNumber",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether any edits made to the revision number cell in the active row are written back to either the Revision Number iProperty or sheet revision property (depending on the revision table scope)."
+    },
+    {
+      "kind": "method",
+      "name": "CopyTo",
+      "return_type": "RevisionTable",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Sheet",
+          "name": "TargetSheet"
+        }
+      ],
+      "summary": "Copies the revision table to another sheet, sheet scope revision tables may not be copied."
+    }
+  ]
+}

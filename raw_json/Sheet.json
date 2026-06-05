@@ -1,0 +1,685 @@
+{
+  "name": "Sheet",
+  "kind": "interface",
+  "file": "Sheet.cs",
+  "summary": "The Sheet object represents a sheet in a drawing document. See here for an overview on drawing views.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets or sets the user-friendly name of the Sheet."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Revision",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets or sets the revision number of the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "DrawingViews",
+      "return_type": "DrawingViews",
+      "is_readonly": true,
+      "summary": "Property that returns the collection object. This provides access to the existing drawing views on the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "DataIO",
+      "return_type": "DataIO",
+      "is_readonly": true,
+      "summary": "Property that returns a DataIO object. The DataIO object can be used to write out the sheet data in various formats. The Sheet currently only supports"
+    },
+    {
+      "kind": "property",
+      "name": "Size",
+      "return_type": "DrawingSheetSizeEnum",
+      "is_readonly": false,
+      "summary": "Gets or sets the size of the Sheet as value in an enumeration of standard sheet sizes."
+    },
+    {
+      "kind": "property",
+      "name": "Orientation",
+      "return_type": "PageOrientationTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets or sets the orientation of the sheet as it is viewed or printed."
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets or sets the height of the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets or sets the width of the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "Status",
+      "return_type": "DrawingSheetStatusBits",
+      "is_readonly": true,
+      "summary": "Property that returns the current status of the sheet and its contents. If the value is equal to kUpToDateDrawingSheet then the drawing sheet is up to date. Any other value means some portion of the sheet is out of date. The returned value can contain status information about several things about the sheet. You can use bitwise operators to determine the status for a particular item. For example the following can be used to see if the precise display for views on sheet are up to date. If (oSheet.Status And kProcessingPreciseDisplayDrawingSheet) = kProcessingPreciseDisplayDrawingSheet Then MsgBox \"Processing precise display.\" End If This is useful when an operation requires the sheet to be up to date. For example, when plotting the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "Sketches",
+      "return_type": "DrawingSketches",
+      "is_readonly": true,
+      "summary": "Property that returns the DrawingSketches collection object for the sheet. This object provides access to all of the sketches that have been created on the sheet and provides functionality to create new sketches."
+    },
+    {
+      "kind": "property",
+      "name": "PartsLists",
+      "return_type": "PartsLists",
+      "is_readonly": true,
+      "summary": "Property that returns the PartsLists collection object associated with this sheet. This provides access to the existing parts lists on the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "Balloons",
+      "return_type": "Balloons",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of on this sheet."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes this sheet to become the active sheet."
+    },
+    {
+      "kind": "property",
+      "name": "ExcludeFromCount",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets or sets whether to exclude the sheet in the count of sheets in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "ExcludeFromPrinting",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets or sets whether to exclude the sheet when printing the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "TitleBlock",
+      "return_type": "TitleBlock",
+      "is_readonly": true,
+      "summary": "Property that returns the TitleBlock object associated with the sheet. This property will return Nothing in the case where the sheet doesn't have a title block."
+    },
+    {
+      "kind": "method",
+      "name": "AddTitleBlock",
+      "return_type": "TitleBlock",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TitleBlockDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TitleBlockLocation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PromptStrings"
+        }
+      ],
+      "summary": "Method that adds the specified title block definition to the sheet. Since a sheet can only have one title block at a time, calling this method will remove the existing title block."
+    },
+    {
+      "kind": "property",
+      "name": "Border",
+      "return_type": "Border",
+      "is_readonly": true,
+      "summary": "Property that returns the Border or DefaultBorder object associated with the sheet. This property will return Nothing in the case where the sheet doesn't have a border."
+    },
+    {
+      "kind": "property",
+      "name": "CustomTables",
+      "return_type": "CustomTables",
+      "is_readonly": true,
+      "summary": "Property that returns the CustomTables collection object for this sheet."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionTables",
+      "return_type": "RevisionTables",
+      "is_readonly": true,
+      "summary": "Property that returns the RevisionTables collection object."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTables",
+      "return_type": "HoleTables",
+      "is_readonly": true,
+      "summary": "Property that returns the HoleTables collection object."
+    },
+    {
+      "kind": "property",
+      "name": "DrawingNotes",
+      "return_type": "DrawingNotes",
+      "is_readonly": true,
+      "summary": "Property that returns the DrawingNotes collection object consisting of all drawing notes."
+    },
+    {
+      "kind": "method",
+      "name": "AddBorder",
+      "return_type": "Border",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BorderDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PromptStrings"
+        }
+      ],
+      "summary": "Method that adds the specified border definition to the sheet. This method will fail in the case where a border instance already exists on the sheet. In this case, use the Delete method of the Border object to remove the existing one first."
+    },
+    {
+      "kind": "method",
+      "name": "AddDefaultBorder",
+      "return_type": "DefaultBorder",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "HorizontalZoneCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "HorizontalZoneLabelMode"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "VerticalZoneCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "VerticalZoneLabelMode"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LabelFromBottomRight"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DelimitByLines"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Centermarks"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TopMargin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BottomMargin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LeftMargin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RightMargin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextStyle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TextLayer"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LineLayer"
+        }
+      ],
+      "summary": "Method that adds an instance of the default border to the sheet. This method is the equivalent of inserting the 'Default Border' border. A border created using the default border is created 'on the fly' by Autodesk Inventor using the supplied input. It is not based on an existing border definition."
+    },
+    {
+      "kind": "property",
+      "name": "SketchedSymbols",
+      "return_type": "SketchedSymbols",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchedSymbols collection object. This object provides access to all sketched symbols on a sheet."
+    },
+    {
+      "kind": "property",
+      "name": "AutoCADBlocks",
+      "return_type": "AutoCADBlocks",
+      "is_readonly": true,
+      "summary": "Property that returns the AutoCADBlocks collection object. This object provides access to all instances of AutoCAD blocks on a sheet. This property returns Nothing for sheets on an Inventor IDW document."
+    },
+    {
+      "kind": "property",
+      "name": "ClientViews",
+      "return_type": "ClientViews",
+      "is_readonly": true,
+      "summary": "Property that returns the collection for the drawing sheet."
+    },
+    {
+      "kind": "method",
+      "name": "CopyTo",
+      "return_type": "Sheet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_DrawingDocument",
+          "name": "TargetDocument"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainDependentViews"
+        }
+      ],
+      "summary": "Method that deletes this sheet."
+    },
+    {
+      "kind": "property",
+      "name": "ClientGraphicsCollection",
+      "return_type": "ClientGraphicsCollection",
+      "is_readonly": true,
+      "summary": "Gets the ClientGraphicsCollection object."
+    },
+    {
+      "kind": "property",
+      "name": "GraphicsDataSetsCollection",
+      "return_type": "GraphicsDataSetsCollection",
+      "is_readonly": true,
+      "summary": "Gets the GraphicsDataSetsCollection object."
+    },
+    {
+      "kind": "property",
+      "name": "IsModelSpaceSheet",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this is a model space sheet created automatically when opening (rather than importing) AutoCAD dwg files."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureControlFrames",
+      "return_type": "FeatureControlFrames",
+      "is_readonly": true,
+      "summary": "Property that returns the FeatureControlFrames collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceTextureSymbols",
+      "return_type": "SurfaceTextureSymbols",
+      "is_readonly": true,
+      "summary": "Property that returns the SurfaceTextureSymbols collection object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "DrawingDimensions",
+      "return_type": "DrawingDimensions",
+      "is_readonly": true,
+      "summary": "Property that returns the DrawingDimensions collection object. This object provides access to all of the dimensions on the sheet."
+    },
+    {
+      "kind": "method",
+      "name": "CreateGeometryIntent",
+      "return_type": "GeometryIntent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Geometry"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Intent"
+        }
+      ],
+      "summary": "Method that creates a GeometryIntent object for use in various annotation and view creations."
+    },
+    {
+      "kind": "property",
+      "name": "Centermarks",
+      "return_type": "Centermarks",
+      "is_readonly": true,
+      "summary": "Property that returns the Centermarks collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Centerlines",
+      "return_type": "Centerlines",
+      "is_readonly": true,
+      "summary": "Property that returns the Centerlines collection object."
+    },
+    {
+      "kind": "method",
+      "name": "FindUsingPoint",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointOnSheet"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityTolerance"
+        }
+      ],
+      "summary": "Method that finds drawing curve segments, entities on a sheet sketch, centerlines and centermarks that the given point lies on."
+    },
+    {
+      "kind": "method",
+      "name": "Update",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates the sheet."
+    },
+    {
+      "kind": "method",
+      "name": "ChangeLayer",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Objects"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Layer",
+          "name": "Layer"
+        }
+      ],
+      "summary": "Method that changes the associated layer for all the input objects."
+    },
+    {
+      "kind": "property",
+      "name": "TextPropertySource",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the text property source model. This is the name of a drawing view."
+    },
+    {
+      "kind": "property",
+      "name": "WeldingSymbols",
+      "return_type": "DrawingWeldingSymbols",
+      "is_readonly": true,
+      "summary": "Get the DrawingWeldingSymbols collection object."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionClouds",
+      "return_type": "RevisionClouds",
+      "is_readonly": true,
+      "summary": "Get the RevisionClouds collection object."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeSymbols",
+      "return_type": "EdgeSymbols",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the collection of edge symbols on this sheet."
+    },
+    {
+      "kind": "method",
+      "name": "_SelectByONK",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ObjectNameKey"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

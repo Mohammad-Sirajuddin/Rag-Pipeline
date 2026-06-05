@@ -1,0 +1,79 @@
+{
+  "name": "ColorAssetValue",
+  "kind": "interface",
+  "file": "ColorAssetValue.cs",
+  "summary": "The ColorAssetValue object represents an asset value that consists of a color. The Value property will return and must be set with a Color object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Asset",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent Asset object."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of this value as seen in the Material or Appearance Browser. This can change based on the current Inventor language."
+    },
+    {
+      "kind": "property",
+      "name": "IsReadOnly",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the boolean flag that indicates if this asset value is read-only. If True any attempted edits will fail."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the key name of the value. This name will remain constant for all languages and is the name used as input to the Item property or the Asset object."
+    },
+    {
+      "kind": "property",
+      "name": "ValueType",
+      "return_type": "AssetValueTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the data type that the Value property for this AssetValue object will return."
+    },
+    {
+      "kind": "property",
+      "name": "ConnectedTexture",
+      "return_type": "AssetTexture",
+      "is_readonly": true,
+      "summary": "Gets the associated texture, if one exists. The HasConnectedTexture property controls if there is an associated texture or not. If the library is writable you can edit the texture. If not texture exists, this property will return Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "HasConnectedTexture",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that indicates if the color has been overridden using a texture.&amp;nbsp;Setting this property to False will remove the texture so that a basic color is used.&amp;nbsp;Setting this property to True will connect a texture to this color which you can then edit to create the desired texture."
+    },
+    {
+      "kind": "property",
+      "name": "Value",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets this asset value. The value of this property should be ignored if the HasConnectedTexture property is ture. Setting this will remove any associated texture, if there is one."
+    },
+    {
+      "kind": "property",
+      "name": "HasMultipleValues",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the boolean flag that indicates if this value has multiple values or not."
+    },
+    {
+      "kind": "property",
+      "name": "Values",
+      "return_type": "Color[]",
+      "is_readonly": false,
+      "summary": "Gets and sets the values associated with this asset value. HasMultipleValues property indicates if this property will be returning more than one value."
+    }
+  ]
+}

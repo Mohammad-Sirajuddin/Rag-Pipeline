@@ -1,0 +1,39 @@
+{
+  "name": "ProjectedCuts",
+  "kind": "interface",
+  "file": "ProjectedCuts.cs",
+  "summary": "The ProjectedCuts object provides access to all of the projected cut edges on the sketch.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ProjectedCut",
+      "params": [],
+      "summary": "Method that adds projected cut edges by intersecting the model with the sketch plane and creating the resulting sketch entities. This method performs the same function as the Project Cut Edges command."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ProjectedCut",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

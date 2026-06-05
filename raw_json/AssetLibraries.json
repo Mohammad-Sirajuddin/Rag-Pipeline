@@ -1,0 +1,92 @@
+{
+  "name": "AssetLibraries",
+  "kind": "interface",
+  "file": "AssetLibraries.cs",
+  "summary": "The AssetLibraries collection object provides access to the various asset libraries and also supports opening and migrating existing libraries, and creating new libraries. A library can contain both appearance and physical material assets.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AssetLibrary",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "AssetLibrary",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that creates a new asset library. The newly created AssetLibrary object is returned. The library can contain both appearance and material assets."
+    },
+    {
+      "kind": "method",
+      "name": "Open",
+      "return_type": "AssetLibrary",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that open an existing asset library. The opened AssetLibrary object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "MigrateInventorStyle",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InventorLibraryPath"
+        },
+        {
+          "type": "bool",
+          "name": "ImportMaterialStyles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetLibrary"
+        }
+      ],
+      "summary": "Method that migrates existing inventor color and material styles into an existing or new library."
+    }
+  ]
+}

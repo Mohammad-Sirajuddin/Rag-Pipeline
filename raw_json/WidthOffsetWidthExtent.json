@@ -1,0 +1,51 @@
+{
+  "name": "WidthOffsetWidthExtent",
+  "kind": "interface",
+  "file": "WidthOffsetWidthExtent.cs",
+  "summary": "The WidthOffsetWidthExtent is used by sheet metal features when the position of a width defined feature is relative to another entity.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Edge",
+      "return_type": "Edge",
+      "is_readonly": true,
+      "summary": "Property that gets the Edge object that the width is defined relative to."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the width of the flange."
+    },
+    {
+      "kind": "property",
+      "name": "OffsetDistance",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the distance of the flange from the offset entity."
+    },
+    {
+      "kind": "property",
+      "name": "OffsetEntity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that gets and sets the entity the width is measured relative to."
+    },
+    {
+      "kind": "property",
+      "name": "PositiveDirection",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies the side of the offset entity the flange is on."
+    }
+  ]
+}

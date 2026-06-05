@@ -1,0 +1,65 @@
+{
+  "name": "PublicationTweak",
+  "kind": "interface",
+  "file": "PublicationTweak.cs",
+  "summary": "PublicationTweak object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Deletes the publication tweak."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "PublicationTweakDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the PublicationTweakDefinition object associated with this publication tweak object."
+    },
+    {
+      "kind": "property",
+      "name": "TrailSegments",
+      "return_type": "PublicationTrailSegmentsEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationTrailSegmentsEnumerator collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Paths",
+      "return_type": "PublicationTweakPaths",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationTweakPaths collection object."
+    }
+  ]
+}

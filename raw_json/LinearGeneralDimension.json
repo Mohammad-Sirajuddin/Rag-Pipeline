@@ -1,0 +1,407 @@
+{
+  "name": "LinearGeneralDimension",
+  "kind": "interface",
+  "file": "LinearGeneralDimension.cs",
+  "summary": "The LinearGeneralDimension object represents a linear general dimension placed on a sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sheet of the object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "HideValue",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the HideValue setting."
+    },
+    {
+      "kind": "property",
+      "name": "ModelValue",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that gets the dimension value as defined in the model or as measured in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideModelValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the NominalValue setting."
+    },
+    {
+      "kind": "property",
+      "name": "ModelValueOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the model value is overridden for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Precision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the Precision setting."
+    },
+    {
+      "kind": "property",
+      "name": "Text",
+      "return_type": "DimensionText",
+      "is_readonly": false,
+      "summary": "Gets and sets the DimensionText setting."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "Tolerance",
+      "is_readonly": true,
+      "summary": "Property that returns the Tolerance object associated with this dimension."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the DrawingDimension."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer applied to this dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Attached",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this dimension is attached to anything. If not, it is considered orphaned and can be removed."
+    },
+    {
+      "kind": "property",
+      "name": "TolerancePrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the precision of the tolerance text for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionLine",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the dimension line geometry of the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "IsInspectionDimension",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this is an inspection dimension."
+    },
+    {
+      "kind": "method",
+      "name": "GetInspectionDimensionData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "InspectionDimensionShapeEnum",
+          "name": "Shape"
+        },
+        {
+          "type": "string",
+          "name": "Label"
+        },
+        {
+          "type": "string",
+          "name": "Rate"
+        }
+      ],
+      "summary": "Method that returns the data associated with an inspection dimension. This method returns an error if the IsInspectionDimension property returns False."
+    },
+    {
+      "kind": "method",
+      "name": "SetInspectionDimensionData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "InspectionDimensionShapeEnum",
+          "name": "Shape"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Label"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Rate"
+        }
+      ],
+      "summary": "Method that sets the data associated with an inspection dimension. This method automatically sets the IsInspectionDimension property to True, if it isn't already."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadsInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the ArrowheadsInside setting."
+    },
+    {
+      "kind": "property",
+      "name": "FirstArrowheadInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the first arrowhead is inside or outside."
+    },
+    {
+      "kind": "method",
+      "name": "PromoteToSketch",
+      "return_type": "DimensionConstraint",
+      "params": [],
+      "summary": "Method that copies the dimension to the underlying sketch. This method only works for dimensions associated with a draft view."
+    },
+    {
+      "kind": "property",
+      "name": "Retrieved",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates whether the dimension was created as a result of retrieving it either from the model or a drawing view sketch. If True, the RetrievedFrom property returns the object that the dimension was retrieved from."
+    },
+    {
+      "kind": "property",
+      "name": "SecondArrowheadInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the second arrowhead is inside or outside."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the DimensionStyle associated with the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "_ShowLeader",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RetrievedFrom",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the object that this dimension was retrieved from. Possible return objects include all sketch constraint objects that derive from DimensionConstraint and their proxies, FeatureDimension and FeatureDimensionProxy. The property returns Nothing if the Retrieved property returns False."
+    },
+    {
+      "kind": "property",
+      "name": "GeneralDimensionType",
+      "return_type": "GeneralDimensionTypeEnum",
+      "is_readonly": true,
+      "summary": "Returns an enum indicating the type of general dimension."
+    },
+    {
+      "kind": "property",
+      "name": "FirstArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of the first arrowhead."
+    },
+    {
+      "kind": "property",
+      "name": "SecondArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of the second arrowhead."
+    },
+    {
+      "kind": "method",
+      "name": "ShowAllExtensionLines",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that un-hides all the extension lines associated with this dimension. If there are no hidden extension lines associated with this dimension, this method does nothing and returns a success."
+    },
+    {
+      "kind": "property",
+      "name": "IntentOne",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets the sets first geometry associated with the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "IntentTwo",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets the sets second geometry associated with the dimension. This may return Nothing in some cases where a single geometry was used for the dimension creation."
+    },
+    {
+      "kind": "property",
+      "name": "IntentThree",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets the sets the third geometry associated with the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionType",
+      "return_type": "DimensionTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the dimension type. Possible values are kAlignedDimensionType, kHorizontalDimensionType, kVerticalDimensionType, kArcLengthDimensionType, kSymmetricDimensionType and kDiametricDimensionType."
+    },
+    {
+      "kind": "property",
+      "name": "ShowLeader",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display a leader line for the dimension text."
+    },
+    {
+      "kind": "property",
+      "name": "ExtensionLineOne",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the first extension line of the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "ExtensionLineTwo",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the second extension line of the dimension."
+    },
+    {
+      "kind": "method",
+      "name": "CenterText",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that centers the dimension text on the dimension line."
+    },
+    {
+      "kind": "property",
+      "name": "BaselineDimensionSet",
+      "return_type": "BaselineDimensionSet",
+      "is_readonly": true,
+      "summary": "Property that returns the BaselineDimensionSet that owns this dimension."
+    },
+    {
+      "kind": "property",
+      "name": "IsBaselineSetMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this dimension is a member of a baseline dimension set. If this property returns True, the BaselineDimensionSet object is returned by the BaselineDimensionSet property."
+    },
+    {
+      "kind": "property",
+      "name": "ExtensionLineOneVisible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the first extension line is visible."
+    },
+    {
+      "kind": "property",
+      "name": "ExtensionLineTwoVisible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the second extension line is visible."
+    },
+    {
+      "kind": "property",
+      "name": "FullDimensionLine",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the full dimension line should be displayed for linear diametric dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "ChainDimensionSet",
+      "return_type": "ChainDimensionSet",
+      "is_readonly": true,
+      "summary": "Property that returns the ChainDimensionSet that owns this dimension. This property returns nothing if this dimension is not a chain dimension set member. This can be checked using the IsChainSetMember property."
+    },
+    {
+      "kind": "property",
+      "name": "IsChainSetMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this dimension is a member of a chain dimension set. If this property returns True, the ChainDimensionSet object is returned by the ChainDimensionSet property."
+    },
+    {
+      "kind": "property",
+      "name": "HideSecondArrowhead",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether hide the second arrowhead of the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "SecondArrowheadPosition",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the second arrowhead."
+    },
+    {
+      "kind": "property",
+      "name": "VirtualArcPosition",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets and sets the geometry that defines the position of the virtual arc."
+    },
+    {
+      "kind": "property",
+      "name": "AlignmentGeometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the geometry that defines the direction the linear dimension aligns to."
+    }
+  ]
+}

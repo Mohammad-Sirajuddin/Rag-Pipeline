@@ -1,0 +1,295 @@
+{
+  "name": "WorkAxes",
+  "kind": "interface",
+  "file": "WorkAxes.cs",
+  "summary": "The WorkAxes collection object provides access to all of the &lt;link Inventor::WorkAxis, WorkAxis&gt; objects in the parent document and provides methods to create new work axes.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "WorkAxis",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByLine",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis based on the input line. This method is not currently supported when creating a work axis within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByTwoPlanes",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane2"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis at the intersection of the two input planes. This method is not currently supported when creating a work axis within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByTwoPoints",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point2"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis through the two input points. This method is not currently supported when creating a work axis within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByRevolvedFace",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis through the axis of a revolved face. This method is not currently supported when creating a work axis within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByPointAndPlane",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByLineAndPlane",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis that is along a line defined by projecting the input line onto the input plane along the plane normal. This method is not currently supported when creating a work axis within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddFixed",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis that passes through the input point in the direction of the input vector. When used to create a work axis within an assembly the resulting work axis will return an AssemblyWorkAxisDef definition."
+    },
+    {
+      "kind": "method",
+      "name": "AddByAnalyticEdge",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis based on the input analytic edge. This method is not currently supported when creating a work axis within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByLineAndPoint",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis that is parallel to a line and passes through the input point. This method is not currently supported when creating a work axis within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByNormalToSurface",
+      "return_type": "WorkAxis",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Surface"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work axis that passes through the point and is normal to the input surface. This method is not currently supported when creating a work axis within an assembly."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "PublicationTrailSegment",
+  "kind": "interface",
+  "file": "PublicationTrailSegment.cs",
+  "summary": "PublicationTrail Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PublicationTrail",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "PublicationTweakPath",
+      "return_type": "PublicationTweakPath",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PublicationTweakPath object this segment is associative with."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this object."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the tweak trail representative geometry."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "GeometryIntent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the origin point of the publication trail segment."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the publication&amp;nbsp;trail segment is visible or not."
+    }
+  ]
+}

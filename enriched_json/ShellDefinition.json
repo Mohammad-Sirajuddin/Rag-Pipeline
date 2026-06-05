@@ -1,0 +1,282 @@
+{
+  "type_name": "ShellDefinition",
+  "kind": "interface",
+  "summary": "The ShellDefinition object is used to define all of the input required for fillet features. It is also used to query and edit existing shell features.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->PartDocument",
+    "ComponentDefinition->PartComponentDefinition",
+    "Features->PartFeatures",
+    "ShellFeatures->ShellFeatures",
+    "CreateShellDefinition->ShellDefinition"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "ShellDefinition::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface ShellDefinition. The ShellDefinition object is used to define all of the input required for fillet features. It is also used to query and edit existing shell features. Properties: Direction, FaceSetCount, Parent, Thickness, InputFaces, ApproximationType, ApproximationOptimized, ApproximationTolerance. Methods: get_FaceSetItem, AddThicknessFaceSet, Copy. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::Direction",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Direction on ShellDefinition. Returns ShellDirectionEnum. Read-write.  Gets and sets the shell boundary relative to part face.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "Direction",
+        "member_kind": "property",
+        "return_type": "ShellDirectionEnum",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "ShellDefinition.Direction: ShellDirectionEnum [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Direction",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Direction",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::FaceSetCount",
+      "chunk_type": "member",
+      "text_for_embedding": "Property FaceSetCount on ShellDefinition. Returns int. Read-only.  Property that specifies the number of face sets currently defined in the defintion.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "FaceSetCount",
+        "member_kind": "property",
+        "return_type": "int",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "ShellDefinition.FaceSetCount: int [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.FaceSetCount",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.FaceSetCount",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on ShellDefinition. Returns ShellFeature. Read-only.  Property that returns the parent object from whom this object can logically be reached.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "ShellFeature",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "ShellDefinition.Parent: ShellFeature [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Parent",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Parent",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::Thickness",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Thickness on ShellDefinition. Returns Parameter. Read-only.  Property that returns the parameter that controls the thickness of the shell. This property will return Nothing if the shell feature has not been created yet.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "Thickness",
+        "member_kind": "property",
+        "return_type": "Parameter",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "ShellDefinition.Thickness: Parameter [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Thickness",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Thickness",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::get_FaceSetItem",
+      "chunk_type": "member",
+      "text_for_embedding": "Method get_FaceSetItem on ShellDefinition. Returns ShellThicknessFaceSet. Parameters: int Index.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "get_FaceSetItem",
+        "member_kind": "method",
+        "return_type": "ShellThicknessFaceSet",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "ShellDefinition.get_FaceSetItem(int Index): ShellThicknessFaceSet",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.get_FaceSetItem",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.get_FaceSetItem",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::InputFaces",
+      "chunk_type": "member",
+      "text_for_embedding": "Property InputFaces on ShellDefinition. Returns FaceCollection. Read-write.  Gets and sets the faces that were specified to create or edit the Shell feature.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "InputFaces",
+        "member_kind": "property",
+        "return_type": "FaceCollection",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "ShellDefinition.InputFaces: FaceCollection [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.InputFaces",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.InputFaces",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::AddThicknessFaceSet",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddThicknessFaceSet on ShellDefinition. Returns ShellThicknessFaceSet. Parameters: [MarshalAs(UnmanagedType.Interface), FaceCollection Faces, [MarshalAs(UnmanagedType.Struct), object Thickness. Method that creates a new thickness face set. The new ShellThicknessFaceSet is returned.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "AddThicknessFaceSet",
+        "member_kind": "method",
+        "return_type": "ShellThicknessFaceSet",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "ShellDefinition.AddThicknessFaceSet([MarshalAs(UnmanagedType.Interface), FaceCollection Faces, [MarshalAs(UnmanagedType.Struct), object Thickness): ShellThicknessFaceSet",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.AddThicknessFaceSet",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.AddThicknessFaceSet",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "4"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::ApproximationType",
+      "chunk_type": "member",
+      "text_for_embedding": "Property ApproximationType on ShellDefinition. Returns FeatureApproximationTypeEnum. Read-write.  Gets and sets the approximation method used for the feature.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "ApproximationType",
+        "member_kind": "property",
+        "return_type": "FeatureApproximationTypeEnum",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "ShellDefinition.ApproximationType: FeatureApproximationTypeEnum [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationType",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationType",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::ApproximationOptimized",
+      "chunk_type": "member",
+      "text_for_embedding": "Property ApproximationOptimized on ShellDefinition. Returns bool. Read-write.  Gets and sets whether the approximation is optimized.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "ApproximationOptimized",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "ShellDefinition.ApproximationOptimized: bool [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationOptimized",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationOptimized",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::ApproximationTolerance",
+      "chunk_type": "member",
+      "text_for_embedding": "Property ApproximationTolerance on ShellDefinition. Returns double. Read-write.  Gets and sets the approximation tolerance.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "ApproximationTolerance",
+        "member_kind": "property",
+        "return_type": "double",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "ShellDefinition.ApproximationTolerance: double [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationTolerance",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationTolerance",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "ShellDefinition::Copy",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Copy on ShellDefinition. Returns ShellDefinition. Parameters: no parameters. Method that returns a copy of the ShellDefinition object.",
+      "metadata": {
+        "type_name": "ShellDefinition",
+        "member_name": "Copy",
+        "member_kind": "method",
+        "return_type": "ShellDefinition",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "ShellDefinition.Copy(): ShellDefinition",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Copy",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Copy",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    }
+  ]
+}

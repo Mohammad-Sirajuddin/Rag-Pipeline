@@ -1,0 +1,37 @@
+{
+  "name": "DistanceHeightExtent",
+  "kind": "interface",
+  "file": "DistanceHeightExtent.cs",
+  "summary": "The DistanceHeightExtent is used by the FlangeFeature object when the height extent type is defined as a distance extent.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Distance",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the extent distance of the flange."
+    },
+    {
+      "kind": "property",
+      "name": "FlangeDirection",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the direction of the flange."
+    },
+    {
+      "kind": "property",
+      "name": "HeightDatumType",
+      "return_type": "HeightDatumTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and set the how the height of the flange is defined when the height extent is a distance extent."
+    }
+  ]
+}

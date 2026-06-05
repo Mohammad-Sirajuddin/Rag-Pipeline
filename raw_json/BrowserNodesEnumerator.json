@@ -1,0 +1,44 @@
+{
+  "name": "BrowserNodesEnumerator",
+  "kind": "interface",
+  "file": "BrowserNodesEnumerator.cs",
+  "summary": "This object provides access to the individual objects in a collection of nodes; for example the nested children of a given .",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection. Only the immediate children are counted."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "BrowserNode",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ItemById",
+      "return_type": "BrowserNode",
+      "params": [
+        {
+          "type": "int",
+          "name": "Id"
+        }
+      ],
+      "summary": "Returns the specified object from the collection."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "ImportedComponents",
+  "kind": "interface",
+  "file": "ImportedComponents.cs",
+  "summary": "ImportedComponents Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ImportedComponent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ImportedComponentDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new ImportedComponent object using the information supplied by the input ImportedComponentDefinition object. Returns the imported component."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ImportedComponentDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that creates a new ImportedComponentDefinition object.&amp;nbsp;The returned definition provides access to all of the items in the file that can be imported."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ImportedComponent",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateDataExchangeDefinition",
+      "return_type": "ImportedComponentDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "exchangeUrn"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that creates a new ImportedComponentDefinition object.&amp;nbsp;Suitable for online import like FDX."
+    }
+  ]
+}

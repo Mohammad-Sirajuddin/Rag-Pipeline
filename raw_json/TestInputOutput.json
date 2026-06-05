@@ -1,0 +1,380 @@
+{
+  "name": "TestInputOutput",
+  "kind": "interface",
+  "file": "TestInputOutput.cs",
+  "summary": "Test Input/Output Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetString",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strPrompt"
+        }
+      ],
+      "summary": "Gets a string from the input."
+    },
+    {
+      "kind": "method",
+      "name": "GetValue",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strPrompt"
+        }
+      ],
+      "summary": "Gets a double value from the input."
+    },
+    {
+      "kind": "method",
+      "name": "GetInteger",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strPrompt"
+        }
+      ],
+      "summary": "Gets a integer from the input."
+    },
+    {
+      "kind": "method",
+      "name": "GetChoice",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strPrompt"
+        }
+      ],
+      "summary": "Gets a boolean value from the input."
+    },
+    {
+      "kind": "method",
+      "name": "GetDocument",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strPrompt"
+        }
+      ],
+      "summary": "Gets an Inventor document full file name from the input."
+    },
+    {
+      "kind": "method",
+      "name": "ValidateString",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strValue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ValidateValue",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strName"
+        },
+        {
+          "type": "double",
+          "name": "dValue"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strTolType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ValidateNumber",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strName"
+        },
+        {
+          "type": "int",
+          "name": "nValue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Verify",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "varExpected"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "varActual"
+        },
+        {
+          "type": "double",
+          "name": "dTolerancePercentage"
+        }
+      ],
+      "summary": "Adds the first value to the result. If the comparison with the second value fails, it reports an error to the result."
+    },
+    {
+      "kind": "method",
+      "name": "Trace",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strTraceText"
+        }
+      ],
+      "summary": "Adds the string to the trace text of the test case."
+    },
+    {
+      "kind": "property",
+      "name": "ValidationText",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the result for validation."
+    },
+    {
+      "kind": "property",
+      "name": "TraceText",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the trace text."
+    },
+    {
+      "kind": "property",
+      "name": "InputText",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the entire input as a text string."
+    },
+    {
+      "kind": "method",
+      "name": "Error",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strError"
+        }
+      ],
+      "summary": "Adds a special error indicator to the result."
+    },
+    {
+      "kind": "method",
+      "name": "AddLabel",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strLabelName"
+        }
+      ],
+      "summary": "Adds a label to the result."
+    },
+    {
+      "kind": "method",
+      "name": "BeginContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strContext"
+        }
+      ],
+      "summary": "Adds the given string to the result, to bracket the following result values."
+    },
+    {
+      "kind": "method",
+      "name": "EndContext",
+      "return_type": "void",
+      "params": [],
+      "summary": "Ends the current bracketing of the result values."
+    },
+    {
+      "kind": "method",
+      "name": "NotImplemented",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strMessage"
+        }
+      ],
+      "summary": "Adds a special label to the result indicating that a functionality is not implemented."
+    },
+    {
+      "kind": "method",
+      "name": "Defect",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strDefectNumMsg"
+        }
+      ],
+      "summary": "Adds a special label to the result indicating that a known defect has been reproduced."
+    },
+    {
+      "kind": "property",
+      "name": "TestContext",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/sets a test context. It is usually added by the Test manager and used by the test program."
+    },
+    {
+      "kind": "method",
+      "name": "ValidateRawXml",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strValue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AssignBadBoolValue",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "short",
+          "name": "bVal"
+        }
+      ],
+      "summary": "Assign an Integer value to a Boolean variable without converting to valid Boolean value."
+    },
+    {
+      "kind": "method",
+      "name": "SetInputFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "strXmlFile"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

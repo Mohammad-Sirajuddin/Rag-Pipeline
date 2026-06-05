@@ -1,0 +1,193 @@
+{
+  "name": "ModelAnnotations",
+  "kind": "interface",
+  "file": "ModelAnnotations.cs",
+  "summary": "The ModelAnnotations collection object provides access to all of the annotations in a part or assembly. This includes dimensions and other types of annotations.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelAnnotation",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ModelFeatureControlFrames",
+      "return_type": "ModelFeatureControlFrames",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelFeatureControlFrames collection object.&amp;nbsp;This object provides access to all of the feature controls frames in the part or assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ModelSurfaceTextureSymbols",
+      "return_type": "ModelSurfaceTextureSymbols",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelSurfaceTextureSymbols collection object.&amp;nbsp;This object provides access to all of the surface texture symbols in the part or assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ModelDimensions",
+      "return_type": "ModelDimensions",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelDimensions collection object.&amp;nbsp;This object provides access to all of the model dimensions in the part or assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ModelHoleThreadNotes",
+      "return_type": "ModelHoleThreadNotes",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelHoleThreadNotes collection object.&amp;nbsp;This object provides access to all of the model dimensions in the part or assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ModelLeaderNotes",
+      "return_type": "ModelLeaderNotes",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelLeaderNotes collection object.&amp;nbsp;This object provides access to all of the model dimensions in the part or assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ModelDatumIdentifiers",
+      "return_type": "ModelDatumIdentifiers",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ModelDatumIdentifiers collection object. This object provides access to all of the datum ID’s in the part or assembly."
+    },
+    {
+      "kind": "method",
+      "name": "CreateAnnotationPlaneDefinitionUsingIntents",
+      "return_type": "AnnotationPlaneDefinitionsEnumerator",
+      "params": [
+        {
+          "type": "ObjectTypeEnum",
+          "name": "AnnotationType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "IntentThree"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "XAxis"
+        }
+      ],
+      "summary": "Method that determines all of the valid annotation planes for the given input.&amp;nbsp;The definitions for these annotation planes is returned as a collection, allowing you to select the desired annotation plane to use when creating annotation."
+    },
+    {
+      "kind": "method",
+      "name": "CreateAnnotationPlaneDefinitionUsingPlane",
+      "return_type": "AnnotationPlaneDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "XAxisDirection"
+        }
+      ],
+      "summary": "Method that returns an annotation plane definition for the given planar entity.&amp;nbsp;The object returned is not an annotation plane, but is the information that defines a plane and can be used to create an annotation plane when an annotation is created."
+    },
+    {
+      "kind": "property",
+      "name": "ModelCompositeAnnotations",
+      "return_type": "ModelCompositeAnnotations",
+      "is_readonly": true,
+      "summary": "Read-only property that returns ModelCompositeAnnotations collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ModelGeneralNotes",
+      "return_type": "ModelGeneralNotes",
+      "is_readonly": true,
+      "summary": "Returns ModelGeneralNotes collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ModelDatums",
+      "return_type": "ModelDatums",
+      "is_readonly": true,
+      "summary": "Returns the ModelDatums collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ModelWeldingSymbols",
+      "return_type": "ModelWeldingSymbols",
+      "is_readonly": true,
+      "summary": "Returns the ModelWeldingSymbols collection object."
+    }
+  ]
+}

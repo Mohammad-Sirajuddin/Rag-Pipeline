@@ -1,0 +1,95 @@
+{
+  "name": "IRxApplicationAddIn",
+  "kind": "interface",
+  "file": "IRxApplicationAddIn.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ClassId",
+      "return_type": "Guid",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ProgId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ShortDisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "StartUpEnabled",
+      "return_type": "sbyte",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AddInType",
+      "return_type": "ApplicationAddInTypeEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Activated",
+      "return_type": "sbyte",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetInterface",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Guid",
+          "name": "InterfaceIID"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppInterfacePtr"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Deactivate",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

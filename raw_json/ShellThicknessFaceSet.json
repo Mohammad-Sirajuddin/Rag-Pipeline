@@ -1,0 +1,30 @@
+{
+  "name": "ShellThicknessFaceSet",
+  "kind": "interface",
+  "file": "ShellThicknessFaceSet.cs",
+  "summary": "The ShellThicknessFaceSet object provides access to the faces and their associated thickness for a shell.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "FaceCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the shell boundary relative to part face."
+    },
+    {
+      "kind": "property",
+      "name": "Thickness",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter that controls the thickness of the faces in the face set. This property will return Nothing if the shell feature has not been created yet."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the face set."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "MoveFeatures",
+  "kind": "interface",
+  "file": "MoveFeatures.cs",
+  "summary": "The MoveFeatures object provides access to all of the MoveFeature objects in a part.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "MoveFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "MoveFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "MoveDefinition",
+          "name": "MoveDefinition"
+        }
+      ],
+      "summary": "Creates a new move feature."
+    },
+    {
+      "kind": "method",
+      "name": "CreateMoveDefinition",
+      "return_type": "MoveDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Bodies"
+        }
+      ],
+      "summary": "Creates a MoveDefinition object."
+    }
+  ]
+}

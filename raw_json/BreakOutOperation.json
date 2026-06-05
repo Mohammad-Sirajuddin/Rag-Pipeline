@@ -1,0 +1,133 @@
+{
+  "name": "BreakOutOperation",
+  "kind": "interface",
+  "file": "BreakOutOperation.cs",
+  "summary": "A BreakOutOperation object represents a break out applied to a drawing view. Editing or deleting this BreakOutOperation object will modify all affected views.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AllAffectedViews",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the DrawingView objects affected by this break out operation. Multiple drawing views can be affected by a break out operation if children views inherit break outs."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the break out operation from the drawing view. The break out is deleted from all other affected drawing views as well."
+    },
+    {
+      "kind": "property",
+      "name": "DepthType",
+      "return_type": "BreakOutDepthTypeEnum",
+      "is_readonly": true,
+      "summary": "Property returns how the depth of the break out is defined. To change to another type use the DepthSource property."
+    },
+    {
+      "kind": "method",
+      "name": "GetDepth",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "DepthSource"
+        },
+        {
+          "type": "double",
+          "name": "DepthValue"
+        }
+      ],
+      "summary": "Method that returns the information controlling the depth of the break out."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DrawingView",
+      "is_readonly": true,
+      "summary": "Property that returns the parent drawing view from which this BreakOutOperation was retrieved."
+    },
+    {
+      "kind": "property",
+      "name": "Profile",
+      "return_type": "Profile",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the sketch profile used for the break out."
+    },
+    {
+      "kind": "property",
+      "name": "SectionAllParts",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to section all parts in the break out area."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayComponentsWithinTheSectionCut",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether or not to display the components within the section cut."
+    },
+    {
+      "kind": "method",
+      "name": "SetDepth",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DepthSource"
+        },
+        {
+          "type": "double",
+          "name": "DepthValue"
+        }
+      ],
+      "summary": "Method that sets the depth of the break out."
+    }
+  ]
+}

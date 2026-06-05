@@ -1,0 +1,278 @@
+{
+  "generated": "2026-06-05T10:57:56+00:00",
+  "totals": {
+    "total": 39,
+    "curated": 3,
+    "inferred-discriminator": 35,
+    "inherited": 1
+  },
+  "edges": [
+    {
+      "from": "_Document",
+      "to": "DrawingDocument",
+      "source": "curated"
+    },
+    {
+      "from": "_Document",
+      "to": "PartDocument",
+      "source": "curated"
+    },
+    {
+      "from": "_Document",
+      "to": "AssemblyDocument",
+      "source": "curated"
+    },
+    {
+      "from": "ControlDefinition",
+      "to": "ButtonDefinition",
+      "source": "inferred-discriminator",
+      "via_enum": "ControlDefinitionTypeEnum",
+      "discriminator_owner": "ButtonDefinitionObject"
+    },
+    {
+      "from": "ControlDefinition",
+      "to": "ComboBoxDefinition",
+      "source": "inferred-discriminator",
+      "via_enum": "ControlDefinitionTypeEnum",
+      "discriminator_owner": "ButtonDefinitionObject"
+    },
+    {
+      "from": "ControlDefinition",
+      "to": "MacroControlDefinition",
+      "source": "inferred-discriminator",
+      "via_enum": "ControlDefinitionTypeEnum",
+      "discriminator_owner": "ButtonDefinitionObject"
+    },
+    {
+      "from": "Document",
+      "to": "PartDocument",
+      "source": "inferred-discriminator",
+      "via_enum": "DocumentTypeEnum",
+      "discriminator_owner": "Application"
+    },
+    {
+      "from": "Document",
+      "to": "AssemblyDocument",
+      "source": "inferred-discriminator",
+      "via_enum": "DocumentTypeEnum",
+      "discriminator_owner": "Application"
+    },
+    {
+      "from": "Document",
+      "to": "DrawingDocument",
+      "source": "inferred-discriminator",
+      "via_enum": "DocumentTypeEnum",
+      "discriminator_owner": "Application"
+    },
+    {
+      "from": "Document",
+      "to": "PresentationDocument",
+      "source": "inferred-discriminator",
+      "via_enum": "DocumentTypeEnum",
+      "discriminator_owner": "Application"
+    },
+    {
+      "from": "Parameter",
+      "to": "ModelParameter",
+      "source": "inferred-discriminator",
+      "via_enum": "ParameterTypeEnum",
+      "discriminator_owner": "DerivedParameter"
+    },
+    {
+      "from": "Parameter",
+      "to": "ReferenceParameter",
+      "source": "inferred-discriminator",
+      "via_enum": "ParameterTypeEnum",
+      "discriminator_owner": "DerivedParameter"
+    },
+    {
+      "from": "Parameter",
+      "to": "TableParameter",
+      "source": "inferred-discriminator",
+      "via_enum": "ParameterTypeEnum",
+      "discriminator_owner": "DerivedParameter"
+    },
+    {
+      "from": "Parameter",
+      "to": "UserParameter",
+      "source": "inferred-discriminator",
+      "via_enum": "ParameterTypeEnum",
+      "discriminator_owner": "DerivedParameter"
+    },
+    {
+      "from": "Parameter",
+      "to": "DerivedParameter",
+      "source": "inferred-discriminator",
+      "via_enum": "ParameterTypeEnum",
+      "discriminator_owner": "DerivedParameter"
+    },
+    {
+      "from": "Parameter",
+      "to": "FinishParameter",
+      "source": "inferred-discriminator",
+      "via_enum": "ParameterTypeEnum",
+      "discriminator_owner": "DerivedParameter"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "DistanceExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "AngleExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "FullSweepExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "ToNextExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "ToExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "FromToExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "ThroughAllExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "PitchAndRevolutionCoilExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "RevolutionAndHeightCoilExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "PitchAndHeightCoilExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "SpiralCoilExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "EdgeWidthExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "WidthOffsetWidthExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "OffsetWidthExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "FromToWidthExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "CenteredWidthExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "CutAcrossBendsExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "PartFeatureExtent",
+      "to": "DistanceFromFaceExtent",
+      "source": "inferred-discriminator",
+      "via_enum": "PartFeatureExtentEnum",
+      "discriminator_owner": "CoilFeature"
+    },
+    {
+      "from": "SweepDefinition",
+      "to": "PathSweepDef",
+      "source": "inferred-discriminator",
+      "via_enum": "SweepDefinitionTypeEnum",
+      "discriminator_owner": "SweepFeature"
+    },
+    {
+      "from": "SweepDefinition",
+      "to": "PathAndGuideRailSweepDef",
+      "source": "inferred-discriminator",
+      "via_enum": "SweepDefinitionTypeEnum",
+      "discriminator_owner": "SweepFeature"
+    },
+    {
+      "from": "SweepDefinition",
+      "to": "PathAndGuideSurfaceSweepDef",
+      "source": "inferred-discriminator",
+      "via_enum": "SweepDefinitionTypeEnum",
+      "discriminator_owner": "SweepFeature"
+    },
+    {
+      "from": "SweepDefinition",
+      "to": "PathAndSectionTwistsSweepDef",
+      "source": "inferred-discriminator",
+      "via_enum": "SweepDefinitionTypeEnum",
+      "discriminator_owner": "SweepFeature"
+    },
+    {
+      "from": "_Document",
+      "to": "PresentationDocument",
+      "source": "inherited",
+      "via_ancestor": "Document",
+      "via_enum": "DocumentTypeEnum"
+    }
+  ]
+}

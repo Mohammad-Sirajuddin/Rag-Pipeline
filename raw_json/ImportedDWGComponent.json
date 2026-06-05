@@ -1,0 +1,224 @@
+{
+  "name": "ImportedDWGComponent",
+  "kind": "interface",
+  "file": "ImportedDWGComponent.cs",
+  "summary": "ImportedDWGComponent Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object."
+    },
+    {
+      "kind": "property",
+      "name": "LinkedToFile",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the derived component is still linked to the base part or assembly document. If True, the link still exists. If False, the link has been broken and the ReferencedFile property will return Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the DocumentDescriptor object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the component's name."
+    },
+    {
+      "kind": "property",
+      "name": "IsEmbedded",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the reference component refers to an embedded document or a linked document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFile",
+      "return_type": "ReferencedFileDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "BreakLinkToFile",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the connection of the derived component with the part or assembly from which it was created. When the link is broken the ReferencedFile property will return Nothing."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the ReferenceComponent."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end-of-part marker relative to the object this method is called from."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "ImportedComponentDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the ImportedComponentDefinition which defines the various inputs that were used to create the imported component."
+    },
+    {
+      "kind": "property",
+      "name": "SuppressLinkToFile",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to suppress the connection of the imported component with the file from which it was created."
+    },
+    {
+      "kind": "property",
+      "name": "ModelSpaceDefinition",
+      "return_type": "DWGBlockDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the DWGModelSpaceDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Crop",
+      "return_type": "Box2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the crop in LocationPlane space. Set this to Nothing will clear the crop."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether&amp;nbsp;this object is visible or not."
+    },
+    {
+      "kind": "property",
+      "name": "Layers",
+      "return_type": "ImportedDWGLayersEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ImportedDWGLayersEnumerator collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Grounded",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the object is grounded or not."
+    },
+    {
+      "kind": "property",
+      "name": "XYPlane",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the work plane that represents the X-Y plane for the component."
+    },
+    {
+      "kind": "property",
+      "name": "XZPlane",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the work plane that represents the X-Z plane for the component."
+    },
+    {
+      "kind": "property",
+      "name": "YZPlane",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the work plane that represents the Y-Z plane for the component."
+    },
+    {
+      "kind": "property",
+      "name": "XAxis",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the work axis that represents the x-axis for the component."
+    },
+    {
+      "kind": "property",
+      "name": "YAxis",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the work axis that represents the y-axis for the component."
+    },
+    {
+      "kind": "property",
+      "name": "ZAxis",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the work axis that represents the z-axis for the component."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the work point that represents the origin for the component."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the bounding box of the DWG graphics."
+    }
+  ]
+}

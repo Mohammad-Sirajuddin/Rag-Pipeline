@@ -1,0 +1,118 @@
+{
+  "name": "ViewTabGroup",
+  "kind": "interface",
+  "file": "ViewTabGroup.cs",
+  "summary": "ViewTabGroup object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that closes this ViewTabGroup."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the number of view tabs in this view tab group."
+    },
+    {
+      "kind": "property",
+      "name": "ViewFrame",
+      "return_type": "ViewFrame",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ViewFrame this view tab Group is located in."
+    },
+    {
+      "kind": "method",
+      "name": "get_Item",
+      "return_type": "ViewTab",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "MoveToGroup",
+      "return_type": "ViewTabGroup",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ViewTab",
+          "name": "TargetViewTab"
+        },
+        {
+          "type": "DockingStateEnum",
+          "name": "DockingState"
+        }
+      ],
+      "summary": "Method that moves the current ViewTabGroup to another ViewTabGroup. The ViewTabGroup the current ViewTabGroup moves into will be returned."
+    },
+    {
+      "kind": "method",
+      "name": "MoveToNewViewFrame",
+      "return_type": "ViewFrame",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewFrameWidth"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewFrameHeight"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewFrameLeft"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ViewFrameTop"
+        }
+      ],
+      "summary": "Method that moves current ViewTabGroup to a new ViewFrame."
+    }
+  ]
+}

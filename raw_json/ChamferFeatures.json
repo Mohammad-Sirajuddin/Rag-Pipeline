@@ -1,0 +1,164 @@
+{
+  "name": "ChamferFeatures",
+  "kind": "interface",
+  "file": "ChamferFeatures.cs",
+  "summary": "The ChamferFeatures collection object provides access to all of the objects in a component definition and provides methods to create additional ChamferFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ChamferFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddUsingDistance",
+      "return_type": "ChamferFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "Edges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticEdgeChain"
+        },
+        {
+          "type": "bool",
+          "name": "CornerSetback"
+        },
+        {
+          "type": "bool",
+          "name": "PreserveAllFeatures"
+        }
+      ],
+      "summary": "Method that creates a new ChamferFeature defined by a specified distance. The new ChamferFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddUsingDistanceAndAngle",
+      "return_type": "ChamferFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "Edges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticEdgeChain"
+        },
+        {
+          "type": "bool",
+          "name": "PreserveAllFeatures"
+        }
+      ],
+      "summary": "Method that creates a new ChamferFeature that is defined by a distance and at a specified angle to an input face. The new ChamferFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddUsingTwoDistances",
+      "return_type": "ChamferFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "Edges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DistanceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DistanceTwo"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticEdgeChain"
+        },
+        {
+          "type": "bool",
+          "name": "PreserveAllFeatures"
+        }
+      ],
+      "summary": "Method that creates a new ChamferFeature that is defined by two distances. The new ChamferFeature is returned."
+    }
+  ]
+}

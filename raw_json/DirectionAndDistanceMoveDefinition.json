@@ -1,0 +1,37 @@
+{
+  "name": "DirectionAndDistanceMoveDefinition",
+  "kind": "interface",
+  "file": "DirectionAndDistanceMoveDefinition.cs",
+  "summary": "The DirectionAndDistanceMoveDefinition object defines all of the inputs that are unique to a move face feature defined using a direction vector and a distance.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "MoveFaceDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent MoveFaceDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the entity defining the direction for the move."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the direction defined by the entity in the Direction property should be reversed."
+    },
+    {
+      "kind": "property",
+      "name": "Distance",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the distance Parameter object associated with the move."
+    }
+  ]
+}

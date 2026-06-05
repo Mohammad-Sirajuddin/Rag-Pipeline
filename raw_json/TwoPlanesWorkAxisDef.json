@@ -1,0 +1,46 @@
+{
+  "name": "TwoPlanesWorkAxisDef",
+  "kind": "interface",
+  "file": "TwoPlanesWorkAxisDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work axis along a line.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkAxis",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkAxis object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Plane1"
+        },
+        {
+          "type": "object",
+          "name": "Plane2"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work axis at the intersection of two planes."
+    },
+    {
+      "kind": "property",
+      "name": "Plane1",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the plane of a two plane defined work axis. This object can be a planar Face, WorkPlane, or Sketch object. The work axis is at the intersection of the two planes."
+    },
+    {
+      "kind": "property",
+      "name": "Plane2",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the plane of a two plane defined work axis. This object can be a planar Face, WorkPlane, or Sketch object. The work axis is at the intersection of the two planes."
+    }
+  ]
+}

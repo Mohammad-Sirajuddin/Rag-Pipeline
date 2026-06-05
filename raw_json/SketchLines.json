@@ -1,0 +1,200 @@
+{
+  "name": "SketchLines",
+  "kind": "interface",
+  "file": "SketchLines.cs",
+  "summary": "The SketchLines object provides access to all of the objects in a sketch and provides methods to create additional sketch lines. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchLine",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByTwoPoints",
+      "return_type": "SketchLine",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndPoint"
+        }
+      ],
+      "summary": "Method that creates a new sketch line based on the two input points. The new sketch line is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddAsTwoPointRectangle",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CornerPointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CornerPointTwo"
+        }
+      ],
+      "summary": "Method that creates four lines to represent a rectangle where the diagonal corners of the rectangle are defined by the two input points and the rectangle is aligned with the sketch X and Y axes. The four new sketch lines are returned in an SketchEntitiesEnumerator object."
+    },
+    {
+      "kind": "method",
+      "name": "AddAsThreePointRectangle",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BasePointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BasePointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "HeightPoint"
+        }
+      ],
+      "summary": "Method that creates four lines to represent a rectangle where the base of the rectangle is defined by two points and the height is defined by a third point. The input points for the base can be either Point2d objects defining an X-Y point in space, or an existing SketchPoint object."
+    },
+    {
+      "kind": "method",
+      "name": "AddAsTwoPointCenteredRectangle",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CornerPoint"
+        }
+      ],
+      "summary": "Method that creates four lines to represent a rectangle where the center of the rectangle is defined by a point and the corner of the rectangle is defined by the second point and the rectangle is aligned with the sketch x and y axes.&amp;nbsp;The input points can be either Point2d objects defining an x-y point in space, or an existing SketchPoint object.&amp;nbsp;If an existing sketch point is input, the lines will become connected to that point.&amp;nbsp;The created sketch lines are returned in a SketchEntitiesEnumerator object.&amp;nbsp;This includes the four lines representing the rectangle and the two internal construction lines."
+    },
+    {
+      "kind": "method",
+      "name": "AddAsThreePointCenteredRectangle",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EdgePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "WidthPoint"
+        }
+      ],
+      "summary": "Method that creates four lines to represent a rectangle where the center of the rectangle is defined by a point, the length and orientation is defined by a second point, and the width defined by a third point."
+    },
+    {
+      "kind": "method",
+      "name": "AddAsPolygon",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "int",
+          "name": "NumberOfSides"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CircumferencePoint"
+        },
+        {
+          "type": "bool",
+          "name": "Inscribed"
+        }
+      ],
+      "summary": "Method that creates a polygon with up to 120 sides. The sketch lines representing the polygon are returned."
+    }
+  ]
+}

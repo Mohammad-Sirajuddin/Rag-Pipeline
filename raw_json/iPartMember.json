@@ -1,0 +1,198 @@
+{
+  "name": "iPartMember",
+  "kind": "interface",
+  "file": "iPartMember.cs",
+  "summary": "The iPartMember object provides access to the iPart.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object."
+    },
+    {
+      "kind": "property",
+      "name": "LinkedToFile",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the derived component is still linked to the base part or assembly document. If True, the link still exists. If False, the link has been broken and the ReferencedFile property will return Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the DocumentDescriptor object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the component's name."
+    },
+    {
+      "kind": "property",
+      "name": "IsEmbedded",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the reference component refers to an embedded document or a linked document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFile",
+      "return_type": "ReferencedFileDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "BreakLinkToFile",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the connection of the derived component with the part or assembly from which it was created. When the link is broken the ReferencedFile property will return Nothing."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the ReferenceComponent."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end-of-part marker relative to the object this method is called from."
+    },
+    {
+      "kind": "property",
+      "name": "PrimaryBody",
+      "return_type": "ReferenceFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the primary body as a solid body. The solid body corresponds to the resultant body obtained from the iPartFactory."
+    },
+    {
+      "kind": "method",
+      "name": "ChangeRow",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "NewRow"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CustomInput"
+        }
+      ],
+      "summary": "Method that changes the row in the iPartTable that this custom iPartMember represents. This method is only valid for custom members. This can be determined using the CustomMember property."
+    },
+    {
+      "kind": "property",
+      "name": "CustomMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies whether this iPartMember represents a custom member or a standard member. This property is True if the iPartMember is a CustomMember."
+    },
+    {
+      "kind": "property",
+      "name": "ParentFactory",
+      "return_type": "iPartFactory",
+      "is_readonly": true,
+      "summary": "Property that returns the iPart factory that created this iPartMember."
+    },
+    {
+      "kind": "property",
+      "name": "Row",
+      "return_type": "iPartTableRow",
+      "is_readonly": true,
+      "summary": "Property that returns the row in the iPart table that this iPartMember represents."
+    },
+    {
+      "kind": "method",
+      "name": "BreakLinkToFactory",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the link to the parent factory and converts the iPart member to a derived part."
+    },
+    {
+      "kind": "method",
+      "name": "SetRowName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "RowName"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

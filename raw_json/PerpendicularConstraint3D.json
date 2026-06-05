@@ -1,0 +1,79 @@
+{
+  "name": "PerpendicularConstraint3D",
+  "kind": "interface",
+  "file": "PerpendicularConstraint3D.cs",
+  "summary": "The PerpendicularConstraint3D object represents a perpendicular constraint within a 3D sketch. The constraint can be applied between a 3D sketch line and another 3D sketch line, a work axis, linear edge, work plane or a surface (face).",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint. In the case of coincident constraint, all the connected lines are disconnected and the constraint is deleted."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Deletable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this object can be deleted."
+    },
+    {
+      "kind": "property",
+      "name": "EntityOne",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the first sketch entity being constrained."
+    },
+    {
+      "kind": "property",
+      "name": "EntityTwo",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the second sketch entity being constrained."
+    }
+  ]
+}

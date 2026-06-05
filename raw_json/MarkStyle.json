@@ -1,0 +1,295 @@
+{
+  "name": "MarkStyle",
+  "kind": "interface",
+  "file": "MarkStyle.cs",
+  "summary": "MarkStyle object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Gets the Attribute Sets collection on this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the name of the style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the unique name of the style."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Gets the location status of the mark style."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "MarkStyle",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "MarkStyle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "NewName"
+        }
+      ],
+      "summary": "Method that creates a new local style object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this style object."
+    },
+    {
+      "kind": "property",
+      "name": "FrontLayerName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the layer name for front face."
+    },
+    {
+      "kind": "property",
+      "name": "FrontLayerColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the color for front Layer."
+    },
+    {
+      "kind": "property",
+      "name": "BackLayerName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the layer name for back layer."
+    },
+    {
+      "kind": "property",
+      "name": "BackLayerColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the color for back Layer."
+    },
+    {
+      "kind": "property",
+      "name": "FrontLayerLineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the line weight for front Layer."
+    },
+    {
+      "kind": "property",
+      "name": "BackLayerLineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the line weight for back Layer."
+    },
+    {
+      "kind": "property",
+      "name": "FrontLayerLineType",
+      "return_type": "LineTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the line type for front Layer."
+    },
+    {
+      "kind": "property",
+      "name": "BackLayerLineType",
+      "return_type": "LineTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the line type for back Layer."
+    },
+    {
+      "kind": "method",
+      "name": "GetFrontCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "string",
+          "name": "LineTypeDescription"
+        }
+      ],
+      "summary": "Method that returns information regarding the custom line type in use."
+    },
+    {
+      "kind": "method",
+      "name": "SetFrontCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that sets a the style to use custom line type from the specified .lin file."
+    },
+    {
+      "kind": "method",
+      "name": "GetBackCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "string",
+          "name": "LineTypeDescription"
+        }
+      ],
+      "summary": "Method that returns information regarding the custom line type in use."
+    },
+    {
+      "kind": "method",
+      "name": "SetBackCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that sets a the style to use custom line type from the specified .lin file."
+    },
+    {
+      "kind": "property",
+      "name": "MarkTextType",
+      "return_type": "MarkTextTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the mark text type."
+    },
+    {
+      "kind": "property",
+      "name": "MarkDepthType",
+      "return_type": "MarkTypeEnum",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the mark depth type."
+    },
+    {
+      "kind": "property",
+      "name": "StrokesFontName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the mark text strokes font name."
+    },
+    {
+      "kind": "method",
+      "name": "GetStrokeFontList",
+      "return_type": "string[]",
+      "params": [],
+      "summary": "Method that gets the array of strings containing the stroke font list."
+    }
+  ]
+}

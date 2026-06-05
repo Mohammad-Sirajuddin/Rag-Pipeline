@@ -1,0 +1,360 @@
+{
+  "name": "EdgeProxy",
+  "kind": "interface",
+  "file": "EdgeProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Wire",
+      "return_type": "Wire",
+      "is_readonly": true,
+      "summary": "Get the Wire containing this Edge. Returns Nothing if this Edge does not belong to a Wire."
+    },
+    {
+      "kind": "property",
+      "name": "StartVertex",
+      "return_type": "Vertex",
+      "is_readonly": true,
+      "summary": "Gets the Vertex referenced at the start of this Edge."
+    },
+    {
+      "kind": "property",
+      "name": "StopVertex",
+      "return_type": "Vertex",
+      "is_readonly": true,
+      "summary": "Gets the Vertex referenced at the end of this Edge."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeUses",
+      "return_type": "EdgeUses",
+      "is_readonly": true,
+      "summary": "Gets the that reference this Edge."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns the that this Edge is referenced from."
+    },
+    {
+      "kind": "property",
+      "name": "IsParamReversed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the parameterization of the geometry obtained from the Geometry property is aligned or opposed to the topological sense of this Edge."
+    },
+    {
+      "kind": "property",
+      "name": "GeometryType",
+      "return_type": "CurveTypeEnum",
+      "is_readonly": true,
+      "summary": "Get the curve type of the curve that will be returned from the Geometry property."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the underlying geometry of the edge (e.g. Arc2D, Circle, Cone etc.)"
+    },
+    {
+      "kind": "property",
+      "name": "GeometryForm",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the form of the underlying geometry as a combination of one or more CurveGeometryFormEnum values."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the CurveEvaluator for this Edge."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "TangentiallyConnectedEdges",
+      "return_type": "EdgeCollection",
+      "is_readonly": true,
+      "summary": "Property that returns an that contains the input edge and all tangentially connected edges. The CollectionType of the output EdgeCollection is set to kTangentiallyConnected."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "TransientKey",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview."
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "int",
+          "name": "SegmentCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "VertexIndices"
+        }
+      ],
+      "summary": "Method that calculates the set of strokes that approximate all of the edges of the SurfaceBody, Face or Edge from which the method was called. The Tolerance argument defines the accuracy of the strokes. The output from this method represents a series of line segments, not connected polylines."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ToleranceIndex"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": "Method that returns the specified set of strokes from the SurfaceBody, Face or Edge the method was called from. Existing strokes are stored to single-precision floating point accuracy. This is typically adequate accuracy for display purposes. If a more accurate result is required you can use the CalculateStrokes method, which will calculate new strokes to a given tolerance at double-precision accuracy. If you are using this method within Apprentice, you can use the DisplayAffinity property to optimize Apprentice for access to strokes. Setting this property to True before you begin to traverse an assembly notifies Apprentice not to load any B-rep entities."
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokeTolerances",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "ToleranceCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "ExistingTolerances"
+        }
+      ],
+      "summary": "Method that gets the tolerances that were used to calculate the existing sets of display strokes. These can be used to determine if any existing strokes have been calculated within your desired accuracy. The tolerance value is also used as an index to specify which set of existing strokes to retrieve when using the GetExistingStrokes method. If you are using this method within Apprentice, you can use the DisplayAffinity property to optimize Apprentice for access to strokes. Setting this property to True before you begin to traverse an assembly notifies Apprentice not to load any B-rep entities."
+    },
+    {
+      "kind": "property",
+      "name": "PointOnEdge",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns a characteristic somewhere in the middle of the Edge."
+    },
+    {
+      "kind": "property",
+      "name": "IsTolerant",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates if this Edge is using tolerant modeling to allow a non-exact model."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Returns the tolerance being used for modeling calculations and this Edge."
+    },
+    {
+      "kind": "method",
+      "name": "GetSourceEdge",
+      "return_type": "Edge",
+      "params": [
+        {
+          "type": "bool",
+          "name": "GetLeafSource"
+        }
+      ],
+      "summary": "Method that gets the source edge that has been overridden by this edge. The method returns Nothing if this edge is not an override. An error is returned if this method is called on an edge in a part."
+    },
+    {
+      "kind": "method",
+      "name": "GetClosestPointTo",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "InputPoint"
+        }
+      ],
+      "summary": "Method that returns a point on the edge that is closest to the input point. A single point is returned even if multiple equidistant points are found. To get the u parameter of the returned point on the edge, use Edge.Evaluator.GetParamAtPoint method."
+    },
+    {
+      "kind": "property",
+      "name": "AssociativeID",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokesWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "int",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": "Method that creates a new set of strokes within the specified conditions."
+    },
+    {
+      "kind": "property",
+      "name": "CurveType",
+      "return_type": "CurveTypeEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_Curve",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "CurveTypeEnum",
+          "name": "Type"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "Edge",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

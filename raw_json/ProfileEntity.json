@@ -1,0 +1,93 @@
+{
+  "name": "ProfileEntity",
+  "kind": "interface",
+  "file": "ProfileEntity.cs",
+  "summary": "The ProfileEntity object represents a curve within a profile path.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ProfilePath",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ProfilePath of the entity."
+    },
+    {
+      "kind": "property",
+      "name": "Curve",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the geometry of the entity. The geometry is returned such that the entities are connected in a head-to-tail fashion."
+    },
+    {
+      "kind": "property",
+      "name": "CurveType",
+      "return_type": "Curve2dTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of the curve referenced by the profile entity. This property allows you to determine what type of object will be returned by the Curve property."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEntity",
+      "return_type": "SketchEntity",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch entity this profile entity was derived from."
+    },
+    {
+      "kind": "property",
+      "name": "StartSketchPoint",
+      "return_type": "SketchPoint",
+      "is_readonly": true,
+      "summary": "Property that gets the that defines the start of the profile entity. This property is not valid in the case where the curve is a periodic curve, i.e. circle, ellipse, etc."
+    },
+    {
+      "kind": "property",
+      "name": "EndSketchPoint",
+      "return_type": "SketchPoint",
+      "is_readonly": true,
+      "summary": "Property that returns the that defines the end of the profile entity. This property is not valid in the case where the curve is a periodic curve, i.e. circle, ellipse, etc."
+    },
+    {
+      "kind": "property",
+      "name": "OpposedToSketchEntity",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns a Boolean indicating if the parametric flow of the profile entity is in the same direction as the sketch entity it was derived from."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    }
+  ]
+}

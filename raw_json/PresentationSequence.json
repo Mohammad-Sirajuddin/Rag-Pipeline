@@ -1,0 +1,74 @@
+{
+  "name": "PresentationSequence",
+  "kind": "interface",
+  "file": "PresentationSequence.cs",
+  "summary": "PresentationSequence object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the presentation sequence name."
+    },
+    {
+      "kind": "property",
+      "name": "HiddenComponents",
+      "return_type": "PublicationComponentsEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the publication components which are hidden in this sequence."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the Id of this object."
+    },
+    {
+      "kind": "property",
+      "name": "Interval",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the interval of this sequence."
+    },
+    {
+      "kind": "property",
+      "name": "Camera",
+      "return_type": "Camera",
+      "is_readonly": true,
+      "summary": "Gets the camera that is set for this presentation sequence."
+    },
+    {
+      "kind": "property",
+      "name": "IsCameraSaved",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the override camera is saved for this presentation sequence."
+    },
+    {
+      "kind": "property",
+      "name": "Tweaks",
+      "return_type": "PresentationTweaks",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the PresentationTweaks collection object."
+    },
+    {
+      "kind": "method",
+      "name": "GetStartEndTime",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "StartTime"
+        },
+        {
+          "type": "double",
+          "name": "EndTime"
+        }
+      ],
+      "summary": "Method that gets the start and end time of this presentation sequence."
+    }
+  ]
+}

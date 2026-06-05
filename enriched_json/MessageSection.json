@@ -1,0 +1,163 @@
+{
+  "type_name": "MessageSection",
+  "kind": "interface",
+  "summary": "A MessageSection object can be used to clear, adopt or retain error/warning messages created during the section.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ErrorManager->ErrorManager",
+    "StartMessageSection->MessageSection"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "MessageSection::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface MessageSection. A MessageSection object can be used to clear, adopt or retain error/warning messages created during the section. Properties: Parent, HasErrors, HasWarnings. Methods: AdoptMessages, ClearMessages, End. Access path: Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.",
+      "metadata": {
+        "type_name": "MessageSection",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "MessageSection::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on MessageSection. Returns ErrorManager. Read-only.  Property that returns the parent ErrorManager object.",
+      "metadata": {
+        "type_name": "MessageSection",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "ErrorManager",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "MessageSection.Parent: ErrorManager [get]",
+        "access_chain": "Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.Parent",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "MessageSection::AdoptMessages",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AdoptMessages on MessageSection. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Message, bool Error, [MarshalAs(UnmanagedType.Struct), In, object Reserved. Method that adopts all messages within this section under the specified message and terminates the section.",
+      "metadata": {
+        "type_name": "MessageSection",
+        "member_name": "AdoptMessages",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "MessageSection.AdoptMessages([MarshalAs(UnmanagedType.BStr), string Message, bool Error, [MarshalAs(UnmanagedType.Struct), In, object Reserved): void",
+        "access_chain": "Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.AdoptMessages",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "6"
+      }
+    },
+    {
+      "chunk_id": "MessageSection::ClearMessages",
+      "chunk_type": "member",
+      "text_for_embedding": "Method ClearMessages on MessageSection. Returns void. Parameters: no parameters. Method that clears all messages within this section and terminates the section.",
+      "metadata": {
+        "type_name": "MessageSection",
+        "member_name": "ClearMessages",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "MessageSection.ClearMessages(): void",
+        "access_chain": "Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.ClearMessages",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "MessageSection::HasErrors",
+      "chunk_type": "member",
+      "text_for_embedding": "Property HasErrors on MessageSection. Returns bool. Read-only.  Property that returns whether this message section has any errors reported in it.",
+      "metadata": {
+        "type_name": "MessageSection",
+        "member_name": "HasErrors",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "MessageSection.HasErrors: bool [get]",
+        "access_chain": "Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.HasErrors",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "MessageSection::HasWarnings",
+      "chunk_type": "member",
+      "text_for_embedding": "Property HasWarnings on MessageSection. Returns bool. Read-only.  Property that returns whether this message section has any warnings reported in it.",
+      "metadata": {
+        "type_name": "MessageSection",
+        "member_name": "HasWarnings",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "MessageSection.HasWarnings: bool [get]",
+        "access_chain": "Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.HasWarnings",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "MessageSection::End",
+      "chunk_type": "member",
+      "text_for_embedding": "Method End on MessageSection. Returns void. Parameters: no parameters. Method that retains all the messages within this section as is and terminates the section. Calling this method is not required if either the ClearMessages or the AdoptMessages method has been called.",
+      "metadata": {
+        "type_name": "MessageSection",
+        "member_name": "End",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "MessageSection.End(): void",
+        "access_chain": "Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.End",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    }
+  ]
+}

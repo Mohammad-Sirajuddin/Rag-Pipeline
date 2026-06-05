@@ -1,0 +1,149 @@
+{
+  "name": "ModelGeneralNoteDefinition",
+  "kind": "interface",
+  "file": "ModelGeneralNoteDefinition.cs",
+  "summary": "The ModelGeneralNoteDefinition provides access to all of the information that defines a model leader note.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelAnnotation",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlane",
+      "return_type": "AnnotationPlane",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the annotation plane for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlaneDefinition",
+      "return_type": "AnnotationPlaneDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the annotation plane definition for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the geometric entity the note is attached to."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the position of the note in the part or assembly. The point is projected onto the orientation plane."
+    },
+    {
+      "kind": "property",
+      "name": "Text",
+      "return_type": "ModelAnnotationText",
+      "is_readonly": true,
+      "summary": "Read-only property that returns an object that controls all of the text information associated with this note. Properties on the returned ModelAnnoationText object can be edited to change the displayed text."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ModelGeneralNoteDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this LeaderModelNoteDefinition object. The new LeaderModelNoteDefinition object is independent of any leader note. It can edited and used as input to edit an existing note or to create a new note."
+    },
+    {
+      "kind": "property",
+      "name": "SymbolDefinitions",
+      "return_type": "GeneralNoteSymbolDefinitions",
+      "is_readonly": true,
+      "summary": "Returns the GeneralNoteSymbolDefinitions object, which allows you add model annotation definitions that can be used to display their symbols in the general note."
+    },
+    {
+      "kind": "property",
+      "name": "OnScreen",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the general note is displayed on screen."
+    },
+    {
+      "kind": "property",
+      "name": "ScreenQuadrant",
+      "return_type": "IntPtr",
+      "is_readonly": false,
+      "summary": "Gets or sets the location where the general note is displayed on screen. Setting this property is only applicable when the OnScreen returns True."
+    },
+    {
+      "kind": "method",
+      "name": "SetToOnScreenDisplay",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ScreenQuadrant"
+        }
+      ],
+      "summary": "Sets the general note to be displayed on screen. This will set the OnScreen to be True."
+    },
+    {
+      "kind": "method",
+      "name": "SetToModelSpaceDisplay",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Intent"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Position"
+        }
+      ],
+      "summary": "Sets the general note to be displayed in model space. This will set the OnScreen to be False."
+    },
+    {
+      "kind": "property",
+      "name": "ShowTextBorder",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to show the text border or not."
+    }
+  ]
+}

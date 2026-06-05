@@ -1,0 +1,37 @@
+{
+  "name": "CheckPoint",
+  "kind": "interface",
+  "file": "CheckPoint.cs",
+  "summary": "The CheckPoint object serves as a bookmark within a transaction. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "TransactionManager",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the numeric identifier of this check point."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the user-friendly display name of this check point."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingTransaction",
+      "return_type": "Transaction",
+      "is_readonly": true,
+      "summary": "Gets the transaction in which this check point is defined."
+    }
+  ]
+}

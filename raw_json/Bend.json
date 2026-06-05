@@ -1,0 +1,37 @@
+{
+  "name": "Bend",
+  "kind": "interface",
+  "file": "Bend.cs",
+  "summary": "The Bend object represents a bend in a sheet metal part.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SheetMetalComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent SheetMetalComponentDefinition of this Bend object."
+    },
+    {
+      "kind": "property",
+      "name": "BackFaces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of front faces in the model that represent this bend."
+    },
+    {
+      "kind": "property",
+      "name": "FrontFaces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of faces in the model that represent this bend."
+    },
+    {
+      "kind": "property",
+      "name": "IsFlat",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if the bend is in a folded or flat state"
+    }
+  ]
+}

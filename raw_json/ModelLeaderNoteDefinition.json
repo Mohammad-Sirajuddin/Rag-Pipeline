@@ -1,0 +1,93 @@
+{
+  "name": "ModelLeaderNoteDefinition",
+  "kind": "interface",
+  "file": "ModelLeaderNoteDefinition.cs",
+  "summary": "The ModelLeaderNoteDefinition provides access to all of the information that defines a model leader note.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlane",
+      "return_type": "AnnotationPlane",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the annotation plane for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlaneDefinition",
+      "return_type": "AnnotationPlaneDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the annotation plane definition for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the arrowhead type of the leader."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the geometric entity the note is attached to."
+    },
+    {
+      "kind": "property",
+      "name": "Leader",
+      "return_type": "ModelLeader",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the leader associated with the leader note. This property will return Nothing in the cases where this object is not associated with a leader."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelAnnotation",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent model leader note that this definition is associated with.&amp;nbsp;If the definition is not associated with any existing note this property will return Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the position of the note in the part or assembly. The point is projected onto the orientation plane."
+    },
+    {
+      "kind": "property",
+      "name": "Text",
+      "return_type": "ModelAnnotationText",
+      "is_readonly": true,
+      "summary": "Read-only property that returns an object that controls all of the text information associated with this note. Properties on the returned ModelAnnoationText object can be edited to change the displayed text."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ModelLeaderNoteDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this LeaderModelNoteDefinition object. The new LeaderModelNoteDefinition object is independent of any leader note. It can edited and used as input to edit an existing note or to create a new note."
+    },
+    {
+      "kind": "property",
+      "name": "ShowTextBorder",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to show the text border or not."
+    },
+    {
+      "kind": "property",
+      "name": "AssociatedGeometries",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the associated geometries. Valid geometries include faces, edges and vertices."
+    }
+  ]
+}

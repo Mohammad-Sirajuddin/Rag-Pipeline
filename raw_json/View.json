@@ -1,0 +1,492 @@
+{
+  "name": "View",
+  "kind": "interface",
+  "file": "View.cs",
+  "summary": "The View object represents a view in a document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": "Property that returns the parent &lt;link Inventor::Document, Document&gt; object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": "Property that returns the &lt;link Inventor::Document, Document&gt; the view is associated with."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes this view to become the active view (i.e. receive user-focus)."
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that closes the view. If only one view exists for a document and the Close method is called it will also cause the Document to close."
+    },
+    {
+      "kind": "method",
+      "name": "Update",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the view to update. In some cases, changes made to a model or to the view will not immediately be shown in the view and the Update method must be called to cause the view to refresh."
+    },
+    {
+      "kind": "method",
+      "name": "Fit",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "DoUpdate"
+        }
+      ],
+      "summary": "Method that fits all of the contents of the document within the view. Can optionally cause the display of the view to be updated."
+    },
+    {
+      "kind": "property",
+      "name": "Camera",
+      "return_type": "Camera",
+      "is_readonly": true,
+      "summary": "Property that returns a Camera object which contains the information that defines the current contents of the view."
+    },
+    {
+      "kind": "property",
+      "name": "Caption",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the caption on this View's window."
+    },
+    {
+      "kind": "method",
+      "name": "GetWindowExtents",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Top"
+        },
+        {
+          "type": "int",
+          "name": "Left"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that returns the current size and position of the view's window."
+    },
+    {
+      "kind": "method",
+      "name": "SaveAsBitmap",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        }
+      ],
+      "summary": "Method that saves the view as a bitmap."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the visibility of this View."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayMode",
+      "return_type": "DisplayModeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Display Mode on this View's window."
+    },
+    {
+      "kind": "property",
+      "name": "HWND",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the hWnd for the window. This provides convenient access to the window's hWnd. Having the hWnd allows you to use various Windows API calls with the window."
+    },
+    {
+      "kind": "method",
+      "name": "_GraphicsCollectionStart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "maxFrames"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_GraphicsCollectionEndDump",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "action"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FilePath"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Top",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the distance between the top of the view window and top of the frame window."
+    },
+    {
+      "kind": "property",
+      "name": "Left",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the distance between the left edge of the view window and left edge of the frame window."
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Height of the view window."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Width of the view window."
+    },
+    {
+      "kind": "property",
+      "name": "WindowState",
+      "return_type": "WindowsSizeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets this windows state."
+    },
+    {
+      "kind": "property",
+      "name": "GroundShadow",
+      "return_type": "GroundShadowEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Move",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Top"
+        },
+        {
+          "type": "int",
+          "name": "Left"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ViewCubeEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SteeringWheelEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NavigationBarEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ShowGroundPlane",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the ground plane."
+    },
+    {
+      "kind": "property",
+      "name": "ShowGroundReflections",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display ground reflections."
+    },
+    {
+      "kind": "method",
+      "name": "GoHome",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the view to the default view of the model."
+    },
+    {
+      "kind": "method",
+      "name": "ResetFront",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that resets the front view to the factory default."
+    },
+    {
+      "kind": "method",
+      "name": "SetCurrentAsFront",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the current view as the front view."
+    },
+    {
+      "kind": "method",
+      "name": "SetCurrentAsTop",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the current view as the top view."
+    },
+    {
+      "kind": "method",
+      "name": "SetCurrentAsHome",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "FitToView"
+        }
+      ],
+      "summary": "Method that sets the current view as the home view."
+    },
+    {
+      "kind": "property",
+      "name": "ShowAmbientShadows",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display ambient shadows."
+    },
+    {
+      "kind": "property",
+      "name": "ShowGroundShadows",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display ground shadows."
+    },
+    {
+      "kind": "property",
+      "name": "ShowObjectShadows",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display object shadows."
+    },
+    {
+      "kind": "property",
+      "name": "RayTracing",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to enable ray tracing for the view."
+    },
+    {
+      "kind": "property",
+      "name": "RayTracingQuality",
+      "return_type": "RayTracingQualityEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the quality used when ray tracing is enabled."
+    },
+    {
+      "kind": "property",
+      "name": "AreTexturesOn",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to turn textures on."
+    },
+    {
+      "kind": "method",
+      "name": "SaveAsBitmapWithRayTracing",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that saves the view with ray tracing on as a bitmap in one of the following types: bmp, jpg, png, tiff, and gif."
+    },
+    {
+      "kind": "property",
+      "name": "IsRayTracingPaused",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the current ray tracing process is paused. If this property returns true then set it to false will continue the current ray tracing."
+    },
+    {
+      "kind": "property",
+      "name": "RayTracingProgress",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Gets the progress in percentage of the ray tracing process."
+    },
+    {
+      "kind": "method",
+      "name": "_GraphicsFrameRate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "iteration"
+        },
+        {
+          "type": "int",
+          "name": "frames"
+        },
+        {
+          "type": "int",
+          "name": "frameRateType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FilePath"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SaveAsBitmapWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "int",
+          "name": "Height"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that saves the view as a bitmap with more options. The width and height arguments define the aspect ratio and the number of pixels in the output image. The Options argument allow you to define more effects for the bitmap."
+    },
+    {
+      "kind": "property",
+      "name": "ViewFrame",
+      "return_type": "ViewFrame",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ViewFrame this view is located in."
+    },
+    {
+      "kind": "property",
+      "name": "ViewTab",
+      "return_type": "ViewTab",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ViewTab of this view."
+    },
+    {
+      "kind": "method",
+      "name": "StartRenderingRateRecord",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that starts a rendering rate record for the graphics window."
+    },
+    {
+      "kind": "method",
+      "name": "StopRenderingRateRecord",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "frames"
+        },
+        {
+          "type": "double",
+          "name": "ElapsedTime"
+        }
+      ],
+      "summary": "Method that stops the rendering rate record for the graphics window and gets the results."
+    },
+    {
+      "kind": "property",
+      "name": "NoiseReductionEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the noise reduction is enabled or not when ray tracing is enabled."
+    }
+  ]
+}

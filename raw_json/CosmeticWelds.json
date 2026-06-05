@@ -1,0 +1,64 @@
+{
+  "name": "CosmeticWelds",
+  "kind": "interface",
+  "file": "CosmeticWelds.cs",
+  "summary": "The CosmeticWelds object provides access to all the existing objects within a weldment.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection"
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CosmeticWeld",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "CosmeticWeld",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CosmeticWeldDefinition",
+          "name": "CosmeticWeldDefinition"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "CosmeticWeldDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "Edges"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

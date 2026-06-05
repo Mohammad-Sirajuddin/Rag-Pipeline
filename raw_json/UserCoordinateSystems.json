@@ -1,0 +1,55 @@
+{
+  "name": "UserCoordinateSystems",
+  "kind": "interface",
+  "file": "UserCoordinateSystems.cs",
+  "summary": "The UserCoordinateSystems collection object contains all user coordinate systems within the document and provides methods to create additional ones.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "UserCoordinateSystem",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "UserCoordinateSystem",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UserCoordinateSystemDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new User Coordinate System. The newly created UserCoordinateSystem object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "UserCoordinateSystemDefinition",
+      "params": [],
+      "summary": "Method that creates a new UserCoordinateSystemDefinition object."
+    }
+  ]
+}

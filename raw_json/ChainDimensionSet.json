@@ -1,0 +1,156 @@
+{
+  "name": "ChainDimensionSet",
+  "kind": "interface",
+  "file": "ChainDimensionSet.cs",
+  "summary": "The ChainDimensionSet object represents a chain dimension set placed on a sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionType",
+      "return_type": "DimensionTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the dimension type of the chain set. Possible values are kAlignedDimensionType, kHorizontalDimensionType and kVerticalDimensionType."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the layer for the dimension set."
+    },
+    {
+      "kind": "property",
+      "name": "Members",
+      "return_type": "GeneralDimensionsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the member LinearGeneralDimension objects."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sheet of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Precision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the number of decimal places displayed for all the members in this set. Valid range of values is 0 to 8."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the dimension style used for this dimension set."
+    },
+    {
+      "kind": "method",
+      "name": "AddMembers",
+      "return_type": "GeneralDimensionsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionOrGeometry"
+        }
+      ],
+      "summary": "Method that adds member(s) to the chain set based on the input geometry or dimension and returns the newly created member(s)."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the ChainDimensionSet."
+    },
+    {
+      "kind": "method",
+      "name": "MergeMembers",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "LinearGeneralDimension",
+          "name": "MemberOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "LinearGeneralDimension",
+          "name": "MemberTwo"
+        }
+      ],
+      "summary": "Method that merges two members of the set by deleting the second member and healing (modifying) the first member to fill the gap. The input members must be contiguous, else the method will fail."
+    },
+    {
+      "kind": "property",
+      "name": "Locked",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the lock status of the dimension set."
+    },
+    {
+      "kind": "method",
+      "name": "Arrange",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "LinearGeneralDimension",
+          "name": "BaseDimension"
+        }
+      ],
+      "summary": "Method that resets the chain dimension set such that all members are equidistant from the view boundary. Dimensions are aligned to the specified base dimension."
+    }
+  ]
+}

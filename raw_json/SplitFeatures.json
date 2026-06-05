@@ -1,0 +1,152 @@
+{
+  "name": "SplitFeatures",
+  "kind": "interface",
+  "file": "SplitFeatures.cs",
+  "summary": "The Part SplitFeatures object represents a collection of objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SplitFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreatePath",
+      "return_type": "Path",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity",
+          "name": "SketchCurve"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SplitPart",
+      "return_type": "SplitFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SplitTool"
+        },
+        {
+          "type": "bool",
+          "name": "RemovePositiveSide"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SplitFaces",
+      "return_type": "SplitFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SplitTool"
+        },
+        {
+          "type": "bool",
+          "name": "SplitAll"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FacesOrBody"
+        }
+      ],
+      "summary": "Method that creates a new SplitFeature by splitting faces of a part. The new SplitFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "SplitBody",
+      "return_type": "SplitFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SplitTool"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "Body"
+        }
+      ],
+      "summary": "Method that creates a new SplitFeature by splitting a body. The original body is consumed by the operation and two new bodies are created. The new SplitFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "TrimSolid",
+      "return_type": "SplitFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SplitTool"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "Body"
+        },
+        {
+          "type": "bool",
+          "name": "RemovePositiveSide"
+        }
+      ],
+      "summary": "Method that creates a new SplitFeature by splitting a solid body. The specified portion of the solid is removed. The new SplitFeature is returned."
+    }
+  ]
+}

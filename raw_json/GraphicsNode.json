@@ -1,0 +1,346 @@
+{
+  "name": "GraphicsNode",
+  "kind": "interface",
+  "file": "GraphicsNode.cs",
+  "summary": "The GraphicsNode object provides a logical grouping of Client graphics. It is the lowest level of detail the user will see when selecting objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ClientGraphics",
+      "is_readonly": true,
+      "summary": "Property that returns the object this graphics node belongs to."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of graphic primitive objects associated with this GraphicsNode object."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "GraphicsPrimitive",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemById",
+      "return_type": "GraphicsPrimitive",
+      "params": [
+        {
+          "type": "int",
+          "name": "DataSetId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Property that returns the Id of the GraphicsNode."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the transformation of the GraphicsNode."
+    },
+    {
+      "kind": "property",
+      "name": "RenderStyle",
+      "return_type": "RenderStyle",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Selectable",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that specifies whether the GraphicsNode object can be selected when the Select command is running in Inventor."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the GraphicsNode is visible or not."
+    },
+    {
+      "kind": "method",
+      "name": "AddLineGraphics",
+      "return_type": "LineGraphics",
+      "params": [],
+      "summary": "Method that creates a new LineGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "AddLineStripGraphics",
+      "return_type": "LineStripGraphics",
+      "params": [],
+      "summary": "Method that creates a new LineStripGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "AddPointGraphics",
+      "return_type": "PointGraphics",
+      "params": [],
+      "summary": "Method that creates a new PointGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "AddTextGraphics",
+      "return_type": "TextGraphics",
+      "params": [],
+      "summary": "Method that creates a new TextGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "AddScalableTextGraphics",
+      "return_type": "TextGraphics",
+      "params": [],
+      "summary": "Method that creates a new (scalable) TextGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "AddTriangleFanGraphics",
+      "return_type": "TriangleFanGraphics",
+      "params": [],
+      "summary": "Method that creates a new TriangleFanGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "AddTriangleGraphics",
+      "return_type": "TriangleGraphics",
+      "params": [],
+      "summary": "Method that creates a new TriangleGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "AddTriangleStripGraphics",
+      "return_type": "TriangleStripGraphics",
+      "params": [],
+      "summary": "Method that creates a new TriangleStripGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "AddFeatureGraphics",
+      "return_type": "FeatureGraphics",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PartFeature",
+          "name": "PartFeature"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddCurveGraphics",
+      "return_type": "CurveGraphics",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        }
+      ],
+      "summary": "Method that creates a new CurveGraphics graphic primitive."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the GraphicsNode. This also deletes all associated graphic primitives."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "GraphicsNode",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Transformation"
+        },
+        {
+          "type": "int",
+          "name": "NodeId"
+        }
+      ],
+      "summary": "Method that creates a copy of this . The copy has the same property values as the original, a duplicate of all of the graphics primitives, and the CustomRenderStyle has the same values. A new ID is generated for the copy."
+    },
+    {
+      "kind": "property",
+      "name": "VisibleInActiveEditObject",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether this graphics node is visible when the containing object is not the active edit object. A value of True indicates that this node is visible only when the containing object is activated. The value of this property is ignored if the Visible property on GraphicsNode is False."
+    },
+    {
+      "kind": "property",
+      "name": "VisibleInViews",
+      "return_type": "ViewList",
+      "is_readonly": true,
+      "summary": "Property that returns a object containing the Views that this graphics node is visible in. If there are no views in the list, the node is visible in all views. Views may be added or removed from the list. This property is ignored if the Visible property on GraphicsNode is False."
+    },
+    {
+      "kind": "property",
+      "name": "ExcludedFromViewAll",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies that the node is not considered when doing a view all."
+    },
+    {
+      "kind": "method",
+      "name": "AddSurfaceGraphics",
+      "return_type": "SurfaceGraphics",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Surfaces"
+        }
+      ],
+      "summary": "Method that creates a new SurfaceGraphics object based on the input surface(s)."
+    },
+    {
+      "kind": "property",
+      "name": "AllowSlicing",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies that the node participates in slicing of client graphics."
+    },
+    {
+      "kind": "method",
+      "name": "SliceGraphics",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "ApplyCapping"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SlicingPlanes"
+        },
+        {
+          "type": "bool",
+          "name": "ThreeQuarterSection"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RenderStyle"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ClearSlice",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that clears all the slicing applied to the graphics node."
+    },
+    {
+      "kind": "method",
+      "name": "AddComponentGraphics",
+      "return_type": "ComponentGraphics",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentDefinition",
+          "name": "ComponentDefinition"
+        }
+      ],
+      "summary": "Method that creates a new ComponentGraphics object based on the input ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write Property that gets and sets display name of this graphics node."
+    },
+    {
+      "kind": "property",
+      "name": "IsTransparentInPlaceEdit",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write Property that gets and sets transparency behavior of this graphics node in inactive mode."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideOpacity",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Override Opacity that controls the transparencty of the node."
+    },
+    {
+      "kind": "property",
+      "name": "AllowSliceCapping",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Specifies that whether this graphics node will display a cap or not when sliced."
+    },
+    {
+      "kind": "property",
+      "name": "Appearance",
+      "return_type": "Asset",
+      "is_readonly": false,
+      "summary": "Gets and sets the appearance asset associated with the graphics node."
+    }
+  ]
+}

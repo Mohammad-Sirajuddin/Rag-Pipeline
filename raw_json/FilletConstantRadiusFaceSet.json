@@ -1,0 +1,58 @@
+{
+  "name": "FilletConstantRadiusFaceSet",
+  "kind": "interface",
+  "file": "FilletConstantRadiusFaceSet.cs",
+  "summary": "The ConstantRadiusFaceSet object provides access to the faces for a constant radius fillet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "FacesOne",
+      "return_type": "FaceCollection",
+      "is_readonly": true,
+      "summary": "FaceCollection object that contains the first set of faces for the face fillet feature. This can contain more than one face only if the faces are tangentially connected. The Face.TangentiallyConnectedFaces property can be used to get a collection of faces that are tangent to a given face."
+    },
+    {
+      "kind": "property",
+      "name": "FacesTwo",
+      "return_type": "FaceCollection",
+      "is_readonly": true,
+      "summary": "FaceCollection object that contains the second set of faces for the face fillet feature. This can contain more than one face only if the faces are tangentially connected. The Face.TangentiallyConnectedFaces property can be used to get a collection of faces that are tangent to a given face."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter that controls the radius of the fillet. This property will return Nothing if the fillet feature has not been created yet."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeTangentFaces",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Boolean that indicates whether faces were tangential to the faces input in the FacesOne and FacesTwo arguments for the fillet creation."
+    },
+    {
+      "kind": "property",
+      "name": "BiasPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Optional input Point object that specifies a bias point to help choose between solutions if there are multiple possibilities."
+    },
+    {
+      "kind": "property",
+      "name": "FacesOneReverseDirection",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Boolean that indicates whether the side of the surface on which the fillet will be created is flipped. This only applies to faces of a surface and is ignored for faces of a solid."
+    },
+    {
+      "kind": "property",
+      "name": "FacesTwoReverseDirection",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Boolean that indicates whether the side of the surface on which the fillet was created is flipped. This only applies to faces of a surface and is ignored for faces of a solid."
+    }
+  ]
+}

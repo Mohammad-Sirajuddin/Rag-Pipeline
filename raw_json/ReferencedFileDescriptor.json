@@ -1,0 +1,175 @@
+{
+  "name": "ReferencedFileDescriptor",
+  "kind": "interface",
+  "file": "ReferencedFileDescriptor.cs",
+  "summary": "Object that represents a reference held within this Document, to a file.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DocumentType",
+      "return_type": "DocumentTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of document being referenced."
+    },
+    {
+      "kind": "method",
+      "name": "GetLogicalFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "RelativeFileName"
+        },
+        {
+          "type": "string",
+          "name": "LibraryName"
+        }
+      ],
+      "summary": "Method that returns the logical filename information for the reference. The logical filename is essentially the relative path, including the filename, of the file where the path is evaluated using the project paths."
+    },
+    {
+      "kind": "method",
+      "name": "PutLogicalFileNameUsingFull",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Posts the logical file name of the referenced file indirectly, by supplying its full filename."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLogicalFileName",
+      "return_type": "byte[]",
+      "params": [],
+      "summary": "Obtains the custom logical name of the file saved in this Document."
+    },
+    {
+      "kind": "method",
+      "name": "PutCustomLogicalFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "CustomLogicalFileName"
+        }
+      ],
+      "summary": "Method that sets the custom logical filename for the reference."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the display name of the document. This is the name that is displayed for a document when it is open within Autodesk Inventor. By default, it is the same as the filename, but it can be changed using the DisplayName property of the Document and ApprenticeServerDocument objects."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the full filename of the referenced file."
+    },
+    {
+      "kind": "property",
+      "name": "FileSaveCounter",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the current value of the file save counter of the referenced document. This counter is incremented whenever the referenced file is saved."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocument",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the Document object being referenced."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceStatus",
+      "return_type": "ReferenceStatusEnum",
+      "is_readonly": true,
+      "summary": "Property returning a constant indicating the status of the file reference."
+    },
+    {
+      "kind": "property",
+      "name": "DocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Gets the corresponding DocumentDescriptor for this descriptor."
+    },
+    {
+      "kind": "method",
+      "name": "_PutLogicalFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "RelativeFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutLogicalFileNameUsingFullSpl",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DifferentDocument",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DocumentFound",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

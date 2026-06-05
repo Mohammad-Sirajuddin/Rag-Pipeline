@@ -1,0 +1,82 @@
+{
+  "name": "CosmeticWeldDefinition",
+  "kind": "interface",
+  "file": "CosmeticWeldDefinition.cs",
+  "summary": "Cosmetic Weld Definition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Area",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that provides access to the area of the cosmetic weld."
+    },
+    {
+      "kind": "property",
+      "name": "ExtentType",
+      "return_type": "PartFeatureExtentEnum",
+      "is_readonly": true,
+      "summary": "Read only property that gets and set the extent type for the weld."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the set of edges the cosmetic weld is on."
+    },
+    {
+      "kind": "property",
+      "name": "FromFace",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read only property that gets and sets a planar object as beginning plane to terminate the cosmetic weld."
+    },
+    {
+      "kind": "property",
+      "name": "ToFace",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read only property that gets and sets a planar object as ending plane to terminate the cosmetic weld."
+    },
+    {
+      "kind": "method",
+      "name": "SetFromToExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FromFace"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToFace"
+        }
+      ],
+      "summary": "Method that set the extent type to from-to extent for the weld. Calling this method will set the ExtentType to kFromToExtent."
+    },
+    {
+      "kind": "method",
+      "name": "SetThroughAllExtent",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that changes the extents to be “through all” extents."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "CosmeticWeldDefinition",
+      "params": [],
+      "summary": "Creates a copy of this CosmeticWeldDefinition object."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "ProfileProxy",
+  "kind": "interface",
+  "file": "ProfileProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ProfilePath",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch that the profile was derived from."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Deletes this profile object."
+    },
+    {
+      "kind": "property",
+      "name": "MergeFaces",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the MergeFaces setting."
+    },
+    {
+      "kind": "property",
+      "name": "RegionProperties",
+      "return_type": "RegionProperties",
+      "is_readonly": true,
+      "summary": "Returns the RegionProperties object."
+    },
+    {
+      "kind": "property",
+      "name": "Wires",
+      "return_type": "Wires",
+      "is_readonly": true,
+      "summary": "Property returning the Wires collection object associated with this Profile."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "Profile",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

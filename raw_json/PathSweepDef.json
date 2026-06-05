@@ -1,0 +1,30 @@
+{
+  "name": "PathSweepDef",
+  "kind": "interface",
+  "file": "PathSweepDef.cs",
+  "summary": "The PathSweepDef object provides access to the information that defines the variables for a sweep feature defined by a path and profile orientation constant.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SweepFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent SweepFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "ProfileOrientation",
+      "return_type": "SweepProfileOrientationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the orientation of sweep profile. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType."
+    },
+    {
+      "kind": "property",
+      "name": "TaperAngle",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Read-write property that gets and sets the taper angle of sweep. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType and when the ProfileOrientation is kNormalToPath."
+    }
+  ]
+}

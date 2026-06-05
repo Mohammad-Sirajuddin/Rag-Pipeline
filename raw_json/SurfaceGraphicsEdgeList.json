@@ -1,0 +1,67 @@
+{
+  "name": "SurfaceGraphicsEdgeList",
+  "kind": "interface",
+  "file": "SurfaceGraphicsEdgeList.cs",
+  "summary": "The SurfaceGraphicsEdgeList object contains a list of edges currently displayed by a SurfaceGraphics primitive and allows you to add edges to the list.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of SurfaceGraphicsEdge objects in the list."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SurfaceGraphicsEdge",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Edges"
+        }
+      ],
+      "summary": "Method that specifies additional edges to be displayed."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes a edge from the list. The edge will no longer be displayed."
+    },
+    {
+      "kind": "method",
+      "name": "Clear",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes all the edges from the list. No edges will be displayed after the method is called."
+    }
+  ]
+}

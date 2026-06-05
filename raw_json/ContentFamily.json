@@ -1,0 +1,329 @@
+{
+  "name": "ContentFamily",
+  "kind": "interface",
+  "file": "ContentFamily.cs",
+  "summary": "The ContentFamily object represents a content center family and provides access to the information associated with a family.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateMember",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Row"
+        },
+        {
+          "type": "MemberManagerErrorsEnum",
+          "name": "FailureReason"
+        },
+        {
+          "type": "string",
+          "name": "FailureMessage"
+        },
+        {
+          "type": "ContentMemberRefreshEnum",
+          "name": "Refresh"
+        },
+        {
+          "type": "bool",
+          "name": "Custom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CustomInput"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that creates a member part for the specified table row. The full filename of the created member is returned. If the creation fails the FailureReason argument indicates the reason for failure."
+    },
+    {
+      "kind": "method",
+      "name": "GetMemberFileName",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Row"
+        },
+        {
+          "type": "bool",
+          "name": "Custom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CustomInput"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the description of this family."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of this family."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "CustomData"
+        }
+      ],
+      "summary": "Method that gets the specified custom data from the family. The custom data is returned if it exists or this method will fail if the specified custom data does not exist. You can use the HasCustomData property to determine if custom data exists."
+    },
+    {
+      "kind": "method",
+      "name": "HasCustomData",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        }
+      ],
+      "summary": "Property indicates if the family has the specified custom data. Returns True if the data exists."
+    },
+    {
+      "kind": "property",
+      "name": "MemberDirectory",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the directory where family members are saved."
+    },
+    {
+      "kind": "property",
+      "name": "IsModifiable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this library is writable or not. Returns True in the case where the library is modifiable."
+    },
+    {
+      "kind": "property",
+      "name": "Manufacturer",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the manufacturer of the parts within this family."
+    },
+    {
+      "kind": "method",
+      "name": "Save",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves the changes that have been made to this family. This method fails if the family is not modifiable"
+    },
+    {
+      "kind": "property",
+      "name": "Standard",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the standard this family is based on."
+    },
+    {
+      "kind": "property",
+      "name": "StandardOrganization",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the standard organization this family is part of."
+    },
+    {
+      "kind": "property",
+      "name": "StandardRevision",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the standard revision this family is based on."
+    },
+    {
+      "kind": "property",
+      "name": "TableColumns",
+      "return_type": "ContentTableColumns",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of columns for the table associated with this family."
+    },
+    {
+      "kind": "property",
+      "name": "TableRows",
+      "return_type": "ContentTableRows",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of rows for the table associated with this family."
+    },
+    {
+      "kind": "property",
+      "name": "Thumbnail",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Gets/Sets the image used for the thumbnail of this family."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the ContentFamily. The internal name uniquely identifies this family with respect to other families in the library and it cannot be changed so it will remain consistent."
+    },
+    {
+      "kind": "property",
+      "name": "ContentIdentifier",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the identifier for this object. This can be used with the GetContentObject method of the ContentCenter object to obtain this object at a later time."
+    },
+    {
+      "kind": "property",
+      "name": "LibraryInternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the library this family is defined within."
+    },
+    {
+      "kind": "property",
+      "name": "LibraryName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the display name of the library this family is defined within."
+    },
+    {
+      "kind": "property",
+      "name": "IsCustom",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this family is a custom or standard family. A custom family has at least one custom column and requires the additional input of the values for the custom columns and a filename when creating a member of the family."
+    },
+    {
+      "kind": "property",
+      "name": "FamilyType",
+      "return_type": "ContentFamilyTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the constant that indicates what type of family this family is; kContentPartFamily or kContentFeatureFamily."
+    },
+    {
+      "kind": "property",
+      "name": "FileNameColumn",
+      "return_type": "ContentTableColumn",
+      "is_readonly": true,
+      "summary": "Property that returns the column representing family file name values."
+    },
+    {
+      "kind": "property",
+      "name": "TemplateFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "HasiMates",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RevisionId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the family revision Id, which is a GUID in string format."
+    },
+    {
+      "kind": "property",
+      "name": "DesignationColumn",
+      "return_type": "ContentTableColumn",
+      "is_readonly": true,
+      "summary": "Property that returns the column representing family designation values."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveCell",
+      "return_type": "ContentTableCell",
+      "is_readonly": true,
+      "summary": "Property that returns a floating cell object that caller can use for iterating the table using indices. Set the Row and Column properties on the returned object to iterate through the table."
+    }
+  ]
+}

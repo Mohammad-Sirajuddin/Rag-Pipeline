@@ -1,0 +1,71 @@
+{
+  "name": "DerivedFutureAssemblyComponents",
+  "kind": "interface",
+  "file": "DerivedFutureAssemblyComponents.cs",
+  "summary": "The DerivedFutureAssemblyComponents collection object provides access to all of the existing DerivedFutureAssemblyComponent objects in a part and provides methods to create additional derived components.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DerivedFutureAssemblyComponent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DerivedFutureAssemblyDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new DerivedFutureAssemblyComponent using the information supplied by the input DerivedFutureAssemblyDefinition object.&amp;nbsp;If successful, the new DerivedFutureAssemblyComponent is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "DerivedFutureAssemblyDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DerivedFutureAssemblyComponent",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ComponentDefinition object."
+    }
+  ]
+}

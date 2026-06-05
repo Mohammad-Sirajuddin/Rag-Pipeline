@@ -1,0 +1,39 @@
+{
+  "name": "MapPointCurves",
+  "kind": "interface",
+  "file": "MapPointCurves.cs",
+  "summary": "The MapPointCurves object represents a collection of objects, used to define mapping points between sections in a loft feature.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "MapPointCurve",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of MapPointCurve objects in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddMapCurve",
+      "return_type": "MapPointCurve",
+      "params": [],
+      "summary": "Method that creates a new MapPointCurve. This method is only valid for MapPointCurves objects that were created using the LoftFeatures.CreateMapCurves. A error will occur if you use this method for a MapPointCurves object obtained from an existing LoftFeature object."
+    }
+  ]
+}

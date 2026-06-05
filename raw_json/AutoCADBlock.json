@@ -1,0 +1,219 @@
+{
+  "name": "AutoCADBlock",
+  "kind": "interface",
+  "file": "AutoCADBlock.cs",
+  "summary": "The AutoCADBlock object represents an instance of an AutoCAD block definition on a sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent Sheet object."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "AutoCADBlockDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the AutoCADBlockDefinition object referenced by the block."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the origin position of the block on the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix2d",
+      "is_readonly": true,
+      "summary": "Property that provides the transform that is applied to display the associated AutoCAD block definition in the correct location on the sheet. The matrix defines the sheet to block transform."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the AutoCAD block from the sheet."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the layer associated with the block."
+    },
+    {
+      "kind": "property",
+      "name": "Scale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the scale of the block."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the rotation angle of the block in radians."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that indicates the name of this object or instance."
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the color for the block.&amp;nbsp;Setting the property to Nothing restores the block to the color defined by the layer on which this block resides."
+    },
+    {
+      "kind": "property",
+      "name": "LineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the line weight override for the symbol.&amp;nbsp;Setting the property to 0 restores the symbol to the line weight defined by the layer on which this curve resides."
+    },
+    {
+      "kind": "property",
+      "name": "LineType",
+      "return_type": "LineTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the line type override for the block.&amp;nbsp;Setting the property to kDefaultLineType restores the block to the line type defined by the layer on which this block resides.&amp;nbsp;If the property returns kCustomLineType, the GetCustom."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "string",
+          "name": "LineTypeDescription"
+        }
+      ],
+      "summary": "Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that sets a custom line type to the symbol from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType."
+    },
+    {
+      "kind": "property",
+      "name": "Static",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to show the scale and rotation grip points on the block.&amp;nbsp;If True, the grip points are disabled."
+    },
+    {
+      "kind": "method",
+      "name": "GetPromptTextValues",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "PromptTags"
+        },
+        {
+          "type": "object",
+          "name": "Values"
+        }
+      ],
+      "summary": "Method that returns the prompt strings and values (attributes) of the block."
+    },
+    {
+      "kind": "method",
+      "name": "SetPromptTextValues",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PromptTags"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Values"
+        }
+      ],
+      "summary": "Method that sets the prompt string values (attributes) of the block."
+    }
+  ]
+}

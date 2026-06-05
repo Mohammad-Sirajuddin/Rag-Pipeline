@@ -1,0 +1,985 @@
+{
+  "name": "SketchBlockDefinition",
+  "kind": "interface",
+  "file": "SketchBlockDefinition.cs",
+  "summary": "The SketchBlockDefinition object represents a sketch block definition.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DataIO",
+      "return_type": "DataIO",
+      "is_readonly": true,
+      "summary": "Gets the object through which this sketch's data content can be persisted."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets name of the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the visibility of the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "GeometricConstraints",
+      "return_type": "GeometricConstraints",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of all geometric constraints on the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionConstraints",
+      "return_type": "DimensionConstraints",
+      "is_readonly": true,
+      "summary": "Gets the collection of all dimension constraints on the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEntities",
+      "return_type": "SketchEntitiesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of all entities on the sketch, regardless of their type."
+    },
+    {
+      "kind": "property",
+      "name": "SketchArcs",
+      "return_type": "SketchArcs",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchArcs collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SketchLines",
+      "return_type": "SketchLines",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchLines collection object. This collection provides access to the existing lines in the sketch and provides functionality to create new lines."
+    },
+    {
+      "kind": "property",
+      "name": "SketchPoints",
+      "return_type": "SketchPoints",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchPoints collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SketchSplines",
+      "return_type": "SketchSplines",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchSplines collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SketchOffsetSplines",
+      "return_type": "SketchOffsetSplines",
+      "is_readonly": true,
+      "summary": "Property that returns the collection object. This collection provides access to the existing offset splines in the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEllipses",
+      "return_type": "SketchEllipses",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchEllipses collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEllipticalArcs",
+      "return_type": "SketchEllipticalArcs",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchEllipticalArcs collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SketchCircles",
+      "return_type": "SketchCircles",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchArcs collection object."
+    },
+    {
+      "kind": "property",
+      "name": "TextBoxes",
+      "return_type": "TextBoxes",
+      "is_readonly": true,
+      "summary": "Gets the TextBoxes collection associated with this Sketch."
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the Sketch environment to be invoked with this sketch available for interactive edit."
+    },
+    {
+      "kind": "method",
+      "name": "ExitEdit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Causes the Sketch environment to be closed and the user interface to return to the previous environment. This is equivalent to the Return command. This method is only valid in the case where this sketch is open for edit within the user interface."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the sketch. This method is only valid for sketches that are not used by a feature."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "SketchFixedSplines",
+      "return_type": "SketchFixedSplines",
+      "is_readonly": true,
+      "summary": "Property that gets the collection object."
+    },
+    {
+      "kind": "property",
+      "name": "DisabledActionTypes",
+      "return_type": "ActionTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the action types valid for this sketch."
+    },
+    {
+      "kind": "method",
+      "name": "MoveSketchObjects",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SketchObjects"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "Vector"
+        },
+        {
+          "type": "bool",
+          "name": "Copy"
+        },
+        {
+          "type": "bool",
+          "name": "RemoveConstraints"
+        }
+      ],
+      "summary": "Method that moves a collection of sketch objects by a specified vector. If the Copy argument is set to True, the newly created objects are returned."
+    },
+    {
+      "kind": "method",
+      "name": "RotateSketchObjects",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SketchObjects"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "double",
+          "name": "Angle"
+        },
+        {
+          "type": "bool",
+          "name": "Copy"
+        },
+        {
+          "type": "bool",
+          "name": "RemoveConstraints"
+        }
+      ],
+      "summary": "Method that rotates a collection of sketch objects by a specified angle. If the Copy argument is set to True, the newly created objects are returned."
+    },
+    {
+      "kind": "property",
+      "name": "ConstraintStatus",
+      "return_type": "ConstraintStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the constraint status of the sketch entity, signifying whether it is fully constrained, over constrained, or under constrained."
+    },
+    {
+      "kind": "property",
+      "name": "DeferUpdates",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and Sets whether to defer the solving of the sketch or not."
+    },
+    {
+      "kind": "method",
+      "name": "Solve",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes the sketch to solve."
+    },
+    {
+      "kind": "property",
+      "name": "SketchImages",
+      "return_type": "SketchImages",
+      "is_readonly": true,
+      "summary": "Property that returns a collection of all images on the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "OffsetSketchEntitiesUsingDistance",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SketchEntities"
+        },
+        {
+          "type": "double",
+          "name": "OffsetDistance"
+        },
+        {
+          "type": "bool",
+          "name": "NaturalOffsetDirection"
+        },
+        {
+          "type": "bool",
+          "name": "IncludeConnectedEntities"
+        },
+        {
+          "type": "bool",
+          "name": "CreateOffsetConstraints"
+        }
+      ],
+      "summary": "Method that offsets a sketch entity or a group of connected sketch entities. In both cases, the base sketch entity is first offset by the specified distance and along the specified direction. The base sketch entity is determined as follows: * If only one sketch entity needs to be offset, it will be treated as the base sketch entity. * If a group of end-to-end connected entities need to be offset, the first entity in the group will be treated as the base sketch entity. If this method successfully offsets the specified input sketch entities, the newly created sketch entities are returned."
+    },
+    {
+      "kind": "method",
+      "name": "OffsetSketchEntitiesUsingPoint",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SketchEntities"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "OffsetPoint"
+        },
+        {
+          "type": "bool",
+          "name": "IncludeConnectedEntities"
+        },
+        {
+          "type": "bool",
+          "name": "CreateOffsetConstraints"
+        }
+      ],
+      "summary": "Method that offsets a sketch entity or a group of end-to-end connected sketch entities. In both cases, the offset is first applied to the base sketch entity such that the offset of the base sketch entity passes through the specified offset point on the sketch. The shortest distance of this offset point from the original base sketch entity determines the offset distance."
+    },
+    {
+      "kind": "method",
+      "name": "AddByProjectingEntity",
+      "return_type": "SketchEntity",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that creates a new sketch entity by projecting other entities onto the sketch plane. This method performs the same function as the Project Geometry or Project DWG Geometry command according to the Entity you specified."
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and Sets the color for the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "LineType",
+      "return_type": "LineTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and Sets the line type override for the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "LineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and Sets the line weight override for the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "string",
+          "name": "LineTypeDescription"
+        }
+      ],
+      "summary": "Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that sets a custom line type to the curve from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType."
+    },
+    {
+      "kind": "method",
+      "name": "CopyContentsTo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Sketch",
+          "name": "TargetSketch"
+        }
+      ],
+      "summary": "Method that copies all the contents of the sketch to the \\input target sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddStraightSlotByCenterToCenter",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndPoint"
+        },
+        {
+          "type": "double",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that creates a straight slot. The sketch entities represent the sketch slot are returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddStraightSlotByOverall",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndPoint"
+        },
+        {
+          "type": "double",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that creates a straight slot. The sketch entities represent the sketch slot are returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddStraightSlotBySlotCenter",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndPoint"
+        },
+        {
+          "type": "double",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that creates a straight slot. The sketch entities represent the sketch slot are returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddArcSlotByThreePointArc",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MidPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndPoint"
+        },
+        {
+          "type": "double",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that creates an arc slot. The sketch entities represent the sketch slot are returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddArcSlotByCenterPointArc",
+      "return_type": "SketchEntitiesEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartPoint"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        },
+        {
+          "type": "double",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that creates an arc slot. The sketch entities represent the sketch slot are returned."
+    },
+    {
+      "kind": "property",
+      "name": "SketchControlPointSplines",
+      "return_type": "SketchControlPointSplines",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the SketchControlPointSplines collection object.&amp;nbsp;This collection provides access to the existing control point splines in the sketch and provides functionality to create new control point splines."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEquationCurves",
+      "return_type": "SketchEquationCurves",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the SketchEquationCurves collection object.&amp;nbsp;This collection provides access to the existing equation curves in the sketch and provides functionality to create new equation curves."
+    },
+    {
+      "kind": "method",
+      "name": "CopyEntitiesTo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SketchEntities"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Sketch",
+          "name": "TargetSketch"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Position"
+        }
+      ],
+      "summary": "Method that copies sketch entities of the sketch to the input target sketch."
+    },
+    {
+      "kind": "property",
+      "name": "Adaptive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the sketch is adaptive or not."
+    },
+    {
+      "kind": "property",
+      "name": "Shared",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the profile is shared or not."
+    },
+    {
+      "kind": "method",
+      "name": "AddBySilhouette",
+      "return_type": "SketchEntity",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ProximityPoint"
+        }
+      ],
+      "summary": "Method that creates new reference sketch geometry as the silhouette on the input face near the input proximity point."
+    },
+    {
+      "kind": "property",
+      "name": "PlanarEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the planar object that defines the planar object the sketch is to be built on."
+    },
+    {
+      "kind": "property",
+      "name": "PlanarEntityGeometry",
+      "return_type": "Plane",
+      "is_readonly": true,
+      "summary": "Property that returns the geometry that describes the plane the sketch is based on."
+    },
+    {
+      "kind": "property",
+      "name": "AxisEntity",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the object that defines the X or Y axis of the sketch plane.&amp;nbsp;The AxisIsX property defines whether it is the X or Y axis, and the NaturalAxisDirection property defines the direction of the axis."
+    },
+    {
+      "kind": "property",
+      "name": "AxisEntityGeometry",
+      "return_type": "Line",
+      "is_readonly": true,
+      "summary": "Property that gets the geometry that describes the axis entity."
+    },
+    {
+      "kind": "property",
+      "name": "NaturalAxisDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the sketch plane X or Y axis is in the same direction as that defined by axis entity.&amp;nbsp;True indicates the axis direction is in the same direction as the axis."
+    },
+    {
+      "kind": "property",
+      "name": "AxisIsX",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the axis entity defines the X or Y axis.&amp;nbsp;True indicates the axis defines the X-axis."
+    },
+    {
+      "kind": "property",
+      "name": "OriginPoint",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets origin of the sketch. When set this property, the valid object can be a WorkPoint, Vertex or SketchPoint."
+    },
+    {
+      "kind": "property",
+      "name": "OriginPointGeometry",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that gets the geometry that describes the origin point."
+    },
+    {
+      "kind": "method",
+      "name": "ModelToSketchSpace",
+      "return_type": "Point2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ModelCoordinate"
+        }
+      ],
+      "summary": "Method that takes a 3D coordinate in model space, projects it onto the sketch plane along the normal of the plane and returns a Point2d object containing the resulting coordinate point in sketch space."
+    },
+    {
+      "kind": "method",
+      "name": "SketchToModelSpace",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "SketchCoordinate"
+        }
+      ],
+      "summary": "Method that takes a 2D coordinate in sketch space, and returns a Point3d containing the coordinates of the point in model space."
+    },
+    {
+      "kind": "property",
+      "name": "ModelToSketchTransform",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Property that returns the transformation from model space to the 2d sketch coordinate space."
+    },
+    {
+      "kind": "property",
+      "name": "SketchToModelTransform",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Property that returns the transformation from the 2D sketch coordinate space to model space."
+    },
+    {
+      "kind": "property",
+      "name": "Dependents",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the dependent objects of the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "Profiles",
+      "return_type": "Profiles",
+      "is_readonly": true,
+      "summary": "Property that returns the Profiles collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedEntity",
+      "return_type": "PlanarSketch",
+      "is_readonly": true,
+      "summary": "Property that returns the referenced sketch in the cases where this sketch was created as a result of a \"derive\" operation or copied over to the sheet metal flat pattern from the folded model."
+    },
+    {
+      "kind": "property",
+      "name": "HasReferenceComponent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the object was created as the result of a derived part."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceComponent",
+      "return_type": "ReferenceComponent",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceComponent that resulted in the creation of this feature."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature."
+    },
+    {
+      "kind": "property",
+      "name": "Consumed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the sketch is consumed or not."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateProfiles",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates all the profiles within the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionsVisible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the dimensions on the sketch are visible."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "VisibleBelowEndOfPart",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsOwnedByFeature",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this object is owned by a feature. This property should return True for sketches that are created as a result of an unfold or refold feature."
+    },
+    {
+      "kind": "property",
+      "name": "OwnedBy",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the PartFeature object. This property should return the UnfoldFeature or RefoldFeature object that created the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectedCuts",
+      "return_type": "ProjectedCuts",
+      "is_readonly": true,
+      "summary": "Property that returns the ProjectedCuts collection object. This collection provides access to the existing projected cut edges in the sketch and provides functionality to create new projected cut edges."
+    },
+    {
+      "kind": "property",
+      "name": "SketchBlocks",
+      "return_type": "SketchBlocks",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchBlocks collection object. Only the first level sketch blocks in the sketch are returned. Use SketchBlock.ChildBlocks property recursively to get sketch blocks at all levels."
+    },
+    {
+      "kind": "property",
+      "name": "Exported",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived."
+    },
+    {
+      "kind": "property",
+      "name": "CopyToFlatPattern",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether a sheet metal folded model sketch should be copied over (transposed) to the flat pattern."
+    },
+    {
+      "kind": "property",
+      "name": "CheckSumValue",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets sketch checksum value."
+    },
+    {
+      "kind": "method",
+      "name": "BreakLink",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the link to the source sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AdjustContext",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SketchObject"
+        }
+      ],
+      "summary": "Method that returns the specified sketch object scoped into this sketch block definition, trimming any portion of the context from any sketch block in which this definition has been instanced. In other words, for the given object, this method returns the corresponding object in the context of this sketch block definition, by trimming the sketch block path."
+    },
+    {
+      "kind": "method",
+      "name": "CopyTo",
+      "return_type": "SketchBlockDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "TargetDocument"
+        },
+        {
+          "type": "bool",
+          "name": "Reserved"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InsertionPoint",
+      "return_type": "SketchPoint",
+      "is_readonly": true,
+      "summary": "Property that returns the insertion point of the sketch block definition."
+    },
+    {
+      "kind": "property",
+      "name": "IsInsertionPointVisible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the insertion point is visible."
+    },
+    {
+      "kind": "property",
+      "name": "IsReferenced",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this sketch block definition is currently referenced within the document."
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the description for the sketch block definition."
+    }
+  ]
+}

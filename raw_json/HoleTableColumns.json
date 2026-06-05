@@ -1,0 +1,60 @@
+{
+  "name": "HoleTableColumns",
+  "kind": "interface",
+  "file": "HoleTableColumns.cs",
+  "summary": "The HoleTableColumns collection object provides access to the existing collection of HoleTableColumn objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "HoleTableColumn",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "HoleTableColumn",
+      "params": [
+        {
+          "type": "HolePropertyEnum",
+          "name": "PropertyType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "CustomPropertyName"
+        },
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Method that creates a new HoleTableColumn based on a property. The newly created HoleTableColumn is returned."
+    }
+  ]
+}

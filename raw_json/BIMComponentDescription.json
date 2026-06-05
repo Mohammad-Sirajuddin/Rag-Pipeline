@@ -1,0 +1,88 @@
+{
+  "name": "BIMComponentDescription",
+  "kind": "interface",
+  "file": "BIMComponentDescription.cs",
+  "summary": "BIMComponentDescription object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ComponentPropertySets",
+      "return_type": "BIMComponentPropertySets",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the collection object containing the property sets for a BIM component."
+    },
+    {
+      "kind": "property",
+      "name": "ComponentType",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the component type."
+    },
+    {
+      "kind": "property",
+      "name": "ModelProperties",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the standard Inventor iProperties that are exported with this component."
+    },
+    {
+      "kind": "property",
+      "name": "Orientation",
+      "return_type": "UserCoordinateSystem",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "OrientationType",
+      "return_type": "BIMComponentOrientationTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies which orientation type will be used when exporting the BIM component."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomThumbnail",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that lets you set the custom thumbnail by providing the filename of an image file.&amp;nbsp;The file should be a bmp,&amp;nbsp;jpg, or png format and should be 256x256 pixels."
+    },
+    {
+      "kind": "property",
+      "name": "Thumbnail",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the thumbnail for this component."
+    },
+    {
+      "kind": "property",
+      "name": "UserCoordinateSystemOrientation",
+      "return_type": "UserCoordinateSystem",
+      "is_readonly": false,
+      "summary": "Read-write property that defines which user coordinate system will be used when exporting the component. If the OrientationType is not kUserCoordinateSystemOrientationType this property returns Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "ViewCubeOrientationOrigin",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set the origin of the coordinate system when the orientation is defined using the ViewCube."
+    },
+    {
+      "kind": "property",
+      "name": "FamilyType",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the family type. This is applicable for IFC and RFA formats."
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "name": "HoleTable",
+  "kind": "interface",
+  "file": "HoleTable.cs",
+  "summary": "A hole table contains information for some or all holes in a drawing view. A hole tag is associated with each hole and a corresponding row in the table. If an existing hole is changed, the hole table is updated when the drawing updates.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object of this HoleTable."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the title of the HoleTable."
+    },
+    {
+      "kind": "property",
+      "name": "HeadingPlacement",
+      "return_type": "HeadingPlacementEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the placement position of the HoleTable heading."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets/Sets the position of the HoleTable on the sheet."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the HoleTable."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTableColumns",
+      "return_type": "HoleTableColumns",
+      "is_readonly": true,
+      "summary": "Property that returns the HoleTableColumns collection object."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTableRows",
+      "return_type": "HoleTableRows",
+      "is_readonly": true,
+      "summary": "Property that returns the HoleTableRows collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer used by the HoleTable."
+    },
+    {
+      "kind": "method",
+      "name": "ShowTags",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Value"
+        }
+      ],
+      "summary": "Property that indicates whether to show or hide all the hole tags associated with this table."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTableType",
+      "return_type": "HoleTableTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of the hole table."
+    },
+    {
+      "kind": "property",
+      "name": "ParentView",
+      "return_type": "DrawingView",
+      "is_readonly": true,
+      "summary": "Property that returns the drawing view that this table is associated with."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "HoleTableStyle",
+      "is_readonly": false,
+      "summary": "Gets/Sets the associated HoleTableStyle object."
+    },
+    {
+      "kind": "property",
+      "name": "TitleTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets/Sets the text style used for the title of the table."
+    },
+    {
+      "kind": "property",
+      "name": "ColumnHeaderTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets/Sets the text style used for the column titles (headers)."
+    },
+    {
+      "kind": "property",
+      "name": "DataTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets/Sets the text style used for the contents of the table."
+    },
+    {
+      "kind": "property",
+      "name": "PreserveTagging",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to preserve the hole tags assigned when the table is created."
+    },
+    {
+      "kind": "property",
+      "name": "GroupHoleTypes",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to group and tag holes by type."
+    },
+    {
+      "kind": "property",
+      "name": "ArrangeByPosition",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to tags holes relative to their position on the selected view or by their relative size."
+    },
+    {
+      "kind": "property",
+      "name": "RowMergeType",
+      "return_type": "RowMergeTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the row merge option for the hole table."
+    },
+    {
+      "kind": "property",
+      "name": "ReformatOnCustomHoleMatch",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to re-index the hole tags and resort contents when a Match Custom Hole operation is done."
+    },
+    {
+      "kind": "property",
+      "name": "SequentialNumbering",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to replace the alphanumeric hole tags with sequential numbering of the holes in the hole table."
+    },
+    {
+      "kind": "property",
+      "name": "DeleteTagsOnRollup",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to delete tags except for the first in a series of hole tags when the row merge type is kRollupRowMerge."
+    },
+    {
+      "kind": "property",
+      "name": "SecondaryTagModifierOnRollup",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include a secondary numeric tag when the row merge type is kRollupRowMerge."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include hole features."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCircularCuts",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include extruded cuts."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCentermarks",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include center marks."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeRecoveredPunchCenters",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include recovered punch center marks."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeDrilledHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include drilled hole features."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCounterBoreHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include counterbored hole features."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCounterSinkHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include countersunk hole features."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeThreadedHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether to include threaded hole features."
+    },
+    {
+      "kind": "method",
+      "name": "MatchCustomHoles",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "HoleTags"
+        }
+      ],
+      "summary": "Method that specifies two or more custom holes (designated with center marks) to be the same."
+    },
+    {
+      "kind": "method",
+      "name": "Export",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "FileFormatEnum",
+          "name": "FileFormat"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that saves the custom table to an external file."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "ShowTitle",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to show the title of the hole table."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Trail",
+  "kind": "interface",
+  "file": "Trail.cs",
+  "summary": "The Trail object represents the path of an occurrence from its initial to the final position in the exploded view as a result of the tweaks applied to it.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PresentationExplodedView",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "SetVisibility",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Visible"
+        }
+      ],
+      "summary": "Method that sets the visibility of the entire trail in the presentation view."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "TrailSegment",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

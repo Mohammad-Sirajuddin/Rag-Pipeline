@@ -1,0 +1,58 @@
+{
+  "name": "OGSSceneNode",
+  "kind": "interface",
+  "file": "OGSSceneNode.cs",
+  "summary": "OGSSceneNode object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "OGS scene node name."
+    },
+    {
+      "kind": "property",
+      "name": "RenderItems",
+      "return_type": "OGSRenderItemsEnumerator",
+      "is_readonly": true,
+      "summary": "Get the render items."
+    },
+    {
+      "kind": "property",
+      "name": "SceneNodeType",
+      "return_type": "OGSSceneNodeTypeEnum",
+      "is_readonly": true,
+      "summary": "Get the type of this scene node."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": true,
+      "summary": "Gets the transformation of this scene node."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets if the node is visible."
+    },
+    {
+      "kind": "property",
+      "name": "SubSceneNodes",
+      "return_type": "OGSSceneNodesEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the sub scene node if this node is an assembly node."
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": "Gets the document corresponding to this node."
+    }
+  ]
+}

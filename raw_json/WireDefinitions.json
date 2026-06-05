@@ -1,0 +1,39 @@
+{
+  "name": "WireDefinitions",
+  "kind": "interface",
+  "file": "WireDefinitions.cs",
+  "summary": "Represents a set of definitions of 3D wireframe geometry that will be used to create an Wire object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "WireDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "WireDefinition",
+      "params": [],
+      "summary": "Creates a new WireDefinition within the associated SurfaceBodyDefinition."
+    }
+  ]
+}

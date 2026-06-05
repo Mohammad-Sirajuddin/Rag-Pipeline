@@ -1,0 +1,97 @@
+{
+  "name": "FilletVariableRadiusEdgeSet",
+  "kind": "interface",
+  "file": "FilletVariableRadiusEdgeSet.cs",
+  "summary": "The FilletVariableRadiusEdgeSet object provides methods to specify the radius for variable radius fillet features.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "EdgeCollection",
+      "is_readonly": true,
+      "summary": "Property that provides access to the in the edge set. This property is only available when a FilletDefinition object is being defined to use as input for creating a fillet. When the parent FilletDefinition object is obtained from an existing Fillet, the end-of-part marker should be placed above this fillet feature to allow access this property."
+    },
+    {
+      "kind": "method",
+      "name": "get_IntermediateRadiusItem",
+      "return_type": "FilletIntermediateRadius",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IntermediateRadiusCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of intermediate points defined in the edge set."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "StartRadius",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter that controls the start radius of the fillet."
+    },
+    {
+      "kind": "property",
+      "name": "EndRadius",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter that controls the end radius of the fillet."
+    },
+    {
+      "kind": "method",
+      "name": "AddIntermediateRadius",
+      "return_type": "FilletIntermediateRadius",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Radius"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PercentLength"
+        }
+      ],
+      "summary": "Method that creates a new FilletIntermediateRadius. The new FilletIntermediateRadius is returned. This method is used to define radii at intermediate points along an edge."
+    },
+    {
+      "kind": "property",
+      "name": "ContinuityType",
+      "return_type": "ContinuityTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the continuity type for the edge set. Valid values are kTangentContinuity and kCurvatureContinuity. This property can currently only be set in the forward create scenario (it fails if the FilletDefinition is obtained from an existing feature)."
+    }
+  ]
+}

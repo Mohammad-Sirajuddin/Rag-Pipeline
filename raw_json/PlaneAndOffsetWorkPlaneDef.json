@@ -1,0 +1,46 @@
+{
+  "name": "PlaneAndOffsetWorkPlaneDef",
+  "kind": "interface",
+  "file": "PlaneAndOffsetWorkPlaneDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work plane that is parallel to an existing plane and offset a specified distance.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPlane",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkPlane object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "Parameter",
+          "name": "Offset"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work planed defined by a plane, direction and offset. The work plane is parallel to the plane and is offset the specified distance in the specified direction. The sign of the value controls which side of the plane the offset is in. A positive value will be in the positive normal side of the plane."
+    },
+    {
+      "kind": "property",
+      "name": "Plane",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the plane of an offset work plane. This object can be a planar Face, WorkPlane, or Sketch object. The work plane will be parallel to this plane."
+    },
+    {
+      "kind": "property",
+      "name": "Offset",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter controlling the offset of the work plane. The offset of the plane can be read and modified by accessing the returned Parameter object."
+    }
+  ]
+}

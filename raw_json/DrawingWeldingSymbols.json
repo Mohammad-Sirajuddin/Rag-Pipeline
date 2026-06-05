@@ -1,0 +1,75 @@
+{
+  "name": "DrawingWeldingSymbols",
+  "kind": "interface",
+  "file": "DrawingWeldingSymbols.cs",
+  "summary": "DrawingWeldingSymbols Collection Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DrawingWeldingSymbol",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DrawingWeldingSymbol",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "LeaderPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "DrawingWeldingSymbolDefinitions",
+          "name": "Definitions"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "WeldSymbolStyle"
+        }
+      ],
+      "summary": "Method that creates a drawing welding symbol."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinitions",
+      "return_type": "DrawingWeldingSymbolDefinitions",
+      "params": [],
+      "summary": "Method that creates a drawing welding symbol definitions object."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "iFeatures",
+  "kind": "interface",
+  "file": "iFeatures.cs",
+  "summary": "The iFeatures collection object provides access to all of the iFeature objects in a part component definition and provides methods to create additional iFeatures..",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "iFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "iFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "iFeatureDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new iFeature using the input placement information. If successfully created the new iFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateiFeatureDefinition",
+      "return_type": "iFeatureDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that creates a new iFeatrureDefinition. The returned definition provides access to all of the inputs that are necessary for placing an iFeature. Using this object you provide the parameter and the geometry inputs necessary for placing the iFeature."
+    }
+  ]
+}

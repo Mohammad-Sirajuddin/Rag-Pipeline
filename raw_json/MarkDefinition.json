@@ -1,0 +1,142 @@
+{
+  "name": "MarkDefinition",
+  "kind": "interface",
+  "file": "MarkDefinition.cs",
+  "summary": "MarkDefinition Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "MarkFeature",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "MarkDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this MarkDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "MarkGeometrySetCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property returns the number of mark geometry sets currently defined in the definition."
+    },
+    {
+      "kind": "method",
+      "name": "AddGeometrySet",
+      "return_type": "MarkGeometrySet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometries"
+        },
+        {
+          "type": "MarkStyle",
+          "name": "pStyle"
+        }
+      ],
+      "summary": "Method that creates a new mark geometry set."
+    },
+    {
+      "kind": "method",
+      "name": "MarkGeometrySetItem",
+      "return_type": "MarkGeometrySet",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that returns the specified MarkGeometrySet object from the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "PartFeatureExtentDirectionEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the extent direction. Set this to kSymmetricExtentDirection is invalid when the method is set to kWrapToFaceMethodType."
+    },
+    {
+      "kind": "method",
+      "name": "SetMethod",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "MarkMethodTypeEnum",
+          "name": "Method"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Faces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "chain"
+        }
+      ],
+      "summary": "Method that sets the mark method type."
+    },
+    {
+      "kind": "method",
+      "name": "GetMethod",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "MarkMethodTypeEnum",
+          "name": "Method"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "pFaces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "chain"
+        }
+      ],
+      "summary": "Method that returns the mark method type info."
+    }
+  ]
+}

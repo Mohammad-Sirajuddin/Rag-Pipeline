@@ -1,0 +1,64 @@
+{
+  "name": "CutFeatures",
+  "kind": "interface",
+  "file": "CutFeatures.cs",
+  "summary": "The CutFeatures collection object provides access to the CutFeature objects. It\"s also through the CutFeatures object that you create new CutFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CutFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "CutFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CutDefinition",
+          "name": "CutDefinition"
+        }
+      ],
+      "summary": "Method that creates a new cut feature."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCutDefinition",
+      "return_type": "CutDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Profile",
+          "name": "Profile"
+        }
+      ],
+      "summary": "Method that creates a new CutDefinition object."
+    }
+  ]
+}

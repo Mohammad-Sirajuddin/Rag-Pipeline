@@ -1,0 +1,96 @@
+{
+  "name": "UnfoldMethods",
+  "kind": "interface",
+  "file": "UnfoldMethods.cs",
+  "summary": "Provides access to the unfold method list (collection of &lt;link Inventor::UnfoldMethod, UnfoldMethod&gt; objects) for a particular sheet metal style.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "UnfoldMethod",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddLinearUnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Value"
+        }
+      ],
+      "summary": "Method that adds a linear unfold method to the collection and returns the created UnfoldMethod object."
+    },
+    {
+      "kind": "method",
+      "name": "AddBendTableFromFile",
+      "return_type": "UnfoldMethod",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Method that adds a BendTable unfold method to the collection and returns the created UnfoldMethod object."
+    },
+    {
+      "kind": "method",
+      "name": "AddEquationUnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that adds an equation linear unfold method to the collection and returns the created UnfoldMethod object. The new unfold method will have a single equation that specifies that the bend compensation will be 0 for a bend from 0 to 180 degrees. You can edit the equation to the desired equation using the functionality of the returned UnfoldMethod object."
+    }
+  ]
+}

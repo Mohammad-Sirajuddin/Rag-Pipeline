@@ -1,0 +1,141 @@
+{
+  "name": "ContentCenterRSCResultEnum",
+  "kind": "enum",
+  "file": "ContentCenterRSCResultEnum.cs",
+  "summary": "Enum indicating result of refresh standard components process.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "enum_value",
+      "name": "kRSCNoError",
+      "value": "80129",
+      "summary": "Succeeded."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCUnknownFailed",
+      "value": "80145",
+      "summary": "Error: Unknown fail. Check the assembly for consistency."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCPartIsTPPipe",
+      "value": "80161",
+      "summary": "Info: Pipes from Tube&amp;Pipe are excluded from refreshing. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCNoTPAddInLoadedForTPPart",
+      "value": "80162",
+      "summary": "Info: Part is from Tube&amp;Pipe while Tube&amp;Pipe add-in is not loaded. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCFamilyHealthRequiresReAuthor",
+      "value": "80177",
+      "summary": "Warning: Family is sick. Family requires re-author. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCFamilyHealthTableUpdateIncomplete",
+      "value": "80178",
+      "summary": "Warning: Family is sick. Family table updated incompletely. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCFamilyHealthMissingCatParamMap",
+      "value": "80179",
+      "summary": "Warning: Family is sick. Missing category parameters map in family. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCFamilyHealthOutOfDateWithTable",
+      "value": "80180",
+      "summary": "Warning: Family is sick. Family requires re-author and family table updated incompletely. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCFamilyHealthOutOfDateWithCategory",
+      "value": "80181",
+      "summary": "Warning: Family is sick. Family requires re-author and missing parameters map. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCFamilyHealthOutOfDateWithTableAndCategory",
+      "value": "80182",
+      "summary": "Warning: Family is sick. Family table has been updated incompletely and family is missing category parameters map. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCFamilyHealthOutOfDateWithAuthorTableAndCategory",
+      "value": "80183",
+      "summary": "Warning: Family is sick. Family is in a bad shape. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingUnknownError",
+      "value": "80193",
+      "summary": "Warning: Instancing failed. Unknown instancing error. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingMissingFileWritePermission",
+      "value": "80194",
+      "summary": "Warning: Instancing failed. Missing file write permission. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingDifferentFamily",
+      "value": "80195",
+      "summary": "Warning: Instancing failed. Part is coming from different family. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingDifferentMember",
+      "value": "80196",
+      "summary": "Warning: Instancing failed. Part is coming from different member. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingMaterialNotFound",
+      "value": "80197",
+      "summary": "Warning: Instancing failed. Missing material. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingLongFilename",
+      "value": "80198",
+      "summary": "Warning: Instancing failed. Part file name exceeds allowed length. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingFeatureSuppressFail",
+      "value": "80199",
+      "summary": "Warning: Instancing failed. Suppress/unsuppress feature failed. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingThreadFeatureNotFound",
+      "value": "80200",
+      "summary": "Warning: Instancing failed. Missing thread/hole feature. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingThreadCreateFail",
+      "value": "80201",
+      "summary": "Warning: Instancing failed. Failed to create thread/hole feature. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCInstancingInvalidMemberValue",
+      "value": "80202",
+      "summary": "Warning: Instancing failed. Invalid member value for column. Part has been skipped."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kRSCReplaceFailed",
+      "value": "80209",
+      "summary": "Warning: New part has been created, but replacing of part failed. Part has been skipped."
+    }
+  ]
+}

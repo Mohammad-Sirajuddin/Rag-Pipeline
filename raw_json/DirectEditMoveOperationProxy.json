@@ -1,0 +1,71 @@
+{
+  "name": "DirectEditMoveOperationProxy",
+  "kind": "interface",
+  "file": "DirectEditMoveOperationProxy.cs",
+  "summary": "Part DirectEdit Move Operation Proxy Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Gets the faces that are operated in the direct edit operation."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of this direct edit operation within the scope of this Document."
+    },
+    {
+      "kind": "property",
+      "name": "DirectEditOperationType",
+      "return_type": "DirectEditOperationTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the direct edit operation type."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DirectEditFeature",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainConsumedSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentFeaturesAndSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentWorkFeatures"
+        }
+      ],
+      "summary": "Delete this operation from the model."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "DirectEditMoveOperation",
+      "is_readonly": true,
+      "summary": "Get the source object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Get the component occurrence context through which the native object is being seen through."
+    }
+  ]
+}

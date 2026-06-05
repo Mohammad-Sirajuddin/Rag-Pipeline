@@ -1,0 +1,97 @@
+{
+  "name": "ClientFeatureDefinition",
+  "kind": "interface",
+  "file": "ClientFeatureDefinition.cs",
+  "summary": "The ClientFeatureDefinition object is used to define and query all the inputs of a ClientFeature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ClientFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ClientFeature object. The property returns Nothing in the forward create scenario (i.e. when the object is created using ClientFeatures.CreateDefinition method)."
+    },
+    {
+      "kind": "property",
+      "name": "ClientFeatureElements",
+      "return_type": "ClientFeatureElements",
+      "is_readonly": true,
+      "summary": "Property that returns the ClientFeatureElements collection object that defines the Inventor objects composited by this feature."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureType",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that defines the naming of the client feature in the browser. This property returns a non-localized string supplied during the creation."
+    },
+    {
+      "kind": "property",
+      "name": "ClientGraphicsCollection",
+      "return_type": "ClientGraphicsCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the ClientGraphicsCollection object. These graphics are persisted with the document."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureInputs",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the objects that are inputs to the client feature."
+    },
+    {
+      "kind": "property",
+      "name": "IsCustomSolved",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddDependency",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Dependency"
+        }
+      ],
+      "summary": "Method that adds an upstream Inventor object as a dependency of the client feature."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveDependency",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Dependency"
+        }
+      ],
+      "summary": "Method that removes a dependency of the client feature."
+    },
+    {
+      "kind": "property",
+      "name": "HighlightClientGraphicsWithFeature",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether client graphics owned by this feature should be pre-highlighted, highlighted or selected with the client feature."
+    },
+    {
+      "kind": "property",
+      "name": "GraphicsDataSetsCollection",
+      "return_type": "GraphicsDataSetsCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the GraphicsDataSetsCollection object."
+    }
+  ]
+}

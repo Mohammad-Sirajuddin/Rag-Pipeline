@@ -1,0 +1,86 @@
+{
+  "name": "FileSaveAs",
+  "kind": "interface",
+  "file": "FileSaveAs.cs",
+  "summary": "Custom interface to access management information about a particular file version.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "_WhereUsed",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IUnknown)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Document"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OwningDocuments"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddFileToSave",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IUnknown)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Document"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetFileName"
+        }
+      ],
+      "summary": "Adds a document, taken from within this tree, to the set of documents to be saved. Please note: Saving of files in Apprentice is not allowed on files that require migration (any file that has not already been migrated to the same version of the Apprentice server). The current document's NeedsMigrating property must return False before the FileSaveAs object can successfully be returned."
+    },
+    {
+      "kind": "method",
+      "name": "ExecuteSaveAs",
+      "return_type": "void",
+      "params": [],
+      "summary": "Executes the Save As operation on each of the documents specified via the AddFileToSave method."
+    },
+    {
+      "kind": "method",
+      "name": "ExecuteSaveCopyAs",
+      "return_type": "void",
+      "params": [],
+      "summary": "Executes the Save Copy As operation on each of the documents specified via the AddFileToSave method."
+    },
+    {
+      "kind": "method",
+      "name": "ExecuteSave",
+      "return_type": "void",
+      "params": [],
+      "summary": "Executes the Save operation on each of the documents specified via the AddFileToSave method."
+    }
+  ]
+}

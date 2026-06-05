@@ -1,0 +1,420 @@
+{
+  "name": "CommandControls",
+  "kind": "interface",
+  "file": "CommandControls.cs",
+  "summary": "The CommandControls collection object provides access to a collection of user interface controls and provides methods to create additional controls.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CommandControl",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddButton",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ButtonDefinition",
+          "name": "ButtonDefinition"
+        },
+        {
+          "type": "bool",
+          "name": "UseLargeIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new button CommandControl object. An example of this type of control is the 'Extrude' feature command button."
+    },
+    {
+      "kind": "method",
+      "name": "AddButtonPopup",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ButtonDefinitions"
+        },
+        {
+          "type": "bool",
+          "name": "UseLargeIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new popup CommandControl object. An example of this type of control is the 'Display Mode' drop down (Shaded, Hidden Edge, Wireframe) available on the 'View' tab of the ribbon in parts and assemblies."
+    },
+    {
+      "kind": "method",
+      "name": "AddComboBox",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComboBoxDefinition",
+          "name": "ComboBoxDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new combo-box CommandControl object."
+    },
+    {
+      "kind": "method",
+      "name": "AddMacro",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "MacroControlDefinition",
+          "name": "MacroControlDefinition"
+        },
+        {
+          "type": "bool",
+          "name": "UseLargeIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new macro CommandControl object."
+    },
+    {
+      "kind": "method",
+      "name": "AddPopup",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ButtonDefinition",
+          "name": "DisplayedControl"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ButtonDefinitions"
+        },
+        {
+          "type": "bool",
+          "name": "UseLargeIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new popup CommandControl object. An example of this type of control is the 'Switch' control available in the Windows panel of the View tab."
+    },
+    {
+      "kind": "method",
+      "name": "AddSeparator",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new separator CommandControl object."
+    },
+    {
+      "kind": "method",
+      "name": "AddSplitButton",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ButtonDefinition",
+          "name": "DisplayedControl"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ButtonDefinitions"
+        },
+        {
+          "type": "bool",
+          "name": "UseLargeIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new split button CommandControl object. An example of this type of control is the 'New File' split button drop down available in the Quick Access Toolbar."
+    },
+    {
+      "kind": "method",
+      "name": "AddSplitButtonMRU",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ButtonDefinitions"
+        },
+        {
+          "type": "bool",
+          "name": "UseLargeIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new split button MRU (Most Recently Used) CommandControl object. An example of this type of control is the 'Circle' drop down in the Sketch tab of the ribbon."
+    },
+    {
+      "kind": "method",
+      "name": "AddGallery",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ButtonDefinitions"
+        },
+        {
+          "type": "bool",
+          "name": "DisplayAsComboBox"
+        },
+        {
+          "type": "int",
+          "name": "Width"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new gallery CommandControl object. An example of this type of control is the gallery control available in the Symbols panel of the Annotate tab in drawings."
+    },
+    {
+      "kind": "method",
+      "name": "AddTogglePopup",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ButtonDefinition",
+          "name": "DisplayedControl"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ButtonDefinitions"
+        },
+        {
+          "type": "bool",
+          "name": "UseLargeIcon"
+        },
+        {
+          "type": "bool",
+          "name": "ShowText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a new toggle popup CommandControl object. An example of this type of control is the 'Object Visibility' control available in the Visibility panel of the Views tab."
+    },
+    {
+      "kind": "method",
+      "name": "AddCopy",
+      "return_type": "CommandControl",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "CommandControl",
+          "name": "CommandControl"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TargetControlInternalName"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBeforeTargetControl"
+        }
+      ],
+      "summary": "Method that creates a copy of an existing CommandControl object as a child control of the current CommandControl. This can be used to copy controls between ribbon panels."
+    }
+  ]
+}

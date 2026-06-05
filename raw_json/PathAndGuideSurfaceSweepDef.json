@@ -1,0 +1,23 @@
+{
+  "name": "PathAndGuideSurfaceSweepDef",
+  "kind": "interface",
+  "file": "PathAndGuideSurfaceSweepDef.cs",
+  "summary": "The PathAndGuideSurfaceSweepDef object provides access to the information that defines the variables for a sweep feature defined by a path and a guide surface.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SweepFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent SweepFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "GuideSurface",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the guide surface the normal of which controls the twist of the swept profile about the path. This property is applicable when the SweepType is kPathAndGuideSurfaceSweepType."
+    }
+  ]
+}

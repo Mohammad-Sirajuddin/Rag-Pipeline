@@ -1,0 +1,274 @@
+{
+  "name": "Vector",
+  "kind": "interface",
+  "file": "Vector.cs",
+  "summary": "The Vector object. For more information, see the Transient Geometry overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetVectorData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Get the data defining this vector."
+    },
+    {
+      "kind": "method",
+      "name": "PutVectorData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Method that sets the data defining this vector."
+    },
+    {
+      "kind": "property",
+      "name": "X",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the X coordinate of the vector. If not supplied, the X value will default to 0."
+    },
+    {
+      "kind": "property",
+      "name": "Y",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the Y coordinate of the vector. If not supplied, the Y value will default to 0."
+    },
+    {
+      "kind": "property",
+      "name": "Z",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the Z coordinate of the vector. If not supplied, the Z value will default to 0."
+    },
+    {
+      "kind": "method",
+      "name": "TransformBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        }
+      ],
+      "summary": "Transform this vector by the specified matrix."
+    },
+    {
+      "kind": "method",
+      "name": "ScaleBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Scale"
+        }
+      ],
+      "summary": "Scale this vector by the specified scale factor."
+    },
+    {
+      "kind": "method",
+      "name": "AddVector",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Argument"
+        }
+      ],
+      "summary": "Add the specified vector to this vector."
+    },
+    {
+      "kind": "method",
+      "name": "SubtractVector",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Argument"
+        }
+      ],
+      "summary": "Subtract the specified vector from this vector."
+    },
+    {
+      "kind": "method",
+      "name": "AngleTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Argument"
+        }
+      ],
+      "summary": "Determines the angle between this vector and the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "Normalize",
+      "return_type": "void",
+      "params": [],
+      "summary": "Normalize this vector to result in a length equal to 1.0."
+    },
+    {
+      "kind": "property",
+      "name": "Length",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Get the length of this vector."
+    },
+    {
+      "kind": "method",
+      "name": "IsParallelTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Argument"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Determine if this vector is parallel to the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "IsPerpendicularTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Argument"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Determine if this vector is perpendicular to the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "IsEqualTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Argument"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compare this vector for equality to the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "DotProduct",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Argument"
+        }
+      ],
+      "summary": "Determine the dot product of this vector to the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "CrossProduct",
+      "return_type": "Vector",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Argument"
+        }
+      ],
+      "summary": "Determine the cross product between this vector and the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "AsUnitVector",
+      "return_type": "UnitVector",
+      "params": [],
+      "summary": "Get the unit vector equivalent of this vector normalized."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Vector",
+      "params": [],
+      "summary": "Creates a copy of this Vector object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Vector object."
+    }
+  ]
+}

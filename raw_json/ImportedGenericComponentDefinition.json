@@ -1,0 +1,114 @@
+{
+  "name": "ImportedGenericComponentDefinition",
+  "kind": "interface",
+  "file": "ImportedGenericComponentDefinition.cs",
+  "summary": "ImportedGenericComponentDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ImportedComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the full filename of the source file."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceModel",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to import the component as linked reference."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedAssemblyOrganizationType",
+      "return_type": "ImportedAssemblyOrganizationTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the imported assembly organization type."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedSurfaceOrganizationType",
+      "return_type": "ImportedSurfaceOrganizationTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the imported surface organization type."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedModelEntities",
+      "return_type": "ImportedModelEntities",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the ImportedModelEntities collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SaveFilesLocation",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the location for save files."
+    },
+    {
+      "kind": "property",
+      "name": "SaveFileNamesWithPrefix",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to add string as prefix for file names."
+    },
+    {
+      "kind": "property",
+      "name": "SaveFileNamesPrefixOrSuffix",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the prefix or suffix that being added to file names."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedModelGeometryTypes",
+      "return_type": "ImportedModelGeometryTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets a bit mask defining the imported model geometry types. A combination of enum values can be provided."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedWorkGeometryTypes",
+      "return_type": "ImportedWorkGeometryTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets a bit mask defining the imported work geometry types. A combination of enum values can be provided."
+    },
+    {
+      "kind": "property",
+      "name": "ImportUnitsType",
+      "return_type": "ImportUnitsTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the import units type."
+    },
+    {
+      "kind": "method",
+      "name": "ExcludeAll",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes all model entities to be excluded."
+    },
+    {
+      "kind": "method",
+      "name": "IncludeAll",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that causes all model entities to be included."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ImportedGenericComponentDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this ImportedGenericComponentDefinition object."
+    }
+  ]
+}

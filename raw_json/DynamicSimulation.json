@@ -1,0 +1,107 @@
+{
+  "name": "DynamicSimulation",
+  "kind": "interface",
+  "file": "DynamicSimulation.cs",
+  "summary": "The DynamicSimulation object represents a single dynamic simulation.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SimulationManager",
+      "is_readonly": true,
+      "summary": "Gets the parent SimulationManager object."
+    },
+    {
+      "kind": "property",
+      "name": "CurrentTimeStep",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the current time step of the animation. Valid values are 1 to the LastComputedTimeStep."
+    },
+    {
+      "kind": "property",
+      "name": "DSJoints",
+      "return_type": "DSJoints",
+      "is_readonly": true,
+      "summary": "Gets the DSJoints object which provides access to all of the joints associated with this simulation."
+    },
+    {
+      "kind": "property",
+      "name": "DSLoads",
+      "return_type": "DSLoads",
+      "is_readonly": true,
+      "summary": "Gets the DSLoads object which provides access to all of the loads associated with this simulation."
+    },
+    {
+      "kind": "property",
+      "name": "DSSettings",
+      "return_type": "DSSettings",
+      "is_readonly": true,
+      "summary": "Gets the DSSettings object which provides access to settings associated with this simulation."
+    },
+    {
+      "kind": "property",
+      "name": "IsInSimulationMode",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Toggles the simulation between simulation and construction modes."
+    },
+    {
+      "kind": "property",
+      "name": "NumberOfTimeSteps",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of time steps for the entire simulation."
+    },
+    {
+      "kind": "property",
+      "name": "PlaybackSpeed",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the speed when playing a simulation.&amp;nbsp;A value of 1 indicates that every time step should be shown, a value of 5 indicates that every fifth time step should be shown, etc."
+    },
+    {
+      "kind": "method",
+      "name": "PlaySimulation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "StartStep"
+        },
+        {
+          "type": "int",
+          "name": "EndStep"
+        }
+      ],
+      "summary": "Plays the simulation between the specified time steps. The time steps being played must have already been computed."
+    },
+    {
+      "kind": "method",
+      "name": "ComputeSimulation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "EndStep"
+        }
+      ],
+      "summary": "Computes the simulation starting at the current time step and ending at the specified time step."
+    },
+    {
+      "kind": "property",
+      "name": "SimulationLength",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the simulation length of the simulation in seconds."
+    },
+    {
+      "kind": "property",
+      "name": "LastComputedTimeStep",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the last computed time step of the simulation."
+    }
+  ]
+}

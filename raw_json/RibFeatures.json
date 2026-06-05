@@ -1,0 +1,80 @@
+{
+  "name": "RibFeatures",
+  "kind": "interface",
+  "file": "RibFeatures.cs",
+  "summary": "The Part RibFeatures collection object. A is a closed, thin-walled support shape.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RibFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "RibFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RibDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new Rib feature.&amp;nbsp;The newly created RibFeature object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "RibDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "ProfileCurves"
+        },
+        {
+          "type": "bool",
+          "name": "IsRib"
+        },
+        {
+          "type": "bool",
+          "name": "DirectionReversed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Thickness"
+        }
+      ],
+      "summary": "Method that creates a new RibDefinition object.&amp;nbsp;The object created does not represent a rib feature but instead is a representation of the information that defines a rib feature.&amp;nbsp;You can use this object as input to the RibFeatures.Add method to create the actual feature."
+    }
+  ]
+}

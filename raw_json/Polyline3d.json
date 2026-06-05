@@ -1,0 +1,94 @@
+{
+  "name": "Polyline3d",
+  "kind": "interface",
+  "file": "Polyline3d.cs",
+  "summary": "The Polyline3d object is a mathematical utility object that represents a set of connected line segments. It is a transient object that is never shown graphically or saved in the Inventor document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Property that returns an evaluator object for the curve. The evaluator supports general curve evaluation functions."
+    },
+    {
+      "kind": "method",
+      "name": "GetPoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Points"
+        }
+      ],
+      "summary": "Method that returns the points defining the shape of the polyline."
+    },
+    {
+      "kind": "method",
+      "name": "get_PointAtIndex",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_PointAtIndex",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PointCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of points defining the polyline."
+    },
+    {
+      "kind": "method",
+      "name": "PutPoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Points"
+        }
+      ],
+      "summary": "Method that sets all of the coordinates of the polyline."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Polyline3d",
+      "params": [],
+      "summary": "Creates a copy of this Polyline3d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Polyline3d object."
+    }
+  ]
+}

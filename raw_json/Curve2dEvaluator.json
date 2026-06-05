@@ -1,0 +1,527 @@
+{
+  "name": "Curve2dEvaluator",
+  "kind": "interface",
+  "file": "Curve2dEvaluator.cs",
+  "summary": "The Curve2dEvaluator object. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box2d",
+      "is_readonly": true,
+      "summary": "Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEndPoints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "EndPoint"
+        }
+      ],
+      "summary": "Gets the end points of the curve if the curve is bounded."
+    },
+    {
+      "kind": "method",
+      "name": "GetParamExtents",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "MinParam"
+        },
+        {
+          "type": "double",
+          "name": "MaxParam"
+        }
+      ],
+      "summary": "Gets the valid parameter range of the curve if the curve is bounded."
+    },
+    {
+      "kind": "method",
+      "name": "GetParamAtPoint",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Points"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "GuessParams"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "MaxDeviations"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Params"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "SolutionNatureEnum",
+          "name": "SolTypes"
+        }
+      ],
+      "summary": "Calculates the parameter value on the curve that is equal to the specified point. The point must lie on the curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetPointAtParam",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Params"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Points"
+        }
+      ],
+      "summary": "Calculates the coordinate points at the given parameter values on the curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetTangent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Params"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Tangents"
+        }
+      ],
+      "summary": "Calculates the tangency directions at the given parameter values on the curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetCurvature",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Params"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Directions"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Curvatures"
+        }
+      ],
+      "summary": "Calculates the curvature direction and magnitude of the curve at the given parameter values."
+    },
+    {
+      "kind": "method",
+      "name": "GetFirstDerivatives",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Params"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "FirstDerivs"
+        }
+      ],
+      "summary": "Calculates the first order derivatives at the given parameter values on the curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetSecondDerivatives",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Params"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "SecondDerivs"
+        }
+      ],
+      "summary": "Calculates the second order derivatives at the given parameter values on the curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetThirdDerivatives",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Params"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "ThirdDerivs"
+        }
+      ],
+      "summary": "Calculates the third order derivatives at the given parameter values on the curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetParamAtLength",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "FromParam"
+        },
+        {
+          "type": "double",
+          "name": "Length"
+        },
+        {
+          "type": "double",
+          "name": "Param"
+        }
+      ],
+      "summary": "Calculates the parameter value at the point measured from the specified starting parameter along the curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetLengthAtParam",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "FromParam"
+        },
+        {
+          "type": "double",
+          "name": "ToParam"
+        },
+        {
+          "type": "double",
+          "name": "Length"
+        }
+      ],
+      "summary": "Calculate the length of the curve as measured between the specified parameter values."
+    },
+    {
+      "kind": "property",
+      "name": "Continuity",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the level of continuity of the curve. The continuity is the largest order of continuity maintained for the entire curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetParamAnomaly",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Periodicity"
+        },
+        {
+          "type": "bool",
+          "name": "IsSingular"
+        },
+        {
+          "type": "bool",
+          "name": "UnboundedParam"
+        }
+      ],
+      "summary": "Gets general information about the parameterization of the curve, such as whether or not it is periodic, singular, or unbounded in the parameter domain."
+    },
+    {
+      "kind": "method",
+      "name": "GetStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "FromParam"
+        },
+        {
+          "type": "double",
+          "name": "ToParam"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        },
+        {
+          "type": "int",
+          "name": "VertexCount"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "VertexCoordinates"
+        }
+      ],
+      "summary": "Calculates a set of connected line segments that approximate the curve within the specified tolerance."
+    }
+  ]
+}

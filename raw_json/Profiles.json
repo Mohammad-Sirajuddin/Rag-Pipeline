@@ -1,0 +1,102 @@
+{
+  "name": "Profiles",
+  "kind": "interface",
+  "file": "Profiles.cs",
+  "summary": "Provides access to all of the objects owned by a particular X and supports the methods to create additional Profiles. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Profile",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_AddForSolid",
+      "return_type": "Profile",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddForSolid",
+      "return_type": "Profile",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Combine"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProfilePathSegments"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Reserved"
+        }
+      ],
+      "summary": "Method that creates a profile containing multiple paths for creating solid features. The paths can include sketch curves as well as text boxes. Individual paths in the returned profile may be deleted to obtain the desired profile."
+    },
+    {
+      "kind": "method",
+      "name": "_AddForSurface",
+      "return_type": "Profile",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddForSurface",
+      "return_type": "Profile",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        }
+      ],
+      "summary": "Method that creates a profile for creating surface features. The resulting profile could be open or closed."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "name": "BaselineDimensionSet",
+  "kind": "interface",
+  "file": "BaselineDimensionSet.cs",
+  "summary": "The BaselineDimensionSet object represents a baseline dimension set placed on a sheet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sheet of the object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "AddMember",
+      "return_type": "LinearGeneralDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DimensionOrGeometry"
+        }
+      ],
+      "summary": "Method that adds a member to the baseline set and returns a LinearGeneralDimension object. If an existing LinearGeneralDimension is input into the method, the same object is returned."
+    },
+    {
+      "kind": "method",
+      "name": "ArrangeText",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that automatically arranges the text of all members."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the BaselineDimensionSet."
+    },
+    {
+      "kind": "method",
+      "name": "DetachMember",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "LinearGeneralDimension",
+          "name": "Member"
+        }
+      ],
+      "summary": "Method that detaches the member from the set. The member is not deleted, it is merely converted into a vanilla linear general dimension."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionType",
+      "return_type": "DimensionTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the dimension type of the baseline set. Possible values are kAlignedDimensionType, kHorizontalDimensionType and kVerticalDimensionType."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer for the dimension set."
+    },
+    {
+      "kind": "property",
+      "name": "Members",
+      "return_type": "GeneralDimensionsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the member LinearGeneralDimension objects."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets and sets the origin for the baseline dimension set."
+    },
+    {
+      "kind": "property",
+      "name": "Precision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of decimal places displayed for all the members in this set."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the dimension style used for this dimension set."
+    }
+  ]
+}

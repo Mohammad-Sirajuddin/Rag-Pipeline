@@ -1,0 +1,81 @@
+{
+  "name": "LibraryManager",
+  "kind": "interface",
+  "file": "LibraryManager.cs",
+  "summary": "LibraryManager Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetServerLibraries",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryId"
+        },
+        {
+          "type": "bool",
+          "name": "EnumerationOnly"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetLibraryStrings",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Language"
+        },
+        {
+          "type": "bool",
+          "name": "EnumerationOnly"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetLibraryIcons",
+      "return_type": "string[]",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryIds"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "name": "HemDefinition",
+  "kind": "interface",
+  "file": "HemDefinition.cs",
+  "summary": "The HemDefinition object represents all of the information that defines a hem feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "BendOptions",
+      "return_type": "BendOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend options associated with this contour flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the EdgeCollection object that contains the edges that are used to define the hem feature."
+    },
+    {
+      "kind": "property",
+      "name": "HemType",
+      "return_type": "HemTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the method used to define the type of hem."
+    },
+    {
+      "kind": "property",
+      "name": "HemTypeDefinition",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the HemTypeDefinition object that defines the type of hem."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "HemFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent HemFeature of this HemDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "UnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "is_readonly": false,
+      "summary": "Gets and sets the UnfoldMethod object that defines how the bends associated with this contour flange feature are unfolded."
+    },
+    {
+      "kind": "property",
+      "name": "WidthExtentType",
+      "return_type": "PartFeatureExtentEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the method used to define the width extent."
+    },
+    {
+      "kind": "property",
+      "name": "WidthExtent",
+      "return_type": "PartFeatureExtent",
+      "is_readonly": true,
+      "summary": "Property that returns the PartFeatureExtent object that defines how the width extent of the hem feature is defined."
+    },
+    {
+      "kind": "property",
+      "name": "IsOnEdgeSide",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the side of the part that the hem is on."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "HemDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this HemDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "SetDoubleHemType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Gap"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Length"
+        }
+      ],
+      "summary": "Method that changes the HemDefinition object to define a hem whose shape has a double bend."
+    },
+    {
+      "kind": "method",
+      "name": "SetRolledHemType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Radius"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        }
+      ],
+      "summary": "Method that changes the HemDefinition object to define a hem whose shape has a rolled bend."
+    },
+    {
+      "kind": "method",
+      "name": "SetSingleHemType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Gap"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Length"
+        }
+      ],
+      "summary": "Method that changes the HemDefinition object to define a hem whose shape has a single bend."
+    },
+    {
+      "kind": "method",
+      "name": "SetTeardropHemType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Radius"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        }
+      ],
+      "summary": "Method that changes the HemDefinition object to define a hem whose shape has a teardrop bend."
+    },
+    {
+      "kind": "method",
+      "name": "SetCenteredWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that changes the HemDefinition object to define a hem that's centered along the edge and has a defined width."
+    },
+    {
+      "kind": "method",
+      "name": "SetEdgeWidthExtent",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that changes the ContourFlangeDefinition object to define a hem whose width is defined by the length of the input edge(s). These are the same edges that were specified to define the location of the hems."
+    },
+    {
+      "kind": "method",
+      "name": "SetFromToWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FromEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToEntity"
+        }
+      ],
+      "summary": "Method that changes the FlangeDefinition object to define a hem whose width is defined as being between two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetOffsetWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceTwo"
+        }
+      ],
+      "summary": "Method that changes the HemDefinition object to define a hem whose width is defined with respect to two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetWidthOffsetWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntity"
+        },
+        {
+          "type": "bool",
+          "name": "PositiveDirection"
+        }
+      ],
+      "summary": "Method that changes the ContourFlangeDefinition object to define a hem whose width is defined relative to another entity."
+    },
+    {
+      "kind": "property",
+      "name": "IsUnfoldMethodOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set whether the unfold method has been overridden for this feature. Setting this property to False clears the override.&amp;nbsp;Setting the property to True returns a failure."
+    }
+  ]
+}

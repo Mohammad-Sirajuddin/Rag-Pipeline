@@ -1,0 +1,239 @@
+{
+  "name": "OrdinateDimension",
+  "kind": "interface",
+  "file": "OrdinateDimension.cs",
+  "summary": "The OrdinateDimension object represents an ordinate dimension placed on a sheet. The properties and methods listed below are in addition to those supported by the DrawingDimension object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sheet",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sheet of the object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "HideValue",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the HideValue setting."
+    },
+    {
+      "kind": "property",
+      "name": "ModelValue",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that gets the dimension value as defined in the model or as measured in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideModelValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the NominalValue setting."
+    },
+    {
+      "kind": "property",
+      "name": "ModelValueOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the model value is overridden for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Precision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the Precision setting."
+    },
+    {
+      "kind": "property",
+      "name": "Text",
+      "return_type": "DimensionText",
+      "is_readonly": false,
+      "summary": "Gets and sets the DimensionText setting."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "Tolerance",
+      "is_readonly": true,
+      "summary": "Property that returns the Tolerance object associated with this dimension."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the DrawingDimension."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Layer",
+      "return_type": "Layer",
+      "is_readonly": false,
+      "summary": "Gets and sets the layer applied to this dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Attached",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether this dimension is attached to anything. If not, it is considered orphaned and can be removed."
+    },
+    {
+      "kind": "property",
+      "name": "TolerancePrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the precision of the tolerance text for the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionLine",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the dimension line geometry of the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "IsInspectionDimension",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this is an inspection dimension."
+    },
+    {
+      "kind": "method",
+      "name": "GetInspectionDimensionData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "InspectionDimensionShapeEnum",
+          "name": "Shape"
+        },
+        {
+          "type": "string",
+          "name": "Label"
+        },
+        {
+          "type": "string",
+          "name": "Rate"
+        }
+      ],
+      "summary": "Method that returns the data associated with an inspection dimension. This method returns an error if the IsInspectionDimension property returns False."
+    },
+    {
+      "kind": "method",
+      "name": "SetInspectionDimensionData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "InspectionDimensionShapeEnum",
+          "name": "Shape"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Label"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Rate"
+        }
+      ],
+      "summary": "Method that sets the data associated with an inspection dimension. This method automatically sets the IsInspectionDimension property to True, if it isn't already."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionType",
+      "return_type": "DimensionTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the dimension type."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the geometry associated with the dimension."
+    },
+    {
+      "kind": "property",
+      "name": "JogPointOne",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the first jog point for the ordinate dimension."
+    },
+    {
+      "kind": "property",
+      "name": "JogPointTwo",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the second jog point for the ordinate dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Style",
+      "return_type": "DimensionStyle",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the dimension style used for this dimension."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateDimensionSet",
+      "return_type": "OrdinateDimensionSet",
+      "is_readonly": true,
+      "summary": "Property that returns the OrdinateDimensionSet that owns this dimension. This property returns nothing if this dimension is not an ordinate dimension set member. This can be checked using the IsOrdinateSetMember property."
+    },
+    {
+      "kind": "property",
+      "name": "IsOrdinateSetMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this dimension is a member of an ordinate dimension set. If this property returns True, the OrdinateDimensionSet object is returned by the OrdinateDimensionSet property."
+    }
+  ]
+}

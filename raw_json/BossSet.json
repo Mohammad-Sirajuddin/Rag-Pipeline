@@ -1,0 +1,51 @@
+{
+  "name": "BossSet",
+  "kind": "interface",
+  "file": "BossSet.cs",
+  "summary": "Object containing boss definition of the rib.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "RibDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the boss set from the collection."
+    },
+    {
+      "kind": "property",
+      "name": "Centers",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of SketchPoint objects which specify the boss centers."
+    },
+    {
+      "kind": "property",
+      "name": "Diameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that returns the boss diameter value."
+    },
+    {
+      "kind": "property",
+      "name": "Offset",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that returns the value of boss offset from the sketch plane."
+    },
+    {
+      "kind": "property",
+      "name": "TaperAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that returns the boss taper angle value."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "CustomPropertyFormat",
+  "kind": "interface",
+  "file": "CustomPropertyFormat.cs",
+  "summary": "The CustomPropertyFormat provides control over how the parameter value is formatted when it is exposed as a custom iProperty.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parent Parameter object."
+    },
+    {
+      "kind": "property",
+      "name": "PropertyType",
+      "return_type": "CustomPropertyTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets whether the custom iProperty created for this parameter is a text (String) or number (Double) parameter."
+    },
+    {
+      "kind": "property",
+      "name": "Units",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the units to use when formatting the parameter value to be displayed as an iProperty."
+    },
+    {
+      "kind": "property",
+      "name": "Precision",
+      "return_type": "CustomPropertyPrecisionEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the precision to use when formatting the parameter value to be displayed as an iProperty."
+    },
+    {
+      "kind": "property",
+      "name": "ShowLeadingZeros",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets if leading zeros should be shown in the formatted iProperty value."
+    },
+    {
+      "kind": "property",
+      "name": "ShowTrailingZeros",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets if trailing zeros should be shown in the formatted iProperty value."
+    },
+    {
+      "kind": "property",
+      "name": "ShowUnitsString",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets if the unit string should be shown in the formatted iProperty value."
+    }
+  ]
+}

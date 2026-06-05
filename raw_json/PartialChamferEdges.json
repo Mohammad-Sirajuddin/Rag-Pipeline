@@ -1,0 +1,71 @@
+{
+  "name": "PartialChamferEdges",
+  "kind": "interface",
+  "file": "PartialChamferEdges.cs",
+  "summary": "Partial Chamfer edges object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PartialChamferEdge",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DrivenDimensionType",
+      "return_type": "PartialChamferDrivenDimensionTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets which&amp;nbsp;partial chamfer dimension is driven dimension."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PartialChamferEdge",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Start"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "End"
+        }
+      ],
+      "summary": "Adds an item to the collection."
+    }
+  ]
+}

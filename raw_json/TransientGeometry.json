@@ -1,0 +1,1390 @@
+{
+  "name": "TransientGeometry",
+  "kind": "interface",
+  "file": "TransientGeometry.cs",
+  "summary": "Object through which all transient geometry objects are constructed. For more information, see the Transient Geometry overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateArc2d",
+      "return_type": "Arc2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Center"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Method that creates a new Arc2d object. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateArc2dByThreePoints",
+      "return_type": "Arc2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointThree"
+        }
+      ],
+      "summary": "Method that creates a new Arc2d object by three points. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateArc3d",
+      "return_type": "Arc3d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Normal"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "ReferenceVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Method that creates a new Arc3d object. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateArc3dByThreePoints",
+      "return_type": "Arc3d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointThree"
+        }
+      ],
+      "summary": "Method that creates a new Arc2d object by three points. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateEllipseFull",
+      "return_type": "EllipseFull",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Normal"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "MajorAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        }
+      ],
+      "summary": "Method that creates a new EllipseFull object. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateEllipticalArc",
+      "return_type": "EllipticalArc",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "MajorAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "MinorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "MinorRadius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Method that creates a new EllipticalArc object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateEllipticalArc2d",
+      "return_type": "EllipticalArc2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector2d",
+          "name": "MajorAxis"
+        },
+        {
+          "type": "double",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "MinorRadius"
+        },
+        {
+          "type": "double",
+          "name": "StartAngle"
+        },
+        {
+          "type": "double",
+          "name": "SweepAngle"
+        }
+      ],
+      "summary": "Method that creates a new EllipticalArc2d object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateEllipseFull2d",
+      "return_type": "EllipseFull2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "MajorAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        }
+      ],
+      "summary": "Method that creates a new EllipseFull2d object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateLineSegment",
+      "return_type": "LineSegment",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "EndPoint"
+        }
+      ],
+      "summary": "Method that creates a new LineSegment object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateLineSegment2d",
+      "return_type": "LineSegment2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "EndPoint"
+        }
+      ],
+      "summary": "Method that creates a new LineSegment2d object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateMatrix",
+      "return_type": "Matrix",
+      "params": [],
+      "summary": "Method that creates a new 4x4 Matrix object. The matrix is initialized with an identity matrix."
+    },
+    {
+      "kind": "method",
+      "name": "CreateMatrix2d",
+      "return_type": "Matrix2d",
+      "params": [],
+      "summary": "Method that creates a new 3x3 Matrix object. The matrix is initialized with an identity matrix."
+    },
+    {
+      "kind": "method",
+      "name": "CreateBox",
+      "return_type": "Box",
+      "params": [],
+      "summary": "Method that creates a new Box object. The min and max points of the box are initialized to (0,0,0) . The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateBox2d",
+      "return_type": "Box2d",
+      "params": [],
+      "summary": "Method that creates a new Box2d object. The min and max points of the box are initialized to (0,0) . The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreatePoint",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "double",
+          "name": "XCoord"
+        },
+        {
+          "type": "double",
+          "name": "YCoord"
+        },
+        {
+          "type": "double",
+          "name": "ZCoord"
+        }
+      ],
+      "summary": "Method that creates a new Point object."
+    },
+    {
+      "kind": "method",
+      "name": "CreatePoint2d",
+      "return_type": "Point2d",
+      "params": [
+        {
+          "type": "double",
+          "name": "XCoord"
+        },
+        {
+          "type": "double",
+          "name": "YCoord"
+        }
+      ],
+      "summary": "Method that creates a new Point2d object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateVector",
+      "return_type": "Vector",
+      "params": [
+        {
+          "type": "double",
+          "name": "XCoord"
+        },
+        {
+          "type": "double",
+          "name": "YCoord"
+        },
+        {
+          "type": "double",
+          "name": "ZCoord"
+        }
+      ],
+      "summary": "Method that creates a new Vector object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateVector2d",
+      "return_type": "Vector2d",
+      "params": [
+        {
+          "type": "double",
+          "name": "XCoord"
+        },
+        {
+          "type": "double",
+          "name": "YCoord"
+        }
+      ],
+      "summary": "Method that creates a new Vector2d object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateUnitVector",
+      "return_type": "UnitVector",
+      "params": [
+        {
+          "type": "double",
+          "name": "XCoord"
+        },
+        {
+          "type": "double",
+          "name": "YCoord"
+        },
+        {
+          "type": "double",
+          "name": "ZCoord"
+        }
+      ],
+      "summary": "Method that creates a new UnitVector object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateUnitVector2d",
+      "return_type": "UnitVector2d",
+      "params": [
+        {
+          "type": "double",
+          "name": "XCoord"
+        },
+        {
+          "type": "double",
+          "name": "YCoord"
+        }
+      ],
+      "summary": "Method that creates a new UnitVector2d object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateLine",
+      "return_type": "Line",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that creates a new Line object. A Line object is infinite. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateLine2d",
+      "return_type": "Line2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector2d",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that creates a new Line2d object. A Line2d object is infinite. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateCircle",
+      "return_type": "Circle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Normal"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that creates a new 3d Circle object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateCircleByThreePoints",
+      "return_type": "Circle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointThree"
+        }
+      ],
+      "summary": "Method that creates a new Circle object by three points. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCircle2d",
+      "return_type": "Circle2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Center"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that creates a new Circle2d object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateCircle2dByThreePoints",
+      "return_type": "Circle2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "PointThree"
+        }
+      ],
+      "summary": "Method that creates a new Circle2D object by three points. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateBSplineCurve",
+      "return_type": "BSplineCurve",
+      "params": [
+        {
+          "type": "int",
+          "name": "Order"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Poles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Knots"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Weights"
+        },
+        {
+          "type": "bool",
+          "name": "IsPeriodic"
+        }
+      ],
+      "summary": "Method that creates a new BSplineCurve object. The definition of the curve is supplied using the input arguments. If an invalid curve is defined the method will fail. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateBSplineCurve2d",
+      "return_type": "BSplineCurve2d",
+      "params": [
+        {
+          "type": "int",
+          "name": "Order"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Poles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Knots"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Weights"
+        },
+        {
+          "type": "bool",
+          "name": "IsPeriodic"
+        }
+      ],
+      "summary": "Method that creates a new BSplineCurve2d object. The definition of the curve is supplied using the input \\arguments. If an invalid curve is defined the method will fail. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreatePlane",
+      "return_type": "Plane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "Normal"
+        }
+      ],
+      "summary": "Method that creates a new Plane object. A plane object is infinite. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreatePlaneByThreePoints",
+      "return_type": "Plane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointThree"
+        }
+      ],
+      "summary": "Method that creates a new Plane object by three points. A plane object is infinite. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateCylinder",
+      "return_type": "Cylinder",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that creates a new Cylinder object. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateEllipticalCylinder",
+      "return_type": "EllipticalCylinder",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "AxisVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "MajorAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        }
+      ],
+      "summary": "Method that creates a new EllipticalCylinder object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateCone",
+      "return_type": "Cone",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Axis"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "HalfAngle"
+        },
+        {
+          "type": "bool",
+          "name": "IsExpanding"
+        }
+      ],
+      "summary": "Method that creates a new Cone object. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateEllipticalCone",
+      "return_type": "EllipticalCone",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "AxisVector"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector",
+          "name": "MajorAxisVector"
+        },
+        {
+          "type": "double",
+          "name": "MinorMajorRatio"
+        },
+        {
+          "type": "double",
+          "name": "HalfAngle"
+        },
+        {
+          "type": "bool",
+          "name": "IsExpanding"
+        }
+      ],
+      "summary": "Method that creates a new EllipticalCone object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateSphere",
+      "return_type": "Sphere",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that creates a new Sphere object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateTorus",
+      "return_type": "Torus",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "CenterPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "AxisVector"
+        },
+        {
+          "type": "double",
+          "name": "MajorRadius"
+        },
+        {
+          "type": "double",
+          "name": "MinorRadius"
+        }
+      ],
+      "summary": "Method that creates a new Torus object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreateBSplineSurface",
+      "return_type": "BSplineSurface",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "Order"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Poles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "KnotsU"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "KnotsV"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Weights"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "bool",
+          "name": "IsPeriodic"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateBSplineCurve2dDefinition",
+      "return_type": "BSplineCurve2dDefinition",
+      "params": [],
+      "summary": "Method that creates a new BSplineCurve2dDefinition object. This method creates an empty object. Use the methods/properties on this object to populate it and then use it as the argument in the CreateFittedBSplineCurve2d method."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFittedBSplineCurve2d",
+      "return_type": "BSplineCurve2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "BSplineCurve2dDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new object using fit points. The definition of the curve is supplied using the input definition object. If an invalid curve is defined the method will fail. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreateBSplineCurveDefinition",
+      "return_type": "BSplineCurveDefinition",
+      "params": [],
+      "summary": "Method that creates a new BSplineCurveDefinition object. This method creates an empty object. Use the methods/properties on this object to populate it and then use it as the argument in the CreateFittedBSplineCurve method."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFittedBSplineCurve",
+      "return_type": "BSplineCurve",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "BSplineCurveDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new object using fit points. The definition of the curve is supplied using the input definition object. If an invalid curve is defined the method will fail. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "property",
+      "name": "PointTolerance",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the internal tolerance used to compare whether two points are equal. For example, this is the default tolerance value used in the IsEqualTo method on the Point object."
+    },
+    {
+      "kind": "method",
+      "name": "CreatePolyline3d",
+      "return_type": "Polyline3d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Points"
+        }
+      ],
+      "summary": "Method that creates a new Polyline3d object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreatePolyline3dFromCurve",
+      "return_type": "Polyline3d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Method that creates a new Polyline3d object by approximating the input curve within the specified tolerance. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CreatePolyline2d",
+      "return_type": "Polyline2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Points"
+        }
+      ],
+      "summary": "Method that creates a new Polyline2d object. The object created is a transient mathematical object and is not displayed graphically"
+    },
+    {
+      "kind": "method",
+      "name": "CreatePolyline2dFromCurve",
+      "return_type": "Polyline2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Method that creates a new Polyline2d object by approximating the input curve within the specified tolerance. The object created is a transient mathematical object and is not displayed graphically."
+    },
+    {
+      "kind": "method",
+      "name": "CurveCurveIntersection",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CurveOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CurveTwo"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Gets the intersection between the input curves."
+    },
+    {
+      "kind": "method",
+      "name": "CurveSurfaceIntersection",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Surface"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Gets the intersection between the input curve and the input surface."
+    },
+    {
+      "kind": "method",
+      "name": "SurfaceSurfaceIntersection",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SurfaceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SurfaceTwo"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Gets the intersection between the input surfaces."
+    },
+    {
+      "kind": "method",
+      "name": "GetFarmostPoint",
+      "return_type": "Point",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Gets the farmost point along the direction."
+    },
+    {
+      "kind": "method",
+      "name": "CreateOrientedBox",
+      "return_type": "OrientedBox",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CornerPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DirectionOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DirectionTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DirectionThree"
+        }
+      ],
+      "summary": "Method that creates a new oriented box object."
+    }
+  ]
+}

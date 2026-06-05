@@ -1,0 +1,165 @@
+{
+  "name": "DrawingCurve",
+  "kind": "interface",
+  "file": "DrawingCurve.cs",
+  "summary": "The DrawingCurve object represents a curve within a drawing view that resulted from a model (including sketch entities).",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DrawingView",
+      "is_readonly": true,
+      "summary": "Property that returns the parent drawing view of the curve."
+    },
+    {
+      "kind": "property",
+      "name": "ModelGeometry",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the corresponding geometry from the model. This property returns Nothing in the case the model is not available."
+    },
+    {
+      "kind": "property",
+      "name": "CurveType",
+      "return_type": "CurveTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of the underlying curve geometry that this curve is defined by."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator2D",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Property that returns the Curve2dEvaluator object for this curve in sheet space."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator3D",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Property that returns the CurveEvaluator object for this curve in 3d model view space."
+    },
+    {
+      "kind": "property",
+      "name": "StartPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Property that returns the start point of the curve in sheet space. This property returns Nothing for circular curves."
+    },
+    {
+      "kind": "property",
+      "name": "EndPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Property that returns the end point of the curve in sheet space. This property returns Nothing for circular curves."
+    },
+    {
+      "kind": "property",
+      "name": "CenterPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Property that returns the center point of the curve in sheet space. This property returns the center for arcs and circles and Nothing if the curve does not have a center."
+    },
+    {
+      "kind": "property",
+      "name": "MidPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Property that returns the mid point of the curve in sheet space. This property returns the mid point for linear curves and arcs."
+    },
+    {
+      "kind": "property",
+      "name": "Segments",
+      "return_type": "DrawingCurveSegments",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of the selectable segments representing this curve."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets the color for the curve."
+    },
+    {
+      "kind": "property",
+      "name": "LineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the line weight override for the curve."
+    },
+    {
+      "kind": "property",
+      "name": "LineType",
+      "return_type": "LineTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the line type override for the curve."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "string",
+          "name": "LineTypeDescription"
+        }
+      ],
+      "summary": "Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that sets a custom line type to the curve from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectedCurveType",
+      "return_type": "Curve2dTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the curve type of the drawing curve projected onto the sheet. For instance, if a circular drawing curve shows up as a linear curve on the sheet, this property returns kLineSegmentCurve2d."
+    },
+    {
+      "kind": "property",
+      "name": "EdgeType",
+      "return_type": "DrawingEdgeTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the edge type of this curve. Possible return values are kThreadEdge, kBendUpEdge, kBendDownEdge, kBendExtentEdge, kPunchDownEdge, kPunchUpEdge, kTangentEdge, kContourRollEdge, and kUnknownEdge."
+    }
+  ]
+}

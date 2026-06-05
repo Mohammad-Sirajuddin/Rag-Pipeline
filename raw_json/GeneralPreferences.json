@@ -1,0 +1,71 @@
+{
+  "name": "GeneralPreferences",
+  "kind": "interface",
+  "file": "GeneralPreferences.cs",
+  "summary": "The GeneralPreferences object provides the ability to store information about users' preferences, such as what template directory to use when creating new files, whether the Multi-User facility is on or off, etc.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "MultiUsersEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TemplateDir",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that indicates the directory from which Autodesk Inventor will present the templates for use in its File New command."
+    },
+    {
+      "kind": "property",
+      "name": "DeferUpdate",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that indicates the Boolean flag indicating whether to defer update or not."
+    },
+    {
+      "kind": "property",
+      "name": "MultiUserMode",
+      "return_type": "MultiUserModeEnum",
+      "is_readonly": false,
+      "summary": "Property that indicates a constant indicating the Multi-User mode."
+    },
+    {
+      "kind": "property",
+      "name": "MultiUserExternallyManaged",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that indicates the Boolean flag indicating whether Multi-User facility is managed by Autodesk Inventor or not."
+    },
+    {
+      "kind": "method",
+      "name": "_MinimizeFileSize",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "int",
+          "name": "NumVersionsToKeep"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_NumberOfVersionsKept",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

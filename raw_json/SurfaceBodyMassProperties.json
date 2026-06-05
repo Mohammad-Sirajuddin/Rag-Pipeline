@@ -1,0 +1,120 @@
+{
+  "name": "SurfaceBodyMassProperties",
+  "kind": "interface",
+  "file": "SurfaceBodyMassProperties.cs",
+  "summary": "The SurfaceBodyMassProperties for the SurfaceBody object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Area",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the area of the surface body in database units."
+    },
+    {
+      "kind": "property",
+      "name": "CenterOfMass",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the center of mass."
+    },
+    {
+      "kind": "property",
+      "name": "Mass",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the mass of the surface body in database units."
+    },
+    {
+      "kind": "property",
+      "name": "Volume",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the volume of the surface body in database units."
+    },
+    {
+      "kind": "method",
+      "name": "PrincipalMomentsOfInertia",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "I1"
+        },
+        {
+          "type": "double",
+          "name": "I2"
+        },
+        {
+          "type": "double",
+          "name": "I3"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OverriddenMass"
+        }
+      ],
+      "summary": "Method that gets the moments of inertia about the principal axis."
+    },
+    {
+      "kind": "method",
+      "name": "XYZMomentsOfInertia",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Ixx"
+        },
+        {
+          "type": "double",
+          "name": "Iyy"
+        },
+        {
+          "type": "double",
+          "name": "Izz"
+        },
+        {
+          "type": "double",
+          "name": "Ixy"
+        },
+        {
+          "type": "double",
+          "name": "Iyz"
+        },
+        {
+          "type": "double",
+          "name": "Ixz"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OverriddenMass"
+        }
+      ],
+      "summary": "Method that gets the moments of inertia about the reference axis with the center of gravity as origin."
+    }
+  ]
+}

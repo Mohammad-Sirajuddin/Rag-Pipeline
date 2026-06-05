@@ -1,0 +1,108 @@
+{
+  "name": "SketchEquationCurves3D",
+  "kind": "interface",
+  "file": "SketchEquationCurves3D.cs",
+  "summary": "The SketchEquationCurves3D object provides access to all the equation curves in a 3D sketch and supports the ability to create new equation curves.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchEquationCurve3D",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SketchEquationCurve3D",
+      "params": [
+        {
+          "type": "CoordinateSystemTypeEnum",
+          "name": "CoordinateSystemType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "XValueOrRadius"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "YValueOrTheta"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ZValueOrPhi"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MinValue"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MaxValue"
+        }
+      ],
+      "summary": "Creates a new sketch equation curve in a 3D sketch."
+    },
+    {
+      "kind": "method",
+      "name": "IsValidExpression",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Expression"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Unit"
+        }
+      ],
+      "summary": "Function that evaluates the provided expression and returns whether it is a valid expression or not.&amp;nbsp;This can be useful when you allow the user to enter an expression and verify that it is valid before attempting to use it."
+    }
+  ]
+}

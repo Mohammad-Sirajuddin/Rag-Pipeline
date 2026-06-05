@@ -1,0 +1,194 @@
+{
+  "name": "GraphicsColorSet",
+  "kind": "interface",
+  "file": "GraphicsColorSet.cs",
+  "summary": "The GraphicsColorSet object contains a list of colors. This object can be referenced by any number of graphic primitives to use in defining triangle or vertex specific colors to use when rendering.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of objects in this collection."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property returning the unique id of this GraphicsDataSet."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes a coordinate from the set."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the GraphicsDataSet."
+    },
+    {
+      "kind": "method",
+      "name": "GetColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": "Method that adds a new color to the set."
+    },
+    {
+      "kind": "method",
+      "name": "GetColors",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "Colors"
+        }
+      ],
+      "summary": "Method that gets all of the colors of the set."
+    },
+    {
+      "kind": "method",
+      "name": "PutColors",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "Colors"
+        }
+      ],
+      "summary": "Method that sets all of the colors of the set. This will replace all existing colors currently defined for the set."
+    },
+    {
+      "kind": "method",
+      "name": "get_Color",
+      "return_type": "Color",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_Color",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Color",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

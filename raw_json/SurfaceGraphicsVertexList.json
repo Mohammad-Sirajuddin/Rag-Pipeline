@@ -1,0 +1,67 @@
+{
+  "name": "SurfaceGraphicsVertexList",
+  "kind": "interface",
+  "file": "SurfaceGraphicsVertexList.cs",
+  "summary": "The SurfaceGraphicsVertexList object contains a list of vertices currently displayed by a SurfaceGraphics primitive and allows you to add vertices to the list.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the number of SurfaceGraphicsVertex objects in the list."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SurfaceGraphicsVertex",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Vertex"
+        }
+      ],
+      "summary": "Method that specifies additional vertices to be displayed."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that remove a vertex from the Vertexlist. The vertex will no longer be displayed."
+    },
+    {
+      "kind": "method",
+      "name": "Clear",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes all the vertices from the list. No vertices will be displayed after the method is called."
+    }
+  ]
+}

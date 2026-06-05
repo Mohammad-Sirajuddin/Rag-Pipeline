@@ -1,0 +1,147 @@
+{
+  "name": "SweepDefinition",
+  "kind": "interface",
+  "file": "SweepDefinition.cs",
+  "summary": "The SweepDefinition object is the base class that defines the variables for sweep features.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SweepFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent SweepFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body.&amp;nbsp;This property applies only to features in a part."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedOccurrences",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of occurrences that should participate in this feature.&amp;nbsp;If this property is not set, all possible occurrences will participate.&amp;nbsp;This property applies only to features in an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "SweepDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this SweepDefinition object.&amp;nbsp;The new SweepDefinition object is independent of any feature.&amp;nbsp;It can edited and used as input to edit an existing feature or to create a new Sweep feature."
+    },
+    {
+      "kind": "method",
+      "name": "GetSectionTwists",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistPoints"
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistVectors"
+        }
+      ],
+      "summary": "Method that gets the twisted sweep sections and the twist conditions at these sections. This method is applicable when the SweepType is kPathAndSectionTwistSweepType."
+    },
+    {
+      "kind": "method",
+      "name": "SetSectionTwists",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistVectors"
+        }
+      ],
+      "summary": "Method that sets the twisted sweep sections and the twist conditions at these sections. This method is applicable when the SweepType is kPathAndSectionTwistSweepType."
+    },
+    {
+      "kind": "property",
+      "name": "GuideRail",
+      "return_type": "Path",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the guide rail for the sweep which is the guide curve that controls the scaling and twist of the sweep profile. This property is applicable when the SweepType is kPathAndGuideRailSweepType."
+    },
+    {
+      "kind": "property",
+      "name": "GuideSurface",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the guide surface the normal of which controls the twist of the swept profile about the path. This property is applicable when the SweepType is kPathAndGuideSurfaceSweepType."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of operation used to add the feature to the model."
+    },
+    {
+      "kind": "property",
+      "name": "Path",
+      "return_type": "Path",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the entity that defines the path of the sweep."
+    },
+    {
+      "kind": "property",
+      "name": "Profile",
+      "return_type": "Profile",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the profile object used to define the shape of the sweep."
+    },
+    {
+      "kind": "property",
+      "name": "ProfileOrientation",
+      "return_type": "SweepProfileOrientationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the orientation of sweep profile. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType."
+    },
+    {
+      "kind": "property",
+      "name": "ProfileScaling",
+      "return_type": "SweepProfileScalingEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the scaling direction for sweep profile. This property is applicable when the SweepType is kPathAndGuideRailSweepType."
+    },
+    {
+      "kind": "property",
+      "name": "SweepType",
+      "return_type": "SweepTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the sweep type. When set this value the properties in this SweepDefinition which are not supported with the sweep type will be reset."
+    },
+    {
+      "kind": "property",
+      "name": "TaperAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the taper angle of sweep. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType and when the ProfileOrientation is kNormalToPath."
+    },
+    {
+      "kind": "property",
+      "name": "TwistAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the twist angle of sweep. This property is applicable when the SweepType is kPathSweepType and the ProfileOrientation is kNormalToPath."
+    }
+  ]
+}

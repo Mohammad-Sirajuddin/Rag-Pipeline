@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Inventor Interop RAG &mdash; Production Architecture</title>
+<style>
+  :root {
+    --fg:#1b1f24; --muted:#5a6470; --bg:#fbfbfa; --panel:#ffffff;
+    --accent:#1f6feb; --border:#e3e6ea; --code-bg:#f4f5f7; --good:#1f7a3a;
+    --warn:#b06800; --bad:#a3252b;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; padding:0; font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--fg); background:var(--bg); line-height:1.55;
+  }
+  .wrap { max-width:920px; margin:0 auto; padding:32px 28px 96px; }
+  h1 { font-size:1.9rem; margin:0 0 8px; }
+  h2 { font-size:1.35rem; margin:36px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--border); }
+  h3 { font-size:1.05rem; margin:22px 0 8px; }
+  p, li { font-size:0.97rem; }
+  code, kbd, pre { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:0.88rem; }
+  code { background:var(--code-bg); padding:1px 5px; border-radius:4px; }
+  pre {
+    background:var(--code-bg); padding:12px 14px; border-radius:6px; overflow:auto;
+    border:1px solid var(--border); margin:10px 0;
+  }
+  pre code { background:transparent; padding:0; }
+  table { border-collapse:collapse; margin:10px 0; width:100%; }
+  th, td { border:1px solid var(--border); padding:7px 10px; text-align:left; vertical-align:top; font-size:0.92rem; }
+  th { background:#f0f2f5; }
+  .meta { color:var(--muted); font-size:0.86rem; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:10px; font-size:0.78rem; font-weight:600; }
+  .tag.good { background:#e3f4e8; color:var(--good); }
+  .tag.warn { background:#fcf2dd; color:var(--warn); }
+  .tag.bad  { background:#fbe4e6; color:var(--bad); }
+  .tag.neutral { background:#eef0f3; color:var(--muted); }
+  .panel { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:14px 18px; margin:12px 0; }
+  .toc { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:14px 18px; margin:18px 0 28px; }
+  .toc ol { margin:6px 0 0 18px; padding:0; }
+  .toc li { margin:3px 0; font-size:0.92rem; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .small { font-size:0.86rem; color:var(--muted); }
+  blockquote { border-left:3px solid var(--accent); margin:10px 0; padding:4px 14px; color:#2a3038; background:#f3f7fd; border-radius:4px; }
+  .ascii { white-space:pre; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:0.84rem; background:var(--code-bg); padding:12px 14px; border-radius:6px; border:1px solid var(--border); overflow:auto; }
+  hr { border:0; border-top:1px solid var(--border); margin:28px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Inventor Interop RAG &mdash; Production Architecture</h1>
+<p class="meta">Reference document for the production-grade RAG over Autodesk Inventor Interop decompiled C# API. Audience: future contributors (human or AI) picking up the work.</p>
+
+<div class="toc">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#overview">Project overview</a></li>
+    <li><a href="#status">Status &amp; verified facts</a></li>
+    <li><a href="#decisions">Locked production decisions</a></li>
+    <li><a href="#corpus">Corpus definition</a></li>
+    <li><a href="#pipeline">Pipeline architecture</a></li>
+    <li><a href="#chunking">Chunking model</a></li>
+    <li><a href="#retrieval">Retrieval &mdash; three layers</a></li>
+    <li><a href="#rrf">Weighted RRF &amp; intents</a></li>
+    <li><a href="#casts">Cast-edge discovery</a></li>
+    <li><a href="#accesschain">Access chain</a></li>
+    <li><a href="#phases">Phase plan</a></li>
+    <li><a href="#results">Phase results (run log)</a></li>
+    <li><a href="#files">File layout</a></li>
+    <li><a href="#api">FastAPI contract (planned)</a></li>
+    <li><a href="#future">Known limitations &amp; future work</a></li>
+    <li><a href="#lessons">Lessons learned</a></li>
+  </ol>
+</div>
+
+<h2 id="overview">1. Project overview</h2>
+<p>
+This RAG indexes the public Inventor COM API as decompiled from
+<code>Autodesk.Inventor.Interop.dll</code> (Inventor 2024, v28.3.0.0). It is
+used by a rule-checking application that holds <strong>2,000+ rules</strong>
+across Part, Assembly, and Drawing document types. Each rule is broken into
+recipe steps, and each step queries the RAG to find (and correct) the right
+Inventor API to execute.
+</p>
+<p>
+The recipe-step generator frequently hallucinates API paths
+(e.g. <code>FeatureControlFrameStyle.Size</code> instead of <code>Sheet.Size</code>).
+The RAG&rsquo;s job is to map the step&rsquo;s natural-language instruction +
+the &ldquo;Key API terms&rdquo; in its notes back to the actually-correct API.
+</p>
+
+<h2 id="status">2. Status &amp; verified facts</h2>
+<table>
+  <tr><th>Item</th><th>Value</th><th>Source</th></tr>
+  <tr><td>Trial corpus</td><td>47 files &rarr; 805 chunks</td><td>pass2 output</td></tr>
+  <tr><td>Trial recipe validation</td><td>5/5 steps resolved correctly</td><td><code>run_recipe.py</code></td></tr>
+  <tr><td>Embedding model</td><td><code>text-embedding-3-large</code> via Azure OpenAI</td><td>config + connectivity test</td></tr>
+  <tr><td>Embedding dim</td><td>3072 (native full size)</td><td>live ChromaDB inspection</td></tr>
+  <tr><td>Distance metric</td><td>cosine</td><td>collection metadata</td></tr>
+  <tr><td>Total .cs files in corpus dir</td><td>3,231</td><td>directory scan</td></tr>
+  <tr><td>Production scope</td><td>2,475 files (2,006 interfaces + 469 enums)</td><td>Phase 0 manifest (corpus_manifest.json)</td></tr>
+</table>
+
+<p><strong>Trial validation &mdash; the RAG corrected real hallucinations:</strong></p>
+<table>
+  <tr><th>Recipe step said</th><th>RAG returned</th></tr>
+  <tr><td><code>ApprenticeServerDrawingDocument.Sheets</code></td><td><code>DrawingDocument.Sheets</code></td></tr>
+  <tr><td><code>FeatureControlFrameStyle.Size</code></td><td><code>Sheet.Size</code></td></tr>
+  <tr><td><code>FeatureControlFrameStyle.Size in [&hellip;]</code></td><td><code>DrawingSheetSizeEnum.kA0&hellip;kA4DrawingSheetSize</code></td></tr>
+</table>
+
+<h2 id="decisions">3. Locked production decisions</h2>
+<table>
+  <tr><th>Area</th><th>Decision</th><th>Rationale</th></tr>
+  <tr><td>Corpus scope</td><td><strong>Broad</strong> &mdash; interfaces + enums, by declared kind, with semantic event/sink exclusion</td><td>Maximum API coverage; cost still &lt;$1 in embeddings</td></tr>
+  <tr><td>Parser kinds</td><td><code>interface</code> + <code>enum</code> only</td><td>Verified: <code>delegate</code> (138, event handlers) and <code>class</code> (70, CoClass plumbing) carry no navigational value; <code>struct</code> appears once (<code>BoreLine</code>)</td></tr>
+  <tr><td>Delivery</td><td>Local FastAPI REST service</td><td>Language-agnostic; rule-checking app calls <code>/retrieve</code> over HTTP</td></tr>
+  <tr><td>Intent source</td><td>Auto-classified (rules-first + small-LLM fallback)</td><td>Caller doesn&rsquo;t pass intent; classifier infers from step text</td></tr>
+</table>
+
+<h2 id="corpus">4. Corpus definition</h2>
+<p>Selection is by <strong>declared kind</strong> (read from the <code>.cs</code> declaration line), <em>not</em> filename suffix. Reason: 138 event-handler delegate files (e.g. <code>IRxApplicationEvents_OnQuitEventHandler.cs</code>) do not match any <code>*Events</code>/<code>*Sink</code> filename pattern and would leak past a suffix-based filter.</p>
+
+<h3>Inclusion rules</h3>
+<ul>
+  <li><strong>Include</strong> if primary declaration is <code>public interface</code> or <code>public enum</code>.</li>
+  <li><strong>Drop</strong> event/sink dispinterfaces by semantic signals:
+    <ul>
+      <li>Name ends in <code>Events</code>, <code>Sink</code>, <code>_Event</code>.</li>
+      <li>Name matches <code>IRx.*Events.*</code>.</li>
+      <li>Interface inherits a known event interface (e.g. <code>_VbaImplementationEvents_Event</code>).</li>
+    </ul>
+  </li>
+  <li><strong>Exclude</strong> all <code>class</code> / <code>delegate</code> / <code>struct</code> kinds.</li>
+</ul>
+
+<h3>Verified kind distribution (full directory)</h3>
+<table>
+  <tr><th>Declared kind</th><th>Count</th><th>Verdict</th></tr>
+  <tr><td><code>interface</code></td><td>~2,559</td><td><span class="tag good">include (minus ~200 event/sink)</span></td></tr>
+  <tr><td><code>enum</code></td><td>463</td><td><span class="tag good">include</span></td></tr>
+  <tr><td><code>delegate</code></td><td>138</td><td><span class="tag bad">exclude</span> (event handlers)</td></tr>
+  <tr><td><code>class</code></td><td>70</td><td><span class="tag bad">exclude</span> (CoClass + Sink helpers)</td></tr>
+  <tr><td><code>struct</code></td><td>1</td><td><span class="tag warn">skip</span> (only <code>BoreLine.cs</code>)</td></tr>
+</table>
+
+<p>Net production scope after Phase 0 ran: <strong>2,475 files</strong> (2,006 API interfaces + 469 enums). Reason-tagged exclusions: 314 delegates, 197 event/sink names, 157 classes, 80 internal/no-public-declaration <code>_EventProvider</code>s, 8 structs.</p>
+
+<h3 id="twomode">Two file lists, two modes</h3>
+<p>
+After Phase 0, <code>config.py</code> exposes <strong>two</strong> file lists side-by-side. Pipeline scripts can use either depending on what they&rsquo;re doing &mdash; the production list is loaded automatically from the manifest, the trial list is kept hand-curated for fast iteration.
+</p>
+<table>
+  <tr><th>Constant</th><th>Size</th><th>Source</th><th>Used for</th></tr>
+  <tr>
+    <td><code>TRIAL_FILES</code></td>
+    <td>47</td>
+    <td>Hand-curated list in <code>config.py</code></td>
+    <td>Fast feedback loop. Parser/chunker smoke tests; the original validation that proved the RAG approach. Stays untouched even after Phase 0.</td>
+  </tr>
+  <tr>
+    <td><code>CORPUS_FILES</code></td>
+    <td>2,475</td>
+    <td>Loaded at import time from <code>corpus_manifest.json</code></td>
+    <td>The real production build. Updates automatically whenever the manifest is rebuilt &mdash; no hand-editing of file lists.</td>
+  </tr>
+</table>
+<p class="small">
+Workflow: a pipeline script (pass1, pass2, ...) imports whichever list matches its purpose. Trial reruns use <code>TRIAL_FILES</code> for seconds-fast turnaround; production runs use <code>CORPUS_FILES</code>. This separates <strong>rules</strong> (in <code>build_corpus_manifest.py</code>) from the <strong>data</strong> (the file list in <code>corpus_manifest.json</code>), so changing an inclusion rule means re-running the manifest builder, not editing thousand-name lists.
+</p>
+
+<h2 id="pipeline">5. Pipeline architecture</h2>
+<div class="ascii">.cs files (~2,700)
+      |
+      v
+  +---------+
+  |  Pass 1 |  CS state-machine parser
+  +---------+
+      |
+      v  raw_json/{TypeName}.json  (one per type: name, kind, inherits, members)
+      |
+      v
+  +---------+
+  |  Pass 2 |  Graph build + BFS + two-level chunking
+  +---------+
+      |
+      v  enriched_json/{TypeName}.json
+      |        - access_chain[] (BFS from Application/ApprenticeServer)
+      |        - castable_to[]  (declared + inferred + curated, with provenance)
+      |        - element_type   (for collections/enumerators)
+      |        - chunks[]       (1 type chunk + 1 chunk per member)
+      v
+  +---------+
+  |  Pass 3 |  Embed (Azure) + index
+  +---------+
+      |
+      v  chroma_db/               (dense vectors, dim 3072, cosine)
+         corpus_chunks.json       (flat list; _access_chain attached per chunk)
+         bm25_index.pkl           (sparse keyword index)
+         name_index.json          (legacy sub-token index, retained for compat)
+         embedding_cache.json     (content-hash cache for incremental rebuilds)
+
+  +-----------+
+  | retrieve. |  Three-layer lookup &rarr; ranked chunks
+  +-----------+
+        |
+        v
+  service.py  (FastAPI)  &mdash; HTTP API for the rule-checking app
+</div>
+
+<h2 id="chunking">6. Chunking model</h2>
+<p>Each type produces <strong>two levels</strong> of chunk:</p>
+<ol>
+  <li><strong>Type chunk</strong> (<code>chunk_type: "type"</code>) &mdash; the overview. Includes summary, list of all properties &amp; methods by name, and the access path. One per type.</li>
+  <li><strong>Member chunks</strong> (<code>chunk_type: "member"</code>) &mdash; one per property, method, indexer, and enum value. Carries the member&rsquo;s own summary, return type, parameters.</li>
+</ol>
+<p>Trial average: ~17 chunks/file. Production estimate: ~40,000&ndash;50,000 chunks.</p>
+<p><strong>Important asymmetry:</strong> only <em>type chunks</em> embed the access path into their searchable text. Member chunks carry <code>_access_chain</code> as side data (used for display and post-retrieval reasoning, not for matching). This is intentional &mdash; adding the chain to member text would inflate identical boilerplate across ~100 members of large types and hurt retrieval precision.</p>
+
+<h2 id="retrieval">7. Retrieval &mdash; three layers</h2>
+<p>The <code>retrieve()</code> function tries three layers in order and stops at the first that succeeds:</p>
+
+<table>
+  <tr><th>Layer</th><th>Fires when</th><th>How</th><th>Determinism</th></tr>
+  <tr>
+    <td><code>exact</code></td>
+    <td>Query contains an unambiguous API identifier</td>
+    <td>
+      <strong>Dotted <code>Type.Member</code></strong> match (strongest), OR<br>
+      whole query word equal to a member name AND <code>current_type</code> anchor present
+    </td>
+    <td><span class="tag good">deterministic</span></td>
+  </tr>
+  <tr>
+    <td><code>constrained</code></td>
+    <td>Caller passes <code>current_type</code></td>
+    <td>Hybrid dense+sparse search scoped to that type&rsquo;s chunks only</td>
+    <td><span class="tag warn">semi</span></td>
+  </tr>
+  <tr>
+    <td><code>full</code></td>
+    <td>No exact &amp; no anchor</td>
+    <td>Hybrid dense+sparse over the whole corpus</td>
+    <td><span class="tag warn">semi</span></td>
+  </tr>
+  <tr>
+    <td><code>full_unverified</code></td>
+    <td>Everything fell through verification</td>
+    <td>Returned with low-confidence flag; logged for review</td>
+    <td><span class="tag bad">none</span></td>
+  </tr>
+</table>
+
+<blockquote>
+<strong>Historical bug (now fixed):</strong> the original exact layer used a sub-token bag-of-words index and fired on every query, burying correct answers and never letting the dense search run. The current matcher requires <em>full-identifier</em> matches.
+</blockquote>
+
+<h2 id="rrf">8. Weighted RRF &amp; intents</h2>
+<p>For <code>constrained</code> and <code>full</code> layers, dense (Azure cosine) and sparse (BM25 keyword) result lists are fused via <strong>weighted Reciprocal Rank Fusion</strong>. Per-intent weights:</p>
+<table>
+  <tr><th>Intent</th><th>Dense weight</th><th>Sparse weight</th><th>When this fires</th></tr>
+  <tr><td><code>NAVIGATE_TYPE</code></td><td>0.7</td><td>0.3</td><td>&ldquo;get the active document&rdquo;, &ldquo;cast as &hellip;&rdquo;</td></tr>
+  <tr><td><code>NAVIGATE_COLLECTION</code></td><td>0.7</td><td>0.3</td><td>&ldquo;access the Sheets collection&rdquo;</td></tr>
+  <tr><td><code>READ_PROPERTY</code></td><td>0.5</td><td>0.5</td><td>&ldquo;get the Size of the sheet&rdquo;</td></tr>
+  <tr><td><code>VALIDATE_CONSTANT</code></td><td>0.3</td><td>0.7</td><td>&ldquo;is it A3?&rdquo;, enum value checks</td></tr>
+</table>
+<p class="small">Weights are currently hand-picked. Phase 5 tunes them against a labeled eval set.</p>
+
+<h2 id="casts">9. Cast-edge discovery</h2>
+<p>The hardest correctness problem. The decompiled interop interfaces are emitted standalone: <code>DrawingDocument</code> / <code>PartDocument</code> / <code>AssemblyDocument</code> declare <strong>no base</strong>, and nothing in the corpus inherits <code>_Document</code>. So the cast <code>_Document &rarr; {Drawing,Part,Assembly}Document</code> is <em>not</em> derivable from inheritance &mdash; the &ldquo;inheritance gives it for free&rdquo; claim was checked against the files and proven false.</p>
+
+<h3>3 layers, each tagged by source</h3>
+<ol>
+  <li>
+    <strong>Declared inheritance</strong> &mdash; free, automatic. Pass1&rsquo;s <code>inherits</code> already captures <code>_X : X</code>, <code>Enumerator : IEnumerable</code>, etc.
+    <br><span class="small">Source tag: <code>declared</code></span>
+  </li>
+  <li>
+    <strong>Discriminator-enum inference</strong> &mdash; the validated bridge for weak-base &rarr; concrete:
+    <ol>
+      <li>Find an enum named <code>*TypeEnum</code> whose <code>k&hellip;Object</code> values, after stripping prefix/suffix, match &ge;2 real corpus type names.</li>
+      <li>Find the base type whose property returns that enum.</li>
+      <li>Emit cast edges <strong>base &rarr; each concrete</strong>, propagated through inheritance.</li>
+    </ol>
+    <br><span class="small">Source tag: <code>inferred-discriminator</code></span>
+  </li>
+  <li>
+    <strong>Curated overrides + reachability audit</strong> &mdash; the inference produces a proposal list, not silent truth. Post-BFS, every unreachable type flags a missing family; we hand-verify and add an override.
+    <br><span class="small">Source tag: <code>curated</code></span>
+  </li>
+</ol>
+
+<h3>Worked example (validated against the files)</h3>
+<pre><code>ActiveDocument        : _Document                  (declared return type)
+_Document             : Document                   (declared inheritance)
+Document.DocumentType : DocumentTypeEnum           (discriminator property)  &lt;-- the bridge
+DocumentTypeEnum.kDrawingDocumentObject &rarr; "DrawingDocument"  (exists in corpus)
+&rArr; cast edge:  _Document &rarr; DrawingDocument   [source: inferred-discriminator]
+</code></pre>
+
+<h2 id="accesschain">10. Access chain</h2>
+<p>A pre-computed list of steps from the API root (<code>Application</code>, also <code>ApprenticeServer</code>) to each type. Computed once in Pass 2 via BFS over the navigation graph (member return types + indexer element types + cast edges).</p>
+<p>Stored as a <strong>string field</strong> (<code>_access_chain</code>) on every chunk in <code>corpus_chunks.json</code>. For type chunks it is <em>also</em> embedded into the searchable text. For member chunks it is side data only.</p>
+<p>The full reach path printed by <code>retrieve.py</code> is computed as:</p>
+<pre><code>type chunk:    _access_chain                    (chain to the type itself)
+member chunk:  _access_chain + "." + member_name
+indexer chunk: _access_chain + "[index]"</code></pre>
+
+<h2 id="phases">11. Phase plan</h2>
+<table>
+  <tr><th>#</th><th>Goal</th><th>Cost</th><th>Checkpoint</th></tr>
+  <tr><td>0</td><td>Build corpus manifest (declared-kind + semantic exclusion)</td><td>free</td><td>file counts vs expectation</td></tr>
+  <tr><td>1</td><td>Parser hardening &mdash; run pass1 over full corpus, emit <code>parse_report.json</code>; fix real failure classes; add regression tests</td><td>free</td><td><span class="tag good">user reviews report</span></td></tr>
+  <tr><td>2</td><td>Graph + casts &mdash; declared edges, discriminator-enum inference, multi-root BFS, unreachable audit</td><td>free</td><td><span class="tag good">user reviews unreachable list</span></td></tr>
+  <tr><td>3</td><td>Eval harness &mdash; labeled query&rarr;expected-API set; baseline recall@k / MRR</td><td>free</td><td>baseline numbers</td></tr>
+  <tr><td>4</td><td>Full embedding build &mdash; hash-cached, checkpointed, retried</td><td>&lt;$1</td><td>~45k vectors indexed</td></tr>
+  <tr><td>5</td><td>Tune RRF weights + add confidence gate + intent classifier (+ optional reranker)</td><td>small</td><td>eval beats Phase-3 baseline</td></tr>
+  <tr><td>6</td><td>FastAPI service + build manifest + index versioning + docs</td><td>free</td><td>service answers parity with CLI</td></tr>
+</table>
+
+<h2 id="results">12. Phase results (run log)</h2>
+<p class="meta">What actually happened on each phase run. Status as of 2026-05-29.</p>
+
+<table>
+  <tr><th>Phase</th><th>Status</th><th>Headline</th></tr>
+  <tr><td>0 &mdash; Corpus manifest</td><td><span class="tag good">done</span></td><td>2,475 files selected from 3,231</td></tr>
+  <tr><td>1 &mdash; Parser hardening</td><td><span class="tag good">done</span></td><td>2,475 / 2,475 parsed cleanly; ~150 hidden members recovered</td></tr>
+  <tr><td>2 &mdash; Graph + casts</td><td><span class="tag good">done</span></td><td>6 polymorphic families auto-discovered; 39 cast edges; 1,659 / 2,475 reachable (67%)</td></tr>
+  <tr><td>3 &mdash; Eval harness</td><td><span class="tag good">done</span></td><td>hit@5 = 100% / hit@1 = 81.8% / MRR = 0.909 (production index)</td></tr>
+  <tr><td>4 &mdash; Full embedding</td><td><span class="tag good">done</span></td><td>34,084 chunks embedded into ChromaDB; content-hash cache + checkpoint + retry</td></tr>
+  <tr><td>5a &mdash; Confidence gate</td><td><span class="tag good">done</span></td><td>Threshold = 0.45 cosine distance; negative case correctly flagged; zero regression on hits</td></tr>
+  <tr><td>5b &mdash; Eval-quality fixes</td><td><span class="tag good">done</span></td><td>Anchor mis-extraction fix + indexer-rank promotion &rarr; 73.3% &rarr; 78.3% GOOD on 221-case recipe eval</td></tr>
+  <tr><td>5c &mdash; Intent auto-classifier</td><td><span class="tag good">done</span></td><td>New <code>intent.py</code> module; wired into <code>retrieve.py</code>; callers can omit <code>intent</code></td></tr>
+  <tr><td>6 &mdash; FastAPI service</td><td><span class="tag good">done</span></td><td><code>GET /health</code> + <code>POST /retrieve</code> + <code>POST /execute_recipe</code>; lifespan-warmed singletons</td></tr>
+</table>
+
+<h3>Phase 0 &mdash; Corpus manifest</h3>
+<ul>
+  <li>Scanned <strong>3,231</strong> <code>.cs</code> files. Included <strong>2,475</strong> (2,006 interfaces + 469 enums). Excluded 756 with per-file reasons.</li>
+  <li><strong>Bug surfaced and fixed during validation:</strong> the initial rule excluded any interface inheriting an event base, wrongly dropping 35 primary API interfaces (<code>_Document</code>, <code>BalloonTip</code>, <code>ButtonDefinition</code>, &hellip;). Fix: exclude only <em>pure event aggregates</em> (every base is event-like).</li>
+</ul>
+<table>
+  <tr><th>Exclusion reason</th><th>Count</th></tr>
+  <tr><td>kind_delegate</td><td>314 (all event handlers)</td></tr>
+  <tr><td>event_sink_name_pattern</td><td>197</td></tr>
+  <tr><td>kind_class</td><td>157 (CoClass + sink helpers)</td></tr>
+  <tr><td>no_public_type_declaration</td><td>80 (internal <code>_EventProvider</code> plumbing)</td></tr>
+  <tr><td>kind_struct</td><td>8</td></tr>
+</table>
+<p>Output: <code>corpus_manifest.json</code>.</p>
+
+<h3>Phase 1 &mdash; Parser hardening</h3>
+<ul>
+  <li><strong>2,475 / 2,475 files parsed cleanly.</strong> Zero exceptions, zero unrecognized declarations, zero member-parse failures.</li>
+  <li>The anomaly check (zero-member interfaces) caught 5 large files (<code>FamilyManager</code>, <code>MemberManager</code>, <code>ContentCenterDialog</code>, <code>CategoryManager</code>, <code>ShadedDisplayOptions</code>) whose members were being <strong>silently dropped</strong>. Root cause: interfaces marked <code>[TypeLibType(FHidden)]</code> with every member also <code>FHidden</code>; the original parser filtered hidden members.</li>
+  <li><strong>Fix:</strong> removed all <code>is_hidden</code> plumbing. In COM, <code>FHidden</code>/<code>FRestricted</code> is documentation (hidden from IntelliSense), not access control. Across the corpus this recovered <strong>~150 real members</strong>.</li>
+</ul>
+<p>Effect on key types:</p>
+<table>
+  <tr><th>Type</th><th>Before</th><th>After</th></tr>
+  <tr><td>Application</td><td>108 members</td><td>170</td></tr>
+  <tr><td>DrawingDocument</td><td>104</td><td>130</td></tr>
+  <tr><td>Sheet</td><td>47</td><td>50</td></tr>
+  <tr><td>CategoryManager</td><td>0</td><td>9</td></tr>
+  <tr><td>FamilyManager</td><td>0</td><td>27</td></tr>
+  <tr><td>ShadedDisplayOptions</td><td>0</td><td>13</td></tr>
+</table>
+<p>Zero-member interfaces 77 &rarr; 60 (60 remaining are legitimately empty <code>{}</code>-body aggregates like <code>_Document</code>, <code>BalloonTip</code>).</p>
+<p>Output: 2,475 files in <code>raw_json/</code>, <code>parse_report.json</code>.</p>
+
+<h3>Phase 2 &mdash; Graph + cast-edge discovery</h3>
+<p>Three iterations to land at the final ruleset:</p>
+<table>
+  <tr><th>Iteration</th><th>Cast edges</th><th>Reachable</th></tr>
+  <tr><td>Initial (3 families, strict regex, no inheritance edges)</td><td>17</td><td>1,598</td></tr>
+  <tr><td>+ declared-inheritance upcast edges</td><td>17</td><td>1,637</td></tr>
+  <tr><td>+ relaxed discriminator rule (looser regex + Type-suffix fallback)</td><td><strong>39</strong></td><td><strong>1,659</strong></td></tr>
+</table>
+
+<p><strong>6 polymorphic families auto-discovered</strong> via discriminator-enum inference (all validated structurally; the Document family also verified by trial execution):</p>
+<table>
+  <tr><th>Base</th><th>Discriminator enum</th><th>Discriminator owner</th><th>Concretes</th></tr>
+  <tr><td>Document</td><td>DocumentTypeEnum</td><td>itself</td><td>4</td></tr>
+  <tr><td>_Document</td><td>(inherited)</td><td>&mdash;</td><td>1</td></tr>
+  <tr><td>Parameter</td><td>ParameterTypeEnum</td><td>itself</td><td>6</td></tr>
+  <tr><td>ControlDefinition</td><td>ControlDefinitionTypeEnum</td><td>itself</td><td>3</td></tr>
+  <tr><td>PartFeatureExtent</td><td>PartFeatureExtentEnum</td><td>parent features (ExtrudeFeature, &hellip;)</td><td>18</td></tr>
+  <tr><td>SweepDefinition</td><td>SweepDefinitionTypeEnum</td><td>SweepFeature</td><td>4</td></tr>
+</table>
+<p>Plus 3 hand-curated edges (<code>_Document</code> &rarr; Drawing/Part/Assembly Document) and 1 net-new inherited edge (<code>_Document</code> &rarr; PresentationDocument).</p>
+
+<ul>
+  <li>Total navigation graph: <strong>12,537 edges</strong> (member returns + inheritance + cast).</li>
+  <li>BFS roots: <code>Application</code> and <code>ApprenticeServer</code>.</li>
+  <li><strong>Reachable: 1,659 / 2,475 = 67%.</strong> The 816 unreachable are dominated by <code>*Proxy</code>, <code>*EventsObject</code>, <code>IRx*</code>, and 145 parameter-only enums &mdash; specialized variants reachable in real Inventor code via patterns the BFS doesn&rsquo;t model.</li>
+  <li>Total chunks generated: <strong>34,084</strong>.</li>
+</ul>
+<p>Outputs: <code>enriched_json/*.json</code>, <code>cast_edges.json</code>, <code>unreachable_report.json</code>.</p>
+
+<h3>Phase 3 &mdash; Eval harness (baseline + production rerun)</h3>
+<p>Built <code>eval.py</code> + <code>eval_set.json</code> with 12 cases: 5 derived from the validated sheet-size rule + 7 hand-crafted diversity cases (Part/Assembly/Drawing/Parameter/enum-value lookups). Ran twice: first against the stale 805-chunk trial index, then after Phase 4 against the fresh 34,084-vector production index.</p>
+<table>
+  <tr><th>Metric</th><th>Stale index (805 chunks)</th><th>Production index (34,084)</th></tr>
+  <tr><td>hit@1</td><td>72.73%</td><td><strong>81.82%</strong></td></tr>
+  <tr><td>hit@3</td><td>90.91%</td><td><strong>100.00%</strong></td></tr>
+  <tr><td>hit@5</td><td>90.91%</td><td><strong>100.00%</strong></td></tr>
+  <tr><td>recall@k</td><td>86.36%</td><td>95.45%</td></tr>
+  <tr><td>MRR</td><td>0.803</td><td><strong>0.909</strong></td></tr>
+  <tr><td>Real misses</td><td>1 (stale-index)</td><td><strong>0</strong></td></tr>
+</table>
+<p>Layer-fired distribution (production): <code>exact</code> = 7, <code>constrained</code> = 4, <code>full</code> = 1 (negative case). The Phase-1 stale-index miss (<code>kDefaultDrawingSheetSize</code>) closed at rank 1. Two cases remain imperfect for explainable reasons: <code>portrait-orientation-enum</code> at rank 2 (no dotted Type.Member in query), and <code>drawing-views-iterate-element</code> at 50% recall (eval-set bug: <code>Item</code> doesn't exist in the corpus, only <code>__indexer__</code>).</p>
+<p>Outputs: <code>eval_set.json</code>, <code>eval.py</code>, <code>eval_report.json</code>.</p>
+
+<h3>Phase 4 &mdash; Full embedding build</h3>
+<p>Re-implemented <code>pass3_embed.py</code> with three production-grade features and embedded the full corpus.</p>
+<ul>
+  <li><strong>Content-hash cache</strong> (<code>embedding_cache.pkl</code>): vectors keyed by <code>(model, SHA-256 of text_for_embedding)</code>. A no-op rebuild now embeds zero chunks.</li>
+  <li><strong>Checkpointing</strong>: cache persisted every 5 batches. The first run crashed at batch 194/341 on an oversized chunk (Application&rsquo;s type chunk listed all 170 members and exceeded the 8,192-token embedding limit) &mdash; but 19,000 vectors were already cached; the recovery re-run resumed cleanly.</li>
+  <li><strong>Retry with exponential backoff</strong>, but with a guard: 400 BadRequestError is non-retryable (caller&rsquo;s fault), so it raises immediately instead of burning 31 seconds.</li>
+</ul>
+<p><strong>Fix for the oversized-chunk bug:</strong> changed <code>_type_text</code> in pass2 to cap each member-name list at the first 50 names + "<code>... and N more</code>". After re-running pass2 the biggest type chunk dropped from ~12K+ characters to 2,283 characters; the per-member chunks still carry the trimmed content individually, so no API surface is lost.</p>
+<ul>
+  <li>Total vectors indexed: <strong>34,084</strong>, dim 3072, cosine distance.</li>
+  <li>ChromaDB on-disk: ~480 MB (76 MB SQLite + ~403 MB HNSW segment).</li>
+  <li>Outputs: populated ChromaDB collection <code>inventor_api_trial</code>, <code>corpus_chunks.json</code>, <code>bm25_index.pkl</code>, <code>name_index.json</code>, <code>embedding_cache.pkl</code>.</li>
+</ul>
+
+<h3>Phase 5a &mdash; Confidence gate</h3>
+<p>Goal: when no chunk is genuinely close to a query (e.g. the rule says &ldquo;return validation results&rdquo; with no real Inventor API behind it), say so instead of returning a misleading top-1.</p>
+
+<p><strong>Mechanism.</strong> Thread the dense cosine distance from <code>_dense_search</code> through <code>hybrid_search</code> and out to <code>retrieve()</code>. After anchor filtering, the top dense result's cosine distance is the confidence signal. If it exceeds <code>CONFIDENCE_THRESHOLD</code>, the returned layer is <code>no_confident_match</code> instead of <code>constrained</code>/<code>full</code>. The results themselves are still returned so callers can inspect them &mdash; they&rsquo;re just labelled as low-confidence guesses. The <code>exact</code> layer is never gated (deterministic full-identifier matches are confident by definition).</p>
+
+<p><strong>Calibration.</strong> A diagnostic script (<code>calibrate_confidence.py</code>) runs each eval case through the dense layer and prints the top distance:</p>
+<table>
+  <tr><th>Group</th><th>Min dist</th><th>Max dist</th></tr>
+  <tr><td>Hit cases (4 via hybrid)</td><td>0.18</td><td>0.36</td></tr>
+  <tr><td>Negative case (no real API)</td><td>0.55</td><td>0.55</td></tr>
+</table>
+<p>A 0.19-wide gap separates them. Threshold set to <strong>0.45</strong>, mid-gap, with clear margin on both sides.</p>
+
+<p><strong>Result.</strong> Re-running eval with the gate enabled showed <em>zero regression</em> on the 11 scored cases (hit@5 = 100%, MRR = 0.909, unchanged) and the negative case now fires <code>layer=no_confident_match</code>.</p>
+
+<h3>Phase 5b &mdash; Recipe-eval quality fixes</h3>
+<p>Ingested all 41 production recipes from <code>recipe/</code> into a new 221-case eval set (<code>eval_set_recipes.json</code>). Each step's <code>query</code> = its instruction + notes; no <code>expected_chunk_ids</code> are pulled from the recipe (the recipe agent is an LLM without API grounding, so its API claims aren&rsquo;t ground truth). A separate showcase script (<code>showcase_recipes.py</code>) runs RAG on all 221 cases and dumps a human-readable report (<code>showcase_report.txt</code>); judgements were applied case-by-case using corpus knowledge.</p>
+<p><strong>Baseline:</strong> 162 GOOD (73.3%) / 56 PARTIAL / 3 BAD across 221 cases.</p>
+<p>Two targeted code changes lifted that:</p>
+<ol>
+  <li><strong>Anchor mis-extraction fix</strong> in <code>ingest_recipes.py</code>: the heuristic was anchoring to the type named in the query (<em>"Get the active DrawingDocument"</em> &rarr; anchor=DrawingDocument) instead of the receiver. Rewrote <code>_extract_anchor</code> with 4 priority rules &mdash; dotted <code>Type.Member</code>, &ldquo;each Type&rdquo;, <code>from/of/on/via/using/within Type</code>, and a fallback that <em>excludes</em> the direct object of target verbs (get/access/retrieve/cast/&hellip;). Added a lookbehind on <code>\.</code> in <code>_TYPE_MEMBER_RE</code> to skip middle segments of .NET FQNs (fixes the case where Inventor&rsquo;s sketch <code>Path</code> interface was anchored from <code>System.IO.Path.GetFileNameWithoutExtension</code>).</li>
+  <li><strong>Indexer-rank promotion</strong> in <code>retrieve.py</code>: when <code>intent == NAVIGATE_COLLECTION</code> AND top-1 is the collection&rsquo;s type chunk AND the matching <code>__indexer__</code> chunk sits later in the result list, swap them. The indexer is the actually-useful API for iteration but dense+sparse search ranks it 4-5 because the type chunk&rsquo;s text is longer and contains the member list.</li>
+</ol>
+<table>
+  <tr><th>Verdict</th><th>Baseline</th><th>After anchor fix</th><th>After indexer promotion</th></tr>
+  <tr><td>GOOD</td><td>162 (73.3%)</td><td>169 (76.5%)</td><td><strong>173 (78.3%)</strong></td></tr>
+  <tr><td>PARTIAL</td><td>56</td><td>50</td><td>46</td></tr>
+  <tr><td>BAD</td><td>3</td><td>2</td><td>2</td></tr>
+</table>
+<p><strong>+11 cases moved from PARTIAL &rarr; GOOD, -1 BAD, no regressions on existing wins.</strong> The remaining PARTIALs are dominated by recipe-side issues (typos like <code>SketchSymbol</code>&rarr;<code>SketchedSymbol</code> where the RAG already returns the real name at rank 2; queries that reference fictional APIs) and dense-bias cases that the user opted to address at the recipe-generation layer instead of via RAG-side heuristics.</p>
+
+<h3>Phase 5c &mdash; Intent auto-classifier</h3>
+<p>Moved intent inference out of <code>ingest_recipes.py</code> into a dedicated <code>intent.py</code> module with stronger patterns and wired it into <code>retrieve.py</code> so callers can omit <code>intent</code>. Classification order: <code>VALIDATE_CONSTANT</code> (explicit comparison/constraint phrases) &rarr; <code>NAVIGATE_COLLECTION</code> via iteration verbs (&ldquo;iterate&rdquo;, &ldquo;each X&rdquo;, &ldquo;for every&rdquo;) &rarr; <code>NAVIGATE_TYPE</code> (&ldquo;get the active X&rdquo;, &ldquo;cast as X&rdquo;) &rarr; <code>NAVIGATE_COLLECTION</code> via collection-name reference (&ldquo;the X collection&rdquo;) &rarr; <code>READ_PROPERTY</code> default.</p>
+<p>Effect on intent distribution across the 221 recipe cases:</p>
+<table>
+  <tr><th>Intent</th><th>Before</th><th>After</th><th>Δ</th></tr>
+  <tr><td>NAVIGATE_COLLECTION</td><td>97</td><td>86</td><td>-11</td></tr>
+  <tr><td>VALIDATE_CONSTANT</td><td>35</td><td><strong>56</strong></td><td><strong>+21</strong></td></tr>
+  <tr><td>NAVIGATE_TYPE</td><td>55</td><td>53</td><td>-2</td></tr>
+  <tr><td>READ_PROPERTY</td><td>34</td><td>26</td><td>-8</td></tr>
+</table>
+<p>The big shift: +21 cases now correctly tagged <code>VALIDATE_CONSTANT</code> because the new patterns catch <code>check if</code>, <code>matches the</code>, <code>contains the</code>, <code>in [...]</code>, <code>must be/equal/match</code>. Sparse-heavy RRF weights (0.3/0.7) help these enum-constant queries surface exact name matches.</p>
+
+<h3>Phase 6 &mdash; FastAPI service</h3>
+<p>Implemented in <code>service.py</code>. Three endpoints (<code>GET /health</code>, <code>POST /retrieve</code>, <code>POST /execute_recipe</code>), full Pydantic request/response models, lifespan-warmed singletons (ChromaDB, Azure embedder, corpus chunks, BM25 are loaded once at startup). Auto-classifies intent when the caller omits it. OpenAPI docs auto-generated at <code>/docs</code>.</p>
+<p>Smoke-test against a live instance on port 8765 verified all three endpoints end-to-end:</p>
+<ul>
+  <li><code>/health</code>: 34,084 chunks, dim 3072, <code>text-embedding-3-large</code>, uptime tracking.</li>
+  <li><code>/retrieve</code> with anchor: <code>Sheet::Size</code> returned at rank 1 via <code>exact</code> layer.</li>
+  <li><code>/retrieve</code> without intent: query about A0-A3 enum auto-classified as <code>VALIDATE_CONSTANT</code>, returned <code>DrawingSheetSizeEnum::kA3DrawingSheetSize</code> at rank 1.</li>
+  <li><code>/execute_recipe</code> with 4 sheet-size steps: all four resolved correctly (<code>Application.ActiveDocument</code> &rarr; <code>DrawingDocument.Sheets</code> &rarr; <code>Sheet.Size</code> &rarr; <code>kA0DrawingSheetSize</code>).</li>
+</ul>
+
+<h2 id="files">13. File layout</h2>
+<pre><code>d:\Autodesk.Inventor.Interop\
+&boxv;
+&boxv;-- *.cs                              # 3,231 decompiled interface/enum/etc files
+&boxv;
+&boxur;-- rag-pipeline\
+    &boxv;-- ARCHITECTURE.html             # this document
+    &boxv;-- config.py                     # paths, model, intent weights, TRIAL_FILES + CORPUS_FILES (manifest-loaded)
+    &boxv;-- build_corpus_manifest.py      # Phase 0: scan + classify + emit manifest
+    &boxv;-- corpus_manifest.json          # included files + reason-tagged excluded files
+    &boxv;-- pass1_parse.py                # Phase 1: .cs &rarr; raw_json
+    &boxv;-- pass2_enrich.py               # Phase 2: graph + BFS + chunks
+    &boxv;-- pass3_embed.py                # Phase 4: embed + index (cache + checkpoint + retry)
+    &boxv;-- retrieve.py                   # 3-layer retrieval engine (+ indexer promotion, confidence gate)
+    &boxv;-- intent.py                     # Phase 5c: rules-first intent classifier
+    &boxv;-- service.py                    # Phase 6: FastAPI app (health / retrieve / execute_recipe)
+    &boxv;-- ingest_recipes.py             # bulk-ingest recipe/*.json &rarr; eval_set_recipes.json
+    &boxv;-- showcase_recipes.py           # run RAG on all recipe-derived cases; dump readable report
+    &boxv;-- run_recipe.py                 # demo: run a recipe&rsquo;s steps end-to-end (CLI)
+    &boxv;-- calibrate_confidence.py       # diagnostic: top dense distance per eval case
+    &boxv;-- eval.py                       # Phase 3 eval harness (hit@k, MRR, gate accuracy)
+    &boxv;-- test_queries.py               # ad-hoc smoke tests
+    &boxv;-- test_parser.py                # parser regression tests (Phase 1)
+    &boxv;-- eval_set.json                 # hand-curated 12-case eval set
+    &boxv;-- eval_set_recipes.json         # 221 cases auto-extracted from recipe/*.json
+    &boxv;-- showcase_report.txt           # human-readable RAG output per recipe case
+    &boxv;-- raw_json\                     # one JSON per parsed type
+    &boxv;-- enriched_json\                # one JSON per enriched type
+    &boxv;-- chroma_db\                    # ChromaDB persistent store
+    &boxv;-- corpus_chunks.json            # flat list of all chunks
+    &boxv;-- bm25_index.pkl                # fitted BM25Okapi
+    &boxv;-- name_index.json               # legacy sub-token index
+    &boxv;-- embedding_cache.pkl           # content-hash &rarr; vector cache (Phase 4)
+    &boxv;-- parse_report.json             # Phase 1 anomalies + per-file status
+    &boxv;-- cast_edges.json               # Phase 2 cast inventory with provenance
+    &boxv;-- unreachable_report.json       # Phase 2 BFS audit
+    &boxur;-- .env / .env.example          # Azure OpenAI config
+</code></pre>
+
+<h2 id="api">14. FastAPI service (live)</h2>
+<p>Implemented in <code>service.py</code>. Three endpoints, all backed by lifespan-warmed singletons (ChromaDB client, corpus chunks, BM25 index, Azure embedder are loaded once at startup, not per request).</p>
+
+<h3>Start the service</h3>
+<pre><code>python service.py                          # 127.0.0.1:8000 (default)
+python service.py --port 8765              # custom port
+python service.py --reload                 # dev mode
+# or:
+uvicorn service:app --host 0.0.0.0 --port 8000</code></pre>
+
+<h3>GET /health</h3>
+<p>Liveness + live build info. Used by the rule-checking app to detect when the corpus has been rebuilt.</p>
+<pre><code>{
+  "ok": true,
+  "build_id": "live",
+  "chunk_count": 34084,
+  "embed_model": "text-embedding-3-large",
+  "embed_dim": 3072,
+  "collection": "inventor_api_trial",
+  "uptime_seconds": 41.3
+}</code></pre>
+
+<h3>POST /retrieve</h3>
+<p>Single-query retrieval. <code>intent</code> is auto-classified from the query when omitted; <code>current_type</code> scopes the search to that type's chunks (constrained layer).</p>
+<pre><code>// request
+{
+  "query": "Get the Size property of a drawing sheet. Sheet.Size",
+  "current_type": "Sheet",
+  "intent": null,                     // optional; auto-classified if absent
+  "top_k": 5,
+  "confidence_threshold": 0.45        // optional; defaults to 0.45
+}
+
+// response
+{
+  "layer": "exact",                   // exact | constrained | full | no_confident_match | full_unverified
+  "intent_used": "READ_PROPERTY",     // classifier output (or echoed input)
+  "chunks": [
+    {
+      "chunk_id":    "Sheet::Size",
+      "chunk_type":  "member",
+      "type_name":   "Sheet",
+      "member_name": "Size",
+      "member_kind": "property",
+      "return_type": "DrawingSheetSizeEnum",
+      "reach_path":  "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Size",
+      "text":        "Property Size on Sheet. Returns DrawingSheetSizeEnum. ..."
+    }
+  ]
+}</code></pre>
+
+<h3>POST /execute_recipe</h3>
+<p>Convenience wrapper for multi-step recipes. Each step's resolved <code>return_type</code> becomes the next step's <code>current_type</code> when <code>auto_chain</code> is true and the caller didn't explicitly set one. Per-step results expose the auto-classified intent and the layer that fired, so the caller can detect weak steps (e.g. <code>layer == "no_confident_match"</code>).</p>
+<pre><code>// request
+{
+  "steps": [
+    { "query": "Get the active document and cast to DrawingDocument" },
+    { "query": "Access the Sheets collection", "current_type": "DrawingDocument" },
+    { "query": "Get the Size property of a sheet", "current_type": "Sheet" }
+  ],
+  "top_k": 3,
+  "auto_chain": true
+}
+
+// response  (abridged -- one entry per step)
+{
+  "step_count": 3,
+  "steps": [
+    { "step_index": 0, "intent_used": "NAVIGATE_TYPE",       "layer": "exact",
+      "current_type_used": null, "top_chunk": {"chunk_id":"Application::ActiveDocument", ...},
+      "next_anchor": "_Document" },
+    { "step_index": 1, "intent_used": "NAVIGATE_COLLECTION", "layer": "exact",
+      "current_type_used": "DrawingDocument", "top_chunk": {"chunk_id":"DrawingDocument::Sheets", ...},
+      "next_anchor": "Sheets" },
+    { "step_index": 2, "intent_used": "READ_PROPERTY",       "layer": "exact",
+      "current_type_used": "Sheet", "top_chunk": {"chunk_id":"Sheet::Size", ...},
+      "next_anchor": "DrawingSheetSizeEnum" }
+  ]
+}</code></pre>
+<p>OpenAPI / Swagger docs are auto-generated at <code>/docs</code> when the service is running.</p>
+
+<h2 id="future">15. Known limitations &amp; future work</h2>
+<ul>
+  <li><strong>Confidence gate</strong> &mdash; when no real API matches (e.g. &ldquo;return validation results&rdquo;), the system currently returns the closest weak match. A score threshold should return &ldquo;no confident match&rdquo; instead. <em>(Phase 5.)</em></li>
+  <li><strong>Intent classifier</strong> &mdash; today the caller passes <code>--intent</code> or it defaults. Phase 5 adds a rules-first classifier with small-LLM fallback.</li>
+  <li><strong>Reranker</strong> &mdash; for ambiguous queries with name collisions, a single cross-encoder or gpt-4o rerank over the top-k can sharpen ordering. Optional.</li>
+  <li><strong>Index versioning</strong> &mdash; collections will be stamped with a build id so the calling app can pin/rollback.</li>
+  <li><strong>Incremental rebuilds</strong> &mdash; content-hash embedding cache means future re-runs only embed changed chunks (near-free).</li>
+  <li><strong>Multiple roots</strong> &mdash; BFS will run from <code>Application</code> AND <code>ApprenticeServer</code> in production.</li>
+  <li><strong>BoreLine struct</strong> &mdash; the single <code>struct</code> in the corpus is currently skipped; revisit only if a rule needs it.</li>
+</ul>
+
+<h2 id="lessons">16. Lessons learned</h2>
+<p>The real, hard-won lessons from this build &mdash; recorded so they aren&rsquo;t re-learned:</p>
+
+<ol>
+  <li>
+    <strong>The exact-name layer needs full-identifier matching, not sub-token bag matching.</strong>
+    The original implementation tokenised both query and names into sub-tokens
+    (<code>DrawingViews</code> &rarr; <code>drawing</code>, <code>views</code>) and scored by hit count.
+    Because common words like <code>drawing</code>/<code>document</code> appear in many names,
+    correct answers were buried and the dense layer never ran. Current matcher:
+    dotted <code>Type.Member</code>, or whole-word member name with anchor.
+  </li>
+  <li>
+    <strong>Cast edges are NOT derivable from inheritance in the decompiled corpus.</strong>
+    The concrete document types declare no base, and nothing inherits <code>_Document</code>.
+    The pre-trial claim that inheritance would handle this was wrong (originated from
+    the assistant, not the user, and was carried forward incorrectly). The actual
+    structured signal is the <strong>discriminator-enum</strong>
+    (e.g. <code>Document.DocumentType : DocumentTypeEnum</code>).
+  </li>
+  <li>
+    <strong>Stripping all <code>Parent</code> members loses real parent-type info.</strong>
+    Some <code>Parent</code> properties are strongly typed
+    (<code>DrawingView.Parent &rarr; Sheet</code>, <code>iFeature.Parent &rarr; ComponentDefinition</code>);
+    others return generic <code>object</code>. Drop only the <code>object</code>-returning ones.
+  </li>
+  <li>
+    <strong>Don&rsquo;t filter on COM <code>FHidden</code> / <code>FRestricted</code>.</strong>
+    These flags mean &ldquo;hidden from IntelliSense/object browser&rdquo;, not
+    &ldquo;inaccessible.&rdquo; The trial&rsquo;s hidden-filter silently dropped real
+    API surface &mdash; entire interfaces like <code>CategoryManager</code>,
+    <code>FamilyManager</code>, <code>ShadedDisplayOptions</code> ended up with zero
+    members, and types like <code>Application</code> lost 62 valid methods. The
+    parser now keeps every member regardless of <code>FHidden</code>/<code>FRestricted</code>.
+    Across the corpus this recovered ~150 real members.
+  </li>
+  <li>
+    <strong>The XML documentation is summary + param prose only.</strong>
+    No <code>&lt;returns&gt;</code>, no <code>&lt;remarks&gt;</code>, no type hierarchy. The decompiler
+    already embeds the summaries into the <code>.cs</code> files. The XML adds nothing
+    and was dropped.
+  </li>
+  <li>
+    <strong>Display truncation hides data; surface the reach path as its own line.</strong>
+    The initial pretty-printer cut text at 160 chars and the access path lived
+    at the end of the type chunk&rsquo;s text. Print the path on its own
+    dedicated line for every result.
+  </li>
+  <li>
+    <strong>Don&rsquo;t put the access chain in member-chunk embedding text.</strong>
+    It looks helpful but is the same string repeated across every member of a
+    type, which makes those members <em>more</em> similar in vector space and
+    hurts retrieval precision. The chain belongs as side data, not searchable text.
+  </li>
+  <li>
+    <strong>Select corpus by declared kind, not filename suffix.</strong>
+    138 event-handler delegate files don&rsquo;t match any <code>*Events</code>/<code>*Sink</code>
+    filename pattern and leak past suffix-based filters.
+  </li>
+  <li>
+    <strong>Recipe <code>formula</code> fields are unreliable; <code>notes</code> &ldquo;Key API terms&rdquo; tend to be correct.</strong>
+    In the validated sheet-size rule, the generator hallucinated 3/5 formulas
+    but the notes named the right APIs every time. Build queries from instruction
+    + notes, not formula.
+  </li>
+  <li>
+    <strong>Verify before claiming.</strong> Twice in this build, confident-sounding
+    claims were wrong (the inheritance-gives-casts claim; the &ldquo;XML has cast info&rdquo;
+    claim). A 10-second grep would have caught both. Always check the actual files
+    before asserting a structural fact.
+  </li>
+</ol>
+
+<hr>
+<p class="meta">Document version: 1.0 &middot; Generated alongside Phase 0 implementation. Update this file as decisions evolve.</p>
+
+</div>
+</body>
+</html>

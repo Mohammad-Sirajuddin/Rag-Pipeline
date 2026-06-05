@@ -1,0 +1,328 @@
+{
+  "name": "UserInterfaceManager",
+  "kind": "interface",
+  "file": "UserInterfaceManager.cs",
+  "summary": "The UserInterfaceManager object, through which all UI customization objects can be accessed. See Ribbon Customization for an overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Application",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "CommandBars",
+      "return_type": "CommandBars",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ActiveEnvironment",
+      "return_type": "Environment",
+      "is_readonly": true,
+      "summary": "Property that returns the Environment that is currently active."
+    },
+    {
+      "kind": "property",
+      "name": "ParallelEnvironments",
+      "return_type": "EnvironmentList",
+      "is_readonly": true,
+      "summary": "Property that returns the list of Environments valid for the edit target or the environment being switched to. Environments can be added to or removed from the list as seen appropriate by the client when an OnNewEditObject or an OnEnvironmentChange event is received. This list of environments will show in the Applications menu item. This list may only contain non-built-in environments."
+    },
+    {
+      "kind": "property",
+      "name": "Environments",
+      "return_type": "Environments",
+      "is_readonly": true,
+      "summary": "Property that returns the Environments collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ShowBrowser",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Show/Hide Browser."
+    },
+    {
+      "kind": "property",
+      "name": "ExpertMode",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Boolean flag indicating whether the UI is in Expert mode."
+    },
+    {
+      "kind": "property",
+      "name": "LargeIcons",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ShowPanelBar",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ShowToolBar",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ShowStatusBar",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Show/Hide StatusBar."
+    },
+    {
+      "kind": "property",
+      "name": "ProgressBarEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "UserInteractionDisabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Enable/Disable user interaction."
+    },
+    {
+      "kind": "property",
+      "name": "UserInterfaceEvents",
+      "return_type": "UserInterfaceEvents",
+      "is_readonly": true,
+      "summary": "Property returning the UserInterfaceEvents object."
+    },
+    {
+      "kind": "property",
+      "name": "CapacityMeterEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to enable the capacity meter display in Inventor's status bar."
+    },
+    {
+      "kind": "method",
+      "name": "DoEvents",
+      "return_type": "void",
+      "params": [],
+      "summary": "Allows Inventor to process all Windows messages currently in the message queue."
+    },
+    {
+      "kind": "property",
+      "name": "Ribbons",
+      "return_type": "Ribbons",
+      "is_readonly": true,
+      "summary": "Property that returns the Ribbons collection object."
+    },
+    {
+      "kind": "method",
+      "name": "AllReferencedControls",
+      "return_type": "CommandControlsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ControlDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that returns all command controls in Inventor's ribbon interface that reference the input ControlDefinition. Controls from ribbons panels, Quick Access Toolbar and the File Browser (application menu) are returned."
+    },
+    {
+      "kind": "property",
+      "name": "FileBrowserControls",
+      "return_type": "CommandControls",
+      "is_readonly": true,
+      "summary": "Property that returns a CommandControls collection containing the controls in the File Browser (a.k.a Application Menu)."
+    },
+    {
+      "kind": "property",
+      "name": "RibbonAppearance",
+      "return_type": "RibbonAppearanceEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the appearance of the ribbon."
+    },
+    {
+      "kind": "property",
+      "name": "RibbonDockingState",
+      "return_type": "RibbonDockingStateEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the docking state of the ribbon."
+    },
+    {
+      "kind": "property",
+      "name": "RibbonState",
+      "return_type": "RibbonStateEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the display state of the ribbon.&amp;nbsp;Valid values are kFullRibbon, kMinimizeToTabs, kMinimizeToPanelTitles and kMinimizeToPanelButtons."
+    },
+    {
+      "kind": "property",
+      "name": "ShowCleanScreen",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets sets whether the viewed screen area is maximized."
+    },
+    {
+      "kind": "property",
+      "name": "ShowDocumentTabs",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether document tabs are displayed."
+    },
+    {
+      "kind": "property",
+      "name": "ShowPanelTitles",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ResetRibbonInterface",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes all customizations from the ribbon user interface."
+    },
+    {
+      "kind": "property",
+      "name": "ShowQuickAccessControlsBelowRibbon",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the Quick Access Toolbar (QAT) is shown below or above the ribbon."
+    },
+    {
+      "kind": "property",
+      "name": "HelpControls",
+      "return_type": "CommandControls",
+      "is_readonly": true,
+      "summary": "Property that returns a CommandControls collection containing the controls in the Help Menu."
+    },
+    {
+      "kind": "property",
+      "name": "InterfaceStyle",
+      "return_type": "InterfaceStyleEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetCommandPaths",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "CommandInternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Environment"
+        }
+      ],
+      "summary": "Method that returns all the paths that the given command is found in, optionally filtered to an environment."
+    },
+    {
+      "kind": "property",
+      "name": "DockableWindows",
+      "return_type": "DockableWindows",
+      "is_readonly": true,
+      "summary": "Property that returns the DockableWindows collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ShowNavigationBar",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the navigation bar is displayed."
+    },
+    {
+      "kind": "property",
+      "name": "ShowSteeringWheel",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the steering wheel control is displayed."
+    },
+    {
+      "kind": "property",
+      "name": "ShowViewCube",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the view cube is displayed."
+    },
+    {
+      "kind": "property",
+      "name": "BalloonTips",
+      "return_type": "BalloonTips",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the BalloonTips collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ShowMarkingMenu",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether to use the marking menu."
+    },
+    {
+      "kind": "property",
+      "name": "OverflowMenuBehavior",
+      "return_type": "OverflowMenuBehaviorEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the behavior of the overflow menu."
+    },
+    {
+      "kind": "property",
+      "name": "PinMiniToolbarPosition",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that gets whether the MiniToolbar position is pinned or not."
+    },
+    {
+      "kind": "method",
+      "name": "RegisterFileExtension",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "pValueMap"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "SceneRedrawDisabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

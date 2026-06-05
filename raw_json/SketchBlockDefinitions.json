@@ -1,0 +1,60 @@
+{
+  "name": "SketchBlockDefinitions",
+  "kind": "interface",
+  "file": "SketchBlockDefinitions.cs",
+  "summary": "The SketchBlockDefinitions collection object provides access to all sketch block definitions and provides methods to create additional definitions.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "SketchBlockDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "SketchBlockDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InsertionPoint"
+        }
+      ],
+      "summary": "Method that creates a new (empty) SketchBlockDefinition. The newly created SketchBlockDefinition is returned."
+    }
+  ]
+}

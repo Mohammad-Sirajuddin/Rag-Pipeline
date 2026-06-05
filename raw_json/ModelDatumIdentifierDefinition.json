@@ -1,0 +1,72 @@
+{
+  "name": "ModelDatumIdentifierDefinition",
+  "kind": "interface",
+  "file": "ModelDatumIdentifierDefinition.cs",
+  "summary": "ModelDatumIdentifierDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AnnotationPlane",
+      "return_type": "AnnotationPlane",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the annotation plane for the datum identifier symbol."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlaneDefinition",
+      "return_type": "AnnotationPlaneDefinition",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the annotation plane definition for the datum identifier symbol."
+    },
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of the arrowhead. This is a style override."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ModelDatumIdentifierDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this ModelDatumIdentifierDefinition object. The new ModelDatumIdentifierDefinition object is independent of any datum identifier symbols. It can edited and used as input to edit an existing datum identifier or to create a datum id???K??????."
+    },
+    {
+      "kind": "property",
+      "name": "DatumText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the text of the symbol."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the geometric entity the note is attached to."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "TextPosition",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the text position of the symbol in the part or assembly. The point is projected onto the orientation plane."
+    }
+  ]
+}

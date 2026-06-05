@@ -1,0 +1,109 @@
+{
+  "name": "Transaction",
+  "kind": "interface",
+  "file": "Transaction.cs",
+  "summary": "The Transaction object that stands for a single transaction. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "TransactionManager",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the unique identifier for this transaction."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the display name of this transaction."
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": "Gets the affected by this transaction."
+    },
+    {
+      "kind": "property",
+      "name": "HasParentTransaction",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean flag indicating if this transaction is a child of another transaction."
+    },
+    {
+      "kind": "method",
+      "name": "IdentifyForDocumentOpen",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "_Document",
+          "name": "Document"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ParentTransaction",
+      "return_type": "Transaction",
+      "is_readonly": true,
+      "summary": "Property that returns the parent transaction, if one exists; else returns a NULL pointer."
+    },
+    {
+      "kind": "property",
+      "name": "CheckPoints",
+      "return_type": "CheckPointsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the enumeration of all of the check points that may be present in this transaction."
+    },
+    {
+      "kind": "property",
+      "name": "ChildTransactions",
+      "return_type": "TransactionsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the enumeration of all of the child transactions that this transaction may contain."
+    },
+    {
+      "kind": "method",
+      "name": "End",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that ends this transaction. This method will fail if this transaction is not the current transaction."
+    },
+    {
+      "kind": "method",
+      "name": "Abort",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that aborts this transaction. This method will fail if this transaction is not the current transaction."
+    },
+    {
+      "kind": "property",
+      "name": "State",
+      "return_type": "TransactionStateEnum",
+      "is_readonly": true,
+      "summary": "Property that returns a TransactionStateEnum that describes the current state of the transaction."
+    },
+    {
+      "kind": "property",
+      "name": "MergeWithPrevious",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to merge this transaction with the previously committed transaction."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "DecalFeatures",
+  "kind": "interface",
+  "file": "DecalFeatures.cs",
+  "summary": "The DecalFeatures collection object provides access to all of the DecalFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DecalFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DecalFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchImage",
+          "name": "Image"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "bool",
+          "name": "WrapFace"
+        },
+        {
+          "type": "bool",
+          "name": "ChainFaces"
+        }
+      ],
+      "summary": "Method that creates a new decal feature by applying an image on one or more faces in the model."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "DSValue",
+  "kind": "interface",
+  "file": "DSValue.cs",
+  "summary": "The DSValue object represents a value where the value can be either a constant value or be a variable value defined by a graph.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ConstantValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Get and set the value. This property is writable when the DSValue object is associated with a transient object."
+    },
+    {
+      "kind": "property",
+      "name": "Graph",
+      "return_type": "DSValueGraph",
+      "is_readonly": true,
+      "summary": "Gets the graph that controls this value.&amp;nbsp;You can access and edit the graph using the properties on the returned DSValueGraph object.&amp;nbsp;This property returns Nothing in the case where the value is defined by a constant value .&amp;nbsp;You can determine this using the IsConstantValue property."
+    },
+    {
+      "kind": "property",
+      "name": "IsConstantValue",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Indicates if this value is defined by a constant value or a graph."
+    }
+  ]
+}

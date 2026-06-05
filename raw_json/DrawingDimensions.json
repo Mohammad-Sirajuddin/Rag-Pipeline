@@ -1,0 +1,95 @@
+{
+  "name": "DrawingDimensions",
+  "kind": "interface",
+  "file": "DrawingDimensions.cs",
+  "summary": "The DrawingDimensions object provides access to all of the dimensions ( objects) on the sheet.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DrawingDimension",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "GeneralDimensions",
+      "return_type": "GeneralDimensions",
+      "is_readonly": true,
+      "summary": "Property that returns the GeneralDimensions collection object. This object provides access to all of the general dimensions on the sheet and provides functionality to create new general dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateDimensions",
+      "return_type": "OrdinateDimensions",
+      "is_readonly": true,
+      "summary": "Property that returns the OrdinateDimensions collection object."
+    },
+    {
+      "kind": "property",
+      "name": "BaselineDimensionSets",
+      "return_type": "BaselineDimensionSets",
+      "is_readonly": true,
+      "summary": "Property that returns the BaselineDimensionSets collection object."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateDimensionSets",
+      "return_type": "OrdinateDimensionSets",
+      "is_readonly": true,
+      "summary": "Property that returns the OrdinateDimensionSets collection object."
+    },
+    {
+      "kind": "method",
+      "name": "Arrange",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "DrawingDimensions"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ContourEntity"
+        }
+      ],
+      "summary": "Method that automatically arranges the input drawing dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "ChainDimensionSets",
+      "return_type": "ChainDimensionSets",
+      "is_readonly": true,
+      "summary": "Property that returns the ChainDimensionSets collection object. This object provides access to all of the chain dimension sets on the sheet and provides functionality to create new chain dimension sets."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "DrawingBOMRow",
+  "kind": "interface",
+  "file": "DrawingBOMRow.cs",
+  "summary": "The DrawingBOMRow object represents a row within the drawing BOM.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "BOMRow",
+      "return_type": "BOMRow",
+      "is_readonly": true,
+      "summary": "Property that returns the corresponding BOMRow from the model."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of items in the collection."
+    },
+    {
+      "kind": "property",
+      "name": "Ballooned",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the item represented by this row in the drawing BOM has been ballooned in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "Custom",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this row is a custom row."
+    },
+    {
+      "kind": "property",
+      "name": "Virtual",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this row references a virtual component in the assembly."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DrawingBOMCell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DrawingBOM",
+      "is_readonly": true,
+      "summary": "Property that returns the parent DrawingBOM object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

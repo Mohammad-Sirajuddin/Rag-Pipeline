@@ -1,0 +1,229 @@
+{
+  "name": "BOM",
+  "kind": "interface",
+  "file": "BOM.cs",
+  "summary": "The BOM object represents the Bill Of Materials (BOM) data of a document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "RevisionId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the GUID that represents the last saved revision of this BOM."
+    },
+    {
+      "kind": "property",
+      "name": "BOMViews",
+      "return_type": "BOMViews",
+      "is_readonly": true,
+      "summary": "Property that gets the BOMViews collection object."
+    },
+    {
+      "kind": "property",
+      "name": "PartsOnlyViewEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the parts only BOM view is enabled."
+    },
+    {
+      "kind": "property",
+      "name": "RequiresUpdate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Determines whether the BOM requires an update."
+    },
+    {
+      "kind": "property",
+      "name": "StructuredViewEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the structured BOM view is enabled."
+    },
+    {
+      "kind": "method",
+      "name": "GetPartNumberMergeSettings",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "MergeEnabled"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "MergeExcludeList"
+        }
+      ],
+      "summary": "Method that gets the part number row merge settings for the BOM."
+    },
+    {
+      "kind": "method",
+      "name": "SetPartNumberMergeSettings",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "MergeEnabled"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MergeKeys"
+        }
+      ],
+      "summary": "Method that sets the part number row merge settings for the BOM."
+    },
+    {
+      "kind": "property",
+      "name": "StructuredViewFirstLevelOnly",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the structured view is an 'all-level' or a 'first level only' view."
+    },
+    {
+      "kind": "property",
+      "name": "StructuredViewDelimiter",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the delimiter to use for numbering.&amp;nbsp;This property applies only for an all-level structured view."
+    },
+    {
+      "kind": "property",
+      "name": "StructuredViewMinimumDigits",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the minimum number of digits displayed in a 'first level only' structured view."
+    },
+    {
+      "kind": "property",
+      "name": "PartsOnlyViewNumberingScheme",
+      "return_type": "NumberingSchemeEnum",
+      "is_readonly": false,
+      "summary": "gets and sets the numbering scheme for a 'Parts Only' view."
+    },
+    {
+      "kind": "property",
+      "name": "PartsOnlyViewMinimumDigits",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the minimum number of digits displayed in a parts only view with the PartsOnlyViewNumberingScheme set to kNumericNumbering."
+    },
+    {
+      "kind": "method",
+      "name": "ImportBOMCustomization",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Import BOM column customization as XML file."
+    },
+    {
+      "kind": "method",
+      "name": "ExportBOMCustomization",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Export BOM column customization as XML file."
+    },
+    {
+      "kind": "method",
+      "name": "GetPartNumberMergeSettings2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "MergeEnabled"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "MergeExcludeList"
+        },
+        {
+          "type": "bool",
+          "name": "MergeInstanceRows"
+        }
+      ],
+      "summary": "Gets the part number row merge settings for the BOM."
+    },
+    {
+      "kind": "method",
+      "name": "SetPartNumberMergeSettings2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "MergeEnabled"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MergeKeys"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MergeInstanceRows"
+        }
+      ],
+      "summary": "Sets the part number row merge settings for the BOM."
+    },
+    {
+      "kind": "property",
+      "name": "HideSuppressedComponentsInBOM",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to hide the suppressed components in BOM."
+    },
+    {
+      "kind": "property",
+      "name": "RenumberItemsSequentially",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to renumber the items sequentially or not."
+    }
+  ]
+}

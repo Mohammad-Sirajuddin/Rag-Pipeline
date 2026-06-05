@@ -1,0 +1,261 @@
+{
+  "name": "ModelFeatureControlFrameRow",
+  "kind": "interface",
+  "file": "ModelFeatureControlFrameRow.cs",
+  "summary": "Object represents a row within a feature control frame symbol.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelFeatureControlFrameDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the row of the feature control frame, If this is not the last row of the feature control frame, all the rows below this row are also deleted.&amp;nbsp;The first row of the symbol cannot be deleted, so this method will return an error."
+    },
+    {
+      "kind": "property",
+      "name": "GeometricCharacteristic",
+      "return_type": "GeometricCharacteristicEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the geometric characteristic symbol for the row."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the tolerance associated with this geometric characteristic. The value can be either in centimeters or radians depending on if the geometric characteristic defines a length or angle."
+    },
+    {
+      "kind": "property",
+      "name": "PrimaryDatumIdentifier",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": false,
+      "summary": "Gets and sets the primary datum."
+    },
+    {
+      "kind": "property",
+      "name": "PrimaryDatumModifier",
+      "return_type": "GDTSymbolEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the the material condition symbol to append to the primary datum."
+    },
+    {
+      "kind": "property",
+      "name": "SecondaryDatumIdentifier",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": false,
+      "summary": "Gets and sets the secondary datum."
+    },
+    {
+      "kind": "property",
+      "name": "SecondaryDatumModifier",
+      "return_type": "GDTSymbolEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the material condition symbol to append to the secondary datum."
+    },
+    {
+      "kind": "property",
+      "name": "TertiaryDatumIdentifier",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": false,
+      "summary": "Gets and sets the tertiary datum."
+    },
+    {
+      "kind": "property",
+      "name": "TertiaryDatumModifier",
+      "return_type": "GDTSymbolEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the material condition symbol to append to the tertiary datum."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceModifierPrefix",
+      "return_type": "GDTSymbolEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the symbol to use as a prefix for the tolerance."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceMaterialCondition",
+      "return_type": "GDTSymbolEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the symbol to use as tolerance material condition. Valid values are kGDTNoSymbol, kGDTMaximumMaterialCondition and kGDTLeastMaterialCondition."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayTangentPlaneModifier",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the tangent plane modifier or not."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayFreeStateModifier",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the free state modifier or not."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayStatisticalModifier",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the statistical modifier or not."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayProjectedToleranceZoneModifier",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the projected tolerance zone modifier or not."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayUnequallyDisposedModifier",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the unequally disposed modifier or not."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectedToleranceZoneValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the value for the projected tolerance zone modifier."
+    },
+    {
+      "kind": "property",
+      "name": "UnequallyDisposedValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the value for the unequally disposed modifier."
+    },
+    {
+      "kind": "property",
+      "name": "PrimaryCompoundDatumIdentifier",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": false,
+      "summary": "Gets and sets the primary comopund datum."
+    },
+    {
+      "kind": "property",
+      "name": "PrimaryCompoundDatumModifier",
+      "return_type": "GDTSymbolEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the primary compound datum modifier."
+    },
+    {
+      "kind": "property",
+      "name": "SecondaryCompoundDatumIdentifier",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": false,
+      "summary": "Gets and sets the secondary compound datum."
+    },
+    {
+      "kind": "property",
+      "name": "SecondaryCompoundDatumModifier",
+      "return_type": "GDTSymbolEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the secondary compound datum modifier."
+    },
+    {
+      "kind": "property",
+      "name": "TertiaryCompoundDatumIdentifier",
+      "return_type": "ModelDatumIdentifier",
+      "is_readonly": false,
+      "summary": "Gets and sets the tertiary compound datum."
+    },
+    {
+      "kind": "property",
+      "name": "TertiaryCompoundDatumModifier",
+      "return_type": "GDTSymbolEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the tertiary compound datum modifier."
+    },
+    {
+      "kind": "property",
+      "name": "GeneralProfileOfSurfaceModifier",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets the flag whether this FCF represents general surface profile tolerance."
+    },
+    {
+      "kind": "property",
+      "name": "TolerancePrecision",
+      "return_type": "short",
+      "is_readonly": false,
+      "summary": "Gets and sets the tolerance precision associated with this geometric characteristic. The value is a short integer."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectedToleranceZonePrecision",
+      "return_type": "short",
+      "is_readonly": false,
+      "summary": "Gets and sets the Projected Tolerance Zone precision associated with this geometric characteristic. The value is a short integer."
+    },
+    {
+      "kind": "property",
+      "name": "UnequallyDisposedPrecision",
+      "return_type": "short",
+      "is_readonly": false,
+      "summary": "Gets and sets the Unequally Disposed precision associated with this geometric characteristic. The value is a short integer."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the internal name (GUID) of the model feature control frame row."
+    },
+    {
+      "kind": "method",
+      "name": "GenerateInternalName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InternalName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DatumReferenceFrame",
+      "return_type": "ModelDatumReferenceFrame",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayCommonZoneModifier",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the common zone modifier or not."
+    }
+  ]
+}

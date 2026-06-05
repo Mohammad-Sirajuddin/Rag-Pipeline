@@ -1,0 +1,71 @@
+{
+  "name": "RigidBodyJoint",
+  "kind": "interface",
+  "file": "RigidBodyJoint.cs",
+  "summary": "RigidBodyJoint Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "RigidBodyJoints",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Constraints",
+      "return_type": "AssemblyConstraintsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns a collection containing the original assembly constraints that were used to derived this particular joint."
+    },
+    {
+      "kind": "property",
+      "name": "Joints",
+      "return_type": "AssemblyJointsEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection containing the original assembly joints that were used to derived this particular joint."
+    },
+    {
+      "kind": "method",
+      "name": "GetJointData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "GeometryOne"
+        },
+        {
+          "type": "object",
+          "name": "GeometryTwo"
+        },
+        {
+          "type": "NameValueMap",
+          "name": "AdditionalInfo"
+        }
+      ],
+      "summary": "Method that returns the information associated with this joint."
+    },
+    {
+      "kind": "property",
+      "name": "JointType",
+      "return_type": "RigidBodyJointTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of joint."
+    },
+    {
+      "kind": "property",
+      "name": "GroupOne",
+      "return_type": "RigidBodyGroup",
+      "is_readonly": true,
+      "summary": "Property that returns the first of the two groups this joint is between."
+    },
+    {
+      "kind": "property",
+      "name": "GroupTwo",
+      "return_type": "RigidBodyGroup",
+      "is_readonly": true,
+      "summary": "Property that returns the second of the two groups this joint is between."
+    }
+  ]
+}

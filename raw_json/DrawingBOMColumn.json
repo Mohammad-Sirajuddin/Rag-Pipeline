@@ -1,0 +1,53 @@
+{
+  "name": "DrawingBOMColumn",
+  "kind": "interface",
+  "file": "DrawingBOMColumn.cs",
+  "summary": "The DrawingBOMColumn object represents a column within the drawing BOM.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "CustomPropertyName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name of the custom property associated with this column."
+    },
+    {
+      "kind": "method",
+      "name": "GetFilePropertyId",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "PropSetId"
+        },
+        {
+          "type": "int",
+          "name": "PropId"
+        }
+      ],
+      "summary": "Method that returns the id of the property associated with the column. This method will return an error if the PropertyType property does not return a value of kFilePropertyType."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "DrawingBOM",
+      "is_readonly": true,
+      "summary": "Property that returns the parent DrawingBOM object."
+    },
+    {
+      "kind": "property",
+      "name": "PropertyType",
+      "return_type": "PropertyTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the property type associated with this column."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the title of the column."
+    }
+  ]
+}

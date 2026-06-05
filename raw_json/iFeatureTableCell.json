@@ -1,0 +1,79 @@
+{
+  "name": "iFeatureTableCell",
+  "kind": "interface",
+  "file": "iFeatureTableCell.cs",
+  "summary": "The iFeatureTableCell object represents a single cell within a table associated with a table driven iFeature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "iFeatureTable",
+      "is_readonly": true,
+      "summary": "Property that returns the parent iFeatureTable."
+    },
+    {
+      "kind": "property",
+      "name": "Column",
+      "return_type": "iFeatureTableColumn",
+      "is_readonly": true,
+      "summary": "Property that returns the column this cell is within."
+    },
+    {
+      "kind": "property",
+      "name": "Row",
+      "return_type": "iFeatureTableRow",
+      "is_readonly": true,
+      "summary": "Property that returns the row this cell is within."
+    },
+    {
+      "kind": "property",
+      "name": "Value",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the value of the cell."
+    },
+    {
+      "kind": "property",
+      "name": "HasFormula",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether a formula (equation) was input into this cell via Excel."
+    },
+    {
+      "kind": "property",
+      "name": "IsValid",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the contents of this cell are valid."
+    },
+    {
+      "kind": "property",
+      "name": "CustomCell",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this is a custom parameter cell."
+    },
+    {
+      "kind": "property",
+      "name": "CustomIncrement",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the increment value for custom parameter cell."
+    },
+    {
+      "kind": "property",
+      "name": "CustomRangeMaximum",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the maximum value for a custom parameter cell."
+    },
+    {
+      "kind": "property",
+      "name": "CustomRangeMinimum",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the minimum value for a custom parameter cell."
+    }
+  ]
+}

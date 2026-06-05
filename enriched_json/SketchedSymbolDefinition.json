@@ -1,0 +1,280 @@
+{
+  "type_name": "SketchedSymbolDefinition",
+  "kind": "interface",
+  "summary": "The SketchedSymbolDefinition object represents a sketched symbol definition. See the article in the overviews section.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "SketchedSymbolDefinitions->SketchedSymbolDefinitions",
+    "[index]->SketchedSymbolDefinition"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "SketchedSymbolDefinition::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface SketchedSymbolDefinition. The SketchedSymbolDefinition object represents a sketched symbol definition. See the article in the overviews section. Properties: Parent, IsReferenced, Sketch, Name, AttributeSets. Methods: Delete, Edit, ExitEdit, CopyTo, GetReferenceKey, SaveToLibrary. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on SketchedSymbolDefinition. Returns _DrawingDocument. Read-only.  Property returning the parent .",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "_DrawingDocument",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "SketchedSymbolDefinition.Parent: _DrawingDocument [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Parent",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Parent",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::IsReferenced",
+      "chunk_type": "member",
+      "text_for_embedding": "Property IsReferenced on SketchedSymbolDefinition. Returns bool. Read-only.  Property that specifies if the sketched symbol definition is being referenced or not. A sketched symbol definition is referenced when an instance of the definition has been placed. A referenced sketched symbol definition cannot be deleted.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "IsReferenced",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "SketchedSymbolDefinition.IsReferenced: bool [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.IsReferenced",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.IsReferenced",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::Delete",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Delete on SketchedSymbolDefinition. Returns void. Parameters: no parameters. Method that deletes the SketchedSymbolDefinition object. This method will fail in the case where the definition is being referenced. This can be determined by using the IsReferenced property.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "Delete",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "SketchedSymbolDefinition.Delete(): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Delete",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Delete",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::Sketch",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Sketch on SketchedSymbolDefinition. Returns DrawingSketch. Read-only.  Property that returns the sketch associated with the sketched symbol definition. The DrawingSketch returned by the Sketch property supports all query functionality but cannot be edited. To edit the contents of a sketched symbol definition, use the Edit method. This creates a copy of the sketched symbol definition's sketch for edit. The ExitEdit method of the SketchedSymbolDefinition can then be used to save the edited sketch as the sketched symbol definition's sketch.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "Sketch",
+        "member_kind": "property",
+        "return_type": "DrawingSketch",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "SketchedSymbolDefinition.Sketch: DrawingSketch [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Sketch",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Sketch",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::Name",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Name on SketchedSymbolDefinition. Returns string. Read-write.  Gets and sets the name of the sketched symbol definition.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "Name",
+        "member_kind": "property",
+        "return_type": "string",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "SketchedSymbolDefinition.Name: string [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Name",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Name",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::Edit",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Edit on SketchedSymbolDefinition. Returns void. Parameters: DrawingSketch Result. Method that opens a copy of the sketched symbol definition's sketch for edit in the Sketch environment. The DrawingSketch returned is a new sketch that Autodesk Inventor creates by copying the sketch associated with the sketched symbol definition. Returns \\Output DrawingSketch created by copying the sketch associated with the sketched symbol definition.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "Edit",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "SketchedSymbolDefinition.Edit(DrawingSketch Result): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Edit",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.Edit",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::ExitEdit",
+      "chunk_type": "member",
+      "text_for_embedding": "Method ExitEdit on SketchedSymbolDefinition. Returns void. Parameters: bool SaveChanges, [MarshalAs(UnmanagedType.Struct), In, object SaveAsName. Method that closes the currently active sketch (see below for limitations) and depending on the input parameters, replaces the sketch of the sketched symbol definition with the edited sketch.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "ExitEdit",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "SketchedSymbolDefinition.ExitEdit(bool SaveChanges, [MarshalAs(UnmanagedType.Struct), In, object SaveAsName): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.ExitEdit",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.ExitEdit",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "4"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::CopyTo",
+      "chunk_type": "member",
+      "text_for_embedding": "Method CopyTo on SketchedSymbolDefinition. Returns SketchedSymbolDefinition. Parameters: [MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument, bool ReplaceExisting.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "CopyTo",
+        "member_kind": "method",
+        "return_type": "SketchedSymbolDefinition",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "SketchedSymbolDefinition.CopyTo([MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument, bool ReplaceExisting): SketchedSymbolDefinition",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.CopyTo",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.CopyTo",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::AttributeSets",
+      "chunk_type": "member",
+      "text_for_embedding": "Property AttributeSets on SketchedSymbolDefinition. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "AttributeSets",
+        "member_kind": "property",
+        "return_type": "AttributeSets",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "SketchedSymbolDefinition.AttributeSets: AttributeSets [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.AttributeSets",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.AttributeSets",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::GetReferenceKey",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetReferenceKey on SketchedSymbolDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "GetReferenceKey",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "SketchedSymbolDefinition.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.GetReferenceKey",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.GetReferenceKey",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "5"
+      }
+    },
+    {
+      "chunk_id": "SketchedSymbolDefinition::SaveToLibrary",
+      "chunk_type": "member",
+      "text_for_embedding": "Method SaveToLibrary on SketchedSymbolDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object TargetSketchedSymbolDefinitionLibrary, [MarshalAs(UnmanagedType.Struct), In, object RetainResourceFolderStructure, [MarshalAs(UnmanagedType.Struct), In, object DestinationFolder, [MarshalAs(UnmanagedType.Struct), In, object ReplaceExisting. Saves the sketched symbol definition to the specified library.",
+      "metadata": {
+        "type_name": "SketchedSymbolDefinition",
+        "member_name": "SaveToLibrary",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "SketchedSymbolDefinition.SaveToLibrary([MarshalAs(UnmanagedType.Struct), object TargetSketchedSymbolDefinitionLibrary, [MarshalAs(UnmanagedType.Struct), In, object RetainResourceFolderStructure, [MarshalAs(UnmanagedType.Struct), In, object DestinationFolder, [MarshalAs(UnmanagedType.Struct), In, object ReplaceExisting): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.SaveToLibrary",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions > [index]->SketchedSymbolDefinition.SaveToLibrary",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "11"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "LineAndPointWorkPlaneDef",
+  "kind": "interface",
+  "file": "LineAndPointWorkPlaneDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work plane defined normal to a line and through a point.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPlane",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        }
+      ],
+      "summary": "Gets all of the data defining a work planed defined by a line and a point."
+    },
+    {
+      "kind": "property",
+      "name": "Line",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Gets or sets the line of a line and point defined work plane."
+    },
+    {
+      "kind": "property",
+      "name": "Point",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Gets or sets the point of a line and point defined work plane."
+    }
+  ]
+}

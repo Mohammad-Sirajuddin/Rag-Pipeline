@@ -1,0 +1,103 @@
+{
+  "name": "ImportedDWGComponentDefinition",
+  "kind": "interface",
+  "file": "ImportedDWGComponentDefinition.cs",
+  "summary": "ImportedDWGComponentDefinition Collection Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ImportedComponent",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the full filename of the source file."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the translation and rotation of the imported DWG in part space."
+    },
+    {
+      "kind": "property",
+      "name": "DWGReferenceOrigin",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the reference origin for the imported DWG component."
+    },
+    {
+      "kind": "property",
+      "name": "LocationPlane",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the location plane for the imported DWG component."
+    },
+    {
+      "kind": "property",
+      "name": "LocationOrigin",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the object indicating the position for the origin of the imported DWG component."
+    },
+    {
+      "kind": "property",
+      "name": "DWGReferenceOriginInLocationPlane",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the position of the imported DWG component origin."
+    },
+    {
+      "kind": "property",
+      "name": "DWGRotationInLocationPlane",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the absolute rotation angle of the imported DWG component in LocationPlane space."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ImportedDWGComponentDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this ImportedDWGComponentDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "SetLocation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LocationPlane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LocationOrigin"
+        }
+      ],
+      "summary": "Method that sets the plane and origin to define the location of the imported DWG component."
+    },
+    {
+      "kind": "property",
+      "name": "ImportDWGBodyStyle",
+      "return_type": "ImportDWGBodyStyleEnum",
+      "is_readonly": false,
+      "summary": "Read-write property determines how solid and surface bodies are handled on import."
+    }
+  ]
+}

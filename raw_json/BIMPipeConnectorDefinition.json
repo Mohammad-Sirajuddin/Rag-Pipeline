@@ -1,0 +1,211 @@
+{
+  "name": "BIMPipeConnectorDefinition",
+  "kind": "interface",
+  "file": "BIMPipeConnectorDefinition.cs",
+  "summary": "BIMPipeConnectorDefinition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "BIMConnector",
+      "is_readonly": true,
+      "summary": "Property that returns the parent BIMConnector that this definition is associated with.&amp;nbsp;If the definition was created using one of the Create methods this property will return Nothing since the definition isn’t associated with a connector yet."
+    },
+    {
+      "kind": "property",
+      "name": "ConnectorShape",
+      "return_type": "BIMConnectorShapeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that specifies the shape of the connector.&amp;nbsp;To change the shape, use the SetShape method."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Read-only property that indicates the direction of the connection.&amp;nbsp;This property will return Nothing in the case where a valid set of referenced geometries have not yet been defined."
+    },
+    {
+      "kind": "property",
+      "name": "Geometry",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the geometry that defines the shape of the connection.&amp;nbsp;The returned collection is independent of the connector and any changes made to the contents of the collection will not affect the connector.&amp;nbsp;To change the geometry or the shape of the connector use the SetShape method."
+    },
+    {
+      "kind": "method",
+      "name": "ReverseDirection",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that will reverse the direction of the connection."
+    },
+    {
+      "kind": "method",
+      "name": "SetShape",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Geometry"
+        },
+        {
+          "type": "BIMConnectorShapeEnum",
+          "name": "ConnectorShape"
+        }
+      ],
+      "summary": "Method that used to set the shape of the connector."
+    },
+    {
+      "kind": "property",
+      "name": "Origin",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the origin of the connector."
+    },
+    {
+      "kind": "property",
+      "name": "AllowSlopeAdjustment",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether or not slope adjustment is allowed for this connector."
+    },
+    {
+      "kind": "property",
+      "name": "ConnectionType",
+      "return_type": "BIMPipeConnectionTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the connection type for this connector."
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the description of this connector."
+    },
+    {
+      "kind": "property",
+      "name": "Diameter",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Read-only property that provides access to the connector diameter. When the BIMPipeConnectorDefinition object has been created using the CreateBIMPipeConnectorDefinition method, this property returns a Double indicating the diameter, (in centimeters), of the connector as defined by the input geometry. After the definition object has been used to create a connector, this property returns a parameter that defines the diameter of the connector. To change the diameter of an existing connector you can either edit the geometry that’s controlling the diameter or set the override diameter using the DiameterOverride property."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterOverride",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the diameter override for this connector."
+    },
+    {
+      "kind": "property",
+      "name": "FlowConfiguration",
+      "return_type": "BIMPipeFlowConfigurationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the flow configuration used for this connector."
+    },
+    {
+      "kind": "property",
+      "name": "FlowDirection",
+      "return_type": "BIMFlowDirectionEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the flow direction for this pipe connector."
+    },
+    {
+      "kind": "property",
+      "name": "FlowValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the value for the flow."
+    },
+    {
+      "kind": "property",
+      "name": "LossMethod",
+      "return_type": "BIMPipeLossMethodEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the loss method used for this connector."
+    },
+    {
+      "kind": "property",
+      "name": "LossValue",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the value for the loss method."
+    },
+    {
+      "kind": "property",
+      "name": "NominalDiameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that provides access to the nominal diameter of the pipe connection."
+    },
+    {
+      "kind": "property",
+      "name": "SystemType",
+      "return_type": "BIMPipeSystemTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies the system type for this connector."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeFlowValueAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the flow value as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "FlowValueParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the flow value with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeLossValueAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the loss value as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "LossValueParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the loss value with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeAllowSlopeAdjustmentAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the AllowSlopeAdjustment as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "AllowSlopeAdjustmentParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the AllowSlopeAdjustment with expression or parameter."
+    },
+    {
+      "kind": "property",
+      "name": "ExposeDescriptionAsParameter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets if expose the description as parameter."
+    },
+    {
+      "kind": "property",
+      "name": "DescriptionParameter",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the description with expression or parameter."
+    }
+  ]
+}

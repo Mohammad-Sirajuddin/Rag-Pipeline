@@ -1,0 +1,52 @@
+{
+  "name": "ClientFeatureElements",
+  "kind": "interface",
+  "file": "ClientFeatureElements.cs",
+  "summary": "Provides access to the composited elements within a ClientFeature and provides methods to add elements.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ClientFeatureElement",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ClientFeatureElement",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Element"
+        },
+        {
+          "type": "bool",
+          "name": "BrowserVisible"
+        }
+      ],
+      "summary": "Method that adds an element to the client feature definition and returns a ClientFeatureElement object."
+    }
+  ]
+}

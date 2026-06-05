@@ -1,0 +1,885 @@
+{
+  "name": "ComponentOccurrenceProxy",
+  "kind": "interface",
+  "file": "ComponentOccurrenceProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "HasBodyOverride",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns a Boolean specifying whether the occurrence path contains body-modifying assembly features."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBodies",
+      "return_type": "SurfaceBodies",
+      "is_readonly": true,
+      "summary": "Property that returns the SurfaceBodies collection for the occurrence. This property applies to occurrences that represent a part and provides access to the B-Rep of that part. The B-Rep queries will return coordinate data in the context of the component definition that served as the starting point to access the occurrence, which can also be accessed through the ContextDefinition property."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the human-readable name of this Component Occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "ContextDefinition",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the object this occurrence is in the context of. For example, all coordinate data returned by the definition is in the space of this ComponentDefinition."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the object this occurrence references."
+    },
+    {
+      "kind": "property",
+      "name": "DefinitionDocumentType",
+      "return_type": "DocumentTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the Document whose occurrence this is."
+    },
+    {
+      "kind": "property",
+      "name": "ParentOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of this occurrence. This property is only valid for the occurrences in a multi-level assembly that are not in the top level. The parent occurrence is the occurrence representing the subassembly this occurrence is contained within."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrencePath",
+      "return_type": "ComponentOccurrencesEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the path of immediate (directly instanced) occurrences that make up this occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "SubOccurrences",
+      "return_type": "ComponentOccurrencesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of occurrences for an occurrence. This property applies to occurrences that represent a subassembly. The collection returned provides access to the occurrences contained within the subassembly. If this collection is obtained from an occurrence that represents a part, it will not contain any occurrences."
+    },
+    {
+      "kind": "property",
+      "name": "Transformation",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": "Property that returns and sets the transformation for the occurrence. The transformation matrix defines the position and orientation of the component within the assembly. When setting the transform of an occurrence the actual change in position and orientation of the occurrence is limited by the constraints on the occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "SetTransformWithoutConstraints",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix",
+          "name": "Matrix"
+        }
+      ],
+      "summary": "Method that sets the position and orientation of the occurrence, ignoring any constraints on the occurrence. When the assembly is recomputed the occurrence will reposition to honor the constraints."
+    },
+    {
+      "kind": "method",
+      "name": "CreateGeometryProxy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Geometry"
+        },
+        {
+          "type": "object",
+          "name": "Result"
+        }
+      ],
+      "summary": "Method that creates a proxy object for input object. A proxy object represents another object within the assembly space. Queries made on the proxy object are returned with respect to the assembly space, not the space the real geometry exists in."
+    },
+    {
+      "kind": "property",
+      "name": "Constraints",
+      "return_type": "AssemblyConstraintsEnumerator",
+      "is_readonly": true,
+      "summary": "Property returns the collection of constraints that are acting on the occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "Grounded",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is grounded or not."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is visible or not."
+    },
+    {
+      "kind": "property",
+      "name": "Adaptive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is adaptive or not."
+    },
+    {
+      "kind": "property",
+      "name": "Enabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is enabled or not."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the occurrence. This is the equivalent of the user deleting the occurrence interactively."
+    },
+    {
+      "kind": "method",
+      "name": "Delete2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "SkipDocumentSave"
+        }
+      ],
+      "summary": "Deletes this component occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "Replace",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceAll"
+        }
+      ],
+      "summary": "Method that replaces the occurrence or all instances of an occurrence with another file."
+    },
+    {
+      "kind": "method",
+      "name": "Replace2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceAll"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "SaveEdits"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "KeepAdaptivity"
+        }
+      ],
+      "summary": "Replaces this component occurrence with another component. Can save replaced component and unset adaptivity."
+    },
+    {
+      "kind": "property",
+      "name": "RenderStyle",
+      "return_type": "RenderStyle",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetRenderStyle",
+      "return_type": "RenderStyle",
+      "params": [
+        {
+          "type": "StyleSourceTypeEnum",
+          "name": "StyleSourceType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetRenderStyle",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "StyleSourceTypeEnum",
+          "name": "StyleSourceType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RenderStyle"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MassProperties",
+      "return_type": "MassProperties",
+      "is_readonly": true,
+      "summary": "Property that returns the MassProperties object. This supports performing mass properties calculations for this particular occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "PatternElement",
+      "return_type": "OccurrencePatternElement",
+      "is_readonly": true,
+      "summary": "Property that returns the pattern element this occurrence represents. In the case where this occurrence is not part of a pattern this property returns Nothing. The IsPatternElement property can be used to check if this occurrence is part of a pattern."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "ChangeRowOfiPartMember",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "NewRow"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CustomInput"
+        }
+      ],
+      "summary": "Method that changes the row in the iPartTable this iPartMember represents. This method can be used only if the iPartMember property is True."
+    },
+    {
+      "kind": "property",
+      "name": "IsiPartMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the ComponentOccurence is an iPartMember. The property is True if the ComponentOccurence is an iPartMember."
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "void",
+      "params": [],
+      "summary": "Activates this component occurrence for editing by the end user via the user interface."
+    },
+    {
+      "kind": "property",
+      "name": "iMateDefinitions",
+      "return_type": "iMateDefinitionsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the iMateDefinitions that are available from this occurrence. The iMateDefinition objects returned are actually proxies for the various iMateDefinition objects. These can be used as input to the Add and ValidResult methods of the iMateResults object."
+    },
+    {
+      "kind": "property",
+      "name": "DisabledActionTypes",
+      "return_type": "ActionTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the action types valid for this component occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "PreciseRangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that tightly encloses this object."
+    },
+    {
+      "kind": "property",
+      "name": "OrientedMinimumRangeBox",
+      "return_type": "OrientedBox",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the oriented minimum range box for this object."
+    },
+    {
+      "kind": "property",
+      "name": "ActivePositionalState",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "BOMStructure",
+      "return_type": "BOMStructureEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the BOM structure override."
+    },
+    {
+      "kind": "method",
+      "name": "GetDisplayMode",
+      "return_type": "DisplayModeEnum",
+      "params": [
+        {
+          "type": "DisplayModeSourceTypeEnum",
+          "name": "DisplayModeSourceType"
+        }
+      ],
+      "summary": "Gets the display mode type - default or override."
+    },
+    {
+      "kind": "method",
+      "name": "SetDisplayMode",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "DisplayModeSourceTypeEnum",
+          "name": "DisplayModeSourceType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DisplayMode"
+        }
+      ],
+      "summary": "Sets the display mode and type - default or override."
+    },
+    {
+      "kind": "property",
+      "name": "Flexible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Only works for assembly occurrences.&amp;nbsp;Gets and sets the Boolean flag that specifies whether the assembly is flexible."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns an enumeration of descriptors that represent the native document references held by this document."
+    },
+    {
+      "kind": "property",
+      "name": "ActivePositionalRepresentation",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the active Positional Representation for this occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveLevelOfDetailRepresentation",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetLevelOfDetailRepresentation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Representation"
+        },
+        {
+          "type": "bool",
+          "name": "SkipDocumentSave"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ActiveDesignViewRepresentation",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetDesignViewRepresentation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Representation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Reserved"
+        },
+        {
+          "type": "bool",
+          "name": "Associative"
+        }
+      ],
+      "summary": "Method that sets a design view representation for an assembly occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "IsiAssemblyMember",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the ComponentOccurrence is an iAssemblyMember. The property returns True if the ComponentOccurrence is an iAssemblyMember. This property always returns False for occurrences of part documents."
+    },
+    {
+      "kind": "property",
+      "name": "CustomAdaptive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InterchangeableComponents",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ChangeRowOfiAssemblyMember",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "NewRow"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that changes the row in the iAssemblyFactory this occurrence references. This method can be used only if the IsiAssemblyMember property returns True."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this occurrence is suppressed or not."
+    },
+    {
+      "kind": "method",
+      "name": "Suppress",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "SkipDocumentSave"
+        }
+      ],
+      "summary": "Suppresses this occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "Unsuppress",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that unsuppresses the occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideOpacity",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the opacity of an occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "ExitEdit",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ExitTypeEnum",
+          "name": "ExitTo"
+        }
+      ],
+      "summary": "Method that causes the component occurrence to return from the edit mode and into the environment specified by the input argument. If the ComponentOccurrence is not currently active (i.e. this is not the same occurrence as returned by AssemblyComponentDefinition.ActiveOccurrence), then this method does nothing."
+    },
+    {
+      "kind": "property",
+      "name": "ShowDegreesOfFreedom",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the degrees of freedom for the occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "GetDegreesOfFreedom",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "TranslationDegreesCount"
+        },
+        {
+          "type": "ObjectsEnumerator",
+          "name": "TranslationDegreesVectors"
+        },
+        {
+          "type": "int",
+          "name": "RotationDegreesCount"
+        },
+        {
+          "type": "ObjectsEnumerator",
+          "name": "RotationDegreesVectors"
+        },
+        {
+          "type": "Point",
+          "name": "DOFCenter"
+        }
+      ],
+      "summary": "Method that returns the available degrees of freedom for the occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "IsSubstituteOccurrence",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this occurrence references a substitute part in the context of a substitute model state."
+    },
+    {
+      "kind": "property",
+      "name": "ContactSet",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the component belongs in the contact set."
+    },
+    {
+      "kind": "property",
+      "name": "Excluded",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the occurrence is excluded in the active row of the iAssembly factory.&amp;nbsp;This property returns False and cannot be set to True if the parent document is not an iAssembly."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileDescriptor",
+      "return_type": "ReferencedFileDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Replace",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceAll"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DefinitionReference",
+      "return_type": "ComponentDefinitionReference",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Reference",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "LocalAdaptive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_GetDisplayMode",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "DisplayModeSourceTypeEnum",
+          "name": "DisplayModeSourceType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Edited",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsPatternElement",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates whether this occurrence represents a pattern element. In the case where this occurrence represents a pattern element, this property returns True. The PatternElement property can be used to get that pattern element."
+    },
+    {
+      "kind": "property",
+      "name": "_IsSimulationOccurrence",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IsAssociativeToDesignViewRepresentation",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this occurrence is associative to a design view representation."
+    },
+    {
+      "kind": "property",
+      "name": "Appearance",
+      "return_type": "Asset",
+      "is_readonly": false,
+      "summary": "Gets and sets the current appearance of the component occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "AppearanceSourceType",
+      "return_type": "AppearanceSourceTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the source of the appearance for the component occurrence."
+    },
+    {
+      "kind": "method",
+      "name": "ShowRelationships",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that shows all of the assembly constraints, joints and iMate objects associated with this occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "Joints",
+      "return_type": "AssemblyJointsEnumerator",
+      "is_readonly": true,
+      "summary": "Inventor Only: Gets the enumerator that presents the joints applied on this Component Occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "IsAssociativelyImported",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether this occurrence is an associatively imported occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "HasAssociativeImportedComponent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the ComponentOccurrence has an associative imported component."
+    },
+    {
+      "kind": "property",
+      "name": "ImportedComponent",
+      "return_type": "ImportedComponent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the associative ImportedComponent object if the HasAssociativeImportedComponent returns True."
+    },
+    {
+      "kind": "property",
+      "name": "Transparent",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is transparent or not."
+    },
+    {
+      "kind": "property",
+      "name": "AssociativeForeignFilename",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the full file name of the associative foreign file. This property returns empty string if the IsAssociativelyImported returns False."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveModelState",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the name of the active model state for an assembly occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrencePropertySets",
+      "return_type": "PropertySets",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a PropertySets object associated with the occurence."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrencePropertySetsEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether this occurrence has a PropertySets object."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Circle",
+  "kind": "interface",
+  "file": "Circle.cs",
+  "summary": "The mathematical Circle object, one of the transient geometry objects.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetCircleData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Get the data defining this circle."
+    },
+    {
+      "kind": "method",
+      "name": "PutCircleData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Center"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that sets the data defining this circle."
+    },
+    {
+      "kind": "property",
+      "name": "Center",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "The center Point of the circle."
+    },
+    {
+      "kind": "property",
+      "name": "Normal",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "The normal of the circle."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "The radius of the circle."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "CurveEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the CurveEvaluator for this circle."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Circle",
+      "params": [],
+      "summary": "Creates a copy of this Circle object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Circle object."
+    }
+  ]
+}

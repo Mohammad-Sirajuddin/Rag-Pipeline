@@ -1,0 +1,366 @@
+{
+  "name": "HoleTableStyle",
+  "kind": "interface",
+  "file": "HoleTableStyle.cs",
+  "summary": "The HoleTableStyle object represents a hole table style in a drawing. The properties and methods listed below are in addition to those supported by the Style object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the title of the HoleTable."
+    },
+    {
+      "kind": "property",
+      "name": "HeadingPlacement",
+      "return_type": "HeadingPlacementEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the location of the heading (title)."
+    },
+    {
+      "kind": "property",
+      "name": "TitleTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the title of the table."
+    },
+    {
+      "kind": "property",
+      "name": "ColumnHeaderTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the column titles (headers)."
+    },
+    {
+      "kind": "property",
+      "name": "DataTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the contents of the table."
+    },
+    {
+      "kind": "property",
+      "name": "InsideLineColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets the color of the inner lines of the table."
+    },
+    {
+      "kind": "property",
+      "name": "InsideLineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the line weight of the inner lines of the table."
+    },
+    {
+      "kind": "property",
+      "name": "OutsideLineColor",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets the color of the outer lines of the table."
+    },
+    {
+      "kind": "property",
+      "name": "OutsideLineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the line weight of the outer lines of the table."
+    },
+    {
+      "kind": "property",
+      "name": "PreserveTagging",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to preserve the hole tags assigned when the table is created."
+    },
+    {
+      "kind": "property",
+      "name": "UseLeaderForTags",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to generate a leader for any hole tag dragged away from the hole with which it is associated."
+    },
+    {
+      "kind": "property",
+      "name": "GroupHoleTypes",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to group and tag holes by type."
+    },
+    {
+      "kind": "property",
+      "name": "ArrangeByPosition",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to tags holes relative to their position on the selected view or by their relative size."
+    },
+    {
+      "kind": "property",
+      "name": "RowMergeType",
+      "return_type": "RowMergeTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the row merge option for the hole table."
+    },
+    {
+      "kind": "property",
+      "name": "ReformatOnCustomHoleMatch",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to re-index the hole tags and resort contents when a Match Custom Hole operation is done."
+    },
+    {
+      "kind": "property",
+      "name": "SequentialNumbering",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to replace the alphanumeric hole tags with sequential numbering of the holes in the hole table."
+    },
+    {
+      "kind": "property",
+      "name": "DeleteTagsOnRollup",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to delete tags except for the first in a series of hole tags when the row merge type is kRollupRowMerge."
+    },
+    {
+      "kind": "property",
+      "name": "SecondaryTagModifierOnRollup",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include a secondary numeric tag when the row merge type is kRollupRowMerge."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include hole features. Applies only to view based hole tables."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCircularCuts",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include extruded cuts."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCentermarks",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include center marks."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeRecoveredPunchCenters",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include recovered punch center marks."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeDrilledHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include drilled hole features."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCounterBoreHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include counterbored hole features."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeCounterSinkHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include countersunk hole features."
+    },
+    {
+      "kind": "property",
+      "name": "IncludeThreadedHoleFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to include threaded hole features."
+    },
+    {
+      "kind": "method",
+      "name": "AddColumn",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "HolePropertyEnum",
+          "name": "PropertyType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "CustomPropertyName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Title"
+        },
+        {
+          "type": "double",
+          "name": "Width"
+        },
+        {
+          "type": "HorizontalTextAlignmentEnum",
+          "name": "TitleHorizontalJustification"
+        },
+        {
+          "type": "HorizontalTextAlignmentEnum",
+          "name": "ValueHorizontalJustification"
+        }
+      ],
+      "summary": "Method that adds a column to the list of default columns in the style."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveAllColumns",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes all columns from the style."
+    }
+  ]
+}

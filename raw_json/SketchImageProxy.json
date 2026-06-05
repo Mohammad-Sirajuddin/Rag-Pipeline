@@ -1,0 +1,191 @@
+{
+  "name": "SketchImageProxy",
+  "kind": "interface",
+  "file": "SketchImageProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "BoundaryGeometry",
+      "return_type": "SketchEntitiesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the four construction sketch lines that form the boundary of the image."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "LinkedToFile",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this image is linked to the picture file that was used to create this image."
+    },
+    {
+      "kind": "method",
+      "name": "MirrorHorizontal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that mirrors the image horizontally."
+    },
+    {
+      "kind": "method",
+      "name": "MirrorVertical",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that mirrors the image vertically."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the name of the image."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the image on the sketch."
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Get and set the image height."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Get and set the image width."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileDescriptor",
+      "return_type": "ReferencedOLEFileDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the reference to the picture file used to create this image. This property returns Nothing if the source file is not linked (use the LinkedToFile property to determine this)."
+    },
+    {
+      "kind": "method",
+      "name": "RotateLeft",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that rotates the image counter-clockwise by 90 degrees."
+    },
+    {
+      "kind": "method",
+      "name": "RotateRight",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that rotates the image clockwise by 90 degrees."
+    },
+    {
+      "kind": "property",
+      "name": "Transparent",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the image is transparent."
+    },
+    {
+      "kind": "method",
+      "name": "Update",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this image if the linked source file has been modified. This method returns a failure if there is no linked file associated with this image."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the image is visible."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingSketchBlock",
+      "return_type": "SketchBlock",
+      "is_readonly": true,
+      "summary": "Property that returns the sketch block that contains this object. This is the same SketchBlock returned as the last item in the SketchBlockPath property. This property returns Nothing if this object does not belong to a sketch block and lives directly under a sketch."
+    },
+    {
+      "kind": "property",
+      "name": "SketchBlockPath",
+      "return_type": "SketchBlocksEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the path of sketch blocks at the leaf of which this sketch object is found. The enumerator returns a count of 0 if the object lives directly under a sketch."
+    },
+    {
+      "kind": "property",
+      "name": "Image",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": true,
+      "summary": "Gets the Picture object representing the associated bitmap."
+    },
+    {
+      "kind": "property",
+      "name": "ImageAlpha",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": true,
+      "summary": "Gets the Alpha channel bitmap of the Picture object representing the associated bitmap.&amp;nbsp;Returns Nothing if there is no alpha data being used."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "SketchImage",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

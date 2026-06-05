@@ -1,0 +1,58 @@
+{
+  "name": "ProgressiveToolTip",
+  "kind": "interface",
+  "file": "ProgressiveToolTip.cs",
+  "summary": "A ProgressiveToolTip object provides access to enhanced tooltip display for controls in the ribbon interface.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ControlDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the ControlDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the short description of the progressive tooltip."
+    },
+    {
+      "kind": "property",
+      "name": "ExpandedDescription",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the long&amp;nbsp;description of the progressive tooltip."
+    },
+    {
+      "kind": "property",
+      "name": "Image",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the image to use for the progressive tooltip.&amp;nbsp;The standard recommended size is 304 x 188 pixels.&amp;nbsp;This property can either be set to an IPictureDisp object or a string indicating a URI (uniform resource identifier)."
+    },
+    {
+      "kind": "property",
+      "name": "IsProgressive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the second level content (ExpandedDescription and Image) is displayed after a delay."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the title of the progressive tooltip."
+    },
+    {
+      "kind": "property",
+      "name": "Video",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the the video clip to use for the progressive tooltip.&amp;nbsp;The standard recommended size is 304 x 188 pixels.&amp;nbsp;This property can either be set to the full file name indicating the video clip or a string indicating a URI (uniform resource identifier)."
+    }
+  ]
+}

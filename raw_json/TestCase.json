@@ -1,0 +1,78 @@
+{
+  "name": "TestCase",
+  "kind": "interface",
+  "file": "TestCase.cs",
+  "summary": "Test Case Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of the test case."
+    },
+    {
+      "kind": "property",
+      "name": "Description",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the description of the test case."
+    },
+    {
+      "kind": "property",
+      "name": "Program",
+      "return_type": "TestProgram",
+      "is_readonly": true,
+      "summary": "Gets the associated Test program object."
+    },
+    {
+      "kind": "property",
+      "name": "Path",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the full path of the test case."
+    },
+    {
+      "kind": "method",
+      "name": "Run",
+      "return_type": "TestResult",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ResultName"
+        },
+        {
+          "type": "bool",
+          "name": "bDebug"
+        }
+      ],
+      "summary": "Runs the associated test program with the given inputs and returns the result object."
+    },
+    {
+      "kind": "property",
+      "name": "TestResults",
+      "return_type": "TestResults",
+      "is_readonly": true,
+      "summary": "Gets the collection of all the results of the test case."
+    },
+    {
+      "kind": "property",
+      "name": "TestInputs",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the inputs as XML string."
+    },
+    {
+      "kind": "property",
+      "name": "Baseline",
+      "return_type": "TestResult",
+      "is_readonly": true,
+      "summary": "Gets the basline result object."
+    }
+  ]
+}

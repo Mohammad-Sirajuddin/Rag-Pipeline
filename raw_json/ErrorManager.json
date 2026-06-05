@@ -1,0 +1,114 @@
+{
+  "name": "ErrorManager",
+  "kind": "interface",
+  "file": "ErrorManager.cs",
+  "summary": "The ErrorManager object contains methods and properties to get errors and warnings that occurred during an API call, add to Inventor's errors or to display them.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "AddMessage",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Message"
+        },
+        {
+          "type": "bool",
+          "name": "Error"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Reserved"
+        }
+      ],
+      "summary": "Method that adds a new message at the current level in the message tree."
+    },
+    {
+      "kind": "property",
+      "name": "AllMessages",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns an XML string containing all messages (errors and warnings)."
+    },
+    {
+      "kind": "method",
+      "name": "Clear",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that clears all errors and warnings. This method returns a failure if there are any active message sections (indicated by the IsMessageSectionActive property)."
+    },
+    {
+      "kind": "property",
+      "name": "HasErrors",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether there are any recorded errors."
+    },
+    {
+      "kind": "property",
+      "name": "HasWarnings",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether there are any recorded warnings."
+    },
+    {
+      "kind": "property",
+      "name": "IsMessageSectionActive",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether there is any message section active."
+    },
+    {
+      "kind": "property",
+      "name": "LastMessage",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the last recorded error/warning message. If there is a tree of errors/warnings, this property returns the most recent leaf error/warning."
+    },
+    {
+      "kind": "method",
+      "name": "Show",
+      "return_type": "ButtonTypeEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Title"
+        },
+        {
+          "type": "bool",
+          "name": "AllowAccept"
+        },
+        {
+          "type": "bool",
+          "name": "AllowEdit"
+        }
+      ],
+      "summary": "Method that displays the current error/warning or the stack of errors/warnings to the user."
+    },
+    {
+      "kind": "method",
+      "name": "StartMessageSection",
+      "return_type": "MessageSection",
+      "params": [],
+      "summary": "Method that starts a message section and returns a MessageSection object which can be used to clear, adopt or retain error/warning messages created during the section."
+    }
+  ]
+}

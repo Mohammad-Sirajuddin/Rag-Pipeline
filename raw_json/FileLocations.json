@@ -1,0 +1,571 @@
+{
+  "name": "FileLocations",
+  "kind": "interface",
+  "file": "FileLocations.cs",
+  "summary": "Please Note =========================================================== While this object is still accessible, it is now hidden by default. Please use the Design Project APIs instead (see sample code below). Object that provides access to the current, active Project being used by Autodesk Inventor. A Project is an organization of 'file locations.'",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Workspace",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Workspace directory for the Project."
+    },
+    {
+      "kind": "property",
+      "name": "_WorkspaceActive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Locals",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "NumLocals"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Names"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Paths"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_RemoveLocal",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_AddLocal",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Path"
+        },
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_LocalsActive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Workgroups",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "NumWorkGroups"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Names"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Paths"
+        }
+      ],
+      "summary": "Obtains the list of all workgroup paths along with their logical names."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveWorkgroup",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that removes a given Workgroup path, given its name."
+    },
+    {
+      "kind": "method",
+      "name": "AddWorkgroup",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Path"
+        },
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Adds a given Workgroup path with its name at a specific position in the list."
+    },
+    {
+      "kind": "property",
+      "name": "_WorkgroupsActive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Libraries",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "NumLibraries"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Names"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Paths"
+        }
+      ],
+      "summary": "Obtains the list of all Library paths along with their logical names."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveLibrary",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that removes a given Library path, given its name."
+    },
+    {
+      "kind": "method",
+      "name": "AddLibrary",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Path"
+        }
+      ],
+      "summary": "Adds a given library path with its name at a specific position in the list."
+    },
+    {
+      "kind": "method",
+      "name": "_GetLibraryVault",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SetLibraryVault",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "VaultPath"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileLocationsFilesDir",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the directory in which to look for the Project Files that can be used in Inventor sessions."
+    },
+    {
+      "kind": "property",
+      "name": "FileLocationsFile",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the currently active Project File."
+    },
+    {
+      "kind": "property",
+      "name": "_CurrentSettingsDirty",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_ApplyCurrentSettings",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_Dirty",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Save",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SaveAs",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LocationsFile"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "FindInLocations",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "string",
+          "name": "RepositoryName"
+        },
+        {
+          "type": "LocationTypeEnum",
+          "name": "Type"
+        }
+      ],
+      "summary": "Finds the file location in which a given fully qualified filename will be found using the current resolution rules."
+    },
+    {
+      "kind": "method",
+      "name": "FindLogicalInLocations",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "RelativeFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LibraryName"
+        },
+        {
+          "type": "string",
+          "name": "RepositoryName"
+        },
+        {
+          "type": "LocationTypeEnum",
+          "name": "Type"
+        }
+      ],
+      "summary": "Finds the file location in which a given logical filename will be found using the current resolution rules."
+    },
+    {
+      "kind": "method",
+      "name": "ProjectFiles",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "NumProjectFiles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ProjectFileNamePaths"
+        }
+      ],
+      "summary": "Method that obtains the list of all the project files available to Autodesk Inventor."
+    },
+    {
+      "kind": "method",
+      "name": "GetVaultData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "VaultServer"
+        },
+        {
+          "type": "string",
+          "name": "VaultName"
+        },
+        {
+          "type": "string",
+          "name": "VaultProject"
+        },
+        {
+          "type": "string",
+          "name": "StreamlineWatchFolder"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetVaultData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "VaultServer"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "VaultName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "VaultProject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "StreamlineWatchFolder"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ContentCenterPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TemplatesPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DesignDataPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PresetsPath",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    }
+  ]
+}

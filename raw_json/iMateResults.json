@@ -1,0 +1,104 @@
+{
+  "name": "iMateResults",
+  "kind": "interface",
+  "file": "iMateResults.cs",
+  "summary": "The iMateResults collection provides access to all of the objects in an assembly. It also supports the methods that allow the creation of iMateResult objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "iMateResult",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByiMateAndEntity",
+      "return_type": "iMateResult",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "iMateDefinition",
+          "name": "iMateDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityBiasPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AngleEntityReversed"
+        }
+      ],
+      "summary": "Method that creates a new iMate result. The newly created iMateResult object is returned. If the two inputs do not define a valid iMateResult the method will fail."
+    },
+    {
+      "kind": "method",
+      "name": "AddByTwoiMates",
+      "return_type": "iMateResult",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "iMateDefinition",
+          "name": "iMateDefinitionOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "iMateDefinition",
+          "name": "iMateDefinitionTwo"
+        }
+      ],
+      "summary": "Method that creates a new iMate result. The newly created iMateResult object is returned."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "EnvironmentManager",
+  "kind": "interface",
+  "file": "EnvironmentManager.cs",
+  "summary": "This object provides methods and properties to get and set the base and override environments for this document. For more information, refer to the Environments overviews.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the EnvironmentManager."
+    },
+    {
+      "kind": "property",
+      "name": "BaseEnvironment",
+      "return_type": "Environment",
+      "is_readonly": true,
+      "summary": "Property that returns the Environment that is defined as the default for this document. This is the environment displayed when the document is opened unless an override environment has been specified for this document."
+    },
+    {
+      "kind": "method",
+      "name": "GetCurrentEnvironment",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Environment",
+          "name": "Environment"
+        },
+        {
+          "type": "string",
+          "name": "EditTargetId"
+        }
+      ],
+      "summary": "Method that gets the current Environment for this document. This is the environment that the document is currently displayed in."
+    },
+    {
+      "kind": "method",
+      "name": "SetCurrentEnvironment",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Environment",
+          "name": "Environment"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "EditObjectId"
+        }
+      ],
+      "summary": "Method that sets the current Environment for this document. This is the environment that the document is currently displayed in. The change is not persisted with the document; i.e. the next time the document is opened, it will show up in its base environment or the override environment if specified."
+    },
+    {
+      "kind": "property",
+      "name": "OverrideEnvironment",
+      "return_type": "Environment",
+      "is_readonly": false,
+      "summary": "Gets and sets the current override environment for this document."
+    },
+    {
+      "kind": "property",
+      "name": "EditObjectEnvironment",
+      "return_type": "Environment",
+      "is_readonly": true,
+      "summary": "This method returns the environment associated with the currently active edit object. This is the environment which is the topmost entry in the Application menu. Since Autodesk Inventor 10, the active environment and EditObjectEnvironment are not necessarily the same. Using parallel environments, one can switch to a parallel environment for the same edit object."
+    }
+  ]
+}

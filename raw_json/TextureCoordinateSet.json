@@ -1,0 +1,39 @@
+{
+  "name": "TextureCoordinateSet",
+  "kind": "interface",
+  "file": "TextureCoordinateSet.cs",
+  "summary": "A TextureCoordinateSet defines the coordinates of the map on the face. The TextureMap.Transformation matrix defines how the coordinates map to the actual face coordinates. Several TextureMaps could reference a single TextureCoordinateSet.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of coordinates in this set."
+    },
+    {
+      "kind": "method",
+      "name": "GetCoordinates",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coordinates"
+        }
+      ],
+      "summary": "Method to obtain the coordinates to this set."
+    }
+  ]
+}

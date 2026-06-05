@@ -1,0 +1,27 @@
+{
+  "name": "ButtonTypeEnum",
+  "kind": "enum",
+  "file": "ButtonTypeEnum.cs",
+  "summary": "Button Types.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "enum_value",
+      "name": "kCancelButtonType",
+      "value": "1",
+      "summary": "Implies that the user does not want to continue. Any partial success during the execution is to be aborted. The command would have thus behaved like a no-op."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kAcceptButtonType",
+      "value": "2",
+      "summary": "Implies that the user would like to continue despite the errors/warnings. The entire operation should return success, with the partially successful results committed to the document(s)."
+    },
+    {
+      "kind": "enum_value",
+      "name": "kEditButtonType",
+      "value": "4",
+      "summary": "Implies that the user would like to go back into the command to correct the situation. The entire operation should be aborted, including any partial success and control should be returned back to the command."
+    }
+  ]
+}

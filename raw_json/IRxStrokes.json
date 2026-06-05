@@ -1,0 +1,147 @@
+{
+  "name": "IRxStrokes",
+  "kind": "interface",
+  "file": "IRxStrokes.cs",
+  "summary": "",
+  "inherits": [
+    "IRxStrokesOld"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalHeightTol"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "pdwNumVertices"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppVertices"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "pdwNumSegments"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppVertexIndices"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingTolerances",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "pdwNumTols"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppTols"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetExistingStrokes",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalHeightTol"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "pdwNumVertices"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppVertices"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "pdwNumPolyLines"
+        },
+        {
+          "type": "IntPtr",
+          "name": "ppPolyLineLengths"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CalculateStrokesWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "ChordalTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "VertexCount"
+        },
+        {
+          "type": "IntPtr",
+          "name": "VertexCoordinates"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "uint",
+          "name": "PolylineCount"
+        },
+        {
+          "type": "IntPtr",
+          "name": "PolylineLengths"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "FilletFeatures",
+  "kind": "interface",
+  "file": "FilletFeatures.cs",
+  "summary": "The FilletFeatures collection object provides access to all of the objects in a component definition and provides methods to create additional FilletFeature objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "FilletFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddSimple",
+      "return_type": "FilletFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "EdgeCollection",
+          "name": "Edges"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Radius"
+        },
+        {
+          "type": "bool",
+          "name": "AllFillets"
+        },
+        {
+          "type": "bool",
+          "name": "AllRounds"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticEdgeChain"
+        },
+        {
+          "type": "bool",
+          "name": "RollAlongSharpEdges"
+        },
+        {
+          "type": "bool",
+          "name": "RollingBallWherePossible"
+        },
+        {
+          "type": "bool",
+          "name": "PreserveAllFeatures"
+        }
+      ],
+      "summary": "Method that creates a new constant radius fillet where all fillets have the same radius. For more complex fillet features, the Add method of the FilletFeatures collection can be used."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "FilletFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "FilletDefinition",
+          "name": "FilletDefinition"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticEdgeChain"
+        },
+        {
+          "type": "bool",
+          "name": "SmoothRadiusTransition"
+        },
+        {
+          "type": "bool",
+          "name": "RollAlongSharpEdges"
+        },
+        {
+          "type": "bool",
+          "name": "RollingBallWherePossible"
+        },
+        {
+          "type": "bool",
+          "name": "PreserveAllFeatures"
+        }
+      ],
+      "summary": "Method that creates a new FilletFeature. This method may be used to create fillet features of constant radius, variable radius or a combination of constant and variable radius. Setbacks may also be specified. The new FilletFeature is returned."
+    },
+    {
+      "kind": "method",
+      "name": "CreateFilletDefinition",
+      "return_type": "FilletDefinition",
+      "params": [],
+      "summary": "Method that creates a new FilletDefinition object. The object returned by this method is used to define the inputs for a fillet feature and is provided as the argument to the Add method of the FilletFeatures collection."
+    }
+  ]
+}

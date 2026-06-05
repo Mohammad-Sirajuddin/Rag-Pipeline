@@ -1,0 +1,51 @@
+{
+  "name": "DerivedAssemblyOccurrence",
+  "kind": "interface",
+  "file": "DerivedAssemblyOccurrence.cs",
+  "summary": "The DerivedAssemblyOccurrence object defines the behavior of an occurrence within a derived assembly.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ReferencedOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the in the assembly document. This can be used to perform additional queries to help to determine whether to include this occurrence or not."
+    },
+    {
+      "kind": "property",
+      "name": "SubOccurrences",
+      "return_type": "DerivedAssemblyOccurrences",
+      "is_readonly": true,
+      "summary": "Property that returns the in the top-level of the assembly this DerivedAssemblyOccurrence object represents. This property is only valid in the case where the IsAssembly property is True."
+    },
+    {
+      "kind": "property",
+      "name": "IsAssembly",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies whether this DerivedAssemblyOccurrence object represents a subassembly or a leaf part. This property is True in the case where it represents a subassembly. When it is a subassembly, the SubOccurrences property can be used to access the occurrences within this subassembly."
+    },
+    {
+      "kind": "property",
+      "name": "InclusionOption",
+      "return_type": "DerivedComponentOptionEnum",
+      "is_readonly": false,
+      "summary": "Property that defines if this occurrence is included and if it is how it is used in the derived assembly. Valid values for this property are kDerivedIncludeAll, kDerivedSubtractAll, kDerivedExcludeAll, kDerivedBoundingBox, kDerivedIntersect and kDerivedIndividualDefined."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name of the derived occurrence."
+    },
+    {
+      "kind": "property",
+      "name": "FailedBooleanOperation",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether this occurrence failed the Boolean operation resulting in creation of separate, independent bodies. This occurs only if the IndependentSolidsOnFailedBoolean property on DerivedAssemblyDefinition is set to true."
+    }
+  ]
+}

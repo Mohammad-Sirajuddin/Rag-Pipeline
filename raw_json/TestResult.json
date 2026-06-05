@@ -1,0 +1,46 @@
+{
+  "name": "TestResult",
+  "kind": "interface",
+  "file": "TestResult.cs",
+  "summary": "Test Result Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "TestCase",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "ValidationText",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Returns the validation output for the result as an XML string."
+    },
+    {
+      "kind": "property",
+      "name": "Succeeded",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Returns the validation output for the result as an XML string."
+    },
+    {
+      "kind": "method",
+      "name": "get_Compare",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "TestResult",
+          "name": "pBaselineResult"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

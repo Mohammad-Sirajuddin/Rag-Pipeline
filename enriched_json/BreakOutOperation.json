@@ -1,0 +1,283 @@
+{
+  "type_name": "BreakOutOperation",
+  "kind": "interface",
+  "summary": "A BreakOutOperation object represents a break out applied to a drawing view. Editing or deleting this BreakOutOperation object will modify all affected views.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "ActiveSheet->Sheet",
+    "DrawingViews->DrawingViews",
+    "[index]->DrawingView",
+    "BreakOutOperations->BreakOutOperations",
+    "Add->BreakOutOperation"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "BreakOutOperation::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface BreakOutOperation. A BreakOutOperation object represents a break out applied to a drawing view. Editing or deleting this BreakOutOperation object will modify all affected views. Properties: AllAffectedViews, AttributeSets, DepthType, Parent, Profile, SectionAllParts, DisplayComponentsWithinTheSectionCut. Methods: Delete, GetDepth, GetReferenceKey, SetDepth. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::AllAffectedViews",
+      "chunk_type": "member",
+      "text_for_embedding": "Property AllAffectedViews on BreakOutOperation. Returns ObjectsEnumerator. Read-only.  Property that returns all the DrawingView objects affected by this break out operation. Multiple drawing views can be affected by a break out operation if children views inherit break outs.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "AllAffectedViews",
+        "member_kind": "property",
+        "return_type": "ObjectsEnumerator",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BreakOutOperation.AllAffectedViews: ObjectsEnumerator [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.AllAffectedViews",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.AllAffectedViews",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::AttributeSets",
+      "chunk_type": "member",
+      "text_for_embedding": "Property AttributeSets on BreakOutOperation. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "AttributeSets",
+        "member_kind": "property",
+        "return_type": "AttributeSets",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BreakOutOperation.AttributeSets: AttributeSets [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.AttributeSets",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.AttributeSets",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::Delete",
+      "chunk_type": "member",
+      "text_for_embedding": "Method Delete on BreakOutOperation. Returns void. Parameters: no parameters. Method that deletes the break out operation from the drawing view. The break out is deleted from all other affected drawing views as well.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "Delete",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BreakOutOperation.Delete(): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.Delete",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.Delete",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::DepthType",
+      "chunk_type": "member",
+      "text_for_embedding": "Property DepthType on BreakOutOperation. Returns BreakOutDepthTypeEnum. Read-only.  Property returns how the depth of the break out is defined. To change to another type use the DepthSource property.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "DepthType",
+        "member_kind": "property",
+        "return_type": "BreakOutDepthTypeEnum",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BreakOutOperation.DepthType: BreakOutDepthTypeEnum [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.DepthType",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.DepthType",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::GetDepth",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetDepth on BreakOutOperation. Returns void. Parameters: object DepthSource, double DepthValue. Method that returns the information controlling the depth of the break out.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "GetDepth",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BreakOutOperation.GetDepth(object DepthSource, double DepthValue): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.GetDepth",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.GetDepth",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::GetReferenceKey",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetReferenceKey on BreakOutOperation. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "GetReferenceKey",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BreakOutOperation.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.GetReferenceKey",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.GetReferenceKey",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "5"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on BreakOutOperation. Returns DrawingView. Read-only.  Property that returns the parent drawing view from which this BreakOutOperation was retrieved.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "DrawingView",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BreakOutOperation.Parent: DrawingView [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.Parent",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.Parent",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::Profile",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Profile on BreakOutOperation. Returns Profile. Read-write.  Read-write property that gets and sets the sketch profile used for the break out.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "Profile",
+        "member_kind": "property",
+        "return_type": "Profile",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BreakOutOperation.Profile: Profile [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.Profile",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.Profile",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::SectionAllParts",
+      "chunk_type": "member",
+      "text_for_embedding": "Property SectionAllParts on BreakOutOperation. Returns bool. Read-write.  Read-write property that gets and sets whether to section all parts in the break out area.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "SectionAllParts",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BreakOutOperation.SectionAllParts: bool [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.SectionAllParts",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.SectionAllParts",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::DisplayComponentsWithinTheSectionCut",
+      "chunk_type": "member",
+      "text_for_embedding": "Property DisplayComponentsWithinTheSectionCut on BreakOutOperation. Returns bool. Read-write.  Read-write property that gets and sets whether or not to display the components within the section cut.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "DisplayComponentsWithinTheSectionCut",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "BreakOutOperation.DisplayComponentsWithinTheSectionCut: bool [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.DisplayComponentsWithinTheSectionCut",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.DisplayComponentsWithinTheSectionCut",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "BreakOutOperation::SetDepth",
+      "chunk_type": "member",
+      "text_for_embedding": "Method SetDepth on BreakOutOperation. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), In, object DepthSource, double DepthValue. Method that sets the depth of the break out.",
+      "metadata": {
+        "type_name": "BreakOutOperation",
+        "member_name": "SetDepth",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BreakOutOperation.SetDepth([MarshalAs(UnmanagedType.Struct), In, object DepthSource, double DepthValue): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.SetDepth",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > BreakOutOperations->BreakOutOperations > Add->BreakOutOperation.SetDepth",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "4"
+      }
+    }
+  ]
+}

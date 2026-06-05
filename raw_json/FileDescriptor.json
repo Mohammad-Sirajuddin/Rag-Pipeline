@@ -1,0 +1,164 @@
+{
+  "name": "FileDescriptor",
+  "kind": "interface",
+  "file": "FileDescriptor.cs",
+  "summary": "The FileDescriptor object represents a reference to an Autodesk Inventor file or a foreign file.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "File",
+      "is_readonly": true,
+      "summary": "Property that returns the parent File object of this descriptor."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the full path name of the file as currently found (or the last known full file name, if the reference is not found)."
+    },
+    {
+      "kind": "property",
+      "name": "RelativeFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the relative file name from the resolved location of this reference. This property is only valid when ReferenceMissing is false."
+    },
+    {
+      "kind": "property",
+      "name": "LocationType",
+      "return_type": "LocationTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of location this reference was resolved in. This property is only valid when ReferenceMissing is false."
+    },
+    {
+      "kind": "property",
+      "name": "LibraryName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of the library this reference was resolved in. This property is only valid when ReferenceMissing is false."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFile",
+      "return_type": "File",
+      "is_readonly": true,
+      "summary": "Property that returns the File object being referenced. The property returns Nothing for foreign file references."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileType",
+      "return_type": "FileTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns type of the referenced file."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLogicalFileName",
+      "return_type": "byte[]",
+      "params": [],
+      "summary": "Similar in nature to the Logical Filename, except that the application interprets and perhaps controls the location and access to the file being referenced."
+    },
+    {
+      "kind": "method",
+      "name": "PutCustomLogicalFileName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "Value"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "ReplaceReference",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that replaces the referenced file."
+    },
+    {
+      "kind": "property",
+      "name": "FileSaveCounter",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the save counter associated with the file."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceMissing",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the referenced file is missing (unresolved)."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceDisabled",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the link to this file is disabled."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceInternalNameDifferent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the internal name of the referenced file is different from the last time the parent (referencing) file was saved. A value of True indicates that the currently referenced file has a different internal name than the originally referenced file."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceLocationDifferent",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the file path or the file name of the referenced file is different from the last time the parent (referencing) file was saved. A value of True indicates that the currently referenced file has a different file path or file name."
+    },
+    {
+      "kind": "property",
+      "name": "ResolvedFullFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "OwnershipType",
+      "return_type": "FileOwnershipEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileInternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceReplaced",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

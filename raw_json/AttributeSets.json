@@ -1,0 +1,115 @@
+{
+  "name": "AttributeSets",
+  "kind": "interface",
+  "file": "AttributeSets.cs",
+  "summary": "Provides access to the objects associated with a specific object and provides the ability to create additional sets on the object. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AttributeSet",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_NameIsUsed",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AttributeSetName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "AttributeSet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AttributeSetName"
+        },
+        {
+          "type": "bool",
+          "name": "CopyWithOwner"
+        }
+      ],
+      "summary": "Method that creates a new for the object the AttributeSets collection was obtained from. The created AttributeSet object is returned."
+    },
+    {
+      "kind": "property",
+      "name": "DataIO",
+      "return_type": "DataIO",
+      "is_readonly": true,
+      "summary": "Property that returns the object that allows you to write the contents of all of the AttributeSets attached to object as XML. The DataIO object returned supports the WriteDataToFile method with the format \"XML.\" The AttributeSet names are used as the tag names in the XML data. Because of this, the names must be valid XML tag names. This means they must begin with a letter and can contain the following characters '_', '-', '.'. Spaces are not allowed."
+    },
+    {
+      "kind": "method",
+      "name": "AddTransient",
+      "return_type": "AttributeSet",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "AttributeSetName"
+        },
+        {
+          "type": "bool",
+          "name": "CopyWithOwner"
+        }
+      ],
+      "summary": "Adds a transient into this collection. This set is transient as it is available only during this session."
+    },
+    {
+      "kind": "method",
+      "name": "ParentAvailable",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "object",
+          "name": "Parent"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Context"
+        }
+      ],
+      "summary": "Method that returns whether the parent can be found."
+    }
+  ]
+}

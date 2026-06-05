@@ -1,0 +1,320 @@
+{
+  "name": "TextStyle",
+  "kind": "interface",
+  "file": "TextStyle.cs",
+  "summary": "The TextStyle object represents a text style in a drawing.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "property",
+      "name": "_Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Copy",
+      "return_type": "TextStyle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Font",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the font used for the text style."
+    },
+    {
+      "kind": "property",
+      "name": "FontSize",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the size of the font.&amp;nbsp;The size is specified in centimeters."
+    },
+    {
+      "kind": "property",
+      "name": "Bold",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the text style has bold formatting or not.&amp;nbsp;True if the text style has bold formatting."
+    },
+    {
+      "kind": "property",
+      "name": "Italic",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the text style has italic formatting or not.&amp;nbsp;True if the text style has italic formatting."
+    },
+    {
+      "kind": "property",
+      "name": "Underline",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the text style has underline formatting or not.&amp;nbsp;True if the text style has underline formatting."
+    },
+    {
+      "kind": "property",
+      "name": "HorizontalJustification",
+      "return_type": "HorizontalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the horizontal justification of the text style."
+    },
+    {
+      "kind": "property",
+      "name": "VerticalJustification",
+      "return_type": "VerticalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the vertical justification of the text style."
+    },
+    {
+      "kind": "method",
+      "name": "GetColor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "Red"
+        },
+        {
+          "type": "byte",
+          "name": "Green"
+        },
+        {
+          "type": "byte",
+          "name": "Blue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "WidthScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the width scale factor for the text style.&amp;nbsp;This is also referred to as the 'stretch factor'. A value of 1.0 will display the text as designed; a value of 0.5 will decrease the width of the text by 50%."
+    },
+    {
+      "kind": "property",
+      "name": "Rotation",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the rotation of the text style.&amp;nbsp;The units used to define the rotation angle are radians.&amp;nbsp;Currently text rotation is limited to 90 degree increments so valid values for this property are 0, pi/2, pi, and 1.5pi."
+    },
+    {
+      "kind": "property",
+      "name": "LineSpacingType",
+      "return_type": "TextLineSpacingTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the method used to define the line spacing."
+    },
+    {
+      "kind": "property",
+      "name": "LineSpacing",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the line spacing of the text style."
+    },
+    {
+      "kind": "property",
+      "name": "_StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_ConvertToLocal",
+      "return_type": "TextStyle",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets the current color of the text."
+    }
+  ]
+}

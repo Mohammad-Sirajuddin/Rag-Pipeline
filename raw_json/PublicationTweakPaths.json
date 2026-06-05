@@ -1,0 +1,48 @@
+{
+  "name": "PublicationTweakPaths",
+  "kind": "interface",
+  "file": "PublicationTweakPaths.cs",
+  "summary": "PublicationTweakPaths collection object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PublicationTweakPath",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemByComponent",
+      "return_type": "PublicationTweakPath",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "PublicationComponent",
+          "name": "Component"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

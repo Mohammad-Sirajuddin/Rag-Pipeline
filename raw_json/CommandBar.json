@@ -1,0 +1,104 @@
+{
+  "name": "CommandBar",
+  "kind": "interface",
+  "file": "CommandBar.cs",
+  "summary": "The CommandBar object represents an individual command bar. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Application",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the CommandBar."
+    },
+    {
+      "kind": "property",
+      "name": "BuiltIn",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the command bar is built-in or not. True if it is a standard Autodesk Inventor command bar. A built-in command bar has restrictions on the modifications that can be performed. For example, a built-in command bar cannot be deleted."
+    },
+    {
+      "kind": "property",
+      "name": "Controls",
+      "return_type": "CommandBarControls",
+      "is_readonly": true,
+      "summary": "Property that returns the collection. This collection provides access to the controls on the command bar."
+    },
+    {
+      "kind": "property",
+      "name": "CommandBarType",
+      "return_type": "CommandBarTypeEnum",
+      "is_readonly": true,
+      "summary": "Property returning the type of the command bar. The possible return values are kRegularCommandBar, kPopupCommandBar, kButtonPopupCommandBar, kSplitButtonCommandBar and kSplitButtonMRUCommandBar."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "CommandBar",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": "Method that creates a by making a copy of this command bar. New command bar controls are created for the copied command bar, but the underlying definitions for the control are the same."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this CommandBar object."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that returns the display name. This is the name that is displayed to the user."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name. The name is the internal unique identifier for the CommandBar."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that specifies if this command bar is visible or not. Setting this property will fail if the CommandBarType is not kRegularCommandBar."
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the string that uniquely identifies the client. This is the CLSID of the AddIn in a string form, e.g. \"{C9A6C580-3817-11D0-BE4E-080036E87B02}\"."
+    }
+  ]
+}

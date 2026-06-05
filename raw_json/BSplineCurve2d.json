@@ -1,0 +1,243 @@
+{
+  "name": "BSplineCurve2d",
+  "kind": "interface",
+  "file": "BSplineCurve2d.cs",
+  "summary": "The BSplineCurve2d object. For more information, see the Transient Geometry overview.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetBSplineInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Order"
+        },
+        {
+          "type": "int",
+          "name": "NumPoles"
+        },
+        {
+          "type": "int",
+          "name": "NumKnots"
+        },
+        {
+          "type": "bool",
+          "name": "IsRational"
+        },
+        {
+          "type": "bool",
+          "name": "IsPeriodic"
+        },
+        {
+          "type": "bool",
+          "name": "IsClosed"
+        }
+      ],
+      "summary": "Gets general information about the definition of the spline, including its order, number of poles and knots, and its rational, periodic, closed, and planar states."
+    },
+    {
+      "kind": "method",
+      "name": "GetBSplineData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Poles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Knots"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Weights"
+        }
+      ],
+      "summary": "Get the data defining this B-spline."
+    },
+    {
+      "kind": "method",
+      "name": "PutBSplineInfoAndData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Order"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Poles"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Knots"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Weights"
+        },
+        {
+          "type": "bool",
+          "name": "IsPeriodic"
+        }
+      ],
+      "summary": "Sets the definition data of the spline."
+    },
+    {
+      "kind": "method",
+      "name": "get_PoleAtIndex",
+      "return_type": "Point2d",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_PoleAtIndex",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "_param2"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the Curve2dEvaluator for this curve."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "BSplineCurve2d",
+      "params": [],
+      "summary": "Creates a copy of this BSplineCurve2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original BSplineCurve2d object."
+    },
+    {
+      "kind": "method",
+      "name": "ExtractPartial",
+      "return_type": "BSplineCurve2d",
+      "params": [
+        {
+          "type": "double",
+          "name": "StartParam"
+        },
+        {
+          "type": "double",
+          "name": "EndParam"
+        }
+      ],
+      "summary": "Creates a new curve by extracting a portion of an existing curve."
+    },
+    {
+      "kind": "method",
+      "name": "Split",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "SplitParam"
+        },
+        {
+          "type": "BSplineCurve2d",
+          "name": "CurveOne"
+        },
+        {
+          "type": "BSplineCurve2d",
+          "name": "CurveTwo"
+        }
+      ],
+      "summary": "Creates two new curves that are the result of splitting this curve at the specified point. The original curve is left unchanged."
+    }
+  ]
+}

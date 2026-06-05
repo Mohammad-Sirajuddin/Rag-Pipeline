@@ -1,0 +1,162 @@
+{
+  "name": "Point2d",
+  "kind": "interface",
+  "file": "Point2d.cs",
+  "summary": "The Point2d object. The object created is a transient mathematical object and is not displayed graphically. Also, for more information see the Transient Geometry article in the overview section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetPointData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Get the data defining this point."
+    },
+    {
+      "kind": "method",
+      "name": "PutPointData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coords"
+        }
+      ],
+      "summary": "Method that sets the data defining this point."
+    },
+    {
+      "kind": "property",
+      "name": "X",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the X coordinate of the point. If not supplied, the X value will default to 0."
+    },
+    {
+      "kind": "property",
+      "name": "Y",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the Y coordinate of the point. If not supplied, the Y value will default to 0."
+    },
+    {
+      "kind": "method",
+      "name": "DistanceTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Point"
+        }
+      ],
+      "summary": "Method that returns the distance between this point and the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "TransformBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix2d",
+          "name": "Matrix"
+        }
+      ],
+      "summary": "Transform this point by the specified matrix."
+    },
+    {
+      "kind": "method",
+      "name": "TranslateBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "Vector"
+        }
+      ],
+      "summary": "Translate this point by the specified vector."
+    },
+    {
+      "kind": "method",
+      "name": "VectorTo",
+      "return_type": "Vector2d",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Point"
+        }
+      ],
+      "summary": "Gets the vector of translation between this point and the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "IsEqualTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Point"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compares this point for equality with the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Point2d",
+      "params": [],
+      "summary": "Creates a copy of this Point2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Point2d object."
+    }
+  ]
+}

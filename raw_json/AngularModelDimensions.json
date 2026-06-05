@@ -1,0 +1,103 @@
+{
+  "name": "AngularModelDimensions",
+  "kind": "interface",
+  "file": "AngularModelDimensions.cs",
+  "summary": "The AngularModelDimensions collection object provides access to all of the angular model dimensions in a part or assembly and provides functionality to create new angular dimensions.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "AngularModelDimension",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "AngularModelDimension",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AngularModelDimensionDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates an angular dimension."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "AngularModelDimensionDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "IntentThree"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "TextPosition"
+        }
+      ],
+      "summary": "Method that creates an angular dimension definition.&amp;nbsp;This is a not an angular dimension but an object that encapsulates all of the information that defines a dimension.&amp;nbsp;You use the methods an properties of this object to define the dimension you want to create and then provide it as input to the Add method."
+    }
+  ]
+}

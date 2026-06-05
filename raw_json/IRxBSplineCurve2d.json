@@ -1,0 +1,160 @@
+{
+  "name": "IRxBSplineCurve2d",
+  "kind": "interface",
+  "file": "IRxBSplineCurve2d.cs",
+  "summary": "",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetBSplineInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "pnOrder"
+        },
+        {
+          "type": "uint",
+          "name": "pnNumPoles"
+        },
+        {
+          "type": "uint",
+          "name": "pnNumKnots"
+        },
+        {
+          "type": "sbyte",
+          "name": "pIsRational"
+        },
+        {
+          "type": "sbyte",
+          "name": "pIsPeriodic"
+        },
+        {
+          "type": "sbyte",
+          "name": "pIsClosed"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetBSplineData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nPoles"
+        },
+        {
+          "type": "uint",
+          "name": "nKnots"
+        },
+        {
+          "type": "uint",
+          "name": "nWeights"
+        },
+        {
+          "type": "double",
+          "name": "pPoles"
+        },
+        {
+          "type": "double",
+          "name": "pKnots"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pWeights"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutBSplineInfoAndData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nOrder"
+        },
+        {
+          "type": "uint",
+          "name": "nPoles"
+        },
+        {
+          "type": "uint",
+          "name": "nKnots"
+        },
+        {
+          "type": "uint",
+          "name": "nWeights"
+        },
+        {
+          "type": "sbyte",
+          "name": "bIsPeriodic"
+        },
+        {
+          "type": "double",
+          "name": "pPoles"
+        },
+        {
+          "type": "double",
+          "name": "pKnots"
+        },
+        {
+          "type": "[In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "pWeights"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_PoleAtIndex",
+      "return_type": "IRxPoint2d",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nIndex"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_PoleAtIndex",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "nIndex"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "IRxPoint2d",
+          "name": "ppPoint"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "IRxCurve2dEvaluator",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

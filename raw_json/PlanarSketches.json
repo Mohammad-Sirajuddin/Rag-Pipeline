@@ -1,0 +1,96 @@
+{
+  "name": "PlanarSketches",
+  "kind": "interface",
+  "file": "PlanarSketches.cs",
+  "summary": "The PlanarSketches collection object provides access to all of the objects and provides methods to create additional PlanarSketch objects. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "PlanarSketch",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "PlanarSketch",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlanarEntity"
+        },
+        {
+          "type": "bool",
+          "name": "UseFaceEdges"
+        }
+      ],
+      "summary": "Method that creates a new sketch based on the input planar entity."
+    },
+    {
+      "kind": "method",
+      "name": "AddWithOrientation",
+      "return_type": "PlanarSketch",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PlanarEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AxisEntity"
+        },
+        {
+          "type": "bool",
+          "name": "NaturalAxisDirection"
+        },
+        {
+          "type": "bool",
+          "name": "AxisIsX"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Origin"
+        },
+        {
+          "type": "bool",
+          "name": "UseFaceEdges"
+        }
+      ],
+      "summary": "Method that creates a new sketch based on the input planar entity and orientation information."
+    }
+  ]
+}

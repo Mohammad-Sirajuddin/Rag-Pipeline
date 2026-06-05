@@ -1,0 +1,140 @@
+{
+  "name": "FaceShell",
+  "kind": "interface",
+  "file": "FaceShell.cs",
+  "summary": "The FaceShell object. See the article in the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns a collection object generated as a result of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "Edges",
+      "is_readonly": true,
+      "summary": "Gets the referenced by this FaceShell."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBody",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Property that returns the surface body for this face shell."
+    },
+    {
+      "kind": "property",
+      "name": "IsClosed",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether the FaceShell is closed."
+    },
+    {
+      "kind": "property",
+      "name": "IsVoid",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Indicates whether the FaceShell is a void."
+    },
+    {
+      "kind": "method",
+      "name": "get_IsPointInside",
+      "return_type": "ContainmentEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Point"
+        },
+        {
+          "type": "bool",
+          "name": "UseBox"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "method",
+      "name": "get_Volume",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "double",
+          "name": "PrecisionPercent"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "TransientKey",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "name": "GraphicsCoordinateSet",
+  "kind": "interface",
+  "file": "GraphicsCoordinateSet.cs",
+  "summary": "The GraphicsCoordinateSet object contains a list of coordinate values. This object can be referenced by any number of graphic primitives to use in defining their coordinates.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of objects in this collection."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property returning the unique id of this GraphicsDataSet."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes a coordinate from the set."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the GraphicsDataSet."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Coordinate"
+        }
+      ],
+      "summary": "Method that adds a single coordinate to the set."
+    },
+    {
+      "kind": "method",
+      "name": "GetCoordinates",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coordinates"
+        }
+      ],
+      "summary": "Method that gets all of the coordinates of the set."
+    },
+    {
+      "kind": "method",
+      "name": "PutCoordinates",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Coordinates"
+        }
+      ],
+      "summary": "Method that sets all of the coordinates of the set. This will replace all existing coordinates currently defined for the set."
+    }
+  ]
+}

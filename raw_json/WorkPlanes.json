@@ -1,0 +1,475 @@
+{
+  "name": "WorkPlanes",
+  "kind": "interface",
+  "file": "WorkPlanes.cs",
+  "summary": "The WorkPlanes collection object provides access to all of the &lt;link Inventor::WorkPlane, WorkPlane&gt; objects in the parent document and provides methods to create new work planes.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "WorkPlane",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByThreePoints",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point2"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point3"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane based on the three input points. The three input points must be unique non-coincident points. Point1 to Point2 defines the positive X axis and Point3 defines the positive Y direction. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByTwoLines",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line2"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane based on the two input lines. Line1 defines the X axis. If the two lines are not in the same plane, the plane is calculated by crossing the vectors defined by Line1 and Line2. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByLineAndPoint",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByPlaneAndPoint",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane that is parallel to the input plane and passes through the input point. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByLinePlaneAndAngle",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Angle"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane through the input line at the specified angle from the input plane. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByPlaneAndOffset",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane that is parallel to the input plane at a specified distance in the specified direction. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByPointAndTangent",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane through the input point and tangent to the input surface. The input point must lie on the input surface. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByLineAndTangent",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ProximityPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane through the input line and tangent to the input surface.&amp;nbsp;This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByPlaneAndTangent",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "ProximityPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane that is parallel to the input plane and tangent to the input surface. Valid geometry for the face includes cylinders, cones, and spheres. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByNormalToCurve",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "CurveEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane that passes through the point and is normal to the input curve. The point must lie on the curve, as described below. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "_AddByTwoPlanes",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane2"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByTwoPlanes",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane2"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "QuadrantPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Creates a new work plane that bisects the two input planes. This method is not currently supported when creating a work plane within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddFixed",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "OriginPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "XAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "UnitVector",
+          "name": "YAxis"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane at the position and orientation defined by the point and X and Y axis vectors. When used to create a work plane within an assembly the resulting work plane will return an AssemblyWorkPlaneDef definition."
+    },
+    {
+      "kind": "method",
+      "name": "AddByTorusMidPlane",
+      "return_type": "WorkPlane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work plane at the mid-plane of the torus specified by the input face. This method is not currently supported when creating a work plane within an assembly."
+    }
+  ]
+}

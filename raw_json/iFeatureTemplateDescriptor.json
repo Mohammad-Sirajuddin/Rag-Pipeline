@@ -1,0 +1,46 @@
+{
+  "name": "iFeatureTemplateDescriptor",
+  "kind": "interface",
+  "file": "iFeatureTemplateDescriptor.cs",
+  "summary": "The iFeatureTemplateDescriptor object describes the iFeature file that was used to create the iFeature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ComponentDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "LastKnownSourceFileName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name of the iFeature file (.ide) used to create this iFeatureTemplateDescriptor."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the Internal Name (a GUID) for this document."
+    },
+    {
+      "kind": "method",
+      "name": "DelayReplaceAll",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "NewSourceFilename"
+        }
+      ],
+      "summary": "Method that flags the ReferenceComponent corresponding to the iFeature as being out of date. The next time this part is opened a message will be displayed to the user notifying them that the iFeature is out of date and allowing them to update it using the file specified."
+    }
+  ]
+}

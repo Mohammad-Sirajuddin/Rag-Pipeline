@@ -1,0 +1,83 @@
+{
+  "name": "NonParametricBaseFeatures",
+  "kind": "interface",
+  "file": "NonParametricBaseFeatures.cs",
+  "summary": "The object represented the base solid that was created when a file was imported into Autodesk Inventor.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "NonParametricBaseFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "NonParametricBaseFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SurfaceBody",
+          "name": "SurfaceBody"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Transform"
+        }
+      ],
+      "summary": "Method that adds a NonParametricBaseFeature to the collection."
+    },
+    {
+      "kind": "method",
+      "name": "AddByDefinition",
+      "return_type": "NonParametricBaseFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NonParametricBaseFeatureDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new NonParametricBaseFeature object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "NonParametricBaseFeatureDefinition",
+      "params": [],
+      "summary": "Method that creates and returns a NonParametricBaseFeatureDefinition object. This object is not a non-parametric base feature but contains the information that defines one and be used to create a new non-parametric base feature."
+    }
+  ]
+}

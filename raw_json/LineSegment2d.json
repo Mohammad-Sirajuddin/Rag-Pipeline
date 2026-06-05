@@ -1,0 +1,167 @@
+{
+  "name": "LineSegment2d",
+  "kind": "interface",
+  "file": "LineSegment2d.cs",
+  "summary": "The LineSegment2d object. The object is a transient mathematical object and is not displayed graphically.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetLineSegmentData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "EndPoint"
+        }
+      ],
+      "summary": "Get the data defining this line segment."
+    },
+    {
+      "kind": "method",
+      "name": "PutLineSegmentData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "StartPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "EndPoint"
+        }
+      ],
+      "summary": "Method that sets the data defining this line segment."
+    },
+    {
+      "kind": "property",
+      "name": "StartPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Specifies the start point of the line segment."
+    },
+    {
+      "kind": "property",
+      "name": "EndPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Specifies the end point of the line segment."
+    },
+    {
+      "kind": "property",
+      "name": "MidPoint",
+      "return_type": "Point2d",
+      "is_readonly": true,
+      "summary": "Gets the mid point of the line segment."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "UnitVector2d",
+      "is_readonly": true,
+      "summary": "Gets the direction of the line segment."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the Curve2dEvaluator for this line segment."
+    },
+    {
+      "kind": "method",
+      "name": "DistanceTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Point"
+        }
+      ],
+      "summary": "Method that returns the distance to the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "IntersectWithCurve",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Method that returns Point2d objects that represent the points at the intersection of the Line2d/LineSegment2d and the input curve. Returns Nothing if the curves overlap or are parallel."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "LineSegment2d",
+      "params": [],
+      "summary": "Creates a copy of this LineSegment2d object. Creates a copy of this LineSegment2d object. The result is entirely independent and can be edited without affecting the original LineSegment2d object."
+    }
+  ]
+}

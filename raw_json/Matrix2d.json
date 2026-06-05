@@ -1,0 +1,368 @@
+{
+  "name": "Matrix2d",
+  "kind": "interface",
+  "file": "Matrix2d.cs",
+  "summary": "A 3x3 Matrix2d object. For more information, see the Transient Geometry article on the overviews section.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetMatrixData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Cells"
+        }
+      ],
+      "summary": "Get the data defining this matrix."
+    },
+    {
+      "kind": "method",
+      "name": "PutMatrixData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Cells"
+        }
+      ],
+      "summary": "Method that sets the data defining this matrix."
+    },
+    {
+      "kind": "method",
+      "name": "get_Cell",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "int",
+          "name": "Row"
+        },
+        {
+          "type": "int",
+          "name": "Col"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "set_Cell",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Row"
+        },
+        {
+          "type": "int",
+          "name": "Col"
+        },
+        {
+          "type": "double",
+          "name": "_param3"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Determinant",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Get the determinant of this matrix2d."
+    },
+    {
+      "kind": "property",
+      "name": "Translation",
+      "return_type": "Vector2d",
+      "is_readonly": true,
+      "summary": "Get the translation portion of the matrix2d."
+    },
+    {
+      "kind": "method",
+      "name": "Invert",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method to Invert this matrix2d."
+    },
+    {
+      "kind": "method",
+      "name": "GetCoordinateSystem",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point2d",
+          "name": "Origin"
+        },
+        {
+          "type": "Vector2d",
+          "name": "XAxis"
+        },
+        {
+          "type": "Vector2d",
+          "name": "YAxis"
+        }
+      ],
+      "summary": "Get the coordinate system that this matrix2d maps to from the standard coordinate system."
+    },
+    {
+      "kind": "method",
+      "name": "SetCoordinateSystem",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Origin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "XAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "YAxis"
+        }
+      ],
+      "summary": "Sets this matrix2d to be the matrix2d that maps from the standard coordinate system to the specified coordinate system."
+    },
+    {
+      "kind": "method",
+      "name": "SetToAlignCoordinateSystems",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "FromOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "FromXAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "FromYAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "ToOrigin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "ToXAxis"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "ToYAxis"
+        }
+      ],
+      "summary": "Sets this matrix2d to be the matrix2d that maps from the 'from' coordinate system to the 'to' coordinate system."
+    },
+    {
+      "kind": "method",
+      "name": "SetToIdentity",
+      "return_type": "void",
+      "params": [],
+      "summary": "Sets this matrix2d to the identity matrix2d."
+    },
+    {
+      "kind": "method",
+      "name": "SetToRotation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "Angle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Center"
+        }
+      ],
+      "summary": "Sets this matrix2d to the matrix2d of rotation by the specified angle, through the specified origin."
+    },
+    {
+      "kind": "method",
+      "name": "SetToRotateTo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "From"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "To"
+        }
+      ],
+      "summary": "Sets to the matrix2d of rotation that would align the 'from' vector2d with the 'to' vector2d."
+    },
+    {
+      "kind": "method",
+      "name": "SetTranslation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Vector2d",
+          "name": "Translation"
+        },
+        {
+          "type": "bool",
+          "name": "ResetRotation"
+        }
+      ],
+      "summary": "Sets the translation portion of the matrix2d."
+    },
+    {
+      "kind": "method",
+      "name": "IsEqualTo",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix2d",
+          "name": "Matrix2d"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Compares this matrix2d for equality with the specified matrix2d"
+    },
+    {
+      "kind": "method",
+      "name": "TransformBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix2d",
+          "name": "Matrix2d"
+        }
+      ],
+      "summary": "Set this matrix2d to the result of this transformation followed by the specified transformation (a pre multiplication of this matrix2d by the specified matrix2d)."
+    },
+    {
+      "kind": "method",
+      "name": "PreMultiplyBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix2d",
+          "name": "Matrix2d"
+        }
+      ],
+      "summary": "Pre multiply this matrix2d by the specified matrix2d, setting this matrix2d to the result."
+    },
+    {
+      "kind": "method",
+      "name": "PostMultiplyBy",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Matrix2d",
+          "name": "Matrix2d"
+        }
+      ],
+      "summary": "Post multiply this matrix2d by the specified matrix2d, setting this matrix2d to the result."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Matrix2d",
+      "params": [],
+      "summary": "Creates a copy of this Matrix2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Matrix2d object."
+    }
+  ]
+}

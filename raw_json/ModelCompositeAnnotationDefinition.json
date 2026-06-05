@@ -1,0 +1,76 @@
+{
+  "name": "ModelCompositeAnnotationDefinition",
+  "kind": "interface",
+  "file": "ModelCompositeAnnotationDefinition.cs",
+  "summary": "ModelCompositeAnnotationDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelCompositeAnnotation",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Annotations",
+      "return_type": "ModelAnnotationsEnumerator",
+      "is_readonly": true,
+      "summary": "Returns the ModelAnnotationsEnumerator collection that contains all the ModelAnnotation objects in the composite annotation."
+    },
+    {
+      "kind": "property",
+      "name": "BaseAnnotation",
+      "return_type": "ModelAnnotation",
+      "is_readonly": true,
+      "summary": "Returns the base annotation for the model composite annotation."
+    },
+    {
+      "kind": "method",
+      "name": "AddAnnotation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelAnnotation",
+          "name": "ModelAnnotation"
+        }
+      ],
+      "summary": "Adds a new member to the model composite annotation."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveAnnotation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelAnnotation",
+          "name": "ModelAnnotation"
+        }
+      ],
+      "summary": "Removes a member from the model composite annotation."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ModelCompositeAnnotationDefinition",
+      "params": [],
+      "summary": "Creates a copy of this ModelCompositeAnnotationDefinition object."
+    }
+  ]
+}

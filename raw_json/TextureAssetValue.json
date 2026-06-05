@@ -1,0 +1,51 @@
+{
+  "name": "TextureAssetValue",
+  "kind": "interface",
+  "file": "TextureAssetValue.cs",
+  "summary": "The TextureAssetValue object represents an asset value that consists of a texture. The Value property will a TextureAsset object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Asset",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent Asset object."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of this value as seen in the Material or Appearance Browser. This can change based on the current Inventor language."
+    },
+    {
+      "kind": "property",
+      "name": "IsReadOnly",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the boolean flag that indicates if this asset value is read-only. If True any attempted edits will fail."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the key name of the value. This name will remain constant for all languages and is the name used as input to the Item property or the Asset object."
+    },
+    {
+      "kind": "property",
+      "name": "ValueType",
+      "return_type": "AssetValueTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the data type that the Value property for this AssetValue object will return."
+    },
+    {
+      "kind": "property",
+      "name": "Value",
+      "return_type": "AssetTexture",
+      "is_readonly": true,
+      "summary": "Read-only property that returns an AssetTexture object."
+    }
+  ]
+}

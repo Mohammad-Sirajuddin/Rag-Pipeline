@@ -1,0 +1,39 @@
+{
+  "name": "InventorVBAArguments",
+  "kind": "interface",
+  "file": "InventorVBAArguments.cs",
+  "summary": "Represents a collection of objects in an InventorVBAMember.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "InventorVBAMember",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "InventorVBAArgument",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

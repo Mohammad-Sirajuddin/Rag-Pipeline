@@ -1,0 +1,55 @@
+{
+  "name": "ApplicationAddInServer",
+  "kind": "interface",
+  "file": "ApplicationAddInServer.cs",
+  "summary": "Object required to be supported by Server to qualify as an Autodesk Inventor AddIn.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ApplicationAddInSite",
+          "name": "AddInSiteObject"
+        },
+        {
+          "type": "bool",
+          "name": "FirstTime"
+        }
+      ],
+      "summary": "Invoked by Autodesk Inventor after creating the AddIn. AddIn should initialize within this call."
+    },
+    {
+      "kind": "method",
+      "name": "Deactivate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Invoked by Autodesk Inventor to shut down the AddIn. AddIn should complete shutdown within this call."
+    },
+    {
+      "kind": "method",
+      "name": "ExecuteCommand",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "CommandID"
+        }
+      ],
+      "summary": "Invoked by Autodesk Inventor in response to user requesting the execution of an AddIn-supplied command. AddIn must perform the command within this call."
+    },
+    {
+      "kind": "property",
+      "name": "Automation",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Gets the IUnknown of the object implemented inside the AddIn that supports AddIn-specific API."
+    }
+  ]
+}

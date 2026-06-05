@@ -1,0 +1,111 @@
+{
+  "name": "ApprenticePrintManager",
+  "kind": "interface",
+  "file": "ApprenticePrintManager.cs",
+  "summary": "The ApprenticePrintManager object supports properties and methods that allow you to get and set the printing parameters and submit the print job.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Printer",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the printer. This is the printer's identifier. Defaults to default printer for this machine."
+    },
+    {
+      "kind": "property",
+      "name": "NumberOfCopies",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the number of copies to be printed. Defaults to 1."
+    },
+    {
+      "kind": "property",
+      "name": "Orientation",
+      "return_type": "PrintOrientationEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the orientation of the printer. Defaults to the printer's default."
+    },
+    {
+      "kind": "property",
+      "name": "PaperSize",
+      "return_type": "PaperSizeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the size of the paper to be printed. Defaults to the printer's default."
+    },
+    {
+      "kind": "property",
+      "name": "PaperHeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the height of the paper to be printed. Setting this, sets PaperSize to kPaperSizeCustom."
+    },
+    {
+      "kind": "property",
+      "name": "PaperWidth",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the width of the paper to be printed. Setting this, sets PaperSize to kPaperSizeCustom."
+    },
+    {
+      "kind": "property",
+      "name": "PaperSource",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the paper source (tray) on the printer. This is printer specific. Defaults to printer's default (denoted by -1)."
+    },
+    {
+      "kind": "property",
+      "name": "ColorMode",
+      "return_type": "PrintColorModeEnum",
+      "is_readonly": false,
+      "summary": "Gets/Sets the color mode to be used for printing. Defaults to using kPrintGrayScale."
+    },
+    {
+      "kind": "method",
+      "name": "SubmitPrint",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that prints using the current property settings defined by the ApprenticePrintManager object."
+    },
+    {
+      "kind": "method",
+      "name": "PrintToFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Method that prints to the specified file using the current property settings defined by the ApprenticePrintManager object."
+    },
+    {
+      "kind": "method",
+      "name": "SetCurrentView",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ClientView",
+          "name": "CurrentView"
+        }
+      ],
+      "summary": "Property to set the current view, to be used for printing."
+    },
+    {
+      "kind": "property",
+      "name": "PrinterDeviceContext",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/Sets the printer's device context."
+    }
+  ]
+}

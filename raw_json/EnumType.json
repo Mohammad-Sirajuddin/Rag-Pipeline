@@ -1,0 +1,58 @@
+{
+  "name": "EnumType",
+  "kind": "interface",
+  "file": "EnumType.cs",
+  "summary": "Enum Type Wrapper Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of the enum type wrapped by this object."
+    },
+    {
+      "kind": "property",
+      "name": "Value",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/sets a the enum value."
+    },
+    {
+      "kind": "property",
+      "name": "CurrentIndex",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets/sets the current index indicating which enum value is stored from the available list of values (1 To Count)."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of available enum values."
+    },
+    {
+      "kind": "property",
+      "name": "ValueName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the string representation of the enum value."
+    },
+    {
+      "kind": "method",
+      "name": "Reset",
+      "return_type": "void",
+      "params": [],
+      "summary": "Reset enum type to one before the first enum value."
+    },
+    {
+      "kind": "method",
+      "name": "MoveNext",
+      "return_type": "void",
+      "params": [],
+      "summary": "Move to next enum value in the available list of values."
+    }
+  ]
+}

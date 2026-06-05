@@ -1,0 +1,79 @@
+{
+  "name": "RibbonTab",
+  "kind": "interface",
+  "file": "RibbonTab.cs",
+  "summary": "A RibbonTab object represents a tab within a ribbon.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Ribbon",
+      "is_readonly": true,
+      "summary": "Property that returns the parent Ribbon object."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the display name of the ribbon tab."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the unique internal name of the ribbon tab."
+    },
+    {
+      "kind": "property",
+      "name": "RibbonPanels",
+      "return_type": "RibbonPanels",
+      "is_readonly": true,
+      "summary": "Property that returns the RibbonPanels collection object."
+    },
+    {
+      "kind": "property",
+      "name": "Active",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this tab is currently active. Setting this property returns an error if the parent ribbon is not active."
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the string that uniquely identifies the client. This is the CLSID of the AddIn in a string form, e.g. \"{C9A6C580-3817-11D0-BE4E-080036E87B02}\"."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the RibbonTab."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the ribbon tab is currently visible in the ribbon. Note that this property applies only when the parent ribbon is active."
+    },
+    {
+      "kind": "property",
+      "name": "Contextual",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this tab is contextual."
+    },
+    {
+      "kind": "property",
+      "name": "KeyTip",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the keyboard access key for the tab."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "name": "Documents",
+  "kind": "interface",
+  "file": "Documents.cs",
+  "summary": "The Document collection object contains all in-memory Inventor documents.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemByName",
+      "return_type": "_Document",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "_Document",
+      "params": [
+        {
+          "type": "DocumentTypeEnum",
+          "name": "DocumentType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TemplateFileName"
+        },
+        {
+          "type": "bool",
+          "name": "CreateVisible"
+        }
+      ],
+      "summary": "Creates a new of the specified type. Optionally, a template file can be specified instead."
+    },
+    {
+      "kind": "method",
+      "name": "Open",
+      "return_type": "_Document",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        },
+        {
+          "type": "bool",
+          "name": "OpenVisible"
+        }
+      ],
+      "summary": "Method that opens the specified Inventor document."
+    },
+    {
+      "kind": "method",
+      "name": "OpenWithOptions",
+      "return_type": "_Document",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullDocumentName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        },
+        {
+          "type": "bool",
+          "name": "OpenVisible"
+        }
+      ],
+      "summary": "Method that opens the specified Inventor document."
+    },
+    {
+      "kind": "method",
+      "name": "CloseAll",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "UnreferencedOnly"
+        }
+      ],
+      "summary": "Method that closes all the documents in the current Inventor session. Changes are not saved to any of the documents. In other words, if there are dirty documents in the collection, changes made to them will be lost."
+    },
+    {
+      "kind": "property",
+      "name": "VisibleDocuments",
+      "return_type": "DocumentsEnumerator",
+      "is_readonly": true,
+      "summary": "Gets the collection of visible documents."
+    },
+    {
+      "kind": "property",
+      "name": "LoadedCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Query Loaded documents."
+    }
+  ]
+}

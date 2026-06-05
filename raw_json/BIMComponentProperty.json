@@ -1,0 +1,37 @@
+{
+  "name": "BIMComponentProperty",
+  "kind": "interface",
+  "file": "BIMComponentProperty.cs",
+  "summary": "BIMComponentProperty object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "BIMComponentPropertySet",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the internal name of this component property.&amp;nbsp;This name is consistent and can be used as a reliable index for this property."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the visible name of this property.&amp;nbsp;This is the name shown to the end-user in the Component Properties list in the Export Building Components dialog.&amp;nbsp;This name is localized and can change for different languages."
+    },
+    {
+      "kind": "property",
+      "name": "Value",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets the value of this BIM property."
+    }
+  ]
+}

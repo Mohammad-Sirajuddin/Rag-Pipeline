@@ -1,0 +1,132 @@
+{
+  "name": "Cylinder",
+  "kind": "interface",
+  "file": "Cylinder.cs",
+  "summary": "The Cylinder object. The object created is a transient mathematical object and is not displayed graphically",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetCylinderData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Get the data defining this cylinder."
+    },
+    {
+      "kind": "method",
+      "name": "PutCylinderData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        }
+      ],
+      "summary": "Method that sets the data defining this cylinder."
+    },
+    {
+      "kind": "property",
+      "name": "BasePoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the base of the cylinder."
+    },
+    {
+      "kind": "property",
+      "name": "AxisVector",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Specifies the direction of the axis of the cylinder."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the radius of the cylinder."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "SurfaceEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the surface evaluator for this cylinder."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Cylinder",
+      "params": [],
+      "summary": "Creates a copy of this Cylinder object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Cylinder object."
+    }
+  ]
+}

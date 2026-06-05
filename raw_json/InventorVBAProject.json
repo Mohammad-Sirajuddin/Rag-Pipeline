@@ -1,0 +1,81 @@
+{
+  "name": "InventorVBAProject",
+  "kind": "interface",
+  "file": "InventorVBAProject.cs",
+  "summary": "Represents Autodesk Inventor's VBA project.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the projects display name."
+    },
+    {
+      "kind": "method",
+      "name": "SaveAs",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that saves the project to a specified location. Please note that this method works only for user-defined VBA projects. It will not work with Application or Document VBA projects, which are built in."
+    },
+    {
+      "kind": "method",
+      "name": "Save",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves the VBA project."
+    },
+    {
+      "kind": "property",
+      "name": "Saved",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this project has been saved or not."
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that closes this project. Please note that this method works only for user-defined VBA projects. It will not work with Application or Document VBA projects, which are built in."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectType",
+      "return_type": "VBAProjectTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns a constant specifying the type of VBA project this project is."
+    },
+    {
+      "kind": "property",
+      "name": "VBProject",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the VBA project that corresponds to this InventorVBAProject."
+    },
+    {
+      "kind": "property",
+      "name": "InventorVBAComponents",
+      "return_type": "InventorVBAComponents",
+      "is_readonly": true,
+      "summary": "Gets the InventorVBAComponents contained in this project."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Application",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    }
+  ]
+}

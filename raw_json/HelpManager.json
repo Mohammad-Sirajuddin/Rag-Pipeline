@@ -1,0 +1,123 @@
+{
+  "name": "HelpManager",
+  "kind": "interface",
+  "file": "HelpManager.cs",
+  "summary": "The HelpManager object encapsulates all of the help functionality.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "DisplayHelpTopic",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TopicName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "DisplayHelpContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "int",
+          "name": "Context"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "HelpPath",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the full path location of the help directory."
+    },
+    {
+      "kind": "property",
+      "name": "HelpEvents",
+      "return_type": "HelpEvents",
+      "is_readonly": true,
+      "summary": "Gets the object that fires Help related events."
+    },
+    {
+      "kind": "method",
+      "name": "RegisterHelpContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "int",
+          "name": "Context"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ContextString"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetInventorHelpURL",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Seed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Query"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

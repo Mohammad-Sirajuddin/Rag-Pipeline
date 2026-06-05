@@ -1,0 +1,74 @@
+{
+  "name": "HoleTableColumn",
+  "kind": "interface",
+  "file": "HoleTableColumn.cs",
+  "summary": "The HoleTableColumn object defines a column within the hole table, including the column width.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "HoleTable",
+      "is_readonly": true,
+      "summary": "Property that returns the parent HoleTable."
+    },
+    {
+      "kind": "property",
+      "name": "Title",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Specifies the title of the HoleTable column."
+    },
+    {
+      "kind": "property",
+      "name": "Width",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets/Sets the width of the HoleTable column."
+    },
+    {
+      "kind": "property",
+      "name": "PropertyType",
+      "return_type": "HolePropertyEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the property type associated with this column."
+    },
+    {
+      "kind": "property",
+      "name": "CustomPropertyName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the name of the custom property associated with this column."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the column from the table."
+    },
+    {
+      "kind": "method",
+      "name": "Reposition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Method that repositions the column within the table."
+    },
+    {
+      "kind": "property",
+      "name": "UnitsFormatting",
+      "return_type": "UnitsFormatting",
+      "is_readonly": true,
+      "summary": "Gets the units formatting of the column."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Materials",
+  "kind": "interface",
+  "file": "Materials.cs",
+  "summary": "The Materials collection object allows for the creation of new objects and provides access to existing Material objects.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Material",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of Material objects in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "Material",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "double",
+          "name": "Density"
+        }
+      ],
+      "summary": "Method that creates a new Material object. The density is specified during creation and all other material attributes default to zero. To specify any of the other material attributes you can use the properties supported by the Material object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

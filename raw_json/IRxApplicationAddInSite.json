@@ -1,0 +1,46 @@
+{
+  "name": "IRxApplicationAddInSite",
+  "kind": "interface",
+  "file": "IRxApplicationAddInSite.cs",
+  "summary": "",
+  "inherits": [
+    "IRxApplicationAddInSiteOld"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "CreateCommand",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "CommandName"
+        },
+        {
+          "type": "int",
+          "name": "CommandID"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InstallInTools"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ApplicationAddIn",
+      "return_type": "IRxApplicationAddIn",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

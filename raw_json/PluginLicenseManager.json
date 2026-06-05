@@ -1,0 +1,77 @@
+{
+  "name": "PluginLicenseManager",
+  "kind": "interface",
+  "file": "PluginLicenseManager.cs",
+  "summary": "Plugin License Manager.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "IsAuthorized",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether the license is authorized."
+    },
+    {
+      "kind": "method",
+      "name": "DisplayAuthorizationInfo",
+      "return_type": "void",
+      "params": [],
+      "summary": "Displays Authorization Information."
+    },
+    {
+      "kind": "property",
+      "name": "LicenseExpirationDate",
+      "return_type": "DateTime",
+      "is_readonly": true,
+      "summary": "Gets the license expiration date."
+    },
+    {
+      "kind": "property",
+      "name": "LicenseBehavior",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the license behavior."
+    },
+    {
+      "kind": "property",
+      "name": "LicenseUsage",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets license usage."
+    },
+    {
+      "kind": "property",
+      "name": "LicenseExpirationState",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the license expiration state."
+    },
+    {
+      "kind": "property",
+      "name": "LicenseSerialNumber",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets license serial number."
+    },
+    {
+      "kind": "property",
+      "name": "PluginLicenseEvents",
+      "return_type": "PluginLicenseManagerEvents",
+      "is_readonly": true,
+      "summary": "Gets the plugin license events."
+    },
+    {
+      "kind": "method",
+      "name": "SetLicenseIdleMode",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "PluginLicenseIdleModeEnum",
+          "name": "Value"
+        }
+      ],
+      "summary": "Method that sets plugin license mode."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "PlaneAndTangentWorkPlaneDef",
+  "kind": "interface",
+  "file": "PlaneAndTangentWorkPlaneDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work plane that is parallel to a plane and tangent to a surface.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPlane",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkPlane object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Plane"
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "Point",
+          "name": "ProximityPoint"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work that is parallel to the plane and tangent to the input face."
+    },
+    {
+      "kind": "property",
+      "name": "Plane",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the plane of a work plane that is parallel to a plane and tangent to a surface. This object can be a planar Face, WorkPlane, or Sketch object. The work plane will be parallel to this plane."
+    },
+    {
+      "kind": "property",
+      "name": "Face",
+      "return_type": "Face",
+      "is_readonly": true,
+      "summary": "Property that returns the tangent of the work plane. This face must either be a cylinder whose axis is parallel to the line, a cone that is positioned such that a valid tangent exists, or a sphere."
+    },
+    {
+      "kind": "property",
+      "name": "ProximityPoint",
+      "return_type": "Point",
+      "is_readonly": true,
+      "summary": "Property that returns the proximity point. The proximity point defines which of the two possible solutions is chosen when computing the tangent plane. This point is used for the initial computation and the specific point is not stored. During a recompute of the model the plane will remain on the same side of the tangent surface regardless of its position relative to the originally specified point. The point returned by this property is as an arbitrary point along the tangent between the face and plane."
+    }
+  ]
+}

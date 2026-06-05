@@ -1,0 +1,64 @@
+{
+  "name": "CustomDictionaries",
+  "kind": "interface",
+  "file": "CustomDictionaries.cs",
+  "summary": "CustomDictionaries object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "CustomDictionary",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "CustomDictionary",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new CustomDictionary. The new created CustomDictionary is returned."
+    },
+    {
+      "kind": "method",
+      "name": "AddExisting",
+      "return_type": "CustomDictionary",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that adds an existing CustomDictionary to the list of available custom dictionaries. The newly added CustomDictionary is returned."
+    }
+  ]
+}

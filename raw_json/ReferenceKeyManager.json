@@ -1,0 +1,216 @@
+{
+  "name": "ReferenceKeyManager",
+  "kind": "interface",
+  "file": "ReferenceKeyManager.cs",
+  "summary": "Reference key manager object. This object provides methods to create and save reference key contexts as well as bind reference keys to their targets.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "BindKeyToObject",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MatchType"
+        }
+      ],
+      "summary": "Method to bind a reference key to the persistent object within the document.&amp;nbsp;Returns a specific object, if there is a unique solution."
+    },
+    {
+      "kind": "method",
+      "name": "CreateKeyContext",
+      "return_type": "int",
+      "params": [],
+      "summary": "Method to create a key context to use in the creation of reference keys."
+    },
+    {
+      "kind": "method",
+      "name": "SaveContextToArray",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "KeyContext"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "Result"
+        }
+      ],
+      "summary": "Method to save a key context out as an array of data."
+    },
+    {
+      "kind": "method",
+      "name": "LoadContextFromArray",
+      "return_type": "int",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ContextData"
+        }
+      ],
+      "summary": "Method to load a previously saved key context from an array of data."
+    },
+    {
+      "kind": "method",
+      "name": "KeyToString",
+      "return_type": "string",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        }
+      ],
+      "summary": "Converts a ReferenceKey byte array to a Base64 encoded string."
+    },
+    {
+      "kind": "method",
+      "name": "StringToKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ReferenceKeyString"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        }
+      ],
+      "summary": "Converts a string to a reference key byte array."
+    },
+    {
+      "kind": "method",
+      "name": "CanBindKeyToObject",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Object"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Context"
+        }
+      ],
+      "summary": "Method that returns whether the key can be bound to an entity or not."
+    },
+    {
+      "kind": "method",
+      "name": "ReleaseKeyContext",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Specifies a key context to release."
+    }
+  ]
+}

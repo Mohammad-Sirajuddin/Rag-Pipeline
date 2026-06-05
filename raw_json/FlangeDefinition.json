@@ -1,0 +1,543 @@
+{
+  "name": "FlangeDefinition",
+  "kind": "interface",
+  "file": "FlangeDefinition.cs",
+  "summary": "The FlangeDefinition object represents the information that defines a flange feature, not a flange feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ApplyAutoMitering",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Defines if auto mitering should be performed."
+    },
+    {
+      "kind": "property",
+      "name": "BendOptions",
+      "return_type": "BendOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend options associated with this bend feature."
+    },
+    {
+      "kind": "property",
+      "name": "BendPosition",
+      "return_type": "BendPositionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how the position of the bend is calculated."
+    },
+    {
+      "kind": "property",
+      "name": "BendRadius",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend radius of a sheet metal flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "CornerOptions",
+      "return_type": "CornerOptions",
+      "is_readonly": false,
+      "summary": "Gets and sets the CornerOptions object that defines how the corners of the bend are modeled."
+    },
+    {
+      "kind": "property",
+      "name": "Edges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the EdgeCollection object that contains the edges that are used to define the flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "FlangeAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the bend angle of a sheet metal flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "HeightExtent",
+      "return_type": "PartFeatureExtent",
+      "is_readonly": true,
+      "summary": "Property that returns the PartFeatureExtent object that defines how the height extent of the flange feature is defined."
+    },
+    {
+      "kind": "property",
+      "name": "HeightExtentType",
+      "return_type": "PartFeatureExtentEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the method used to define the height extent."
+    },
+    {
+      "kind": "property",
+      "name": "MiterGap",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the miter gap size of the flange feature."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "FlangeFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent FlangeFeature of this FlangeDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "UnfoldMethod",
+      "return_type": "UnfoldMethod",
+      "is_readonly": false,
+      "summary": "Gets and sets the UnfoldMethod object that defines how the bends associated with this flange feature are unfolded."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultWidthExtent",
+      "return_type": "PartFeatureExtent",
+      "is_readonly": true,
+      "summary": "Property that returns the PartFeatureExtent object that defines how the default width extent of the flange feature is defined."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultWidthExtentType",
+      "return_type": "PartFeatureExtentEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the method used to define the default width extent."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "FlangeDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this FlangeDefinition object. The new FlangeDefinition object is independent of any feature. It can edited and used as input to edit an existing feature or to create a new flange feature."
+    },
+    {
+      "kind": "method",
+      "name": "SetCenteredWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that overrides the width extent of the specified physical flange to define a flange that\"s centered along the edge and has a defined width."
+    },
+    {
+      "kind": "method",
+      "name": "SetDistanceHeightExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "HeightDatumTypeEnum",
+          "name": "HeightDatumType"
+        }
+      ],
+      "summary": "Method that changes the FlangeDefinition object to define a flange whose height is measured by a distance."
+    },
+    {
+      "kind": "method",
+      "name": "SetEdgeWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        }
+      ],
+      "summary": "Method that changes the FlangeDefinition object to define a flange whose width is defined by the length of the input edge(s). These are the same edges that were specified to define the location of the flanges."
+    },
+    {
+      "kind": "method",
+      "name": "SetFromToWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FromEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToEntity"
+        }
+      ],
+      "summary": "Method that overrides the width extent of the specified physical flange to define a flange whose width is defined as being between two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetLegacyDistanceHeightExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "HeightDatumTypeEnum",
+          "name": "HeightDatumType"
+        }
+      ],
+      "summary": "Method that changes the FlangeDefinition object to define a flange whose height is measured by a distance. The way the distance is computed for this type of height extent was used in earlier versions of Inventor and is supported in the current versions to support backward compatibility with older models."
+    },
+    {
+      "kind": "method",
+      "name": "SetOffsetWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceTwo"
+        }
+      ],
+      "summary": "Method that overrides the width extent of the specified physical flange to define a flange whose width is defined with respect to two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetToHeightExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Offset"
+        }
+      ],
+      "summary": "Method that changes the FlangeDefinition object to define a flange whose height is defined by extending to the specified entity."
+    },
+    {
+      "kind": "method",
+      "name": "SetWidthOffsetWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntity"
+        },
+        {
+          "type": "bool",
+          "name": "PositiveDirection"
+        }
+      ],
+      "summary": "Method that overrides the width extent of the specified physical flange to define a flange whose width is defined relative to another entity."
+    },
+    {
+      "kind": "method",
+      "name": "SetCenteredDefaultWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        }
+      ],
+      "summary": "Method that sets the default width extent to define a flange that\"s centered along the edge and has a defined width."
+    },
+    {
+      "kind": "method",
+      "name": "SetEdgeDefaultWidthExtent",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the default width extent to define a flange whose width is defined by the length of the input edge(s). These are the same edges that were specified to define the location of the flanges."
+    },
+    {
+      "kind": "method",
+      "name": "SetFromToDefaultWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FromEntity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToEntity"
+        }
+      ],
+      "summary": "Method that sets the default width extent to define a flange whose width is defined as being between two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetOffsetDefaultWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistanceTwo"
+        }
+      ],
+      "summary": "Method that sets the default width extent to define a flange whose width is defined with respect to two entities."
+    },
+    {
+      "kind": "method",
+      "name": "SetWidthOffsetDefaultWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Width"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetDistance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "OffsetEntity"
+        },
+        {
+          "type": "bool",
+          "name": "PositiveDirection"
+        }
+      ],
+      "summary": "Method that sets the default width extent for the flange feature to define a flange whose width is defined relative to another entity."
+    },
+    {
+      "kind": "method",
+      "name": "GetWidthExtent",
+      "return_type": "PartFeatureExtent",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        }
+      ],
+      "summary": "Property that returns the PartFeatureExtent object that defines how the width extent of the flange feature is defined."
+    },
+    {
+      "kind": "method",
+      "name": "GetWidthExtentType",
+      "return_type": "PartFeatureExtentEnum",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "bool",
+          "name": "HasOverride"
+        }
+      ],
+      "summary": "Property that returns the method used to define the width extent."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveOverrideWidthExtent",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        }
+      ],
+      "summary": "Method that removes the override width extent for the specified physical flange."
+    },
+    {
+      "kind": "property",
+      "name": "IsUnfoldMethodOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and set whether the unfold method has been overridden for this feature. Setting this property to False clears the override.&amp;nbsp;Setting the property to True returns a failure."
+    },
+    {
+      "kind": "property",
+      "name": "FlangeAngleReferencePlane",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the reference plane(WorkPlane or Face) object that is used to define the flange angle. When set this property the WorkPlane or Face should be parallel to the flange edge, otherwise an error would occur."
+    }
+  ]
+}

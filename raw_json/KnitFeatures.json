@@ -1,0 +1,72 @@
+{
+  "name": "KnitFeatures",
+  "kind": "interface",
+  "file": "KnitFeatures.cs",
+  "summary": "The KnitFeatures object represents a collection of knit features ( objects) on a part. Knit features connect edge-matched surfaces together to create a quilt.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "KnitFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "KnitFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Surfaces"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "KnitFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Surfaces"
+        },
+        {
+          "type": "double",
+          "name": "MaximumTolerance"
+        },
+        {
+          "type": "bool",
+          "name": "MaintainAsSurface"
+        }
+      ],
+      "summary": "Method that creates a new knit feature."
+    }
+  ]
+}

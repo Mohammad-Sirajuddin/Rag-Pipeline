@@ -1,0 +1,204 @@
+{
+  "name": "PropertySet",
+  "kind": "interface",
+  "file": "PropertySet.cs",
+  "summary": "Object that represents a PropertySet. This is a collection of related Properties. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PropertySets",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the human-readable name associated with this Property Set."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the unambiguous, internal name (FMTID) associated with this PropertySet."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "Property",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PropValue"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PropId"
+        }
+      ],
+      "summary": "Adds a new Property to this PropertySet."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this PropertySet."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Property",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemByPropId",
+      "return_type": "Property",
+      "params": [
+        {
+          "type": "int",
+          "name": "PropId"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Dirty",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns a Boolean flag that indicates whether any of the Properties have been edited, deleted or created."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of this PropertySet."
+    },
+    {
+      "kind": "method",
+      "name": "GetPropertyInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "int",
+          "name": "Ids"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Names"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Values"
+        }
+      ],
+      "summary": "Method that returns property info in the PropertySet."
+    },
+    {
+      "kind": "method",
+      "name": "SetPropertyValues",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PropertyNames"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PropertyValues"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_CodePage",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_Locale",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "name": "SolidSweepDefinition",
+  "kind": "interface",
+  "file": "SolidSweepDefinition.cs",
+  "summary": "SolidSweepDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SweepFeature",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AffectedBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body.&amp;nbsp;This property applies only to features in a part."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "SolidSweepDefinition",
+      "params": [],
+      "summary": "Method that creates a copy of this SolidSweepDefinition object.&amp;nbsp;The new SolidSweepDefinition object is independent of any feature.&amp;nbsp;It can be edited and used as input to edit an existing feature or to create a new Sweep feature."
+    },
+    {
+      "kind": "property",
+      "name": "KeepToolbody",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to keep the toolbody."
+    },
+    {
+      "kind": "property",
+      "name": "Operation",
+      "return_type": "PartFeatureOperationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the type of operation used to add the feature to the model."
+    },
+    {
+      "kind": "property",
+      "name": "Orientation",
+      "return_type": "SweepProfileOrientationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the orientation of sweep."
+    },
+    {
+      "kind": "property",
+      "name": "Path",
+      "return_type": "Path",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the entity that defines the path of the sweep."
+    },
+    {
+      "kind": "property",
+      "name": "ToolBody",
+      "return_type": "SurfaceBody",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the SurfaceBody object used to define the toolbody of the sweep."
+    },
+    {
+      "kind": "property",
+      "name": "TwistAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the twist angle of sweep."
+    },
+    {
+      "kind": "property",
+      "name": "TwistAxis",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the twist axis."
+    },
+    {
+      "kind": "method",
+      "name": "SetTwistInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TwistAngle"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TwistAxis"
+        }
+      ],
+      "summary": "Method that sets the twist angle info."
+    },
+    {
+      "kind": "method",
+      "name": "SetOrientationInfo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "SweepProfileOrientationEnum",
+          "name": "Orientation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "AlignToVector"
+        }
+      ],
+      "summary": "Method that sets the orientation info."
+    },
+    {
+      "kind": "property",
+      "name": "AlignToVector",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the object to define the align to vector."
+    }
+  ]
+}

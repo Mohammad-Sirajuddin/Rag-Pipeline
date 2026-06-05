@@ -1,0 +1,72 @@
+{
+  "name": "PresentationScene",
+  "kind": "interface",
+  "file": "PresentationScene.cs",
+  "summary": "PresentationScene object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "_PresentationDocument",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the presentation scene name."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that makes this presentation scene the active one."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveSnapshotView",
+      "return_type": "PresentationSnapshotView",
+      "is_readonly": true,
+      "summary": "Read-only property that returns active presentation snapshot view."
+    },
+    {
+      "kind": "property",
+      "name": "SnapshotViews",
+      "return_type": "PresentationSnapshotViews",
+      "is_readonly": true,
+      "summary": "Read-only property that returns PresentationSnapshotViews collection object."
+    },
+    {
+      "kind": "property",
+      "name": "TopSceneComponent",
+      "return_type": "PresentationComponent",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the top PresentationComponent object in the presentation scene."
+    },
+    {
+      "kind": "property",
+      "name": "DesignViewAssociative",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the publication design view is associative or not."
+    },
+    {
+      "kind": "property",
+      "name": "GraphicsDataSetsCollection",
+      "return_type": "GraphicsDataSetsCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the GraphicsDataSetsCollection."
+    },
+    {
+      "kind": "property",
+      "name": "ClientGraphicsCollection",
+      "return_type": "ClientGraphicsCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the ClientGraphicsCollection."
+    }
+  ]
+}

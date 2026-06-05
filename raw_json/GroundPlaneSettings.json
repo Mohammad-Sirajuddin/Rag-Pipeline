@@ -1,0 +1,147 @@
+{
+  "name": "GroundPlaneSettings",
+  "kind": "interface",
+  "file": "GroundPlaneSettings.cs",
+  "summary": "<summary />",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AutoResize",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets or sets whether the ground plane should be resized automatically based on the component size."
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the color for the ground plane for the area inside the margin."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayGridLines",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies whether to display grid lines."
+    },
+    {
+      "kind": "property",
+      "name": "HeightOffset",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the offset of the ground plane from the specified position."
+    },
+    {
+      "kind": "property",
+      "name": "MinorGridLineSpacing",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the spacing between minor grid lines in centimeters."
+    },
+    {
+      "kind": "property",
+      "name": "MinorLinesPerMajorGridLine",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of minor lines to appear between major lines."
+    },
+    {
+      "kind": "property",
+      "name": "Opacity",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the opacity of the ground plane."
+    },
+    {
+      "kind": "property",
+      "name": "Plane",
+      "return_type": "Plane",
+      "is_readonly": true,
+      "summary": "Property that returns the geometry of the ground plane. The returned Plane object provides information about the position and normal of the work plane."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the ground plane."
+    },
+    {
+      "kind": "property",
+      "name": "ReflectionBlur",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the reflection’s blurriness, specifying the amount of blur the ground plane surface will produce."
+    },
+    {
+      "kind": "property",
+      "name": "ReflectionBlurFalloff",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets where the model reflection seems to fade away."
+    },
+    {
+      "kind": "property",
+      "name": "Reflectivity",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the reflectivity of the ground plane."
+    },
+    {
+      "kind": "method",
+      "name": "GetSize",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "PointOne"
+        },
+        {
+          "type": "Point",
+          "name": "PointTwo"
+        }
+      ],
+      "summary": "Method that gets the current size of the displayed graphics for the ground plane. The plane is functionally infinite but has a plane that is displayed to allow the user to visualize it."
+    },
+    {
+      "kind": "method",
+      "name": "SetSize",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "PointTwo"
+        }
+      ],
+      "summary": "Method that sets the current size of the displayed graphics for the ground plane. The plane is functionally infinite but has a plane that is displayed to allow the user to visualize it. This method will fail if the AutoResize property is set to True."
+    },
+    {
+      "kind": "property",
+      "name": "FrontDirection",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Gets front directon of the ground plane."
+    },
+    {
+      "kind": "property",
+      "name": "UpDirection",
+      "return_type": "UnitVector",
+      "is_readonly": true,
+      "summary": "Gets up directon of the ground plane."
+    }
+  ]
+}

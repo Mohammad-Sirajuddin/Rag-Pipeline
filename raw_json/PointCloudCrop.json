@@ -1,0 +1,30 @@
+{
+  "name": "PointCloudCrop",
+  "kind": "interface",
+  "file": "PointCloudCrop.cs",
+  "summary": "The PointCloudCrop object represents a crop within a point cloud.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "BoundingBox",
+      "return_type": "OrientedBox",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the oriented box presents the bounding volume of the point cloud crop."
+    },
+    {
+      "kind": "property",
+      "name": "KeepInside",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns whether the cloud points in the bounding box are kept or not in this crop."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PointCloud",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    }
+  ]
+}

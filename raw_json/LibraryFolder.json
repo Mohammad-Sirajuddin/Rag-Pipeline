@@ -1,0 +1,44 @@
+{
+  "name": "LibraryFolder",
+  "kind": "interface",
+  "file": "LibraryFolder.cs",
+  "summary": "LibraryFolder Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SketchedSymbolDefinitionLibrary",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "ParentFolder",
+      "return_type": "LibraryFolder",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parent LibraryFolder for this library folder object."
+    },
+    {
+      "kind": "property",
+      "name": "ChildFolders",
+      "return_type": "LibraryFolders",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection of all library folders contained directly under this folder in the library."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the name of the library folder object."
+    },
+    {
+      "kind": "property",
+      "name": "SketchedSymbolDefinitions",
+      "return_type": "LibrarySketchedSymbolDefinitions",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the collection of library sketched symbol definitions under this library folder object."
+    }
+  ]
+}

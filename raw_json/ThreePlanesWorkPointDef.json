@@ -1,0 +1,57 @@
+{
+  "name": "ThreePlanesWorkPointDef",
+  "kind": "interface",
+  "file": "ThreePlanesWorkPointDef.cs",
+  "summary": "Object that allows you to get and set the information that specifies a work point defined by the intersection of three planes.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "WorkPoint",
+      "is_readonly": true,
+      "summary": "Property returning the parent WorkPoint object."
+    },
+    {
+      "kind": "method",
+      "name": "GetData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "object",
+          "name": "Plane1"
+        },
+        {
+          "type": "object",
+          "name": "Plane2"
+        },
+        {
+          "type": "object",
+          "name": "Plane3"
+        }
+      ],
+      "summary": "Method that gets all of the data defining a work point at the intersection of three planes."
+    },
+    {
+      "kind": "property",
+      "name": "Plane1",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the first plane of a work point that is defined by the intersection of three planes. This object can be a planar Face, WorkPlane, or Sketch object."
+    },
+    {
+      "kind": "property",
+      "name": "Plane2",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the second plane of a work point that is defined by the intersection of three planes. This object can be a planar Face, WorkPlane, or Sketch object."
+    },
+    {
+      "kind": "property",
+      "name": "Plane3",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the third plane of a work point that is defined by the intersection of three planes. This object can be a planar Face, WorkPlane, or Sketch object."
+    }
+  ]
+}

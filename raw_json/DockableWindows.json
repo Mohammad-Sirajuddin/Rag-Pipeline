@@ -1,0 +1,103 @@
+{
+  "name": "DockableWindows",
+  "kind": "interface",
+  "file": "DockableWindows.cs",
+  "summary": "The DockableWindows collection object provides access to all existing dockable windows and provides methods to create additional ones.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "DockableWindow",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Events",
+      "return_type": "DockableWindowsEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the DockableWindowsEvents object that hosts events related to dockable windows."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "DockableWindow",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Caption"
+        }
+      ],
+      "summary": "Method that creates a new DockableWindow.&amp;nbsp;The newly created DockableWindow is returned.&amp;nbsp;The window is created invisible and is undocked.&amp;nbsp;The window remains invisible until explicitly made visible by the creator of the window."
+    },
+    {
+      "kind": "method",
+      "name": "AddWithWebBrowser",
+      "return_type": "WebBrowserDockableWindow",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Title"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

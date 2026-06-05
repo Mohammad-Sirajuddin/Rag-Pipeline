@@ -1,0 +1,74 @@
+{
+  "name": "ColorSchemes",
+  "kind": "interface",
+  "file": "ColorSchemes.cs",
+  "summary": "The ColorSchemes object provides access to all of the existing objects. This is somewhat equivalent to the Color tab of the Application Options dialog.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ColorScheme",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "BackgroundType",
+      "return_type": "BackgroundTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the type of background."
+    },
+    {
+      "kind": "property",
+      "name": "ApplicationFrameColor",
+      "return_type": "ApplicationFrameColorTypeEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "IconsColor",
+      "return_type": "IconsColorTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the color theme for the icons in the ribbon interface."
+    },
+    {
+      "kind": "property",
+      "name": "InterfaceStyle",
+      "return_type": "InterfaceStyleEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "EnableEnhancedHighlighting",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the enhanced highlighting option is enabled."
+    },
+    {
+      "kind": "property",
+      "name": "EnablePrehighlight",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether enables or disables pre-highlighting during selection."
+    }
+  ]
+}

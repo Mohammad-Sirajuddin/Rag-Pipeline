@@ -1,0 +1,116 @@
+{
+  "name": "ThickenFeatures",
+  "kind": "interface",
+  "file": "ThickenFeatures.cs",
+  "summary": "The ThickenFeatures collection object represents a collection of objects on a part.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ThickenFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "ThickenFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Faces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticFaceChain"
+        },
+        {
+          "type": "bool",
+          "name": "CreateVerticalSurfaces"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ThickenFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Faces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "PartFeatureExtentDirectionEnum",
+          "name": "ExtentDirection"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticFaceChain"
+        },
+        {
+          "type": "bool",
+          "name": "CreateVerticalSurfaces"
+        },
+        {
+          "type": "bool",
+          "name": "AutomaticBlending"
+        }
+      ],
+      "summary": "Method that creates a new ThickenFeature. The new created ThickenFeature is returned."
+    }
+  ]
+}

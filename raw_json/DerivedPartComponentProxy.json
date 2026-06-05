@@ -1,0 +1,241 @@
+{
+  "name": "DerivedPartComponentProxy",
+  "kind": "interface",
+  "file": "DerivedPartComponentProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object."
+    },
+    {
+      "kind": "property",
+      "name": "LinkedToFile",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the derived component is still linked to the base part or assembly document. If True, the link still exists. If False, the link has been broken and the ReferencedFile property will return Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the DocumentDescriptor object."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the component's name."
+    },
+    {
+      "kind": "property",
+      "name": "IsEmbedded",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the reference component refers to an embedded document or a linked document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFile",
+      "return_type": "ReferencedFileDescriptor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "BreakLinkToFile",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the connection of the derived component with the part or assembly from which it was created. When the link is broken the ReferencedFile property will return Nothing."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the ReferenceComponent."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end-of-part marker relative to the object this method is called from."
+    },
+    {
+      "kind": "property",
+      "name": "PrimaryBody",
+      "return_type": "ReferenceFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Sketches",
+      "return_type": "SketchesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the PlanarSketch objects that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "WorkFeatures",
+      "return_type": "ObjectsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the WorkPlane, WorkAxis, and WorkPoint objects that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBodies",
+      "return_type": "ReferenceFeaturesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the SurfaceBody objects that represent work surfaces that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "Parameters",
+      "return_type": "ParametersEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the Parameter objects that were created as a result of this derived part. This property will return Nothing in the case where the link to the part has been broken."
+    },
+    {
+      "kind": "property",
+      "name": "Definition",
+      "return_type": "DerivedPartDefinition",
+      "is_readonly": false,
+      "summary": "Gets the DerivedPartDefinition that defines the current state of the derived part."
+    },
+    {
+      "kind": "property",
+      "name": "SuppressLinkToFile",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and Sets a Boolean flag indicating whether the link to the part file is suppressed."
+    },
+    {
+      "kind": "property",
+      "name": "Sketches3D",
+      "return_type": "Sketches3DEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the Sketch3D objects that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "SolidBodies",
+      "return_type": "ReferenceFeaturesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the ReferenceFeature objects that represent the solids that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "iMateDefinitions",
+      "return_type": "iMateDefinitionsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the iMateDefinition objects that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "SketchBlockDefinitions",
+      "return_type": "SketchBlockDefinitionsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchBlockDefinition objects that were created as a result of this derived part."
+    },
+    {
+      "kind": "property",
+      "name": "SketchBlocks",
+      "return_type": "SketchBlocksEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the SketchBlock objects that were created as a result of this derived part."
+    },
+    {
+      "kind": "method",
+      "name": "Replace",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        }
+      ],
+      "summary": "Replaces current derived part component with another file."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "DerivedPartComponent",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

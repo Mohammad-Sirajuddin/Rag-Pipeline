@@ -1,0 +1,141 @@
+{
+  "name": "IRxApprenticeServer",
+  "kind": "interface",
+  "file": "IRxApprenticeServer.cs",
+  "summary": "",
+  "inherits": [
+    "IRxApprenticeServerOld"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Open",
+      "return_type": "IRxComponentDocument",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Document",
+      "return_type": "new IRxComponentDocument",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileAndReferences",
+      "return_type": "new IRxFileAndReferences",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileLocations",
+      "return_type": "new IRxFileLocations",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FileSaveAs",
+      "return_type": "new IRxFileSaveAs",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "MultiUsersEnabled",
+      "return_type": "new sbyte",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_MinimizeFileSize",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "int",
+          "name": "NumVersionsToKeep"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_NumberOfVersionsKept",
+      "return_type": "new int",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_FileAlreadyOpen",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "sbyte",
+          "name": "pbAlreadyOpen"
+        },
+        {
+          "type": "sbyte",
+          "name": "pbOpenInThisProcess"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_MajorVersion",
+      "return_type": "new int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_MinorVersion",
+      "return_type": "new int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "TransientGeometry",
+      "return_type": "IRxTransientGeometry",
+      "is_readonly": true,
+      "summary": ""
+    }
+  ]
+}

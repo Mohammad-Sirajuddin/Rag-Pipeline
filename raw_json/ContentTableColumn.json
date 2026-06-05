@@ -1,0 +1,126 @@
+{
+  "name": "ContentTableColumn",
+  "kind": "interface",
+  "file": "ContentTableColumn.cs",
+  "summary": "The ContentTableColumn object represents the column of the table associated with a particular content center family.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DisplayHeading",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the display name of this column."
+    },
+    {
+      "kind": "property",
+      "name": "DataType",
+      "return_type": "ValueTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that indicates the type of value defined for this column. Values this property can return are kIntegerType, kDoubleType, kStringType, and kBooleanType."
+    },
+    {
+      "kind": "property",
+      "name": "Expression",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets/Sets the expression to use to automatically populate the rows of this column."
+    },
+    {
+      "kind": "method",
+      "name": "GetPropertyMap",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "PropertySetId"
+        },
+        {
+          "type": "string",
+          "name": "PropertyIdentifier"
+        }
+      ],
+      "summary": "Method that gets the information associated with a custom expression. This method is only valid when the HasPropertyMap property returns True."
+    },
+    {
+      "kind": "method",
+      "name": "SetPropertyMap",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "PropertySetId"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "PropertyIdentifier"
+        }
+      ],
+      "summary": "Method that sets the information associated with a custom expression."
+    },
+    {
+      "kind": "method",
+      "name": "ClearPropertyMap",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that removes any property mapping for this column."
+    },
+    {
+      "kind": "property",
+      "name": "HasPropertyMap",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this column is mapped to an iProperty."
+    },
+    {
+      "kind": "property",
+      "name": "IsInvProperty",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that gets and sets the name of this column."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ContentFamily",
+      "is_readonly": true,
+      "summary": "Property that returns the ContentFamily object this column is associated with."
+    },
+    {
+      "kind": "property",
+      "name": "Units",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write Property that allows you to get and set the units of the column."
+    },
+    {
+      "kind": "property",
+      "name": "KeyColumnOrder",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write Property that allows you to get and set the KeyWeight of the column."
+    },
+    {
+      "kind": "property",
+      "name": "IsCustom",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Read-only property that returns True if the column is a custom column."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "Line2d",
+  "kind": "interface",
+  "file": "Line2d.cs",
+  "summary": "The Line2d object. A Line2d object is infinite. The object created is a transient mathematical object and is not displayed graphically.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetLineData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Get the data defining this line."
+    },
+    {
+      "kind": "method",
+      "name": "PutLineData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "RootPoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "Direction"
+        }
+      ],
+      "summary": "Method that sets the data defining this line."
+    },
+    {
+      "kind": "property",
+      "name": "RootPoint",
+      "return_type": "Point2d",
+      "is_readonly": false,
+      "summary": "Specifies the root point of the line."
+    },
+    {
+      "kind": "property",
+      "name": "Direction",
+      "return_type": "UnitVector2d",
+      "is_readonly": false,
+      "summary": "Specifies the direction of the line."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "Curve2dEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the Curve2DEvaluator for the line."
+    },
+    {
+      "kind": "method",
+      "name": "DistanceTo",
+      "return_type": "double",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Point"
+        }
+      ],
+      "summary": "Method that returns the distance to the specified point."
+    },
+    {
+      "kind": "method",
+      "name": "IntersectWithCurve",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        },
+        {
+          "type": "double",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Method that returns Point2d objects that represent the points at the intersection of the Line2d/LineSegment2d and the input curve. Returns Nothing if the curves overlap or are parallel."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Line2d",
+      "params": [],
+      "summary": "Creates a copy of this Line2d object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Line2d object."
+    }
+  ]
+}

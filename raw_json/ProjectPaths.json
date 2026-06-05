@@ -1,0 +1,83 @@
+{
+  "name": "ProjectPaths",
+  "kind": "interface",
+  "file": "ProjectPaths.cs",
+  "summary": "The ProjectPaths collection object provides access to a list of folder paths and provides ability to add/remove paths.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ProjectPath",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ProjectPath",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Path"
+        },
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        }
+      ],
+      "summary": "Method that adds a folder path after the target index and returns the newly created ProjectPath object."
+    },
+    {
+      "kind": "method",
+      "name": "AddFromFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ProjectFullFileName"
+        }
+      ],
+      "summary": "Method that adds folder paths from an existing project (.ipj) \\file."
+    },
+    {
+      "kind": "method",
+      "name": "Clear",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes all the paths in the collection."
+    }
+  ]
+}

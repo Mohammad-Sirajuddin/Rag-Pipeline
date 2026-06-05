@@ -1,0 +1,299 @@
+{
+  "name": "UnfoldMethod",
+  "kind": "interface",
+  "file": "UnfoldMethod.cs",
+  "summary": "The UnfoldMethod object provides access to the information associated with a specific unfold method. This object derives from the Style object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "property",
+      "name": "UnfoldMethodType",
+      "return_type": "UnfoldMethodTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the type of unfold method used by this UnfoldMethod object. kLinearUnfoldMethod, kBendTableUnfoldMethod, and kCustomEquationUnfoldMethod are possible return values."
+    },
+    {
+      "kind": "property",
+      "name": "kFactor",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/sets the kFactor associated with this unfold method."
+    },
+    {
+      "kind": "method",
+      "name": "WriteBendTableToFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": "Method that writes the bend table information of the UnfoldMethod object into an external file. This method is only valid in the case where UnfoldMethodType is kBendTableUnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "BendAngleType",
+      "return_type": "BendAngleTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the bend or open angle value is to be used for the angle in equations."
+    },
+    {
+      "kind": "method",
+      "name": "DeleteEquation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that deletes the specified equation. An equation unfold method always needs to have at least one equation. Deleting the last equation will cause a default equation to be created."
+    },
+    {
+      "kind": "property",
+      "name": "EquationCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that reports the number of equations currently associated with this unfold method. This property is only used in the case where the UnfoldMethodType property returns kCustomEquationUnfoldMethod and will return 0 for other unfold method types."
+    },
+    {
+      "kind": "property",
+      "name": "EquationType",
+      "return_type": "UnfoldMethodEquationTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that specifies the type of equation defined for the unfold method. This property is only valid in the case where the UnfoldMethodType property returns kCustomEquationUnfoldMethod. In all other cases the value of this property should be ignored."
+    },
+    {
+      "kind": "method",
+      "name": "GetEquation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "string",
+          "name": "Equation"
+        },
+        {
+          "type": "string",
+          "name": "MinimumValue"
+        },
+        {
+          "type": "ComparisonTypeEnum",
+          "name": "MinimumCompareCondition"
+        },
+        {
+          "type": "string",
+          "name": "BoundedVariable"
+        },
+        {
+          "type": "string",
+          "name": "MaximumValue"
+        },
+        {
+          "type": "ComparisonTypeEnum",
+          "name": "MaximumCompareCondition"
+        }
+      ],
+      "summary": "Method that sets this unfold method to be an equation type of unfold method and defines the associated equation and limits."
+    },
+    {
+      "kind": "method",
+      "name": "SetEquation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        },
+        {
+          "type": "UnfoldMethodEquationTypeEnum",
+          "name": "EquationType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Equation"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "\"0",
+          "name": "deg\""
+        },
+        {
+          "type": "ComparisonTypeEnum",
+          "name": "MinimumCompareCondition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "BoundedVariable"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "\"180",
+          "name": "deg\""
+        },
+        {
+          "type": "ComparisonTypeEnum",
+          "name": "MaximumCompareCondition"
+        }
+      ],
+      "summary": "Method that creates or edits an equation associated with this unfold method. Creating the first equation will change the unfold method be to a custom equation type of unfold method."
+    },
+    {
+      "kind": "property",
+      "name": "SplineFactor",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the factor used when unfolding ruled surfaces defined using ellipses and splines."
+    }
+  ]
+}

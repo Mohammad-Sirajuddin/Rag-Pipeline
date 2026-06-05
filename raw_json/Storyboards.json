@@ -1,0 +1,64 @@
+{
+  "name": "Storyboards",
+  "kind": "interface",
+  "file": "Storyboards.cs",
+  "summary": "Storyboards collection object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Storyboard",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "Storyboard",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StoryboardId"
+        }
+      ],
+      "summary": "Create a new Storyboard object."
+    },
+    {
+      "kind": "method",
+      "name": "get_ItemById",
+      "return_type": "Storyboard",
+      "params": [
+        {
+          "type": "int",
+          "name": "StoryboardId"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

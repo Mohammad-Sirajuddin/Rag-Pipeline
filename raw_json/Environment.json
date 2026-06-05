@@ -1,0 +1,183 @@
+{
+  "name": "Environment",
+  "kind": "interface",
+  "file": "Environment.cs",
+  "summary": "The Environment object represents any Autodesk Inventor environment. Example environments are Part, Assembly, Sketch, etc. The Environment represents the current state of an environment. See the UI customization and Environments overviews for more information.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Application",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the environment."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that indicates the name of the environment."
+    },
+    {
+      "kind": "property",
+      "name": "ClientId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the string that uniquely identifies the client. This is the CLSID of the AddIn in a string form, e.g. \"{C9A6C580-3817-11D0-BE4E-080036E87B02}\"."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Display Name of the Environment."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultMenuBar",
+      "return_type": "CommandBar",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DefaultToolBar",
+      "return_type": "CommandBar",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the environment. This method will fail for built-in environments."
+    },
+    {
+      "kind": "property",
+      "name": "BuiltIn",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies if the Environment a standard Autodesk Inventor Environment or if it has been added by a client. Built-in environments have restrictions in the edits that can be performed. For example, build-in environments cannot be deleted. For more information, see the Environments overview."
+    },
+    {
+      "kind": "property",
+      "name": "StandardIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Gets and sets the StandardIcon for the Environment."
+    },
+    {
+      "kind": "property",
+      "name": "LargeIcon",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": false,
+      "summary": "Gets and sets the LargeIcon for the Environment."
+    },
+    {
+      "kind": "property",
+      "name": "DisabledCommandList",
+      "return_type": "DisabledCommandList",
+      "is_readonly": true,
+      "summary": "Property that returns the DisabledCommandList object. This object allows the environment to disable commands when this environment is active. This list contains commands that are disabled in addition to those specified by the DisabledCommandTypes property."
+    },
+    {
+      "kind": "property",
+      "name": "DisabledCommandTypes",
+      "return_type": "CommandTypesEnum",
+      "is_readonly": false,
+      "summary": "Gets list of disabled command types for the Environment."
+    },
+    {
+      "kind": "property",
+      "name": "ContextMenuList",
+      "return_type": "CommandBarList",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "PanelBar",
+      "return_type": "PanelBar",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AdditionalVisibleRibbonTabs",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets and sets an array of strings containing the internal names of ribbon tabs that should be displayed in this environment. These are in addition to the tabs displayed as a result of setting the InheritAllRibbonTabs property to True."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultRibbonTab",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the internal name of the ribbon tab that should be displayed when this environment is activated."
+    },
+    {
+      "kind": "property",
+      "name": "InheritAllRibbonTabs",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this environment should inherit all ribbon tabs from the 'base' environment. This property applies only to custom environments. If set to True, all visible tabs in the base environment are displayed in this environment."
+    },
+    {
+      "kind": "property",
+      "name": "Ribbon",
+      "return_type": "Ribbon",
+      "is_readonly": true,
+      "summary": "Property that returns the Ribbon object associated with this environment. This property returns Nothing when the environment is initially created and not yet applied as an override or a parallel environment."
+    },
+    {
+      "kind": "method",
+      "name": "GetRadialMarkingMenu",
+      "return_type": "RadialMarkingMenu",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ObjectType"
+        }
+      ],
+      "summary": "Returns the RadialMarkingMenu object that can be used to query and set the commands available in the radial menu for the input object type."
+    },
+    {
+      "kind": "property",
+      "name": "RadialMarkingMenus",
+      "return_type": "RadialMarkingMenus",
+      "is_readonly": true,
+      "summary": "Returns the RadialMarkingMenus object that can be used to query and set the selection based radial menu."
+    },
+    {
+      "kind": "property",
+      "name": "EnabledCommandList",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ExitDisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the exit display name of the environment, to be used on the Finish button. As default this will be the same as the DisplayName. This is the name displayed to the user and should be localized for the current locale."
+    },
+    {
+      "kind": "property",
+      "name": "PreserveWhenSwitchModelState",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the environment status would be preserved when switch model state in an assembly. This would make sure the environment to be preserved when switch between substitute model state and other model state in an assembly.For built-in environmen."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "name": "IStream",
+  "kind": "interface",
+  "file": "IStream.cs",
+  "summary": "",
+  "inherits": [
+    "ISequentialStream"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "RemoteRead",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "pv"
+        },
+        {
+          "type": "uint",
+          "name": "cb"
+        },
+        {
+          "type": "uint",
+          "name": "pcbRead"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RemoteWrite",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "byte",
+          "name": "pv"
+        },
+        {
+          "type": "uint",
+          "name": "cb"
+        },
+        {
+          "type": "uint",
+          "name": "pcbWritten"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RemoteSeek",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "_LARGE_INTEGER",
+          "name": "dlibMove"
+        },
+        {
+          "type": "uint",
+          "name": "dwOrigin"
+        },
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "plibNewPosition"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetSize",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "libNewSize"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "RemoteCopyTo",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "IStream",
+          "name": "pstm"
+        },
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "cb"
+        },
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "pcbRead"
+        },
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "pcbWritten"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Commit",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "uint",
+          "name": "grfCommitFlags"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Revert",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LockRegion",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "libOffset"
+        },
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "cb"
+        },
+        {
+          "type": "uint",
+          "name": "dwLockType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "UnlockRegion",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "libOffset"
+        },
+        {
+          "type": "_ULARGE_INTEGER",
+          "name": "cb"
+        },
+        {
+          "type": "uint",
+          "name": "dwLockType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Stat",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "tagSTATSTG",
+          "name": "pstatstg"
+        },
+        {
+          "type": "uint",
+          "name": "grfStatFlag"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Clone",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "IStream",
+          "name": "ppstm"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

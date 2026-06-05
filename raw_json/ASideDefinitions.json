@@ -1,0 +1,55 @@
+{
+  "name": "ASideDefinitions",
+  "kind": "interface",
+  "file": "ASideDefinitions.cs",
+  "summary": "The ASideFaceDefinitions collection object provides access to all of the ASideFaceDefinition objects in this sheet metal component definition and provides methods to create additional ASideFaceDefinition.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SheetMetalComponentDefinition",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ASideDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ASideDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "pInput"
+        }
+      ],
+      "summary": "Method that creates a new ASideFaceDefinition object with the input face."
+    }
+  ]
+}

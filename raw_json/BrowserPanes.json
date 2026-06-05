@@ -1,0 +1,313 @@
+{
+  "name": "BrowserPanes",
+  "kind": "interface",
+  "file": "BrowserPanes.cs",
+  "summary": "The BrowserPanes object provides access to the existing objects of the browser and allows you to create additional panes. See the article in the overviews section.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of browser panes in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "BrowserPane",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ActivePane",
+      "return_type": "BrowserPane",
+      "is_readonly": true,
+      "summary": "Property that returns the that is currently being displayed."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "BrowserPane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        }
+      ],
+      "summary": "Method that creates and returns a new BrowserPane object. The BrowserPane created is one that is explicitly used to house ActiveX controls."
+    },
+    {
+      "kind": "method",
+      "name": "AddTreeBrowserPane",
+      "return_type": "BrowserPane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "BrowserNodeDefinition",
+          "name": "TopNodeDefinition"
+        }
+      ],
+      "summary": "Method that creates and returns a new BrowserPane object. The BrowserPane created is one in which Inventor's BrowserTreeNodes can be instanced to generate a completely customizable tree view."
+    },
+    {
+      "kind": "property",
+      "name": "ClientNodeResources",
+      "return_type": "ClientNodeResources",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of ClientNodeResource objects. A ClientNodeResource holds the icons necessary to define the open, closed and status images for all of the ClientBrowserNodes associated with this document. The ClientNodeResources collection has a method that allows you to add a new set of images that can then be used to create a new ClientBrowserNodeDefinition."
+    },
+    {
+      "kind": "method",
+      "name": "CreateBrowserNodeDefinition",
+      "return_type": "ClientBrowserNodeDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Label"
+        },
+        {
+          "type": "int",
+          "name": "Id"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ClientNodeResource",
+          "name": "Icon"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ToolTipText"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ExpandedIcon"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DisplayState"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StateIconToolTipText"
+        }
+      ],
+      "summary": "Method that creates a new The definition object can then be further used to construct ClientBrowserNodes that make up the tree in a custom tree-browser pane. The new ClientBrowserNodeDefinition is returned. Note that this node definition object is constructed and has an identity within the 'name space' or context of the entire owning document."
+    },
+    {
+      "kind": "property",
+      "name": "BrowserPanesEvents",
+      "return_type": "BrowserPanesEvents",
+      "is_readonly": true,
+      "summary": "Property that returns the events sink object for the BrowserPanes object."
+    },
+    {
+      "kind": "method",
+      "name": "AddTransientTreeBrowserPane",
+      "return_type": "BrowserPane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "BrowserNodeDefinition",
+          "name": "TopNodeDefinition"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetNativeBrowserNodeDefinition",
+      "return_type": "NativeBrowserNodeDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "NativeObject"
+        }
+      ],
+      "summary": "Method to obtain the NativeBrowserNodeDefinition object corresponding to a data model object.Also see CreateNativeBrowserNodeDefinition for information on creating a new client browser node definition."
+    },
+    {
+      "kind": "method",
+      "name": "GetClientBrowserNodeDefinition",
+      "return_type": "ClientBrowserNodeDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "int",
+          "name": "Id"
+        }
+      ],
+      "summary": "Method that returns the specified ClientBrowserNodeDefinition."
+    },
+    {
+      "kind": "method",
+      "name": "AddByManifest",
+      "return_type": "BrowserPane",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ManifestFileName"
+        }
+      ],
+      "summary": "Method that creates and returns a new BrowserPane object. The BrowserPane created is one that is explicitly used to house un-registered ActiveX Controls."
+    },
+    {
+      "kind": "method",
+      "name": "GetNativeBrowserNodeDefinitionWithOptions",
+      "return_type": "NativeBrowserNodeDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "NativeObject"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that returns the NativeBrowserNodeDefinition that corresponds to the input object."
+    }
+  ]
+}

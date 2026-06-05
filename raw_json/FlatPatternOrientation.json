@@ -1,0 +1,88 @@
+{
+  "name": "FlatPatternOrientation",
+  "kind": "interface",
+  "file": "FlatPatternOrientation.cs",
+  "summary": "FlatPatternOrientation Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "FlatPattern",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "AlignmentRotation",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the parameter object controlling the alignment rotation angle of flat pattern."
+    },
+    {
+      "kind": "property",
+      "name": "AlignmentAxis",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the alignment axis of flat pattern orientation."
+    },
+    {
+      "kind": "property",
+      "name": "AlignmentType",
+      "return_type": "AlignmentTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the alignment type of flat pattern orientation."
+    },
+    {
+      "kind": "property",
+      "name": "FlipAlignmentAxis",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether alignment direction of flat pattern orientation is the opposite of the natural direction of the alignment axis."
+    },
+    {
+      "kind": "property",
+      "name": "FlipBaseFace",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to flip the flat pattern by swapping the top and bottom faces or not."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the name for the FlatPatternOrientation object."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that activates the FlatPatternOrientation object."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "FlatPatternOrientation",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new FlatPatternOrientation by copying an existing FlatPatternOrientation object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the FlatPatternOrientation object."
+    }
+  ]
+}

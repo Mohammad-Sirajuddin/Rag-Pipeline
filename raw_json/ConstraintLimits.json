@@ -1,0 +1,44 @@
+{
+  "name": "ConstraintLimits",
+  "kind": "interface",
+  "file": "ConstraintLimits.cs",
+  "summary": "The ConstraintLimits object provides access to various limits related settings for assembly constraints and iMate definitions.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Maximum",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the Parameter object that controls the maximum limit value. This property returns Nothing if the maximum limit has never been enabled for this constraint or the parameter associated with the maximum value was deleted. Set the MaximumEnabled property to True to make this parameter available."
+    },
+    {
+      "kind": "property",
+      "name": "MaximumEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the maximum limit value should be enabled.&amp;nbsp;Once enabled, the parameter returned in the Maximum property can be used to control the value of this limit."
+    },
+    {
+      "kind": "property",
+      "name": "Minimum",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the Parameter object that controls the minimum limit value. This property returns Nothing if the minimum limit has never been enabled for this constraint or the parameter associated with the minimum value was deleted. Set the MinimumEnabled property to True to make this parameter available."
+    },
+    {
+      "kind": "property",
+      "name": "MinimumEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the minimum limit value should be enabled.&amp;nbsp;Once enabled, the parameter returned in the Minimum property can be used to control the value of this limit."
+    },
+    {
+      "kind": "property",
+      "name": "RestingPositionEnabled",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the resting position value should be enabled.&amp;nbsp;If enabled, the constraint snaps back to the nominal value after a drag or a solve."
+    }
+  ]
+}

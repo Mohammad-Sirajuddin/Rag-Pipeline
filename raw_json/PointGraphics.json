@@ -1,0 +1,170 @@
+{
+  "name": "PointGraphics",
+  "kind": "interface",
+  "file": "PointGraphics.cs",
+  "summary": "The PointGraphics object defines a set of points. Each coordinate provided defines a point.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "GraphicsNode",
+      "is_readonly": true,
+      "summary": "Property that returns the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the graphics primitive."
+    },
+    {
+      "kind": "method",
+      "name": "GetViewSpaceAnchor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "Point",
+          "name": "Origin"
+        },
+        {
+          "type": "Point2d",
+          "name": "Anchor"
+        },
+        {
+          "type": "ViewLayoutEnum",
+          "name": "AnchorRelativeTo"
+        }
+      ],
+      "summary": "Method that gets the anchor information of the graphics object. This method returns an error if the 'Anchored' property returns False."
+    },
+    {
+      "kind": "method",
+      "name": "SetViewSpaceAnchor",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Origin"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point2d",
+          "name": "Anchor"
+        },
+        {
+          "type": "ViewLayoutEnum",
+          "name": "AnchorRelativeTo"
+        }
+      ],
+      "summary": "Method that anchors the graphics object at the specified point in view space. The Anchored property is set to True."
+    },
+    {
+      "kind": "property",
+      "name": "Anchored",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates whether this graphics primitive is anchored in view space. This property can only be set to False. The Anchored property is automatically set to True by the SetViewSpaceAnchor method."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveViewSpaceAnchor",
+      "return_type": "void",
+      "params": [],
+      "summary": "The RemoveViewSpaceAnchor method removes the view space anchor from the object, and sets the Anchored property to false."
+    },
+    {
+      "kind": "property",
+      "name": "Id",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the Id of the object."
+    },
+    {
+      "kind": "property",
+      "name": "CoordinateSet",
+      "return_type": "GraphicsCoordinateSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsCoordinateSet associate with set."
+    },
+    {
+      "kind": "property",
+      "name": "CoordinateIndexSet",
+      "return_type": "GraphicsIndexSet",
+      "is_readonly": false,
+      "summary": "Gets and sets the GraphicsIndexSet that defines indices within the coordinate set to use for the point of the set."
+    },
+    {
+      "kind": "property",
+      "name": "PointRenderStyle",
+      "return_type": "PointRenderStyleEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the point style associated with the PointGraphics object."
+    },
+    {
+      "kind": "property",
+      "name": "DepthPriority",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Read-write property that allows you specify a priority to a set."
+    },
+    {
+      "kind": "property",
+      "name": "BurnThrough",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that specifies whether or not graphics are always visible even if they are blocked by other objects."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomImage",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "GraphicsImageSet",
+          "name": "GraphicsImageSet"
+        },
+        {
+          "type": "int",
+          "name": "GraphicsImageIndex"
+        }
+      ],
+      "summary": "Method that gets the image used for this PointGraphics object. This is only valid in the case where the PointRenderStyle property returns kCustomImagePointStyle, otherwise this method will fail."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomImage",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GraphicsImageSet",
+          "name": "GraphicsImageSet"
+        },
+        {
+          "type": "int",
+          "name": "GraphicsImageIndex"
+        }
+      ],
+      "summary": "Method that sets the custom image to use for this PointGraphics object. This is cause the PointerRenderStyleProperty to return kCustomImagePointStyle. You can remove the custom image by setting the PointRenderStyle to one of the predefined point types."
+    }
+  ]
+}

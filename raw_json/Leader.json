@@ -1,0 +1,95 @@
+{
+  "name": "Leader",
+  "kind": "interface",
+  "file": "Leader.cs",
+  "summary": "The Leader object represents a leader associated with a drawing annotation.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "HasRootNode",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns if a root node exists for this leader. If False, there are no leader segments associated with this leader and the RootNode property will return Nothing."
+    },
+    {
+      "kind": "property",
+      "name": "RootNode",
+      "return_type": "LeaderNode",
+      "is_readonly": true,
+      "summary": "Property that returns the root node of this leader. This property will return Nothing if the HasRootNode property returns False."
+    },
+    {
+      "kind": "property",
+      "name": "AllLeafNodes",
+      "return_type": "LeaderNodesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns a flat collection of all the leaf nodes in the leader tree. This property will return Nothing if the HasRootNode property returns False."
+    },
+    {
+      "kind": "property",
+      "name": "AllNodes",
+      "return_type": "LeaderNodesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns a flat collection of all the nodes in the leader tree. This property will return Nothing if the HasRootNode property returns False."
+    },
+    {
+      "kind": "method",
+      "name": "AddLeader",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Points"
+        }
+      ],
+      "summary": "Method that adds a leader branch with the input points. This is the equivalent of the 'Add Leader' command in the user interface. This method will succeed only if the HasRootNode property returns False (i.e. there are no existing leader segments). If there are existing leader segments, this method will fail you should use the LeaderNode.AddLeader method instead."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the arrowhead type of the leader."
+    }
+  ]
+}

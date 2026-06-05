@@ -1,0 +1,1115 @@
+{
+  "name": "Document",
+  "kind": "interface",
+  "file": "Document.cs",
+  "summary": "The Document object represents an in-memory Inventor document.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "DocumentType",
+      "return_type": "DocumentTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the constant that indicates the type of this document."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the user-displayable name of this Document. Defaults to file-name."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayNameOverridden",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the display name of the document has been overridden."
+    },
+    {
+      "kind": "property",
+      "name": "File",
+      "return_type": "File",
+      "is_readonly": true,
+      "summary": "Property that returns the file (storage) on disk that contains this document."
+    },
+    {
+      "kind": "property",
+      "name": "FullDocumentName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the fully qualified name of the document. The string is the full file name concatenated with the document name and is a unique identifier for the document. The document name is returned by the Name property on the Document object."
+    },
+    {
+      "kind": "property",
+      "name": "Open",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this document is currently open. If False, the document has only been initialized and calling methods or properties on the document could cause it to open."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptors",
+      "return_type": "DocumentDescriptorsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns an enumeration of descriptors that represent the native document references held by this document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocuments",
+      "return_type": "DocumentsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the documents directly referenced by this document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencingDocuments",
+      "return_type": "DocumentsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the documents in memory that reference this document. A referencing document may or may not be fully open (i.e. may just be initialized)."
+    },
+    {
+      "kind": "property",
+      "name": "AllReferencedDocuments",
+      "return_type": "DocumentsEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the document references of this Document along with all of the recursively nested references."
+    },
+    {
+      "kind": "property",
+      "name": "FullFileName",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the fully qualified file-name of this Document."
+    },
+    {
+      "kind": "method",
+      "name": "GetLocationFoundIn",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LocationName"
+        },
+        {
+          "type": "LocationTypeEnum",
+          "name": "LocationType"
+        }
+      ],
+      "summary": "Obtains the name of the location this file was found in."
+    },
+    {
+      "kind": "property",
+      "name": "Views",
+      "return_type": "Views",
+      "is_readonly": true,
+      "summary": "Gets all the open views of this document in a collection."
+    },
+    {
+      "kind": "method",
+      "name": "Activate",
+      "return_type": "void",
+      "params": [],
+      "summary": "Makes this document the active one (receives user-focus)."
+    },
+    {
+      "kind": "method",
+      "name": "Close",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "SkipSave"
+        }
+      ],
+      "summary": "Closes this document."
+    },
+    {
+      "kind": "property",
+      "name": "ClientViews",
+      "return_type": "ClientViews",
+      "is_readonly": true,
+      "summary": "Returns document's client views."
+    },
+    {
+      "kind": "property",
+      "name": "Dirty",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets a Boolean flag indicating if the Document has been written into, since opened."
+    },
+    {
+      "kind": "property",
+      "name": "Compacted",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean that states whether this file has been processed for compaction since the last save."
+    },
+    {
+      "kind": "method",
+      "name": "Save",
+      "return_type": "void",
+      "params": [],
+      "summary": "Saves this document to disk."
+    },
+    {
+      "kind": "method",
+      "name": "Save2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "SaveDependents"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DocumentsToSave"
+        }
+      ],
+      "summary": "Method that saves the document and the specified dependent documents."
+    },
+    {
+      "kind": "method",
+      "name": "SaveAs",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "bool",
+          "name": "SaveCopyAs"
+        }
+      ],
+      "summary": "Saves this document into a file of the specified name."
+    },
+    {
+      "kind": "method",
+      "name": "SaveAsWithOptions",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "NameValueMap",
+          "name": "Options"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DocumentEvents",
+      "return_type": "DocumentEvents",
+      "is_readonly": true,
+      "summary": "This object supports a set of events that are specific to the document."
+    },
+    {
+      "kind": "method",
+      "name": "HasPrivateStorage",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "StorageName"
+        }
+      ],
+      "summary": "Obtains a Boolean flag indicating if the specified sub-storage exists within this document."
+    },
+    {
+      "kind": "method",
+      "name": "HasPrivateStream",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "StreamName"
+        }
+      ],
+      "summary": "Obtains a Boolean flag indicating if the specified stream exists within this document."
+    },
+    {
+      "kind": "method",
+      "name": "GetPrivateStorage",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "StorageName"
+        },
+        {
+          "type": "bool",
+          "name": "CreateIfNecessary"
+        }
+      ],
+      "summary": "Obtains a private sub-storage within this document with the given name. Can create one, if one does not exist."
+    },
+    {
+      "kind": "method",
+      "name": "GetPrivateStream",
+      "return_type": "object",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "StreamName"
+        },
+        {
+          "type": "bool",
+          "name": "CreateIfNecessary"
+        }
+      ],
+      "summary": "Obtains a private stream within this document with the given name. Can create one, if one does not exist."
+    },
+    {
+      "kind": "property",
+      "name": "_DefaultCommand",
+      "return_type": "CommandIDEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DefaultCommand",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the default command for this document."
+    },
+    {
+      "kind": "method",
+      "name": "FindWhereUsed",
+      "return_type": "DocumentsEnumerator",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        }
+      ],
+      "summary": "Method that obtains the set of documents that reference the given file within this document."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedOLEFileDescriptors",
+      "return_type": "ReferencedOLEFileDescriptors",
+      "is_readonly": true,
+      "summary": "Property that returns the collection of linked and embedded files in the document."
+    },
+    {
+      "kind": "method",
+      "name": "get_ReferencedOLEFileDescriptors2",
+      "return_type": "ObjectsEnumerator",
+      "params": [
+        {
+          "type": "OLEDocumentTypeEnum",
+          "name": "ReferenceType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedOpaqueFileDescriptors",
+      "return_type": "ReferencedOpaqueFileDescriptors",
+      "is_readonly": true,
+      "summary": "Gets the collection of descriptor objects, presenting (editable) information about opaque references held."
+    },
+    {
+      "kind": "property",
+      "name": "FileSaveCounter",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number that indicates the number of times the file has been saved."
+    },
+    {
+      "kind": "property",
+      "name": "SoftwareVersionCreated",
+      "return_type": "SoftwareVersion",
+      "is_readonly": true,
+      "summary": "Gets the object that encapsulates the version of the software with which this document was first created."
+    },
+    {
+      "kind": "property",
+      "name": "SoftwareVersionSaved",
+      "return_type": "SoftwareVersion",
+      "is_readonly": true,
+      "summary": "Gets the object that encapsulates the version of the software with which this document was last saved."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWrite",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean flag indicating whether this file has been reserved for write by someone."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteByMe",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Boolean flag indicating whether this file has been reserved for write by the caller."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the name of the person who currently holds the reservation to write."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteLogin",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the login of the person who currently holds the reservation to write."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteVersion",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the version within this file that has been reserved for write."
+    },
+    {
+      "kind": "property",
+      "name": "ReservedForWriteTime",
+      "return_type": "DateTime",
+      "is_readonly": true,
+      "summary": "Gets the time at which the reservation was made."
+    },
+    {
+      "kind": "method",
+      "name": "RevertReservedForWriteByMe",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that reverts the file checked out by the caller."
+    },
+    {
+      "kind": "property",
+      "name": "IsModifiable",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this document can be currently modified. One of the reasons a document may be non-modifiable is if any other document belonging to the file containing this document is currently being edited."
+    },
+    {
+      "kind": "property",
+      "name": "PropertySets",
+      "return_type": "PropertySets",
+      "is_readonly": true,
+      "summary": "Gets the Property Sets object that controls the file's published-format properties."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeManager",
+      "return_type": "AttributeManager",
+      "is_readonly": true,
+      "summary": "Returns the AttributeManager object."
+    },
+    {
+      "kind": "method",
+      "name": "PutInternalNameAndRevisionId",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalNameToken"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "RevisionIdToken"
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "string",
+          "name": "RevisionId"
+        }
+      ],
+      "summary": "Constructs and sets the Internal Name and Revision Identifier for this Document from strings supplied. This can only be done on a previously un-saved document (New or SaveCopyAs)"
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the Internal Name (a GUID) for this document."
+    },
+    {
+      "kind": "property",
+      "name": "RevisionId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DatabaseRevisionId",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets the GUID that represents the last saved revision of database contained in this document. This revision id tracks modifications to the database (such as reference changes, geometry changes, etc.) but does not track file property changes."
+    },
+    {
+      "kind": "property",
+      "name": "SubType",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the sub-Type (a published GUID. See DocCLSIDs.h) of this Document. Setting a new sub-Type will invoke a validation sequence and may fail if the operation is invalid."
+    },
+    {
+      "kind": "property",
+      "name": "UnitsOfMeasure",
+      "return_type": "UnitsOfMeasure",
+      "is_readonly": true,
+      "summary": "Property that returns the UnitsOfMeasure object."
+    },
+    {
+      "kind": "property",
+      "name": "RequiresUpdate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets the Boolean indicating if any of the entities within this document's scope is out of date with respect to their driving entities."
+    },
+    {
+      "kind": "method",
+      "name": "Update",
+      "return_type": "void",
+      "params": [],
+      "summary": "Performs compute operations on all of the entities within this Document's scope that may be out of date with respect to their driving entities."
+    },
+    {
+      "kind": "method",
+      "name": "Update2",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "bool",
+          "name": "AcceptErrorsAndContinue"
+        }
+      ],
+      "summary": "Method that performs compute operations on all of the entities within this Document's scope that may be out of date with respect to their driving entities."
+    },
+    {
+      "kind": "method",
+      "name": "Rebuild",
+      "return_type": "void",
+      "params": [],
+      "summary": "Performs compute operations on all of the entities within this document's scope as if all of the driving entities had been 'dirtied.'"
+    },
+    {
+      "kind": "method",
+      "name": "Rebuild2",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "bool",
+          "name": "AcceptErrorsAndContinue"
+        }
+      ],
+      "summary": "Method that performs compute operations on all of the entities within this Document's scope as if all of the driving entities had been 'dirtied'."
+    },
+    {
+      "kind": "property",
+      "name": "ActivatedObject",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Gets the object that has been in-place activated for edit within the context of this document."
+    },
+    {
+      "kind": "property",
+      "name": "PrintManager",
+      "return_type": "PrintManager",
+      "is_readonly": true,
+      "summary": "Property that returns the PrintManager, or when called from a DrawingDocument it returns a DrawingPrintManager object."
+    },
+    {
+      "kind": "property",
+      "name": "GraphicsDataSetsCollection",
+      "return_type": "GraphicsDataSetsCollection",
+      "is_readonly": true,
+      "summary": "Property that returns the object for the document."
+    },
+    {
+      "kind": "property",
+      "name": "RenderStyles",
+      "return_type": "RenderStyles",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "BrowserPanes",
+      "return_type": "BrowserPanes",
+      "is_readonly": true,
+      "summary": "Property that returns the &lt;link Inventor::BrowserPanes, BrowserPanes&gt; collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ReferenceKeyManager",
+      "return_type": "ReferenceKeyManager",
+      "is_readonly": true,
+      "summary": "Gets this document's ReferenceKeyManager."
+    },
+    {
+      "kind": "property",
+      "name": "SelectSet",
+      "return_type": "SelectSet",
+      "is_readonly": true,
+      "summary": "Property that returns the SelectSet object."
+    },
+    {
+      "kind": "property",
+      "name": "SelectionPreferences",
+      "return_type": "SelectionPreferences",
+      "is_readonly": true,
+      "summary": "Gets the SelectionPreferences."
+    },
+    {
+      "kind": "property",
+      "name": "VBAProject",
+      "return_type": "InventorVBAProject",
+      "is_readonly": true,
+      "summary": "Property that returns the Autodesk Inventor VBA project for this document."
+    },
+    {
+      "kind": "property",
+      "name": "DisabledCommandTypes",
+      "return_type": "CommandTypesEnum",
+      "is_readonly": false,
+      "summary": "Bit mask indicating the disabled command types."
+    },
+    {
+      "kind": "property",
+      "name": "DocumentSubType",
+      "return_type": "DocumentSubType",
+      "is_readonly": true,
+      "summary": "Property that returns the subtype of the document."
+    },
+    {
+      "kind": "property",
+      "name": "Thumbnail",
+      "return_type": "stdole.IPictureDisp",
+      "is_readonly": true,
+      "summary": "Property that returns a bitmap picture of the document."
+    },
+    {
+      "kind": "property",
+      "name": "RecentChanges",
+      "return_type": "CommandTypesEnum",
+      "is_readonly": true,
+      "summary": "Gets a bit-encoded value where the bits indicate the kind of changes made to the document since it became dirty."
+    },
+    {
+      "kind": "method",
+      "name": "SetMissingAddInBehavior",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "CommandTypesEnum",
+          "name": "DisabledCommandTypesEnum"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DisabledCommands"
+        }
+      ],
+      "summary": "Method that sets the commands to be disabled when a particular AddIn is absent."
+    },
+    {
+      "kind": "method",
+      "name": "GetMissingAddInBehavior",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "ClientId"
+        },
+        {
+          "type": "CommandTypesEnum",
+          "name": "DisabledCommandTypesEnum"
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "DisabledCommands"
+        }
+      ],
+      "summary": "Method that gets the commands disabled when a particular AddIn is absent."
+    },
+    {
+      "kind": "method",
+      "name": "CreateHighlightSet",
+      "return_type": "HighlightSet",
+      "params": [],
+      "summary": "Method that creates a new highlight set."
+    },
+    {
+      "kind": "property",
+      "name": "SelectionPriority",
+      "return_type": "SelectionPriorityEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the current selection priority for the document."
+    },
+    {
+      "kind": "property",
+      "name": "DocumentInterests",
+      "return_type": "DocumentInterests",
+      "is_readonly": true,
+      "summary": "Property that returns the DocumentInterests collection object."
+    },
+    {
+      "kind": "method",
+      "name": "Migrate",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NeedsMigrating",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether the document needs to be migrated to the current release."
+    },
+    {
+      "kind": "method",
+      "name": "ReleaseReference",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that releases the reference that gets added if a document is opened invisibly through the API. Releasing the reference on a hidden document makes it a candidate for closure the next time Inventor closes all unreferenced documents."
+    },
+    {
+      "kind": "property",
+      "name": "ThumbnailSaveOption",
+      "return_type": "ThumbnailSaveOptionEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the current thumbnail (preview picture) save option."
+    },
+    {
+      "kind": "method",
+      "name": "SetThumbnailSaveOption",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ThumbnailSaveOptionEnum",
+          "name": "SaveOption"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ImageFullFileName"
+        }
+      ],
+      "summary": "Method that sets the thumbnail (preview picture) save option."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "_SickNodesCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_ComatoseNodesCount",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_PrimaryDeselGUID",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "get__IsTemplateUsed",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "TemplateGuid"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_DocPerformanceMonitor",
+      "return_type": "_DocPerformanceMonitor",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_XmlOutToFile",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "schemaXmlString"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "outXmlFile"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "OwnershipType",
+      "return_type": "FileOwnershipEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "InventorDocument",
+      "return_type": "_Document",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "LockSaveSet",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_VBAProjectChanged",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFiles",
+      "return_type": "DocumentsEnumerator",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedFileDescriptors",
+      "return_type": "ReferencedFileDescriptors",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "PutInternalName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Number"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Custom"
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_PutInternalNameAndFileVersion",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Number"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Custom"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Revision"
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        },
+        {
+          "type": "string",
+          "name": "FileVersion"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "HighlightSets",
+      "return_type": "HighlightSets",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_DeleteUnusedEmbeddings",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Preview"
+        },
+        {
+          "type": "int",
+          "name": "NumEmbeddings"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Embeddings"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "NonTransactingGraphicsDataSetsCollection",
+      "return_type": "GraphicsDataSetsCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the non-transacting GraphicsDataSetsCollection object."
+    },
+    {
+      "kind": "property",
+      "name": "NonTransactingClientGraphicsCollection",
+      "return_type": "ClientGraphicsCollection",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the non-transacting ClientGraphicsCollection object."
+    },
+    {
+      "kind": "property",
+      "name": "ModelStateName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the model state that this document represents."
+    },
+    {
+      "kind": "method",
+      "name": "get__MigrateLODToModelState",
+      "return_type": "ModelState",
+      "params": [
+        {
+          "type": "LevelOfDetailRepresentation",
+          "name": "lod"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "FilePropertySets",
+      "return_type": "PropertySets",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the file PropertySets. This is equivalent to the iProperties that got from Shell Extension."
+    },
+    {
+      "kind": "property",
+      "name": "ExplicitName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "MakeModelStateMemberModifiable",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SaveAs2",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "bool",
+          "name": "SaveCopyAs"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Saves this document into a file of the specified name."
+    }
+  ]
+}

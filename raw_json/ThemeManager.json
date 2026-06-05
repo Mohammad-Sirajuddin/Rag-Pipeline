@@ -1,0 +1,46 @@
+{
+  "name": "ThemeManager",
+  "kind": "interface",
+  "file": "ThemeManager.cs",
+  "summary": "ThemeManager Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Application",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "GetComponentThemeColor",
+      "return_type": "Color",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ComponentName"
+        }
+      ],
+      "summary": "Method that gets the current theme color of the specified component."
+    },
+    {
+      "kind": "property",
+      "name": "ActiveTheme",
+      "return_type": "Theme",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the active theme."
+    },
+    {
+      "kind": "property",
+      "name": "Themes",
+      "return_type": "ThemesEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the themes collection object."
+    }
+  ]
+}

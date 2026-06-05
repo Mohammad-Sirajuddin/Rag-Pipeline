@@ -1,0 +1,120 @@
+{
+  "name": "ModelWeldingSymbolDefinitions",
+  "kind": "interface",
+  "file": "ModelWeldingSymbolDefinitions.cs",
+  "summary": "The ModelWeldingSymbolDefinitions collection object provides access to the definitions for a model welding symbol and provides methods to create additional ones.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelWeldingSymbolDefinition",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlane",
+      "return_type": "AnnotationPlane",
+      "is_readonly": false,
+      "summary": "Gets and sets the annotation plane for the welding symbol."
+    },
+    {
+      "kind": "property",
+      "name": "AnnotationPlaneDefinition",
+      "return_type": "AnnotationPlaneDefinition",
+      "is_readonly": false,
+      "summary": "Gets and sets the annotation plane definition for the symbol."
+    },
+    {
+      "kind": "property",
+      "name": "AssociatedGeometries",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets and sets the associated geometries. Valid geometries include faces, edges and vertices."
+    },
+    {
+      "kind": "property",
+      "name": "Intent",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Gets and sets the geometric entity the welding symbol is attached to."
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelWeldingSymbolDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "TargetIndex"
+        }
+      ],
+      "summary": "Method that creates a new ModelWeldingSymbolDefinition."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes the specified ModelWeldingSymbolDefinition from the ModelWeldingSymbolDefinitions collection."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ModelWeldingSymbolDefinitions",
+      "params": [],
+      "summary": "Method that creates a copy of this ModelWeldingSymbolDefinitions object. The new ModelWeldingSymbolDefinitions object is independent of any model welding&amp;nbsp;symbol. It can be edited and used as input to edit an existing model welding&amp;nbsp;symbol or to create a new m."
+    },
+    {
+      "kind": "property",
+      "name": "Leader",
+      "return_type": "ModelLeader",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the leader associated with the model welding symbol."
+    },
+    {
+      "kind": "property",
+      "name": "Position",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the welding symbol in the part or assembly. The point is projected onto the orientation plane."
+    }
+  ]
+}

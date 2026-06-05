@@ -1,0 +1,70 @@
+{
+  "name": "PathAndSectionTwistsSweepDef",
+  "kind": "interface",
+  "file": "PathAndSectionTwistsSweepDef.cs",
+  "summary": "The PathAndSectionTwistsSweepDef object provides access to the information that defines the variables for a sweep feature defined by a path and twist sections.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "SweepFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent SweepFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "TaperAngle",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Read-write property that gets and sets the taper angle of sweep. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType and when the ProfileOrientation is kNormalToPath."
+    },
+    {
+      "kind": "property",
+      "name": "ProfileOrientation",
+      "return_type": "SweepProfileOrientationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the orientation of sweep profile. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType."
+    },
+    {
+      "kind": "method",
+      "name": "GetSectionTwists",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistPoints"
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistVectors"
+        }
+      ],
+      "summary": "Method that gets the twisted sweep sections and the twist conditions at these sections. This method is applicable when the SweepType is kPathAndSectionTwistSweepType."
+    },
+    {
+      "kind": "method",
+      "name": "SetSectionTwists",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistPoints"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "SectionTwistVectors"
+        }
+      ],
+      "summary": "Method that sets the twisted sweep sections and the twist conditions at these sections. This method is applicable when the SweepType is kPathAndSectionTwistSweepType."
+    }
+  ]
+}

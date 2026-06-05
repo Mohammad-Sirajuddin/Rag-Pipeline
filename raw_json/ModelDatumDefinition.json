@@ -1,0 +1,131 @@
+{
+  "name": "ModelDatumDefinition",
+  "kind": "interface",
+  "file": "ModelDatumDefinition.cs",
+  "summary": "ModelDatumDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ModelDatum",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "ModelDatumDefinition",
+      "params": [],
+      "summary": "Creates a copy of this ModelDatumDefinition object."
+    },
+    {
+      "kind": "property",
+      "name": "DatumTargetPoints",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets or sets the datum target points."
+    },
+    {
+      "kind": "property",
+      "name": "DatumTargetPlanes",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets or sets the datum target annotation plane definitions."
+    },
+    {
+      "kind": "property",
+      "name": "DatumTargetTextPositions",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Gets or sets the datum target text positions."
+    },
+    {
+      "kind": "property",
+      "name": "DatumTargetIndices",
+      "return_type": "int[]",
+      "is_readonly": false,
+      "summary": "Gets and sets the model datum targets’ indices."
+    },
+    {
+      "kind": "property",
+      "name": "DatumTargetType",
+      "return_type": "ModelDatumTargetTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the datum target type."
+    },
+    {
+      "kind": "property",
+      "name": "DatumText",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the datum text."
+    },
+    {
+      "kind": "property",
+      "name": "DatumGeometry",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DatumFeatureType",
+      "return_type": "ModelDatumFeatureTypeEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DatumTargetAreaDiameters",
+      "return_type": "double[]",
+      "is_readonly": false,
+      "summary": "Gets and sets the datum target area diameter values."
+    },
+    {
+      "kind": "property",
+      "name": "DatumTargetAreaWidths",
+      "return_type": "double[]",
+      "is_readonly": false,
+      "summary": "Gets and sets the datum target area width values."
+    },
+    {
+      "kind": "property",
+      "name": "DatumTargetAreaHeights",
+      "return_type": "double[]",
+      "is_readonly": false,
+      "summary": "Gets and sets the datum target area height values."
+    },
+    {
+      "kind": "method",
+      "name": "ApplySizeToAllDatumTargets",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "DiameterOrWidth"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Height"
+        }
+      ],
+      "summary": "Applies the area size to all datum targets."
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "name": "GeometricConstraints3D",
+  "kind": "interface",
+  "file": "GeometricConstraints3D.cs",
+  "summary": "The GeometricConstraints3D object provides access to all the geometric sketch constraints ( objects) in a 3D sketch and provides methods to create additional geometric sketch constraints.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "GeometricConstraint3D",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddTangent",
+      "return_type": "TangentConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityPoint"
+        }
+      ],
+      "summary": "Method that creates a new tangent constraint. This method will fail if the constraint overconstrains the sketch or if the two input entities do not share at least one common sketch point. In creating the constraint, the method attempts to match the existing orientation between the two curves. If the dot product of the direction vectors for the curves at the tangent point is greater than 0.0 the options for the tangent constraint is set to be outward. That means that if you look at the curves and ignore the parameterization, the curves will be going in opposite directions."
+    },
+    {
+      "kind": "method",
+      "name": "AddCollinear",
+      "return_type": "CollinearConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "Reserved1"
+        },
+        {
+          "type": "bool",
+          "name": "Reserved2"
+        }
+      ],
+      "summary": "Method that creates a new collinear constraint between the two input objects. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddGround",
+      "return_type": "GroundConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Method that creates a new ground constraint on the input sketch entity. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddParallel",
+      "return_type": "ParallelConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "Reserved1"
+        },
+        {
+          "type": "bool",
+          "name": "Reserved2"
+        }
+      ],
+      "summary": "Method that creates a new parallel constraint between the two input entities. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddPerpendicular",
+      "return_type": "PerpendicularConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "bool",
+          "name": "Reserved1"
+        },
+        {
+          "type": "bool",
+          "name": "Reserved2"
+        }
+      ],
+      "summary": "Method that creates a new perpendicular constraint between the two input entities. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddCustom",
+      "return_type": "CustomConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ClientId"
+        }
+      ],
+      "summary": "Method that creates a new custom constraint on the input sketch entity."
+    },
+    {
+      "kind": "method",
+      "name": "AddSmooth",
+      "return_type": "SmoothConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "EntityTwo"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityPoint"
+        }
+      ],
+      "summary": "Method that creates a new smooth (G2-continuous) constraint. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddCoincident",
+      "return_type": "CoincidentConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": "Method that creates a new coincident constraint between two entities. One of the input entities must be a sketch point. The other entity can be any other type of sketch entity (but not a sketch point). Placing a coincident constraint between two points will fail. Use the ConnectTo method on the SketchPoint3D object to merge two points. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddMidpoint",
+      "return_type": "MidpointConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchPoint3D",
+          "name": "Point"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "Line"
+        }
+      ],
+      "summary": "Method that creates a new midpoint constraint between the input point and the midpoint of the line. This causes the input sketch point to be positioned at the midpoint of the \\input line. This method will fail if the constraint overconstrains the sketch."
+    },
+    {
+      "kind": "method",
+      "name": "AddParallelToXAxis",
+      "return_type": "ParallelToXAxisConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "Line"
+        }
+      ],
+      "summary": "Creates a new parallel constraint between the input entity and X-axis."
+    },
+    {
+      "kind": "method",
+      "name": "AddParallelToYAxis",
+      "return_type": "ParallelToYAxisConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "Line"
+        }
+      ],
+      "summary": "Creates a new parallel constraint between the input entity and Y-axis."
+    },
+    {
+      "kind": "method",
+      "name": "AddParallelToZAxis",
+      "return_type": "ParallelToZAxisConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchLine3D",
+          "name": "Line"
+        }
+      ],
+      "summary": "Creates a new parallel constraint between the input entity and Z-axis."
+    },
+    {
+      "kind": "method",
+      "name": "AddParallelToXYPlane",
+      "return_type": "ParallelToXYPlaneConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Creates a new parallel constraint between the input entity and XY-plane."
+    },
+    {
+      "kind": "method",
+      "name": "AddParallelToYZPlane",
+      "return_type": "ParallelToYZPlaneConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Creates a new parallel constraint between the input entity and YZ-plane."
+    },
+    {
+      "kind": "method",
+      "name": "AddParallelToXZPlane",
+      "return_type": "ParallelToXZPlaneConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "Entity"
+        }
+      ],
+      "summary": "Creates a new parallel constraint between the input entity and XZ-plane."
+    },
+    {
+      "kind": "method",
+      "name": "AddEqual",
+      "return_type": "EqualConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "EntityOne"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "EntityTwo"
+        }
+      ],
+      "summary": "Creates a new equal constraint between the input entities."
+    },
+    {
+      "kind": "method",
+      "name": "AddOnFace",
+      "return_type": "OnFaceConstraint3D",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "SketchEntity3D",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Face"
+        }
+      ],
+      "summary": "Creates a new on face constraint between the input entity and face."
+    }
+  ]
+}

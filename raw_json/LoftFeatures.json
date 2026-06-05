@@ -1,0 +1,188 @@
+{
+  "name": "LoftFeatures",
+  "kind": "interface",
+  "file": "LoftFeatures.cs",
+  "summary": "The LoftFeatures collection object provides access to existing loft features and supports the ability to create new loft features.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "LoftFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "CreateMapCurves",
+      "return_type": "MapPointCurves",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Sections"
+        }
+      ],
+      "summary": "Method that creates a new MapPointCurves object. You then use functionality provided by the resulting MapPointCurves object to define the specific point mapping."
+    },
+    {
+      "kind": "method",
+      "name": "_Add",
+      "return_type": "LoftFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Sections"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        },
+        {
+          "type": "LoftConditionEnum",
+          "name": "StartSectionCondition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartSectionImpact"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "StartSectionAngle"
+        },
+        {
+          "type": "LoftConditionEnum",
+          "name": "EndSectionCondition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndSectionImpact"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "EndSectionAngle"
+        },
+        {
+          "type": "bool",
+          "name": "Closed"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Rails"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "MapPointCurves"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "LoftFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "LoftDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new loft."
+    },
+    {
+      "kind": "method",
+      "name": "CreateLoftDefinition",
+      "return_type": "LoftDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Sections"
+        },
+        {
+          "type": "PartFeatureOperationEnum",
+          "name": "Operation"
+        }
+      ],
+      "summary": "Method that creates a LoftDefinition object that defines the input definition for a loft feature."
+    }
+  ]
+}

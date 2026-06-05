@@ -1,0 +1,48 @@
+{
+  "name": "BoundaryPatchLoops",
+  "kind": "interface",
+  "file": "BoundaryPatchLoops.cs",
+  "summary": "The BoundaryPatchLoops object is used to define the boundary loops for a boundary patch feature.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "BoundaryPatchLoop",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that specifies the number of BoundaryPatchLoop objects in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "BoundaryPatchLoop",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "BoundaryPath"
+        }
+      ],
+      "summary": "Method that creates a new BoundaryPatchLoop object using the specified boundary path."
+    }
+  ]
+}

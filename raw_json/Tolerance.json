@@ -1,0 +1,243 @@
+{
+  "name": "Tolerance",
+  "kind": "interface",
+  "file": "Tolerance.cs",
+  "summary": "The Tolerance object represents information about tolerance.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "ToleranceType",
+      "return_type": "ToleranceTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns a constant specifying the tolerance type."
+    },
+    {
+      "kind": "property",
+      "name": "Upper",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns a constant specifying the upper variation from the nominal value in database units."
+    },
+    {
+      "kind": "property",
+      "name": "Lower",
+      "return_type": "double",
+      "is_readonly": true,
+      "summary": "Property that returns the lower variation from the nominal value in database units."
+    },
+    {
+      "kind": "property",
+      "name": "HoleTolerance",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns a string specifying the hole tolerance."
+    },
+    {
+      "kind": "property",
+      "name": "ShaftTolerance",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the shaft tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetToDefault",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that sets the tolerance to the default value."
+    },
+    {
+      "kind": "method",
+      "name": "SetToDeviation",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UpperTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LowerTolerance"
+        }
+      ],
+      "summary": "Method that sets the type of this tolerance to be a deviation tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetToFits",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ToleranceTypeEnum",
+          "name": "FitsToleranceType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "HoleTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "ShaftTolerance"
+        }
+      ],
+      "summary": "Method that sets the type of this tolerance to be a fits tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "_SetToLimits",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UpperTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LowerTolerance"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetToLimits",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ToleranceTypeEnum",
+          "name": "LimitsToleranceType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "UpperTolerance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "LowerTolerance"
+        }
+      ],
+      "summary": "Method that sets the type of this tolerance to be a limits tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetToMinMax",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ToleranceTypeEnum",
+          "name": "MinMaxToleranceType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "DeviationValue"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetToShowFits",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "ToleranceTypeEnum",
+          "name": "FitsToleranceType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "HoleOrShaftTolerance"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetToSymmetric",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Tolerance"
+        }
+      ],
+      "summary": "Method that sets the type of this tolerance to be a symmetric tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetToMin",
+      "return_type": "void",
+      "params": [],
+      "summary": "Sets the type of this tolerance to be a MIN type of tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetToMax",
+      "return_type": "void",
+      "params": [],
+      "summary": "Sets the type of this tolerance to be a MAX type of tolerance."
+    },
+    {
+      "kind": "method",
+      "name": "SetToBasic",
+      "return_type": "void",
+      "params": [],
+      "summary": "Sets the type of this tolerance to be a basic type of tolerance (only valid for drawing dimensions)."
+    },
+    {
+      "kind": "method",
+      "name": "SetToReference",
+      "return_type": "void",
+      "params": [],
+      "summary": "Sets the type of this tolerance to be a reference type of tolerance (only valid for drawing dimensions)."
+    }
+  ]
+}

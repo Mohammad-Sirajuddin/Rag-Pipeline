@@ -1,0 +1,100 @@
+{
+  "name": "ChamferDefinition",
+  "kind": "interface",
+  "file": "ChamferDefinition.cs",
+  "summary": "The ChamferDefinition object is the base class that defines the variables for chamfer features",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent ChamferFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "DefinitionType",
+      "return_type": "ChamferDefinitionTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the definition object used to hold data for chamfer feature."
+    },
+    {
+      "kind": "property",
+      "name": "ChamferedEdges",
+      "return_type": "EdgeCollection",
+      "is_readonly": false,
+      "summary": "Gets the collection of edges that are chamfered by this feature."
+    },
+    {
+      "kind": "property",
+      "name": "AutomaticEdgeChain",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Gets whether or not to use all tangentially connected edges."
+    },
+    {
+      "kind": "property",
+      "name": "PreserveAllFeatures",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets whether or not to preserve all features."
+    },
+    {
+      "kind": "property",
+      "name": "CornerSetback",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether a setback is to be applied to the chamfer feature."
+    },
+    {
+      "kind": "property",
+      "name": "Face",
+      "return_type": "Face",
+      "is_readonly": true,
+      "summary": "Returns the face used to define the chamfer feature created using a distance and an angle or two distances."
+    },
+    {
+      "kind": "property",
+      "name": "Distance",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Returns the parameter that controls the distance used for the chamfer feature. This is applicable when the DefinitionType is kDistance."
+    },
+    {
+      "kind": "property",
+      "name": "Angle",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Returns the parameter that controls the angle used for the chamfer feature. This is applicable when the DefinitionType is kDistanceAndAngle."
+    },
+    {
+      "kind": "property",
+      "name": "DistanceOne",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Returns the parameter that controls the first distance used for the chamfer feature. This is applicable when the DefinitionType is kTwoDistances."
+    },
+    {
+      "kind": "property",
+      "name": "DistanceTwo",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Returns the parameter that controls the second distance used for the chamfer feature. This is applicable when the DefinitionType is kTwoDistances."
+    },
+    {
+      "kind": "property",
+      "name": "PartialChamferEdges",
+      "return_type": "PartialChamferEdges",
+      "is_readonly": false,
+      "summary": "Gets and sets the PartialChamferEdges collection object which defines the partially chamfered edges info."
+    },
+    {
+      "kind": "method",
+      "name": "CreatePartialChamferEdges",
+      "return_type": "PartialChamferEdges",
+      "params": [],
+      "summary": "Create a new transient PartialChamferEdges collection object which can be used to define the partially chamfered edges info."
+    }
+  ]
+}

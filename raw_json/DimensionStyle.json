@@ -1,0 +1,939 @@
+{
+  "name": "DimensionStyle",
+  "kind": "interface",
+  "file": "DimensionStyle.cs",
+  "summary": "The DimensionStyle object represents a dimension style in a drawing.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Parent",
+      "return_type": "DrawingStylesManager",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of the Style."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique."
+    },
+    {
+      "kind": "property",
+      "name": "InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates if this style is in use."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the Style/Layer/UnfoldMethod."
+    },
+    {
+      "kind": "property",
+      "name": "StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": "Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited."
+    },
+    {
+      "kind": "method",
+      "name": "SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated."
+    },
+    {
+      "kind": "method",
+      "name": "UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that updates this style from the global repository."
+    },
+    {
+      "kind": "property",
+      "name": "UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that gets the up-to-date status of the style against the global repository."
+    },
+    {
+      "kind": "method",
+      "name": "ConvertToLocal",
+      "return_type": "Style",
+      "params": [],
+      "summary": "Method that creates a local cached copy of a global style and returns the local style."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Style",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": "Method that creates a new local Style object. The newly created style is returned."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "StyleType",
+      "return_type": "StyleTypeEnum",
+      "is_readonly": true,
+      "summary": "Gets the type of the style."
+    },
+    {
+      "kind": "property",
+      "name": "Comments",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets comments associated with the style."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateDecimalMarkerType",
+      "return_type": "DecimalMarkerTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the character to use as a decimal marker for alternate dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateDisplayUnitType",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display units for alternate dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateLeadingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the leading zeroes for alternate dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateLinearPrecision",
+      "return_type": "LinearPrecisionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the precision for linear alternate dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateLinearUnits",
+      "return_type": "UnitsTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the units of length measure used for alternate dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateStyleFormat",
+      "return_type": "DimensionStyleFormatEnum",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AlternateTrailingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the trailing zeroes for alternate dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateUnitsDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AngularPrecision",
+      "return_type": "AngularPrecisionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the precision for angular dimensions in the drawing."
+    },
+    {
+      "kind": "method",
+      "name": "_Copy",
+      "return_type": "DimensionStyle",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "Name"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DecimalMarkerType",
+      "return_type": "DecimalMarkerTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the character to use as a decimal marker for dimensions."
+    },
+    {
+      "kind": "method",
+      "name": "_Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "DisplayUnitType",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display units for dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "_InUse",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "LeadingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the leading zeroes for dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "LinearPrecision",
+      "return_type": "LinearPrecisionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the precision value for linear dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "LinearUnits",
+      "return_type": "UnitsTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the units of length measure used for dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "_StyleLocation",
+      "return_type": "StyleLocationEnum",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_ConvertToLocal",
+      "return_type": "DimensionStyle",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Prefix",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the dimension prefix."
+    },
+    {
+      "kind": "property",
+      "name": "PrefixAndSuffixOrder",
+      "return_type": "PrefixAndSuffixOrderEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the location of prefix and suffix."
+    },
+    {
+      "kind": "property",
+      "name": "Suffix",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets and sets the dimension suffix."
+    },
+    {
+      "kind": "property",
+      "name": "TextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for the dimension style."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "Tolerance",
+      "is_readonly": true,
+      "summary": "Property that returns the Tolerance object. The Tolerance object contains methods and properties to query and modify tolerance types and values."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceAlternateUnitPrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of decimal places visible to the right of the decimal marker in tolerance text for alternate dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "_ToleranceAngularPrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceFontSize",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the size of the font used for tolerances."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceLeadingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the leading zeroes for tolerances."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceLinearPrecision",
+      "return_type": "int",
+      "is_readonly": false,
+      "summary": "Gets and sets the number of decimal places visible to the right of the decimal marker in tolerance text for linear dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceTextStyle",
+      "return_type": "TextStyle",
+      "is_readonly": false,
+      "summary": "Gets and sets the text style used for tolerance."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceTrailingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the trailing zeroes for tolerances."
+    },
+    {
+      "kind": "property",
+      "name": "TrailingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the trailing zeroes for dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "_InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_SaveToGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "_UpdateFromGlobal",
+      "return_type": "void",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "_UpToDate",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceAngularPrecision",
+      "return_type": "AngularPrecisionEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the precision of the tolerance text for angular dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "LeaderStyle",
+      "return_type": "LeaderStyle",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the leader style used for the dimension style."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayFormat",
+      "return_type": "DisplayFormatEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the display format for all non-angular dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "FractionalTextScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the size of the stacked text relative to the default text size. The valid range of values is 0.25 to 1.25."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateDisplayFormat",
+      "return_type": "DisplayFormatEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the alternate units display format for all non-angular dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateFractionalTextScale",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the size of the stacked text relative to the default text size when using alternate units. The valid range of values is 0.25 to 1.25."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadHeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the height of the arrowhead relative to the associated line."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadSize",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the size of the arrowhead."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the arrowhead style to use."
+    },
+    {
+      "kind": "property",
+      "name": "Color",
+      "return_type": "Color",
+      "is_readonly": false,
+      "summary": "Gets and sets the color for the style."
+    },
+    {
+      "kind": "property",
+      "name": "Extension",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the distance the extension line is drawn past the dimension line."
+    },
+    {
+      "kind": "property",
+      "name": "Gap",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the distance between the dimension text and the dimension lines."
+    },
+    {
+      "kind": "method",
+      "name": "GetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "string",
+          "name": "LineTypeDescription"
+        }
+      ],
+      "summary": "Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType."
+    },
+    {
+      "kind": "method",
+      "name": "SetCustomLineType",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FullFileName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "LineTypeName"
+        },
+        {
+          "type": "bool",
+          "name": "ReplaceExisting"
+        }
+      ],
+      "summary": "Method that sets a custom line type to the style from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType."
+    },
+    {
+      "kind": "property",
+      "name": "LineType",
+      "return_type": "LineTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the line type override for the style."
+    },
+    {
+      "kind": "property",
+      "name": "LineWeight",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the line weight override for the style."
+    },
+    {
+      "kind": "property",
+      "name": "OriginOffset",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the distance from an edge or point to the endpoint of the extension line."
+    },
+    {
+      "kind": "property",
+      "name": "PartOffset",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the distance from the referenced part edge to a parallel dimension line."
+    },
+    {
+      "kind": "property",
+      "name": "ShowBreakSymbol",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display break symbols for dimensions on a broken view."
+    },
+    {
+      "kind": "property",
+      "name": "ShowDimensionLine",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the dimension line when arrowheads are outside the dimension extension lines."
+    },
+    {
+      "kind": "property",
+      "name": "Spacing",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Gets and sets the distance between the parallel dimension lines."
+    },
+    {
+      "kind": "property",
+      "name": "ArrowheadTypeForChainDimensions",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the internal arrowhead styles to use for chain dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "AlternateIncludedZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the included zeroes for alternate dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "IncludedZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the included zeroes for dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceAlternateIncludedZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the included zeroes for tolerances in alternate units."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceAlternateLeadingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the leading zeroes for tolerances in alternate units."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceAlternateTrailingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the trailing zeroes for tolerances in alternate units."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceIncludedZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the included zeroes for tolerances."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateDimensionOriginArrowheadType",
+      "return_type": "ArrowheadTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the arrowhead type for the origin member of ordinate dimension sets."
+    },
+    {
+      "kind": "property",
+      "name": "AngularFormatIsDecimalDegrees",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display angular dimension values as decimal degrees or degrees-minutes-seconds."
+    },
+    {
+      "kind": "property",
+      "name": "AngularLeadingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the leading zeroes for angular dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "AngularTrailingZeroDisplay",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to display the trailing zeroes for angular dimensions in the drawing."
+    },
+    {
+      "kind": "property",
+      "name": "AlignedDimensionTextOrientation",
+      "return_type": "DimensionTextOrientationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the orientation of the text in an aligned dimension."
+    },
+    {
+      "kind": "property",
+      "name": "AngularArrowsInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets inside or outside placement of arrows for Angular dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "AngularHideExtensionLineOne",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the first extension line of an angular dimension is hidden."
+    },
+    {
+      "kind": "property",
+      "name": "AngularHideExtensionLineTwo",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the second extension line of an angular dimension is hidden."
+    },
+    {
+      "kind": "property",
+      "name": "AngularTextModifier",
+      "return_type": "DimensionTextModifierEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the optional modifier that controls the controls the position of text in an angular dimension."
+    },
+    {
+      "kind": "property",
+      "name": "AngularTextOrientation",
+      "return_type": "DimensionTextOrientationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the orientation of angular dimension text."
+    },
+    {
+      "kind": "property",
+      "name": "BasicDimensionPrefixSuffixInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the prefix and suffix are inside or outside the basic dimension box."
+    },
+    {
+      "kind": "property",
+      "name": "BendNoteDualFormat",
+      "return_type": "DimensionStyleFormatEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the arrangement of the alternate dimension display for bend notes."
+    },
+    {
+      "kind": "property",
+      "name": "ChamferNoteDualFormat",
+      "return_type": "DimensionStyleFormatEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the arrangement of the alternate dimension display for chamfer notes."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterArrowsInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets inside or outside placement of arrows for diameter dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterDualDimensionLine",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if single or dual diameter dimension lines should be displayed."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterExternalTextOrientation",
+      "return_type": "DimensionTextOrientationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the orientation of text in a diameter dimension when the text is external using a leader line."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterInternalTextOrientation",
+      "return_type": "DimensionTextOrientationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the orientation of text in a diameter dimension when the text is within a dimension line."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterLeaderFromCenter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the leader line of a diameter dimension extends to the center or not."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterMultiLineTextOrientation",
+      "return_type": "MultiLineDimensionTextEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the position of multiple lines of text relative to the landing line in a diameter dimension.&amp;nbsp;Valid values are kFirstLineCenteredOnLandingLine, kAllAboveLandingLine, kAllAboveLandingLineWithUnderline, kFirstLineAboveLandingLine, and kJISAlignment."
+    },
+    {
+      "kind": "property",
+      "name": "DiameterShowDiameterSymbol",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the diameter symbol should be shown in a diameter dimension."
+    },
+    {
+      "kind": "property",
+      "name": "AngularUseQuadrant",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to use a quadrant or ignore the quadrant angular dimension text."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionDualFormat",
+      "return_type": "DimensionStyleFormatEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the arrangement of the alternate dimension display for dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "LinearMultiLineTextOrientation",
+      "return_type": "MultiLineDimensionTextEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the position of multiple lines of text relative to the landing line in a linear dimension.&amp;nbsp;Valid values are kAllAboveLandingLine and kFirstLineAboveLandingLine."
+    },
+    {
+      "kind": "property",
+      "name": "HoleNoteDualFormat",
+      "return_type": "DimensionStyleFormatEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the arrangement of the alternate dimension display for hole notes."
+    },
+    {
+      "kind": "property",
+      "name": "HorizontalDimensionTextOrientation",
+      "return_type": "DimensionTextOrientationEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the orientation of the text in a horizontal dimension.&amp;nbsp;Valid values are kParallelDimensionText and kInlineHorizontalText."
+    },
+    {
+      "kind": "property",
+      "name": "LinearArrowsInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets inside or outside placement of arrows for linear dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "LinearHideExtensionLineOne",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the first extension line of a linear dimension is hidden."
+    },
+    {
+      "kind": "property",
+      "name": "LinearHideExtensionLineTwo",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the second extension line of a linear dimension is hidden."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateAlignment",
+      "return_type": "OrdinateDimensionAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the type of alignment to use for ordinate dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateHideOriginIndicator",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the origin indicator is to be hidden or not."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateJoggingAllowed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if jogged leaders for ordinate dimensions is allowed or not."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinatePositiveBothDirections",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if positive values should be shown in both directions or not for an ordinate dimension."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateShowDirection",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the direction arrow should be shown or not for ordinate dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "OrdinateUseOriginIndicator",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the origin indicator is to be used or not."
+    },
+    {
+      "kind": "property",
+      "name": "PunchNoteDualFormat",
+      "return_type": "DimensionStyleFormatEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the arrangement of the alternate dimension display for punch notes."
+    },
+    {
+      "kind": "property",
+      "name": "RadialArrowsInside",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets inside or outside placement of arrows for radial dimensions."
+    },
+    {
+      "kind": "property",
+      "name": "RadialJoggedLeader",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the leader line of a radial dimension is jogged or not."
+    },
+    {
+      "kind": "property",
+      "name": "RadialLeaderFromCenter",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets if the leader line of a radial dimension extends from the center or not."
+    },
+    {
+      "kind": "property",
+      "name": "RadialMultiLineTextOrientation",
+      "return_type": "MultiLineDimensionTextEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of multiple lines of text relative to the landing line in a radial dimension."
+    },
+    {
+      "kind": "property",
+      "name": "RadialTextOrientation",
+      "return_type": "DimensionTextOrientationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the orientation of text in a radial dimension."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceJustification",
+      "return_type": "VerticalTextAlignmentEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the vertical justification of dimension tolerance text."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceShowMinuteSecond",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether to show angles using fractional degrees or minutes and seconds."
+    },
+    {
+      "kind": "property",
+      "name": "ToleranceZeroToleranceDisplay",
+      "return_type": "DimensionZeroToleranceDisplayEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets how to display zero tolerances."
+    },
+    {
+      "kind": "property",
+      "name": "VerticalDimensionTextOrientation",
+      "return_type": "DimensionTextOrientationEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the orientation of the text in a vertical dimension."
+    }
+  ]
+}

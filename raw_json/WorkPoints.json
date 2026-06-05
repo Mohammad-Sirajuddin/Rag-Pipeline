@@ -1,0 +1,263 @@
+{
+  "name": "WorkPoints",
+  "kind": "interface",
+  "file": "WorkPoints.cs",
+  "summary": "Provides access to all of the &lt;link Inventor::WorkPoint, WorkPoint&gt; objects in the parent document and provides methods to create new work points.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "WorkPoint",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "AddByThreePlanes",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane2"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Plane3"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work point at the intersection of the three input planes. If the three input planes don't intersect an error will occur. This method is not currently supported when creating a work point within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByTwoLines",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line1"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Line2"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work point at the intersection of the two input lines. If the lines don't intersect an error will occur. This method is not currently supported when creating a work point within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByCurveAndEntity",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Curve"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entity"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProximityPoint"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work point at the intersection of the input curve and entity. This method is not currently supported when creating a work point within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByPoint",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Point"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work point at the input point. This method is not currently supported when creating a work point within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddByMidPoint",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "Edge"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work point at the midpoint of the input edge. This method is not currently supported when creating a work point within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddFixed",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "Point"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work point at the position specified by the input point. When used to create a work point within an assembly the resulting work point will return an AssemblyWorkPointDef definition."
+    },
+    {
+      "kind": "method",
+      "name": "AddByTorusCenterPoint",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work point at the center of the torus specified by the input face. This method is not currently supported when creating a work point within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddBySphereCenterPoint",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Face",
+          "name": "Face"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Creates a new work point at the center of the sphere specified by the input face. This method is not currently supported when creating a work point within an assembly."
+    },
+    {
+      "kind": "method",
+      "name": "AddAtCentroid",
+      "return_type": "WorkPoint",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Entities"
+        },
+        {
+          "type": "bool",
+          "name": "Construction"
+        }
+      ],
+      "summary": "Method that creates a new work point at the centroid of the input entities. This method is not currently supported when creating a work point within an assembly."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "FromToWidthExtent",
+  "kind": "interface",
+  "file": "FromToWidthExtent.cs",
+  "summary": "The FromToWidthExtent is used by sheet metal features when the width of the feature is defined from one entity to another entity.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the parent PartFeature of the definition."
+    },
+    {
+      "kind": "property",
+      "name": "Edge",
+      "return_type": "Edge",
+      "is_readonly": true,
+      "summary": "Property that gets the Edge object that the width is defined relative to."
+    },
+    {
+      "kind": "property",
+      "name": "FromEntity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that gets and set the entity that defines the 'from' extents of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "ToEntity",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that gets and set the entity that defines the 'to' extents of the feature."
+    }
+  ]
+}

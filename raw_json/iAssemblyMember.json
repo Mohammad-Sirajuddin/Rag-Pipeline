@@ -1,0 +1,67 @@
+{
+  "name": "iAssemblyMember",
+  "kind": "interface",
+  "file": "iAssemblyMember.cs",
+  "summary": "The iAssemblyMember object provides access to a member of an iAssembly.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent AssemblyComponentDefinition of the member."
+    },
+    {
+      "kind": "method",
+      "name": "BreakLinkToFactory",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the link to the parent factory and converts the iAssembly member to a regular assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ParentFactory",
+      "return_type": "iAssemblyFactory",
+      "is_readonly": true,
+      "summary": "Property that returns the iAssembly factory that created this iAssemblyMember."
+    },
+    {
+      "kind": "property",
+      "name": "ReferencedDocumentDescriptor",
+      "return_type": "DocumentDescriptor",
+      "is_readonly": true,
+      "summary": "Property that returns the descriptor of the iAssembly factory document."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Row",
+      "return_type": "iAssemblyTableRow",
+      "is_readonly": true,
+      "summary": "Property that returns the row in the iAssembly table that this iAssemblyMember represents."
+    },
+    {
+      "kind": "method",
+      "name": "SetRowName",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "RowName"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

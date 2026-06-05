@@ -1,0 +1,328 @@
+{
+  "type_name": "WorkPoints",
+  "kind": "interface",
+  "summary": "Provides access to all of the &lt;link Inventor::WorkPoint, WorkPoint&gt; objects in the parent document and provides methods to create new work points.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "castable_to": [],
+  "element_type": "WorkPoint",
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->PartDocument",
+    "ComponentDefinition->PartComponentDefinition",
+    "WorkPoints->WorkPoints"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "WorkPoints::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface WorkPoints. Provides access to all of the &lt;link Inventor::WorkPoint, WorkPoint&gt; objects in the parent document and provides methods to create new work points. Inherits: IEnumerable. Properties: Count, Parent. Methods: GetEnumerator, AddByThreePlanes, AddByTwoLines, AddByCurveAndEntity, AddByPoint, AddByMidPoint, AddFixed, AddByTorusCenterPoint, AddBySphereCenterPoint, AddAtCentroid. Collection of WorkPoint (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::Count",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Count on WorkPoints. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "Count",
+        "member_kind": "property",
+        "return_type": "int",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "WorkPoints.Count: int [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.Count",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.Count",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::Item",
+      "chunk_type": "member",
+      "text_for_embedding": "Item indexer on WorkPoints. Returns WorkPoint by index.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "Item",
+        "member_kind": "indexer",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "WorkPoints.Item: WorkPoint [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints[index]",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints[index]",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on WorkPoints. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "ComponentDefinition",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "WorkPoints.Parent: ComponentDefinition [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.Parent",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.Parent",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::GetEnumerator",
+      "chunk_type": "member",
+      "text_for_embedding": "Method GetEnumerator on WorkPoints. Returns IEnumerator. Parameters: no parameters.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "GetEnumerator",
+        "member_kind": "method",
+        "return_type": "IEnumerator",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.GetEnumerator(): IEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.GetEnumerator",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.GetEnumerator",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "False",
+        "param_count": "0"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddByThreePlanes",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddByThreePlanes on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, [MarshalAs(UnmanagedType.IDispatch), object Plane3, bool Construction. Method that creates a new work point at the intersection of the three input planes. If the three input planes don't intersect an error will occur. This method is not currently supported when creating a work point within an assembly.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddByThreePlanes",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddByThreePlanes([MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, [MarshalAs(UnmanagedType.IDispatch), object Plane3, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByThreePlanes",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByThreePlanes",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "7"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddByTwoLines",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddByTwoLines on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line1, [MarshalAs(UnmanagedType.IDispatch), object Line2, bool Construction. Method that creates a new work point at the intersection of the two input lines. If the lines don't intersect an error will occur. This method is not currently supported when creating a work point within an assembly.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddByTwoLines",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddByTwoLines([MarshalAs(UnmanagedType.IDispatch), object Line1, [MarshalAs(UnmanagedType.IDispatch), object Line2, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByTwoLines",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByTwoLines",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "5"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddByCurveAndEntity",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddByCurveAndEntity on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Curve, [MarshalAs(UnmanagedType.IDispatch), object Entity, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint, bool Construction. Method that creates a new work point at the intersection of the input curve and entity. This method is not currently supported when creating a work point within an assembly.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddByCurveAndEntity",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddByCurveAndEntity([MarshalAs(UnmanagedType.IDispatch), object Curve, [MarshalAs(UnmanagedType.IDispatch), object Entity, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByCurveAndEntity",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByCurveAndEntity",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "8"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddByPoint",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddByPoint on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Point, bool Construction. Method that creates a new work point at the input point. This method is not currently supported when creating a work point within an assembly.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddByPoint",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddByPoint([MarshalAs(UnmanagedType.IDispatch), object Point, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByPoint",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByPoint",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddByMidPoint",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddByMidPoint on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.Interface), Edge Edge, bool Construction. Method that creates a new work point at the midpoint of the input edge. This method is not currently supported when creating a work point within an assembly.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddByMidPoint",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddByMidPoint([MarshalAs(UnmanagedType.Interface), Edge Edge, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByMidPoint",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByMidPoint",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddFixed",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddFixed on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.Interface), Point Point, bool Construction. Method that creates a new work point at the position specified by the input point. When used to create a work point within an assembly the resulting work point will return an AssemblyWorkPointDef definition.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddFixed",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddFixed([MarshalAs(UnmanagedType.Interface), Point Point, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddFixed",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddFixed",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddByTorusCenterPoint",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddByTorusCenterPoint on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.Interface), Face Face, bool Construction. Method that creates a new work point at the center of the torus specified by the input face. This method is not currently supported when creating a work point within an assembly.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddByTorusCenterPoint",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddByTorusCenterPoint([MarshalAs(UnmanagedType.Interface), Face Face, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByTorusCenterPoint",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddByTorusCenterPoint",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddBySphereCenterPoint",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddBySphereCenterPoint on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.Interface), Face Face, bool Construction. Creates a new work point at the center of the sphere specified by the input face. This method is not currently supported when creating a work point within an assembly.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddBySphereCenterPoint",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddBySphereCenterPoint([MarshalAs(UnmanagedType.Interface), Face Face, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddBySphereCenterPoint",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddBySphereCenterPoint",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPoints::AddAtCentroid",
+      "chunk_type": "member",
+      "text_for_embedding": "Method AddAtCentroid on WorkPoints. Returns WorkPoint. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Entities, bool Construction. Method that creates a new work point at the centroid of the input entities. This method is not currently supported when creating a work point within an assembly.",
+      "metadata": {
+        "type_name": "WorkPoints",
+        "member_name": "AddAtCentroid",
+        "member_kind": "method",
+        "return_type": "WorkPoint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPoints.AddAtCentroid([MarshalAs(UnmanagedType.IDispatch), object Entities, bool Construction): WorkPoint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddAtCentroid",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints.AddAtCentroid",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "CommandBarBase",
+  "kind": "interface",
+  "file": "CommandBarBase.cs",
+  "summary": "Use F1 key to display help topic.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Controls",
+      "return_type": "CommandBarControls",
+      "is_readonly": true,
+      "summary": "Returns Controls collection."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets/Sets Display Name."
+    },
+    {
+      "kind": "property",
+      "name": "InternalName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Gets/Sets Name of Command Bar."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "CommandBarBase",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "DisplayName"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "InternalName"
+        }
+      ],
+      "summary": "Makes a copy of this command bar base object."
+    },
+    {
+      "kind": "method",
+      "name": "_Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "InternalName"
+        }
+      ],
+      "summary": ""
+    }
+  ]
+}

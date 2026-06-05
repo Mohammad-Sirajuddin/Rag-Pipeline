@@ -1,0 +1,155 @@
+{
+  "name": "ProjectToSurfaceCurve",
+  "kind": "interface",
+  "file": "ProjectToSurfaceCurve.cs",
+  "summary": "ProjectToSurfaceCurve Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Gets the Attribute Sets collection on this object."
+    },
+    {
+      "kind": "method",
+      "name": "BreakLink",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that breaks the link between the project to surface curve and the model. This breaks the associativity to the model, allowing you to edit the individual sketch entities."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the project to surface curve. This will delete all of the related sketch entities."
+    },
+    {
+      "kind": "method",
+      "name": "Edit",
+      "return_type": "ProjectToSurfaceCurve",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Faces"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Curves"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProjectionType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ProjectDirection"
+        }
+      ],
+      "summary": "Method that edits all of the inputs used to compute the project to surface curve. This method is more efficient than setting each of the individual properties since this will result in a single compute rather than computing after each property edit."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the surfaces to project sketch curves to. The collection can contain Face and WorkPlane objects."
+    },
+    {
+      "kind": "property",
+      "name": "Curves",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the sketch curves to project. Valid objects are 2D&amp;3D sketch entities."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectionType",
+      "return_type": "ProjectCurveToSurfaceTypeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the projection type for project to surface curve. Set this from other value to kProjectAlongVectorType will fail, the Edit function can be used to change the ProjectionType and ProjectDirection."
+    },
+    {
+      "kind": "property",
+      "name": "ProjectDirection",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the project direction. The direction is bidirectional. If the ProjectionType is not kProjectAlongVectorType setting this property will fail. If the ProjectionType is kProjectAlongVectorType, set this to Nothing to use the norma."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Property that gets and sets name of the project to surface curve. When setting this property, the name must be unique with respect to all other project to surface curves in the document. If the name is not unique an error will occur."
+    },
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "property",
+      "name": "SketchEntities",
+      "return_type": "SketchEntities3DEnumerator",
+      "is_readonly": true,
+      "summary": "Read-only property that returns a collection of sketch entities that belong to the project to surface curve. The sketch entities returned by this property cannot be edited or deleted because they are associated with the project to surface curve in the model. T."
+    }
+  ]
+}

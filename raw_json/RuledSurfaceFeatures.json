@@ -1,0 +1,95 @@
+{
+  "name": "RuledSurfaceFeatures",
+  "kind": "interface",
+  "file": "RuledSurfaceFeatures.cs",
+  "summary": "Part RuledSurfaceFeatures Collection Object.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "RuledSurfaceFeature",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "RuledSurfaceDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a new RuledSurfaceFeature Object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "RuledSurfaceDefinition",
+      "params": [
+        {
+          "type": "RuledSurfaceTypeEnum",
+          "name": "RuledSurfaceType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.IDispatch)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "GeneratrixCurves"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Distance"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Vector"
+        }
+      ],
+      "summary": "Method that creates a new RuledSurfaceDefinition Object."
+    },
+    {
+      "kind": "method",
+      "name": "CreateRuledSurfaceEdgeFacePairs",
+      "return_type": "RuledSurfaceEdgeFacePairs",
+      "params": [],
+      "summary": "Method that creates a new RuledSurfaceEdgeFacePairs object."
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Gets the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "RuledSurfaceFeature",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    }
+  ]
+}

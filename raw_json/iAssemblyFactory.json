@@ -1,0 +1,131 @@
+{
+  "name": "iAssemblyFactory",
+  "kind": "interface",
+  "file": "iAssemblyFactory.cs",
+  "summary": "The iAssemblyFactory object provides access to the iAssembly table and provides methods to create iAssembly members.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent AssemblyComponentDefinition of the factory."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that converts the iAssembly factory to a regular assembly. When an iAssembly factory is converted to a regular assembly, all of the iAssembly members created from the factory become sick."
+    },
+    {
+      "kind": "property",
+      "name": "DefaultRow",
+      "return_type": "iAssemblyTableRow",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the default row for this iAssemblyFactory."
+    },
+    {
+      "kind": "property",
+      "name": "TableColumns",
+      "return_type": "iAssemblyTableColumns",
+      "is_readonly": true,
+      "summary": "Property that returns the iAssemblyTableColumns collection object."
+    },
+    {
+      "kind": "property",
+      "name": "TableRows",
+      "return_type": "iAssemblyTableRows",
+      "is_readonly": true,
+      "summary": "Property that returns the iAssemblyTableRows collection object."
+    },
+    {
+      "kind": "property",
+      "name": "ExcelWorkSheet",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that returns the excel spreadsheet that represents the iAssembly table."
+    },
+    {
+      "kind": "property",
+      "name": "MemberCacheDir",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Property that returns the directory location for the newly created iAssembly members."
+    },
+    {
+      "kind": "property",
+      "name": "MemberEditScope",
+      "return_type": "MemberEditScopeEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether the edits to a member should affect just the active member or all members within the factory."
+    },
+    {
+      "kind": "method",
+      "name": "CreateMember",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Row"
+        }
+      ],
+      "summary": "Method that creates an iAssembly member using the parameter values in a row. The created iAssemblyMember is returned. If the member already exists, the member is updated and the iAssemblyMember object is returned."
+    },
+    {
+      "kind": "property",
+      "name": "FactoryOptions",
+      "return_type": "FactoryOptions",
+      "is_readonly": true,
+      "summary": "Property that gets the options for the factory."
+    },
+    {
+      "kind": "property",
+      "name": "FileNameColumn",
+      "return_type": "iAssemblyTableColumn",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the column to use as the file name column."
+    },
+    {
+      "kind": "method",
+      "name": "Export",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FileName"
+        },
+        {
+          "type": "FileFormatEnum",
+          "name": "FileFormat"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Options"
+        }
+      ],
+      "summary": "Method that exports the iAssemblyFactory to an external file."
+    }
+  ]
+}

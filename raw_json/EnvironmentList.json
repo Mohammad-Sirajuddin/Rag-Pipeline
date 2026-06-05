@@ -1,0 +1,60 @@
+{
+  "name": "EnvironmentList",
+  "kind": "interface",
+  "file": "EnvironmentList.cs",
+  "summary": "The EnvironmentList object defines a list of environments that are displayed to the user in various contexts. For more information, refer to the Environments overviews.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of environments currently in the list."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Environment",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Environment",
+          "name": "Environment"
+        }
+      ],
+      "summary": "Method that adds an Environment object to the list. The method returns an error if a built-in Environment is supplied."
+    },
+    {
+      "kind": "method",
+      "name": "Remove",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "Index"
+        }
+      ],
+      "summary": "Method that removes the specified Environment from the list."
+    }
+  ]
+}

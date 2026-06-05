@@ -1,0 +1,162 @@
+{
+  "name": "Cone",
+  "kind": "interface",
+  "file": "Cone.cs",
+  "summary": "The Cone object. The object is a transient mathematical object and is not displayed graphically.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "method",
+      "name": "GetConeData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "HalfAngle"
+        },
+        {
+          "type": "bool",
+          "name": "IsExpanding"
+        }
+      ],
+      "summary": "Get the data defining this cone."
+    },
+    {
+      "kind": "method",
+      "name": "PutConeData",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "BasePoint"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "double",
+          "name": "AxisVector"
+        },
+        {
+          "type": "double",
+          "name": "Radius"
+        },
+        {
+          "type": "double",
+          "name": "HalfAngle"
+        },
+        {
+          "type": "bool",
+          "name": "IsExpanding"
+        }
+      ],
+      "summary": "Method that sets the data defining this cone."
+    },
+    {
+      "kind": "property",
+      "name": "BasePoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Specifies the base of the cone."
+    },
+    {
+      "kind": "property",
+      "name": "AxisVector",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Specifies the direction of the axis of the cone."
+    },
+    {
+      "kind": "property",
+      "name": "Radius",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the radius of the cone at the base point."
+    },
+    {
+      "kind": "property",
+      "name": "HalfAngle",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the taper angle of the cone. This is the angle measured from the axis to the side of the cone."
+    },
+    {
+      "kind": "property",
+      "name": "IsExpanding",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Indicates whether the taper of the cone is expanding outwards or inwards in the direction of the axis vector. If True and the HalfAngle is positive, then the cone is expanding outward along the axis vector."
+    },
+    {
+      "kind": "property",
+      "name": "Evaluator",
+      "return_type": "SurfaceEvaluator",
+      "is_readonly": true,
+      "summary": "Gets the surface evaluator for this cone."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "Cone",
+      "params": [],
+      "summary": "Creates a copy of this Cone object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original Cone object."
+    }
+  ]
+}

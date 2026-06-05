@@ -1,0 +1,76 @@
+{
+  "name": "Row",
+  "kind": "interface",
+  "file": "Row.cs",
+  "summary": "The Row object represents a single row in this custom table. See the Custom Tables overview for more information.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "CustomTable",
+      "is_readonly": true,
+      "summary": "Property that returns the parent Table."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "Cell",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in the collection."
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Height",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Specifies the height of the row."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this Row object."
+    },
+    {
+      "kind": "method",
+      "name": "Reposition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "int",
+          "name": "TargetIndex"
+        },
+        {
+          "type": "bool",
+          "name": "InsertBefore"
+        }
+      ],
+      "summary": "Method that repositions the row within the table."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the row is visible."
+    }
+  ]
+}

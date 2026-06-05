@@ -1,0 +1,127 @@
+{
+  "name": "ModelHoleThreadNotes",
+  "kind": "interface",
+  "file": "ModelHoleThreadNotes.cs",
+  "summary": "The ModelHoleThreadNotes collection object provides access to all of the hole and thread notes in a part or assembly and provides functionality to create new hole and thread notes.",
+  "inherits": [
+    "IEnumerable"
+  ],
+  "members": [
+    {
+      "kind": "property",
+      "name": "_Application",
+      "return_type": "Inventor.Application",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Count",
+      "return_type": "int",
+      "is_readonly": true,
+      "summary": "Property that returns the number of items in this collection."
+    },
+    {
+      "kind": "indexer",
+      "name": "__indexer__",
+      "return_type": "ModelHoleThreadNote",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetEnumerator",
+      "return_type": "IEnumerator",
+      "params": [],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "Add",
+      "return_type": "ModelHoleThreadNote",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ModelHoleThreadNoteDefinition",
+          "name": "Definition"
+        }
+      ],
+      "summary": "Method that creates a thread or hole note."
+    },
+    {
+      "kind": "method",
+      "name": "CreateDefinition",
+      "return_type": "ModelHoleThreadNoteDefinition",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "GeometryIntent",
+          "name": "Intent"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "AnnotationPlaneDefinition",
+          "name": "AnnotationPlaneDefinition"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Point",
+          "name": "LandingPosition"
+        }
+      ],
+      "summary": "Method that creates a hole or thread note definition.&amp;nbsp;This is a not a hole or thread note but an object that encapsulates all of the information that defines a hole or thread note.&amp;nbsp;You use the methods and properties of this object to define the hole or threa???[??????."
+    },
+    {
+      "kind": "method",
+      "name": "CreateClearanceInfo",
+      "return_type": "HoleClearanceInfo",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FastenerStandard"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FastenerType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.BStr)",
+          "name": ""
+        },
+        {
+          "type": "string",
+          "name": "FastenerSize"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "FastenerFitType"
+        }
+      ],
+      "summary": "Method that creates a new HoleClearanceInfo object that can be used in editing HoleFeature objects."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "name": "FeatureBasedOccurrencePatternProxy",
+  "kind": "interface",
+  "file": "FeatureBasedOccurrencePatternProxy.cs",
+  "summary": "This is an assembly-context proxy object derived from its native definition-context object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "AssemblyComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name for the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets/Sets the Visible property for the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "OccurrencePatternElements",
+      "return_type": "OccurrencePatternElements",
+      "is_readonly": true,
+      "summary": "Property returning an OccurrencePatternElements collection object. The first element within this collection will contain the components that were provided as input for the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "ParentComponents",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the components used as input for the pattern."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the pattern."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "IsPatternElement",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that indicates whether this occurrence pattern is itself an element of a parent pattern. In the case where this occurrence pattern represents a pattern element, this property returns True. The PatternElement property can be used to get that pattern element."
+    },
+    {
+      "kind": "property",
+      "name": "PatternElement",
+      "return_type": "OccurrencePatternElement",
+      "is_readonly": true,
+      "summary": "Property that returns the pattern element this occurrence pattern represents. In the case where this occurrence pattern is not part of a parent pattern this property returns Nothing. The IsPatternElement property can be used to check if this occurrence pattern is part of a parent pattern."
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "OccurrencePatternSuppressionEnum",
+      "is_readonly": true,
+      "summary": "Returns the suppress state of the occurrence pattern."
+    },
+    {
+      "kind": "method",
+      "name": "Suppress",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "SkipDocumentSave"
+        }
+      ],
+      "summary": "Suppress the occurrence pattern."
+    },
+    {
+      "kind": "method",
+      "name": "Unsuppress",
+      "return_type": "void",
+      "params": [],
+      "summary": "Unsuppress the occurrence pattern."
+    },
+    {
+      "kind": "property",
+      "name": "FeaturePattern",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Gets/Sets the feature pattern used as input for this occurrence pattern."
+    },
+    {
+      "kind": "property",
+      "name": "NativeObject",
+      "return_type": "FeatureBasedOccurrencePattern",
+      "is_readonly": true,
+      "summary": "Gets the object in the context of the definition instead of the containing assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ContainingOccurrence",
+      "return_type": "ComponentOccurrence",
+      "is_readonly": true,
+      "summary": "Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence."
+    }
+  ]
+}

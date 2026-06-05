@@ -1,0 +1,412 @@
+{
+  "name": "ThreadFeature",
+  "kind": "interface",
+  "file": "ThreadFeature.cs",
+  "summary": "The ThreadFeature object represents thread modeling features.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "ComponentDefinition",
+      "is_readonly": true,
+      "summary": "Property that returns the parent of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "property",
+      "name": "Name",
+      "return_type": "string",
+      "is_readonly": false,
+      "summary": "Gets/Sets the name of this Part Feature within the scope of this Document."
+    },
+    {
+      "kind": "property",
+      "name": "HealthStatus",
+      "return_type": "HealthStatusEnum",
+      "is_readonly": true,
+      "summary": "Property that returns an enum indicating the current state of the object."
+    },
+    {
+      "kind": "property",
+      "name": "Adaptive",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this feature is adaptive or not."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "RetainConsumedSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentFeaturesAndSketches"
+        },
+        {
+          "type": "bool",
+          "name": "RetainDependentWorkFeatures"
+        }
+      ],
+      "summary": "Method that deletes the feature. The arguments allow control over which dependent objects are also deleted."
+    },
+    {
+      "kind": "property",
+      "name": "RangeBox",
+      "return_type": "Box",
+      "is_readonly": true,
+      "summary": "Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object."
+    },
+    {
+      "kind": "property",
+      "name": "Faces",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns a collection that provides access to all of the faces of the feature. The Faces collection object will return the faces that still currently exist in the part. For example, if a face has been consumed by additional modeling operations it will not be returned."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBody",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "Suppressed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this feature is suppressed or not."
+    },
+    {
+      "kind": "method",
+      "name": "GetRenderStyle",
+      "return_type": "RenderStyle",
+      "params": [
+        {
+          "type": "StyleSourceTypeEnum",
+          "name": "StyleSourceType"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "SetRenderStyle",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "StyleSourceTypeEnum",
+          "name": "StyleSourceType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "RenderStyle"
+        }
+      ],
+      "summary": ""
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "method",
+      "name": "SetEndOfPart",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "bool",
+          "name": "Before"
+        }
+      ],
+      "summary": "Method that repositions the end-of-part marker relative to the object this method is called from."
+    },
+    {
+      "kind": "property",
+      "name": "Participants",
+      "return_type": "ComponentOccurrencesEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns the list of participants for an assembly feature. This list is empty for features in a part."
+    },
+    {
+      "kind": "method",
+      "name": "RemoveParticipant",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ComponentOccurrence",
+          "name": "Occurrence"
+        }
+      ],
+      "summary": "Method that removes the specified participant from the assembly feature. This method fails for features in a part."
+    },
+    {
+      "kind": "property",
+      "name": "Parameters",
+      "return_type": "ParametersEnumerator",
+      "is_readonly": true,
+      "summary": "Property that returns all the parameters associated with the feature."
+    },
+    {
+      "kind": "property",
+      "name": "Shared",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the part feature is shared or not, applies only to surface features."
+    },
+    {
+      "kind": "method",
+      "name": "GetSuppressionCondition",
+      "return_type": "bool",
+      "params": [
+        {
+          "type": "Parameter",
+          "name": "Parameter"
+        },
+        {
+          "type": "ComparisonTypeEnum",
+          "name": "ComparisonType"
+        },
+        {
+          "type": "object",
+          "name": "Expression"
+        }
+      ],
+      "summary": "Method that gets the suppression condition for the feature. The method returns False if no condition has been applied."
+    },
+    {
+      "kind": "method",
+      "name": "SetSuppressionCondition",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Parameter",
+          "name": "Parameter"
+        },
+        {
+          "type": "ComparisonTypeEnum",
+          "name": "ComparisonType"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "Expression"
+        }
+      ],
+      "summary": "Method that sets the suppression condition for the feature."
+    },
+    {
+      "kind": "property",
+      "name": "ConsumeInputs",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether the inputs to this feature should be nested under this feature in the browser."
+    },
+    {
+      "kind": "property",
+      "name": "IsOwnedByFeature",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature."
+    },
+    {
+      "kind": "property",
+      "name": "OwnedBy",
+      "return_type": "PartFeature",
+      "is_readonly": true,
+      "summary": "Property that returns the owning PartFeature object. This property returns Nothing if the IsOwnedByFeature property returns False."
+    },
+    {
+      "kind": "property",
+      "name": "FeatureDimensions",
+      "return_type": "FeatureDimensions",
+      "is_readonly": true,
+      "summary": "Property that returns the FeatureDimensions collection object."
+    },
+    {
+      "kind": "property",
+      "name": "SurfaceBodies",
+      "return_type": "SurfaceBodies",
+      "is_readonly": true,
+      "summary": "Property that returns the bodies that this feature has created or modified."
+    },
+    {
+      "kind": "method",
+      "name": "SetAffectedBodies",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "ObjectCollection",
+          "name": "Bodies"
+        }
+      ],
+      "summary": "Method that sets a collection of SurfaceBody objects affected by this feature."
+    },
+    {
+      "kind": "property",
+      "name": "ExtendedName",
+      "return_type": "string",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the full feature name including any extended information."
+    },
+    {
+      "kind": "property",
+      "name": "Appearance",
+      "return_type": "Asset",
+      "is_readonly": false,
+      "summary": "Gets and sets the current appearance of the feature."
+    },
+    {
+      "kind": "property",
+      "name": "AppearanceSourceType",
+      "return_type": "AppearanceSourceTypeEnum",
+      "is_readonly": false,
+      "summary": "Gets and sets the source of the appearance for the feature."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayInModel",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether the threads are displayed on the part when viewed in any of the 3d environments, i.e. part or assembly."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadedFace",
+      "return_type": "Faces",
+      "is_readonly": true,
+      "summary": "Property that returns the set of that the thread is applied to. Usually this is just the face that was input for application of the thread feature, but in the case where the original face has been cut by subsequent features, the multiple resulting faces will be returned."
+    },
+    {
+      "kind": "property",
+      "name": "StartEdge",
+      "return_type": "Edges",
+      "is_readonly": true,
+      "summary": "Property that returns the thread depth is measured from."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionReversed",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether the direction of the thread is in the default direction or reversed."
+    },
+    {
+      "kind": "property",
+      "name": "FullDepth",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Property that gets and sets whether the threads extend the full length of the cylinder or cone. If True, they extend the full length. If False, the depth is controlled by the value of the ThreadDepth property"
+    },
+    {
+      "kind": "method",
+      "name": "SetThreadDepth",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.Struct)",
+          "name": ""
+        },
+        {
+          "type": "object",
+          "name": "ThreadDepth"
+        },
+        {
+          "type": "[MarshalAs(UnmanagedType.Interface)",
+          "name": ""
+        },
+        {
+          "type": "Edge",
+          "name": "StartEdge"
+        }
+      ],
+      "summary": "Method that sets the thread depth for the thread feature."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadDepth",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter that controls the depth of the thread. Even though the parameter for the thread depth is always created and accessible through this property, it is only used in the case where the FullDepth property is False."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadOffset",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that gets the parameter that controls the offset value of the thread. The offset is the distance along the axis of the cylinder or cone from the start edge to the start of the thread."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadInfoType",
+      "return_type": "ThreadTypeEnum",
+      "is_readonly": true,
+      "summary": "Property that returns a indicating the thread type."
+    },
+    {
+      "kind": "property",
+      "name": "ThreadInfo",
+      "return_type": "ThreadInfo",
+      "is_readonly": false,
+      "summary": "Property that gets and sets the thread information of the feature. This can return either a StandardThreadInfo or TaperedThreadInfo object. The ThreadType property can be used to determine the type before getting the thread info."
+    }
+  ]
+}

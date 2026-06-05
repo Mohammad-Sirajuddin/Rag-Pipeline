@@ -1,0 +1,215 @@
+{
+  "type_name": "DrawingCurveSegment",
+  "kind": "interface",
+  "summary": "The DrawingCurveSegment object represents a single segment of a drawing curve.",
+  "inherits": [],
+  "castable_to": [],
+  "element_type": null,
+  "access_chain": [
+    "Application",
+    "ActiveDocument->_Document",
+    "(cast)->DrawingDocument",
+    "ActiveSheet->Sheet",
+    "DrawingViews->DrawingViews",
+    "[index]->DrawingView",
+    "AuxiliaryOrientationEdge->DrawingCurve",
+    "Segments->DrawingCurveSegments",
+    "[index]->DrawingCurveSegment"
+  ],
+  "chunks": [
+    {
+      "chunk_id": "DrawingCurveSegment::__type__",
+      "chunk_type": "type",
+      "text_for_embedding": "Interface DrawingCurveSegment. The DrawingCurveSegment object represents a single segment of a drawing curve. Properties: Parent, Layer, Visible, HiddenLine, StartPoint, EndPoint, Geometry, GeometryType. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "kind": "interface",
+        "chunk_type": "type"
+      }
+    },
+    {
+      "chunk_id": "DrawingCurveSegment::Parent",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Parent on DrawingCurveSegment. Returns DrawingCurve. Read-only.  Property that returns the parent drawing curve.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "member_name": "Parent",
+        "member_kind": "property",
+        "return_type": "DrawingCurve",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DrawingCurveSegment.Parent: DrawingCurve [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.Parent",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.Parent",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DrawingCurveSegment::Layer",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Layer on DrawingCurveSegment. Returns Layer. Read-write.  Gets and sets the layer associated with this object.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "member_name": "Layer",
+        "member_kind": "property",
+        "return_type": "Layer",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DrawingCurveSegment.Layer: Layer [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.Layer",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.Layer",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "DrawingCurveSegment::Visible",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Visible on DrawingCurveSegment. Returns bool. Read-write.  Gets and sets whether this object is graphically visible.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "member_name": "Visible",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DrawingCurveSegment.Visible: bool [get/set]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.Visible",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.Visible",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "True"
+      }
+    },
+    {
+      "chunk_id": "DrawingCurveSegment::HiddenLine",
+      "chunk_type": "member",
+      "text_for_embedding": "Property HiddenLine on DrawingCurveSegment. Returns bool. Read-only.  Property that returns whether this segment represents the hidden portion of a line. This is only applicable for drawing views with hidden lines and always returns False otherwise.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "member_name": "HiddenLine",
+        "member_kind": "property",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DrawingCurveSegment.HiddenLine: bool [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.HiddenLine",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.HiddenLine",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DrawingCurveSegment::StartPoint",
+      "chunk_type": "member",
+      "text_for_embedding": "Property StartPoint on DrawingCurveSegment. Returns Point2d. Read-only.  Property that returns the start point of the curve segment in sheet space. This property returns Nothing for circular segments.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "member_name": "StartPoint",
+        "member_kind": "property",
+        "return_type": "Point2d",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DrawingCurveSegment.StartPoint: Point2d [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.StartPoint",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.StartPoint",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DrawingCurveSegment::EndPoint",
+      "chunk_type": "member",
+      "text_for_embedding": "Property EndPoint on DrawingCurveSegment. Returns Point2d. Read-only.  Property that returns the end point of the curve segment in sheet space. This property returns Nothing for circular segments.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "member_name": "EndPoint",
+        "member_kind": "property",
+        "return_type": "Point2d",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DrawingCurveSegment.EndPoint: Point2d [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.EndPoint",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.EndPoint",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DrawingCurveSegment::Geometry",
+      "chunk_type": "member",
+      "text_for_embedding": "Property Geometry on DrawingCurveSegment. Returns object. Read-only.  Read-only property that returns a 2d geometry object that represents this drawing curve segment in sheet space.&amp;nbsp;The true drawing curve is 3d geometry and this is a flattened 2d version.&amp;nbsp;As a result the geometry type can be different.&amp;nbsp;For example a 3d circle can flatten to a 2d ellipse or a line if the circle is viewed completely on edge.&amp;nbsp;There isn’t any expected correlation between the parameterization of this curve and the original 3d curve.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "member_name": "Geometry",
+        "member_kind": "property",
+        "return_type": "object",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DrawingCurveSegment.Geometry: object [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.Geometry",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.Geometry",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    },
+    {
+      "chunk_id": "DrawingCurveSegment::GeometryType",
+      "chunk_type": "member",
+      "text_for_embedding": "Property GeometryType on DrawingCurveSegment. Returns Curve2dTypeEnum. Read-only.  Read-only property that returns the type of the geometry object that will be returned by the Geometry property.",
+      "metadata": {
+        "type_name": "DrawingCurveSegment",
+        "member_name": "GeometryType",
+        "member_kind": "property",
+        "return_type": "Curve2dTypeEnum",
+        "chunk_type": "member",
+        "type": "property",
+        "signature": "DrawingCurveSegment.GeometryType: Curve2dTypeEnum [get]",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.GeometryType",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve > Segments->DrawingCurveSegments > [index]->DrawingCurveSegment.GeometryType",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "can_read": "True",
+        "can_write": "False"
+      }
+    }
+  ]
+}

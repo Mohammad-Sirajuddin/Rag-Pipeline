@@ -1,0 +1,44 @@
+{
+  "name": "LoftRail",
+  "kind": "interface",
+  "file": "LoftRail.cs",
+  "summary": "The LoftRail object is used to define a rail in a loft feature.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "HasConditions",
+      "return_type": "bool",
+      "is_readonly": true,
+      "summary": "Property that specifies whether the rail has conditions associated with it."
+    },
+    {
+      "kind": "property",
+      "name": "Condition",
+      "return_type": "LoftConditionEnum",
+      "is_readonly": false,
+      "summary": "Returns an enum indicating the condition of the loft at the rail if the rail has conditions associated with it."
+    },
+    {
+      "kind": "property",
+      "name": "Impact",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the Parameter object that controls the amount of influence the rail has on the shape of the entire loft."
+    },
+    {
+      "kind": "property",
+      "name": "Rail",
+      "return_type": "object",
+      "is_readonly": true,
+      "summary": "Property that gets the rail for the loft feature."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes this loft rail."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "MoldDefinition",
+  "kind": "interface",
+  "file": "MoldDefinition.cs",
+  "summary": "MoldDefinition Object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Core",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the core body of separate result."
+    },
+    {
+      "kind": "property",
+      "name": "Cavity",
+      "return_type": "SurfaceBody",
+      "is_readonly": true,
+      "summary": "Read-only property that returns the cavity body of separate result."
+    },
+    {
+      "kind": "property",
+      "name": "HolePatches",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets or sets the collection of SurfaceBody objects that represent the various hole patch surfaces."
+    },
+    {
+      "kind": "property",
+      "name": "InsertBodies",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets or sets the collection of SurfaceBody objects that represent the various insert solid bodies."
+    },
+    {
+      "kind": "property",
+      "name": "PartBody",
+      "return_type": "SurfaceBody",
+      "is_readonly": false,
+      "summary": "Read-write property that gets or sets the body that represents the part to analyze."
+    },
+    {
+      "kind": "property",
+      "name": "PullDirection",
+      "return_type": "UnitVector",
+      "is_readonly": false,
+      "summary": "Read-write property that gets or sets the vector that defines the pull direction of the mold."
+    },
+    {
+      "kind": "property",
+      "name": "RunoffSurfaces",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets or sets the set of SurfaceBody objects that represent the various run-off surfaces that define the split."
+    },
+    {
+      "kind": "property",
+      "name": "Tolerance",
+      "return_type": "double",
+      "is_readonly": false,
+      "summary": "Read-write property that defines the maximum gap tolerance size for the analysis."
+    },
+    {
+      "kind": "property",
+      "name": "WorkpieceBody",
+      "return_type": "SurfaceBody",
+      "is_readonly": false,
+      "summary": "Read-write property that gets or sets the body that represents the mold blank. This is used to determine the extents of the mold."
+    },
+    {
+      "kind": "method",
+      "name": "Separate",
+      "return_type": "MoldSplitResult",
+      "params": [],
+      "summary": "Method that generates core body and cavity body. API client then may get the newly generated core/cavity body from Core and Cavity property."
+    }
+  ]
+}

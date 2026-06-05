@@ -1,0 +1,107 @@
+{
+  "name": "LineLengthDimConstraint3D",
+  "kind": "interface",
+  "file": "LineLengthDimConstraint3D.cs",
+  "summary": "The LineLengthDimConstraint3D object represents a constraint that controls the length of a 3D sketch line.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "Sketch3D",
+      "is_readonly": true,
+      "summary": "Property that returns the parent sketch of the object."
+    },
+    {
+      "kind": "method",
+      "name": "Delete",
+      "return_type": "void",
+      "params": [],
+      "summary": "Method that deletes the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "AttributeSets",
+      "return_type": "AttributeSets",
+      "is_readonly": true,
+      "summary": "Property that returns the AttributeSets collection object associated with this object."
+    },
+    {
+      "kind": "method",
+      "name": "GetReferenceKey",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "[MarshalAs(UnmanagedType.SafeArray",
+          "name": ""
+        },
+        {
+          "type": "SafeArraySubType",
+          "name": ""
+        },
+        {
+          "type": "In",
+          "name": ""
+        },
+        {
+          "type": "byte",
+          "name": "ReferenceKey"
+        },
+        {
+          "type": "int",
+          "name": "KeyContext"
+        }
+      ],
+      "summary": "Method that generates and returns the reference key for this entity."
+    },
+    {
+      "kind": "property",
+      "name": "Driven",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Gets and sets whether this dimension constraint is driving the geometry or the geometry is defining the value associated with the constraint."
+    },
+    {
+      "kind": "property",
+      "name": "Parameter",
+      "return_type": "Parameter",
+      "is_readonly": true,
+      "summary": "Property that returns the parameter associated with this dimension constraint. If the Driven property of the constraint is True, this will return a ReferenceParameter object. Otherwise it will return a ModelParameter object."
+    },
+    {
+      "kind": "property",
+      "name": "TextPoint",
+      "return_type": "Point",
+      "is_readonly": false,
+      "summary": "Gets and sets the position of the dimension text."
+    },
+    {
+      "kind": "property",
+      "name": "DimensionPlane",
+      "return_type": "Plane",
+      "is_readonly": true,
+      "summary": "Property that returns the transient dimension plane used to place and position the dimension text for this dimension constraint."
+    },
+    {
+      "kind": "property",
+      "name": "Visible",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": ""
+    },
+    {
+      "kind": "property",
+      "name": "AnchorPoints",
+      "return_type": "ObjectCollection",
+      "is_readonly": true,
+      "summary": "Gets the anchor points of dimension."
+    },
+    {
+      "kind": "property",
+      "name": "Line",
+      "return_type": "SketchLine3D",
+      "is_readonly": true,
+      "summary": "Property that returns the 3D sketch line being constrained."
+    }
+  ]
+}

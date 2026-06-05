@@ -1,0 +1,146 @@
+{
+  "name": "PublicationTweakDefinition",
+  "kind": "interface",
+  "file": "PublicationTweakDefinition.cs",
+  "summary": "PublicationTweakDefinition object.",
+  "inherits": [],
+  "members": [
+    {
+      "kind": "property",
+      "name": "Parent",
+      "return_type": "PublicationTweak",
+      "is_readonly": true,
+      "summary": "Gets the parent object from whom this object can logically be reached."
+    },
+    {
+      "kind": "method",
+      "name": "Copy",
+      "return_type": "PublicationTweakDefinition",
+      "params": [],
+      "summary": "Create a copy of this PublicationTweakDefinition object."
+    },
+    {
+      "kind": "method",
+      "name": "GetTimeRange",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "StartTime"
+        },
+        {
+          "type": "double",
+          "name": "EndTime"
+        }
+      ],
+      "summary": "Method that gets start time and end time of the the publication tweak in storyboard."
+    },
+    {
+      "kind": "method",
+      "name": "SetTimeRange",
+      "return_type": "void",
+      "params": [
+        {
+          "type": "double",
+          "name": "StartTime"
+        },
+        {
+          "type": "double",
+          "name": "EndTime"
+        }
+      ],
+      "summary": "Method that sets start time and end time of the the publication tweak in storyboard."
+    },
+    {
+      "kind": "property",
+      "name": "FullTrailOperationMode",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to add or delete the full trail when edit."
+    },
+    {
+      "kind": "property",
+      "name": "TrailOriginsForAdd",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the trail segments to add."
+    },
+    {
+      "kind": "property",
+      "name": "TrailSegmentsForDelete",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the trail segments to delete."
+    },
+    {
+      "kind": "property",
+      "name": "PublicationComponents",
+      "return_type": "ObjectCollection",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the publication components affected by the tweak."
+    },
+    {
+      "kind": "property",
+      "name": "DirectionOrAxis",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the UnitVector to define the translation direction or Line to define the rotation axis of the publication tweak."
+    },
+    {
+      "kind": "property",
+      "name": "RotationAngle",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that provides access to the rotation angle of a publication tweak."
+    },
+    {
+      "kind": "property",
+      "name": "Distance",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that provides access to the translation distance of the publication tweak."
+    },
+    {
+      "kind": "property",
+      "name": "TriadOrigin",
+      "return_type": "GeometryIntent",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the triad origin associated with the component."
+    },
+    {
+      "kind": "property",
+      "name": "TriadXAxisAlignment",
+      "return_type": "object",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the X-axis alignment for triad."
+    },
+    {
+      "kind": "property",
+      "name": "Local",
+      "return_type": "bool",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the triad is in local or world coordinate system."
+    },
+    {
+      "kind": "property",
+      "name": "TweakType",
+      "return_type": "TweakTypeEnum",
+      "is_readonly": true,
+      "summary": "Read-only property that gets the type of this tweak definition."
+    },
+    {
+      "kind": "property",
+      "name": "DisplayTrails",
+      "return_type": "PublicationTweakTrailsDisplayEnum",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets whether to display the trails or not."
+    },
+    {
+      "kind": "property",
+      "name": "Transform",
+      "return_type": "Matrix",
+      "is_readonly": false,
+      "summary": "Read-write property that gets and sets the transform of the publication tweak."
+    }
+  ]
+}
