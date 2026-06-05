@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inventor RAG → Azure AI Search — Migration Notes</title>
+<style>
+  :root{
+    --bg:#0f172a; --panel:#1e293b; --panel2:#172033; --ink:#e2e8f0; --muted:#94a3b8;
+    --accent:#38bdf8; --accent2:#a78bfa; --good:#34d399; --warn:#fbbf24; --bad:#f87171;
+    --border:#334155; --code:#0b1222;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;font-size:16px}
+  .wrap{max-width:980px;margin:0 auto;padding:40px 24px 96px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 6px;color:#fff}
+  h2{font-size:23px;margin:48px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--border);color:#fff}
+  h3{font-size:18px;margin:30px 0 10px;color:var(--accent)}
+  h4{font-size:15px;margin:20px 0 8px;color:var(--accent2);text-transform:uppercase;letter-spacing:.04em}
+  p,li{color:var(--ink)}
+  .sub{color:var(--muted);font-size:15px;margin:0 0 8px}
+  code{background:var(--code);color:#7dd3fc;padding:2px 6px;border-radius:5px;font-size:13.5px;
+    font-family:"SF Mono",Consolas,"Roboto Mono",monospace}
+  pre{background:var(--code);border:1px solid var(--border);border-radius:10px;padding:16px 18px;
+    overflow:auto;font-size:13px;line-height:1.55}
+  pre code{background:none;color:#cbd5e1;padding:0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+  th,td{border:1px solid var(--border);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--panel2);color:#fff;font-weight:600}
+  tr:nth-child(even) td{background:rgba(148,163,184,.05)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin:16px 0}
+  .callout{border-left:4px solid var(--accent);background:var(--panel2);border-radius:0 10px 10px 0;
+    padding:12px 18px;margin:16px 0}
+  .callout.warn{border-left-color:var(--warn)}
+  .callout.good{border-left-color:var(--good)}
+  .callout.bad{border-left-color:var(--bad)}
+  .pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;font-weight:600}
+  .pill.good{background:rgba(52,211,153,.15);color:var(--good)}
+  .pill.bad{background:rgba(248,113,113,.15);color:var(--bad)}
+  .pill.warn{background:rgba(251,191,36,.15);color:var(--warn)}
+  .toc{columns:2;column-gap:40px;font-size:14.5px}
+  .toc a{color:var(--accent);text-decoration:none;display:block;padding:3px 0}
+  .toc a:hover{text-decoration:underline}
+  a{color:var(--accent)}
+  .mono{font-family:"SF Mono",Consolas,monospace;font-size:13px}
+  .flow{font-family:"SF Mono",Consolas,monospace;font-size:12.5px;white-space:pre;background:var(--code);
+    border:1px solid var(--border);border-radius:10px;padding:16px;overflow:auto;color:#cbd5e1}
+  .small{font-size:13px;color:var(--muted)}
+  hr{border:none;border-top:1px solid var(--border);margin:36px 0}
+  .kbd{background:#0b1222;border:1px solid var(--border);border-bottom-width:2px;border-radius:5px;
+    padding:1px 7px;font-size:12.5px;font-family:monospace}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Inventor Interop RAG — ChromaDB → Azure AI Search</h1>
+  <p class="sub">Migration notes, architecture, and tuning reference · index: <code>inventor-api-new-chunks-updated-data</code> · 34,084 documents</p>
+
+  <div class="card">
+    <strong>What this document is.</strong> A complete, self-contained record of the migration: why each
+    decision was made, how the pieces fit, and worked examples with the real numbers measured from the
+    live index. Read top-to-bottom, or jump via the contents below.
+  </div>
+
+  <h2 id="toc">Contents</h2>
+  <div class="toc">
+    <a href="#summary">1. Executive summary</a>
+    <a href="#arch">2. Architecture (what changed / what didn't)</a>
+    <a href="#chunking">3. Chunking strategy &amp; the 34,084 documents</a>
+    <a href="#index">4. The index.json schema</a>
+    <a href="#scoring">5. Scoring profile — what &amp; why</a>
+    <a href="#rrf">6. RRF fusion (with numeric example)</a>
+    <a href="#semantic">7. Semantic ranker (how it works)</a>
+    <a href="#threshold">8. RERANK_THRESHOLD tuning</a>
+    <a href="#enumvsprop">9. The enum-vs-property example</a>
+    <a href="#pkl">10. Why the old .pkl files existed</a>
+    <a href="#setup">11. Setup &amp; ingestion steps</a>
+    <a href="#verify">12. Verification results</a>
+    <a href="#files">13. Files changed</a>
+  </div>
+
+  <h2 id="summary">1. Executive summary</h2>
+  <p>The RAG pipeline retrieves facts about the decompiled Autodesk Inventor 2024 COM API. The vector
+  backend was migrated from a local <strong>ChromaDB + local BM25 + Python weighted-RRF</strong> stack to
+  <strong>Azure AI Search (Basic tier)</strong>, which now performs <strong>hybrid (vector + keyword) search,
+  RRF fusion, and semantic reranking</strong> server-side.</p>
+  <table>
+    <tr><th>Aspect</th><th>Before</th><th>After</th></tr>
+    <tr><td>Dense vectors</td><td>ChromaDB (local, cosine)</td><td>Azure AI Search HNSW (cosine)</td></tr>
+    <tr><td>Keyword search</td><td>local <code>rank-bm25</code> (<code>bm25_index.pkl</code>)</td><td>Azure BM25 (server-side)</td></tr>
+    <tr><td>Fusion</td><td>Python weighted-RRF (intent weights)</td><td>Azure RRF</td></tr>
+    <tr><td>Reranking</td><td>none</td><td>Azure semantic ranker (<code>rerankerScore</code> 0–4)</td></tr>
+    <tr><td>Embeddings</td><td>cached (<code>embedding_cache.pkl</code>)</td><td>re-embedded fresh each run</td></tr>
+    <tr><td>Confidence gate</td><td>cosine distance &gt; 0.45</td><td><code>rerankerScore &lt; 1.5</code></td></tr>
+  </table>
+  <div class="callout good"><strong>Status: live &amp; verified.</strong> 34,084 documents ingested; all
+  retrieval layers (exact, constrained, full, no_confident_match) behaving correctly against the live index.</div>
+
+  <h2 id="arch">2. Architecture — what changed and what didn't</h2>
+  <div class="callout warn"><strong>Protected (unchanged):</strong> the 3-pass data/ingestion pipeline —
+  <code>pass1_parse</code> → <code>pass2_enrich</code> — plus the chunk schema, BFS access chains, and the
+  <code>Type::Member</code> identity. Only the <em>index target</em> of pass 3 changed.</div>
+
+  <h4>Retrieval flow (now)</h4>
+  <div class="flow">query
+ │
+ ├─ Layer 1  exact-name fast path   (pure Python over corpus_chunks.json — no Azure call)
+ │     • dotted "Type.Member"  → chunk          (strongest)
+ │     • whole-word member name + current_type anchor
+ │     └─ hit → return "exact"
+ │
+ ├─ Layer 2  Azure hybrid query, constrained:  $filter = type_name eq '&lt;current_type&gt;'
+ ├─ Layer 3  Azure hybrid query, full:          no filter
+ │     Each Azure query does, server-side:
+ │        vector search ─┐
+ │                       ├─ RRF fusion → top 50 → SEMANTIC RERANKER → final order
+ │        keyword BM25 ──┘    (× scoring profile)        (inventor-semantic)
+ │     gate: top @search.rerankerScore &lt; 1.5  → "no_confident_match"</div>
+  <p class="small">Layer labels returned to callers are unchanged: <code>exact</code> · <code>constrained</code> ·
+  <code>full</code> · <code>no_confident_match</code> · <code>full_unverified</code>. Results are rehydrated
+  from <code>corpus_chunks.json</code> by <code>chunk_id</code>; Azure only supplies ordering + scores.</p>
+
+  <h2 id="chunking">3. Chunking strategy &amp; the 34,084 documents</h2>
+  <p>This pipeline uses <strong>structural (semantic) chunking</strong> — <em>one chunk = one logical API
+  entity</em> — <strong>not</strong> fixed-size token windows with overlap.</p>
+  <table>
+    <tr><th>Granularity</th><th>Count</th><th>Median size</th><th>Max</th><th>Purpose</th></tr>
+    <tr><td>Type-overview chunk (<code>Type::__type__</code>)</td><td>2,475</td><td>402 chars (~100 tok)</td><td>2,283</td><td>"table of contents" for a type</td></tr>
+    <tr><td>Member chunk (<code>Type::Member</code>)</td><td>31,609</td><td>150 chars (~37 tok)</td><td>1,734</td><td>one atomic fact (property/method/…)</td></tr>
+    <tr><td><strong>Total documents</strong></td><td><strong>34,084</strong></td><td>154 chars (~38 tok)</td><td>2,283</td><td></td></tr>
+  </table>
+  <p class="small">Member breakdown: 18,476 properties · 7,601 methods · 4,993 enum values · 539 indexers = 31,609.</p>
+  <h4>Why no fixed size and no overlap?</h4>
+  <ul>
+    <li><strong>Each chunk is already a complete, bounded fact</strong> (one member, one type), so there's nothing to "bleed" across a boundary — overlap is unnecessary.</li>
+    <li><strong>High precision:</strong> embedding one member per chunk gives a clean, focused vector.</li>
+    <li><strong>Two granularities on purpose:</strong> member chunks answer "what does X do/return"; type chunks answer "what's on this type / how do I reach it".</li>
+    <li><strong>Only size guard:</strong> <code>MEMBER_LIST_CAP = 50</code> in <code>pass2_enrich.py</code> caps the member-name list in a type chunk (keeps huge interfaces under the 8,192-token embedding limit). Anything trimmed is still retrievable via its own per-member chunk.</li>
+  </ul>
+
+  <h4>Worked example — one interface → multiple documents</h4>
+  <p>The file <code>_AssemblySolver.json</code> (one interface) produces <strong>3 chunks = 3 Azure documents</strong>:</p>
+  <table>
+    <tr><th>chunk_id</th><th>chunk_type</th><th>member_kind</th><th>what it is</th></tr>
+    <tr><td><code>_AssemblySolver::__type__</code></td><td>type</td><td>—</td><td>overview: "Interface _AssemblySolver. Properties: Parent. Methods: FindSolverNode."</td></tr>
+    <tr><td><code>_AssemblySolver::Parent</code></td><td>member</td><td>property</td><td>read-only, returns AssemblyComponentDefinition</td></tr>
+    <tr><td><code>_AssemblySolver::FindSolverNode</code></td><td>member</td><td>method</td><td>2 params, returns _AssemblySolverNode</td></tr>
+  </table>
+  <p class="small">Multiply this pattern across 2,475 types → 34,084 documents.</p>
+
+  <h2 id="index">4. The index.json schema</h2>
+  <p>Uploaded manually to create the index (portal "Add index (JSON)" or REST
+  <code>PUT /indexes/&lt;name&gt;?api-version=2024-07-01</code>). Key parts:</p>
+  <table>
+    <tr><th>Field</th><th>Type</th><th>Role</th></tr>
+    <tr><td><code>id</code></td><td>String (key)</td><td>base64url(chunk_id) — Azure keys can't contain <code>::</code></td></tr>
+    <tr><td><code>chunk_id</code></td><td>String</td><td>original <code>Type::Member</code> (for rehydration)</td></tr>
+    <tr><td><code>content</code></td><td>String (searchable)</td><td><code>text_for_embedding</code> — keyword + semantic content</td></tr>
+    <tr><td><code>contentVector</code></td><td>Collection(Single)</td><td>3072-dim embedding, HNSW + cosine</td></tr>
+    <tr><td><code>type_name, member_name, signature, …</code></td><td>String / Bool / Int32</td><td>filter/facet/scoring/semantic fields</td></tr>
+  </table>
+  <div class="callout"><strong>The document key.</strong> <code>"_AssemblySolver::Parent"</code> →
+  <code>"X0Fzc2VtYmx5U29sdmVyOjpQYXJlbnQ="</code>. base64url uses only <code>A–Z a–z 0–9 - _ =</code>, all
+  legal Azure key characters; the original <code>chunk_id</code> is kept as its own field.</div>
+  <div class="callout bad"><strong>Index-name rule (learned the hard way):</strong> the name must be
+  <strong>lowercase</strong>, <strong>no spaces</strong>, only letters/digits/dashes, start/end alphanumeric.
+  An uppercase letter or a trailing space → Azure rejects the index. The name in <code>index.json</code>,
+  <code>config.py</code>, and <code>.env</code> must all match.</div>
+
+  <h2 id="scoring">5. Scoring profile — what it does &amp; why</h2>
+  <p>The profile <code>inventor-scoring</code> re-weights <strong>only the keyword (BM25) part</strong> of the
+  score. It does not touch the vector score. Empty fields are simply skipped (no error).</p>
+  <pre><code>member_name ×5   type_name ×4   signature ×3   return_type ×2   content ×1</code></pre>
+  <p>It biases keyword matches toward exact API identifiers over prose. <strong>All weighted fields are
+  <code>searchable</code></strong> (required — Azure rejects a profile that weights a non-searchable field),
+  and it's set as <code>defaultScoringProfile</code> and also passed explicitly in code.</p>
+  <h4>Example — query "Name"</h4>
+  <ul>
+    <li><span class="pill bad">without profile</span> a chunk whose <code>content</code> prose mentions "name" several times can outrank <code>Sheet::Name</code>.</li>
+    <li><span class="pill good">with profile</span> the <code>member_name="Name"</code> match is worth 5× → <code>Sheet::Name</code> rises to the top of the keyword candidates.</li>
+  </ul>
+  <div class="callout"><strong>Important nuance.</strong> With the semantic ranker on, the scoring profile
+  shapes <em>which candidates reach the reranker's top-50</em>; the <em>final</em> order is the reranker's
+  <code>@search.rerankerScore</code>. The profile improves recall of the right candidates rather than
+  dictating the last step.</div>
+
+  <h2 id="rrf">6. RRF fusion — the math (with numeric example)</h2>
+  <p><strong>RRF (Reciprocal Rank Fusion) is NOT the semantic ranker.</strong> It is a simple formula that
+  merges the vector list and the BM25 list using only <em>rank positions</em> (constant <code>k = 60</code>):</p>
+  <pre><code>RRF_score(doc) = Σ  1 / (k + rank_in_that_list)
+              over each list the doc appears in</code></pre>
+  <h4>Example — query "get the size of the drawing sheet"</h4>
+  <table>
+    <tr><th>doc</th><th>vector rank</th><th>BM25 rank</th><th>RRF score</th></tr>
+    <tr><td><code>Sheet::Size</code></td><td>2</td><td>1</td><td>1/62 + 1/61 = <strong>0.03252</strong></td></tr>
+    <tr><td><code>Sheet::__type__</code></td><td>1</td><td>2</td><td>1/61 + 1/62 = <strong>0.03252</strong></td></tr>
+    <tr><td><code>DrawingSheetSizeEnum::__type__</code></td><td>3</td><td>—</td><td>1/63 = 0.01587</td></tr>
+    <tr><td><code>SheetSettings::DefaultSheetSize</code></td><td>—</td><td>3</td><td>1/63 = 0.01587</td></tr>
+  </table>
+  <p>Key property: <strong>docs appearing in <em>both</em> lists float to the top</strong> (agreement between
+  vector + keyword wins). But RRF only saw ranks — it can't tell the bulky overview chunk is less of a direct
+  answer than the property. That's the reranker's job.</p>
+
+  <h2 id="semantic">7. Semantic ranker — how it works &amp; how it improves retrieval</h2>
+  <p>A <strong>cross-encoder transformer</strong> (Microsoft's, the family behind Bing). "Cross" is the point:
+  it reads the <strong>query and the document together in one pass</strong> — unlike embeddings, which encode
+  each separately and only compare distance.</p>
+  <div class="flow">1. hybrid runs first:  vector + BM25 → RRF → ranked candidates
+2. top ~50 handed to the semantic ranker
+3. per candidate it reads (from the semantic config):
+       title    = signature        e.g. "Sheet.Name: string [get/set]"
+       keywords = type_name, member_name
+       content  = the description   (truncated ~256 tokens)
+4. reads QUERY + DOCUMENT together → @search.rerankerScore (0–4)
+5. re-sorts the 50 by that score → final order</div>
+  <table>
+    <tr><th>Stage</th><th>How it judges relevance</th></tr>
+    <tr><td>BM25</td><td>lexical word overlap only</td></tr>
+    <tr><td>Vector</td><td>encodes query &amp; doc <em>separately</em>, compares distance — never side-by-side</td></tr>
+    <tr><td>Semantic ranker</td><td>reads query + candidate <em>jointly</em> — reasons "does this text answer this question"</td></tr>
+  </table>
+  <h4>Why these fields in <code>inventor-semantic</code></h4>
+  <table>
+    <tr><th>Role</th><th>Field</th><th>Why</th></tr>
+    <tr><td>titleField</td><td><code>signature</code></td><td>most compact identifier; distinguishes one member from another (empty for type chunks)</td></tr>
+    <tr><td>content</td><td><code>content</code></td><td>the natural-language description — where meaning lives</td></tr>
+    <tr><td>keywords</td><td><code>type_name, member_name</code></td><td>exact API identifiers users query by</td></tr>
+  </table>
+  <div class="callout"><strong>Limits.</strong> It only reranks the top ~50 from hybrid (so recall still
+  depends on hybrid + scoring profile), reads only ~256 tokens per doc, and runs server-side on every
+  Layer 2/3 query (counts against the Free 1,000/month quota). The <strong>configuration</strong> ships in
+  <code>index.json</code>; the <strong>ranker feature</strong> must be enabled once in the portal
+  (<em>Settings → Semantic ranker → Free</em>).</div>
+
+  <h2 id="threshold">8. RERANK_THRESHOLD tuning — with live numbers</h2>
+  <p>The gate checks <strong>only the #1 result's</strong> <code>rerankerScore</code>:</p>
+  <pre><code>if top_score is not None and top_score &lt; confidence_threshold:   # 1.5
+    return verified, "no_confident_match"</code></pre>
+  <p>Measured from the live index:</p>
+  <table>
+    <tr><th>Query</th><th>Top rerankerScore</th><th>Verdict</th></tr>
+    <tr><td>"defer drawing updates" (anchored to DrawingSettings)</td><td>2.522</td><td><span class="pill good">confident</span></td></tr>
+    <tr><td>"change the paper size of my drawing"</td><td>2.767</td><td><span class="pill good">confident</span></td></tr>
+    <tr><td>"get the size of a drawing sheet"</td><td>3.057</td><td><span class="pill good">confident</span></td></tr>
+    <tr><td>"how do I bake a chocolate cake"</td><td>0.969</td><td><span class="pill bad">no_confident_match</span></td></tr>
+  </table>
+  <p>Real answers land at <strong>2.5–3.1</strong>; nonsense at <strong>~0.97</strong>. <code>1.5</code> sits in
+  the empty middle — wide margin both sides.</p>
+  <h4>How to tune</h4>
+  <ul>
+    <li>Run queries you expect; look only at the <strong>#1 score</strong>.</li>
+    <li>If a correct answer's top score dips <strong>below 1.5</strong> → too strict → lower toward <code>1.2</code>.</li>
+    <li>If junk scores <strong>above 1.5</strong> and passes as confident → raise it.</li>
+  </ul>
+  <div class="callout"><strong>Worked "too strict" case.</strong> If a valid query like "turn off annotation
+  highlighting" reranked its correct chunk at 1.43, threshold 1.5 would wrongly flag it
+  <code>no_confident_match</code>; 1.2 would let it through. Only your real query traffic reveals these.</div>
+
+  <h2 id="enumvsprop">9. The enum-vs-property example</h2>
+  <p>For the bare query "get the size of a drawing sheet" the live ranking was:</p>
+  <pre><code>1. 3.057  DrawingSheetSizeEnum::k24x36InDrawingSheetSize
+2. 3.045  DrawingSheetSizeEnum::k9x12InDrawingSheetSize
+...
+6. 2.859  Sheet::Size</code></pre>
+  <p>It's a <strong>near-tie (3.06 vs 2.86)</strong> and both are correct — the query is ambiguous:
+  "what <em>are</em> the sheet sizes?" → the enum values; "what <em>property</em> gives the size?" →
+  <code>Sheet::Size</code>. The reranker reads "24 in × 36 in… sheet size" and the literal size values match
+  "size" marginally better than the property that <em>holds</em> a size.</p>
+  <h4>The <code>current_type</code> anchor resolves it (how the system is actually driven)</h4>
+  <table>
+    <tr><th>Situation</th><th>Winner</th><th>Why</th></tr>
+    <tr><td>bare query, no context</td><td>enum size <em>values</em> (by 0.2)</td><td>both relevant; ambiguous query</td></tr>
+    <tr><td><code>--type Sheet</code> anchor</td><td><strong>Sheet::Size</strong></td><td>"size" matches member <code>Size</code> in Sheet → Layer 1 exact</td></tr>
+    <tr><td><code>Sheet.Size</code> dotted</td><td><strong>Sheet::Size</strong></td><td>Layer 1 deterministic, no ranking</td></tr>
+  </table>
+  <p class="small">In the <code>/execute_recipe</code> flow, each step carries a <code>current_type</code> from
+  the previous step, so the anchored behavior is the norm. Not a bug — a semantic near-tie the architecture
+  already disambiguates.</p>
+
+  <h2 id="pkl">10. Why the old <code>.pkl</code> files existed (now removed)</h2>
+  <table>
+    <tr><th>File</th><th>What it was</th><th>Why</th><th>Why removed</th></tr>
+    <tr><td><code>bm25_index.pkl</code></td><td>fitted BM25Okapi + chunk_ids</td><td>local sparse/keyword half of hybrid; catches exact rare tokens (<code>DrawingSheetSizeEnum</code>) embeddings miss; pickled so it loads fitted, instantly</td><td>Azure does BM25 server-side now</td></tr>
+    <tr><td><code>embedding_cache.pkl</code></td><td>{model: {sha256(text): vector}} (~960 MB)</td><td>skip re-embedding unchanged chunks on rebuilds → near-free, fast re-runs</td><td>you chose to re-embed from scratch each run; file is now dead weight, safe to delete</td></tr>
+  </table>
+  <p class="small">Trade-off now in effect: every ingestion run re-embeds all 34,084 chunks (cost + time).
+  Reinstating the cache later is a small, isolated change to <code>pass3_embed.py</code> if rebuilds get frequent.</p>
+
+  <h2 id="setup">11. Setup &amp; ingestion steps</h2>
+  <ol>
+    <li><strong>Fill <code>.env</code></strong> — Azure OpenAI endpoint/key + Azure Search endpoint/<strong>admin</strong> key; <code>AZURE_SEARCH_INDEX=inventor-api-new-chunks-updated-data</code>.</li>
+    <li><strong>Create the index</strong> in Azure from <code>index.json</code> (portal "Add index (JSON)" or REST <code>PUT</code>). pass3 uploads docs into an existing index — it does not create it.</li>
+    <li><strong>Enable semantic ranker</strong>: portal → <em>Settings → Semantic ranker → Free</em>.</li>
+    <li><strong>Ingest:</strong> <span class="kbd">python pass3_embed.py</span> → loads 34,084 chunks → embeds each fresh (341 batches of 100) → pushes in 35 batches of 1,000.</li>
+    <li><strong>Verify &amp; query:</strong>
+      <pre><code>python -c "from config import make_search_client; print(make_search_client().get_document_count())"
+python retrieve.py "how to defer drawing updates" --type DrawingSettings</code></pre>
+    </li>
+  </ol>
+  <div class="callout warn"><strong>TPM &amp; cost:</strong> re-embedding the full corpus every run hits Azure
+  OpenAI for all 34k chunks; 429s trigger automatic exponential backoff. <strong>Keys:</strong> rotate the
+  Azure OpenAI &amp; Search admin keys after testing if they were ever shared.</div>
+
+  <h2 id="verify">12. Verification results <span class="pill good">all passed</span></h2>
+  <table>
+    <tr><th>Path</th><th>Test</th><th>Result</th></tr>
+    <tr><td>Document count</td><td>—</td><td><strong>34,084</strong> (exact)</td></tr>
+    <tr><td>Layer 1 (exact)</td><td><code>Sheet.Size</code></td><td>→ <code>Sheet::Size</code> (no Azure call)</td></tr>
+    <tr><td>Layer 2 (constrained, hybrid+semantic)</td><td>"defer drawing updates" <code>--type DrawingSettings</code></td><td>→ <code>DrawingSettings::DeferUpdates</code> #1</td></tr>
+    <tr><td>Layer 3 (full, hybrid+semantic)</td><td>"get the size of a drawing sheet"</td><td>→ DrawingSheetSizeEnum values</td></tr>
+    <tr><td>Confidence gate</td><td>"how do I bake a chocolate cake"</td><td>→ <code>no_confident_match</code> (0.969 &lt; 1.5)</td></tr>
+  </table>
+
+  <h2 id="files">13. Files changed</h2>
+  <table>
+    <tr><th>File</th><th>Change</th></tr>
+    <tr><td><code>CLAUDE.md</code></td><td>architecture reference (protected ingestion + new retrieval)</td></tr>
+    <tr><td><code>index.json</code></td><td>NEW — Azure index schema: fields, HNSW/cosine vector profile, scoring profile, semantic config</td></tr>
+    <tr><td><code>config.py</code></td><td>Chroma removed; Azure Search settings + <code>make_search_client()</code> + <code>RERANK_THRESHOLD</code>; INTENT_WEIGHTS removed</td></tr>
+    <tr><td><code>pass3_embed.py</code></td><td>re-embed fresh (cache removed); ChromaDB + BM25 removed; direct push to Azure (base64url key, typed metadata)</td></tr>
+    <tr><td><code>retrieve.py</code></td><td>Layer 1 kept; Layers 2/3 → Azure hybrid+semantic; gate on rerankerScore</td></tr>
+    <tr><td><code>service.py</code></td><td>health count via <code>get_document_count()</code>; lifespan warm-up updated</td></tr>
+    <tr><td><code>requirements.txt</code></td><td>− chromadb, rank-bm25 · + azure-search-documents, azure-core</td></tr>
+    <tr><td><code>.env.example / README.md / .gitignore</code></td><td>Azure vars, updated docs, cache file ignored</td></tr>
+  </table>
+
+  <hr>
+  <p class="small">Generated as a reference for the Inventor Interop RAG → Azure AI Search migration.
+  All scores and counts are from the live <code>inventor-api-new-chunks-updated-data</code> index.</p>
+
+</div>
+</body>
+</html>

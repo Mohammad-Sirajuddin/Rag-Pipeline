@@ -3,42 +3,38 @@ Retrieval engine for the Inventor Interop RAG pipeline.
 
 Three-layer retrieval (in order):
   1. Exact-name fast path — deterministic, fires when query contains a known API name
-  2. Parent-constrained search — shrinks search space to current_type's chunks
+  2. Parent-constrained search — Azure query filtered to current_type's chunks
   3. Full corpus search — fallback when no anchor or constraint found
 
-Hybrid scoring: dense (ChromaDB cosine) + sparse (BM25) fused via weighted RRF.
-Weights depend on the step's declared intent (NAVIGATE_TYPE, READ_PROPERTY, etc.).
+Layers 2 & 3 issue an Azure AI Search hybrid query: vector (query embedding) +
+keyword (BM25 over `content`) fused by Azure's RRF, then reranked by the semantic
+ranker. The confidence gate uses the semantic @search.rerankerScore (range 0-4).
+Results are rehydrated from corpus_chunks.json by chunk_id.
 """
 
 import json
-import os
-import pickle
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from config import (
-    CHROMA_DIR, PIPELINE_DIR,
-    EMBED_MODEL, CHROMA_COLLECTION, TOP_K, BM25_TOP_K,
-    INTENT_WEIGHTS, DEFAULT_INTENT, make_openai_client,
+    PIPELINE_DIR, EMBED_MODEL, TOP_K, DEFAULT_INTENT,
+    SEMANTIC_CONFIG_NAME, SCORING_PROFILE_NAME, VECTOR_FIELD, RERANK_THRESHOLD,
+    make_openai_client, make_search_client,
 )
 from intent import classify_intent
 
 import openai
-import chromadb
 
 CORPUS_CHUNKS_PATH = PIPELINE_DIR / "corpus_chunks.json"
-BM25_INDEX_PATH    = PIPELINE_DIR / "bm25_index.pkl"
 
 # ── Lazy singletons ──────────────────────────────────────────────────────────
 
-_openai_client:  openai.OpenAI | None         = None
-_chroma_col:     chromadb.Collection | None   = None
-_corpus_chunks:  list[dict] | None            = None
-_chunk_by_id:    dict[str, dict] | None       = None
-_bm25_obj       = None
-_bm25_ids:       list[str] | None             = None
+_openai_client:  openai.OpenAI | None    = None
+_search_client                           = None
+_corpus_chunks:  list[dict] | None       = None
+_chunk_by_id:    dict[str, dict] | None  = None
 
 
 def _get_openai():
@@ -48,12 +44,11 @@ def _get_openai():
     return _openai_client
 
 
-def _get_chroma() -> chromadb.Collection:
-    global _chroma_col
-    if _chroma_col is None:
-        client    = chromadb.PersistentClient(path=str(CHROMA_DIR))
-        _chroma_col = client.get_collection(CHROMA_COLLECTION)
-    return _chroma_col
+def _get_search_client():
+    global _search_client
+    if _search_client is None:
+        _search_client = make_search_client()
+    return _search_client
 
 
 def _get_corpus() -> tuple[list[dict], dict[str, dict]]:
@@ -62,15 +57,6 @@ def _get_corpus() -> tuple[list[dict], dict[str, dict]]:
         _corpus_chunks = json.loads(CORPUS_CHUNKS_PATH.read_text(encoding='utf-8'))
         _chunk_by_id   = {c["chunk_id"]: c for c in _corpus_chunks}
     return _corpus_chunks, _chunk_by_id
-
-
-def _get_bm25():
-    global _bm25_obj, _bm25_ids
-    if _bm25_obj is None:
-        payload   = pickle.loads(BM25_INDEX_PATH.read_bytes())
-        _bm25_obj = payload["bm25"]
-        _bm25_ids = payload["chunk_ids"]
-    return _bm25_obj, _bm25_ids
 
 
 # ── Embed query ──────────────────────────────────────────────────────────────
@@ -161,91 +147,57 @@ def exact_name_lookup(query: str, current_type: str | None) -> list[dict] | None
     return None  # fall through to hybrid search
 
 
-# ── Layer 2+3: Hybrid search ─────────────────────────────────────────────────
+# ── Layer 2+3: Azure hybrid + semantic search ────────────────────────────────
 
-def _bm25_search(query: str, allowed_ids: set[str] | None = None) -> list[str]:
-    """Returns ranked chunk_ids from BM25, optionally filtered to allowed_ids."""
-    bm25, ids = _get_bm25()
-    scores = bm25.get_scores(query.lower().split())
-
-    ranked = sorted(enumerate(scores), key=lambda x: x[1], reverse=True)
-    result: list[str] = []
-    for idx, score in ranked:
-        if score <= 0:
-            break
-        cid = ids[idx]
-        if allowed_ids is None or cid in allowed_ids:
-            result.append(cid)
-        if len(result) >= BM25_TOP_K:
-            break
-    return result
-
-
-def _dense_search(
-    query_vec: list[float],
-    n_results: int,
-    where: dict | None = None,
-) -> tuple[list[str], list[float]]:
-    """Returns (ranked chunk_ids, cosine distances) from ChromaDB dense search.
-    Cosine distance: 0 = identical, ~1 = orthogonal/unrelated."""
-    col = _get_chroma()
-    kwargs: dict = {"query_embeddings": [query_vec], "n_results": n_results}
-    if where:
-        kwargs["where"] = where
-    results = col.query(**kwargs)
-    if not results["ids"] or not results["ids"][0]:
-        return [], []
-    return results["ids"][0], (results.get("distances") or [[]])[0]
-
-
-def _weighted_rrf(
-    dense_ids: list[str],
-    sparse_ids: list[str],
-    intent:     str,
-    k:          int = 60,
-) -> list[str]:
-    """Fuse dense + sparse ranked lists via weighted Reciprocal Rank Fusion."""
-    dw, sw = INTENT_WEIGHTS.get(intent, INTENT_WEIGHTS[DEFAULT_INTENT])
-    scores: dict[str, float] = {}
-
-    for rank, cid in enumerate(dense_ids):
-        scores[cid] = scores.get(cid, 0.0) + dw / (k + rank + 1)
-    for rank, cid in enumerate(sparse_ids):
-        scores[cid] = scores.get(cid, 0.0) + sw / (k + rank + 1)
-
-    return sorted(scores, key=scores.__getitem__, reverse=True)
+def _escape_odata(value: str) -> str:
+    """Escape a string literal for an OData $filter (single-quote -> '')."""
+    return value.replace("'", "''")
 
 
 def hybrid_search(
-    query:        str,
-    intent:       str,
-    top_k:        int = TOP_K,
-    allowed_ids:  set[str] | None = None,
-    where_filter: dict | None = None,
+    query:       str,
+    top_k:       int = TOP_K,
+    filter_expr: str | None = None,
 ) -> tuple[list[dict], float | None]:
-    """Dense + sparse + weighted RRF over the (optionally filtered) corpus.
+    """Azure AI Search hybrid query: vector + keyword fused by Azure RRF, then
+    reranked by the semantic ranker. Optionally constrained by an OData filter.
 
-    Returns (chunks, top_dense_distance). top_dense_distance is the cosine
-    distance of the best-matching dense result *after* anchor filtering --
-    used by the confidence gate. None if no dense hits.
+    Azure owns the fusion; we only embed the query and rehydrate the returned
+    chunk_ids from corpus_chunks.json. Returns (chunks, top_reranker_score).
+    top_reranker_score (range 0-4, higher = better) is the confidence signal;
+    None if there were no hits.
     """
+    from azure.search.documents.models import VectorizedQuery
+
     _, chunk_by_id = _get_corpus()
+    client = _get_search_client()
 
-    query_vec = _embed(query)
-    dense_ids, dense_dists = _dense_search(query_vec, n_results=top_k * 4, where=where_filter)
-    sparse_ids = _bm25_search(query, allowed_ids=allowed_ids)
+    vector_query = VectorizedQuery(
+        vector=_embed(query),
+        k_nearest_neighbors=top_k * 4,
+        fields=VECTOR_FIELD,
+    )
+    results = client.search(
+        search_text=query,
+        vector_queries=[vector_query],
+        query_type="semantic",
+        semantic_configuration_name=SEMANTIC_CONFIG_NAME,
+        scoring_profile=SCORING_PROFILE_NAME,
+        filter=filter_expr,
+        select=["chunk_id"],
+        top=top_k,
+    )
 
-    # Map id -> distance, then optionally filter to anchor scope
-    dense_dist_by_id = {cid: d for cid, d in zip(dense_ids, dense_dists)}
-    if allowed_ids:
-        dense_ids = [cid for cid in dense_ids if cid in allowed_ids]
-
-    # Best distance after filtering -- this is the confidence signal
-    top_dense_dist = dense_dist_by_id.get(dense_ids[0]) if dense_ids else None
-
-    fused = _weighted_rrf(dense_ids, sparse_ids, intent)[:top_k]
-    chunks = [chunk_by_id[cid] for cid in fused if cid in chunk_by_id]
-    return chunks, top_dense_dist
+    # Semantic results arrive ordered by rerankerScore (best first).
+    chunks: list[dict] = []
+    top_reranker: float | None = None
+    for r in results:
+        if top_reranker is None:
+            top_reranker = r.get("@search.reranker_score")
+        cid = r.get("chunk_id")
+        if cid in chunk_by_id:
+            chunks.append(chunk_by_id[cid])
+    return chunks, top_reranker
 
 
 # ── Verification guard ───────────────────────────────────────────────────────
@@ -296,13 +248,10 @@ def _promote_indexer_if_collection_intent(
 
 _REVIEW_LOG: list[dict] = []
 
-# Cosine-distance threshold above which a dense match is considered weak.
-# Calibrated against the eval set via calibrate_confidence.py:
-#   - hit distances ranged 0.18 - 0.36
-#   - negative-case distance: 0.55
-#   - 0.45 sits in the 0.19-wide gap with clear margin on both sides.
-# 0 = identical, 1 = orthogonal. Re-calibrate per corpus as the eval set grows.
-CONFIDENCE_THRESHOLD = 0.45
+# Semantic reranker-score threshold below which a match is considered weak.
+# rerankerScore ranges 0-4 (higher = better); see config.RERANK_THRESHOLD.
+# Calibrate per corpus by spot-checking known hits vs misses.
+CONFIDENCE_THRESHOLD = RERANK_THRESHOLD
 
 
 def retrieve(
@@ -315,48 +264,44 @@ def retrieve(
     """
     Returns (chunks, layer_fired) where layer_fired is one of:
       "exact"               -- deterministic full-identifier match (always confident)
-      "constrained"         -- hybrid search scoped to current_type chunks
-      "full"                -- hybrid search over whole corpus
-      "no_confident_match"  -- best dense distance > threshold; results returned but
+      "constrained"         -- Azure hybrid search filtered to current_type chunks
+      "full"                -- Azure hybrid search over whole corpus
+      "no_confident_match"  -- top rerankerScore < threshold; results returned but
                                the caller should treat them as low-confidence guesses
       "full_unverified"     -- verification failed; results returned, logged for review
 
     If `intent` is None it is auto-classified from the query via
-    intent.classify_intent. Callers (including the eventual FastAPI service)
-    should leave it None unless they have a specific reason to override.
+    intent.classify_intent. It is used only for indexer-promotion and reporting
+    now -- Azure AI Search owns hybrid fusion.
 
-    The confidence gate only applies to hybrid (constrained / full) layers.
-    Exact-name matches are deterministic and never gated.
+    The confidence gate (top rerankerScore < confidence_threshold) only applies
+    to hybrid (constrained / full) layers. Exact-name matches are never gated.
     """
     if intent is None:
         intent = classify_intent(query)
-
-    corpus_chunks, chunk_by_id = _get_corpus()
 
     # ── Layer 1: Exact-name fast path (always confident) ──────────────────────
     exact = exact_name_lookup(query, current_type)
     if exact:
         return exact, "exact"
 
-    # ── Layer 2: Parent-constrained hybrid search ─────────────────────────────
+    # ── Layer 2: Parent-constrained hybrid search (Azure $filter) ─────────────
     if current_type:
-        allowed = {c["chunk_id"] for c in corpus_chunks
-                   if c.get("metadata", {}).get("type_name") == current_type}
-        if allowed:
-            results, top_dist = hybrid_search(query, intent, top_k=top_k, allowed_ids=allowed)
-            results = _promote_indexer_if_collection_intent(results, intent)
-            verified = [r for r in results if _verify(r, current_type)]
-            if verified:
-                if top_dist is not None and top_dist > confidence_threshold:
-                    return verified, "no_confident_match"
-                return verified, "constrained"
+        filter_expr = f"type_name eq '{_escape_odata(current_type)}'"
+        results, top_score = hybrid_search(query, top_k=top_k, filter_expr=filter_expr)
+        results = _promote_indexer_if_collection_intent(results, intent)
+        verified = [r for r in results if _verify(r, current_type)]
+        if verified:
+            if top_score is not None and top_score < confidence_threshold:
+                return verified, "no_confident_match"
+            return verified, "constrained"
 
     # ── Layer 3: Full corpus search ───────────────────────────────────────────
-    results, top_dist = hybrid_search(query, intent, top_k=top_k)
+    results, top_score = hybrid_search(query, top_k=top_k)
     results = _promote_indexer_if_collection_intent(results, intent)
     verified = [r for r in results if _verify(r, current_type)]
     if verified:
-        if top_dist is not None and top_dist > confidence_threshold:
+        if top_score is not None and top_score < confidence_threshold:
             return verified, "no_confident_match"
         return verified, "full"
 
@@ -367,7 +312,7 @@ def retrieve(
         "intent":       intent,
         "results":      [r["chunk_id"] for r in results],
         "reason":       "verification_failed",
-        "top_dense_distance": top_dist,
+        "top_reranker_score": top_score,
     })
     return results, "full_unverified"
 

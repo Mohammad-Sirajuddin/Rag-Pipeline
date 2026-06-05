@@ -20,7 +20,6 @@ PIPELINE_DIR = Path(__file__).parent                       # d:\rag-pipeline\
 CORPUS_DIR   = PIPELINE_DIR / "Autodesk.Inventor.Interop"  # d:\rag-pipeline\Autodesk.Inventor.Interop\
 RAW_JSON_DIR      = PIPELINE_DIR / "raw_json"
 ENRICHED_JSON_DIR = PIPELINE_DIR / "enriched_json"
-CHROMA_DIR        = PIPELINE_DIR / "chroma_db"
 MANIFEST_PATH     = PIPELINE_DIR / "corpus_manifest.json"
 
 
@@ -136,9 +135,27 @@ AZURE_EMBED_DEPLOYMENT = os.environ.get("AZURE_OPENAI_EMBEDDING_DEPLOYMENT", "te
 EMBED_MODEL = AZURE_EMBED_DEPLOYMENT if OPENAI_PROVIDER == "azure" else "text-embedding-3-large"
 CHAT_MODEL  = AZURE_CHAT_DEPLOYMENT  if OPENAI_PROVIDER == "azure" else "gpt-4o-mini"
 
-CHROMA_COLLECTION = "inventor_api_trial"
 TOP_K            = 5
-BM25_TOP_K       = 20   # fetch more candidates before RRF fusion
+
+# ---------------------------------------------------------------------------
+# Azure AI Search (vector + keyword + RRF + semantic rerank backend)
+# Provision a Basic-tier service, then upload index.json to create the index.
+# ---------------------------------------------------------------------------
+AZURE_SEARCH_ENDPOINT = os.environ.get("AZURE_SEARCH_ENDPOINT", "")
+AZURE_SEARCH_API_KEY  = os.environ.get("AZURE_SEARCH_API_KEY", "")
+AZURE_SEARCH_INDEX    = os.environ.get("AZURE_SEARCH_INDEX", "inventor-api-new-chunks-updated-data")
+
+# Names must match index.json.
+SEMANTIC_CONFIG_NAME = "inventor-semantic"
+SCORING_PROFILE_NAME = "inventor-scoring"
+VECTOR_FIELD         = "contentVector"
+
+# Confidence gate: semantic reranker score (range 0-4) below this is treated as
+# a low-confidence guess ("no_confident_match"). Calibrate against your eval set.
+RERANK_THRESHOLD = 1.5
+
+# Embedding dimensions for text-embedding-3-large (must match index.json).
+EMBED_DIM = 3072
 
 
 def make_openai_client():
@@ -152,13 +169,20 @@ def make_openai_client():
         )
     return openai.OpenAI(api_key=os.environ.get("OPENAI_API_KEY", ""))
 
+
+def make_search_client():
+    """Return an Azure AI Search SearchClient for the configured index."""
+    from azure.core.credentials import AzureKeyCredential
+    from azure.search.documents import SearchClient
+    return SearchClient(
+        endpoint=AZURE_SEARCH_ENDPOINT,
+        index_name=AZURE_SEARCH_INDEX,
+        credential=AzureKeyCredential(AZURE_SEARCH_API_KEY),
+    )
+
+
 # ---------------------------------------------------------------------------
-# Weighted RRF intent weights  (dense_weight, sparse_weight)
+# Intent classification is retained for reporting (intent_used in the API).
+# It no longer drives fusion weights -- Azure AI Search owns hybrid fusion.
 # ---------------------------------------------------------------------------
-INTENT_WEIGHTS: dict[str, tuple[float, float]] = {
-    "NAVIGATE_TYPE":       (0.7, 0.3),
-    "NAVIGATE_COLLECTION": (0.7, 0.3),
-    "READ_PROPERTY":       (0.5, 0.5),
-    "VALIDATE_CONSTANT":   (0.3, 0.7),
-}
 DEFAULT_INTENT = "READ_PROPERTY"

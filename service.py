@@ -25,7 +25,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 sys.path.insert(0, str(Path(__file__).parent))
-from config import PIPELINE_DIR, EMBED_MODEL, CHROMA_COLLECTION, TOP_K
+from config import PIPELINE_DIR, EMBED_MODEL, AZURE_SEARCH_INDEX, TOP_K, EMBED_DIM, RERANK_THRESHOLD
 from intent import classify_intent, VALID_INTENTS
 
 # ── Pydantic models ─────────────────────────────────────────────────────────
@@ -55,7 +55,10 @@ class RetrieveRequest(BaseModel):
         None, description="Override the auto-classified intent; omit to use classify_intent(query)"
     )
     top_k: int = Field(TOP_K, ge=1, le=50)
-    confidence_threshold: float = Field(0.45, ge=0.0, le=1.0)
+    confidence_threshold: float = Field(
+        RERANK_THRESHOLD, ge=0.0, le=4.0,
+        description="Semantic rerankerScore floor (0-4); results below are 'no_confident_match'",
+    )
 
 
 class ResultChunk(BaseModel):
@@ -131,10 +134,9 @@ async def lifespan(app: FastAPI):
     _STARTED_AT = time.time()
 
     # Touch the lazy singletons so the first /retrieve call is fast
-    from retrieve import _get_corpus, _get_chroma, _get_bm25, _get_openai
-    chunks, _ = _get_corpus()
-    col = _get_chroma()
-    _get_bm25()
+    from retrieve import _get_corpus, _get_search_client, _get_openai
+    _get_corpus()
+    search_client = _get_search_client()
     _get_openai()  # ensures Azure/OpenAI client constructs cleanly
 
     # Build info: live counts + optional manifest overlay
@@ -146,18 +148,24 @@ async def lifespan(app: FastAPI):
         except Exception:
             overlay = {}
 
+    try:
+        doc_count = search_client.get_document_count()
+    except Exception as exc:
+        print(f"[service] WARN: could not read Azure document count ({exc!r})")
+        doc_count = 0
+
     _BUILD_INFO = {
         "build_id":   overlay.get("build_id", "live"),
-        "chunk_count": col.count(),
+        "chunk_count": doc_count,
         "embed_model": EMBED_MODEL,
-        "embed_dim":   3072,  # text-embedding-3-large default
-        "collection":  CHROMA_COLLECTION,
+        "embed_dim":   EMBED_DIM,
+        "collection":  AZURE_SEARCH_INDEX,
     }
     print(f"[service] ready: {_BUILD_INFO}")
 
     yield  # ----- app runs here -----
 
-    # Shutdown: nothing to clean up (ChromaDB persists on its own)
+    # Shutdown: nothing to clean up (Azure AI Search is a remote service)
 
 
 app = FastAPI(
@@ -195,7 +203,7 @@ def health() -> HealthResponse:
         chunk_count    = _BUILD_INFO.get("chunk_count", 0),
         embed_model    = _BUILD_INFO.get("embed_model", EMBED_MODEL),
         embed_dim      = _BUILD_INFO.get("embed_dim", 0),
-        collection     = _BUILD_INFO.get("collection", CHROMA_COLLECTION),
+        collection     = _BUILD_INFO.get("collection", AZURE_SEARCH_INDEX),
         uptime_seconds = time.time() - _STARTED_AT,
     )
 
