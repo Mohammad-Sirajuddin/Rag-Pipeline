@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BOM::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BOM. The BOM object represents the Bill Of Materials (BOM) data of a document. Properties: RevisionId, BOMViews, PartsOnlyViewEnabled, RequiresUpdate, StructuredViewEnabled, StructuredViewFirstLevelOnly, StructuredViewDelimiter, StructuredViewMinimumDigits, PartsOnlyViewNumberingScheme, PartsOnlyViewMinimumDigits, HideSuppressedComponentsInBOM, RenumberItemsSequentially. Methods: GetPartNumberMergeSettings, SetPartNumberMergeSettings, ImportBOMCustomization, ExportBOMCustomization, GetPartNumberMergeSettings2, SetPartNumberMergeSettings2. Access path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.",
-      "metadata": {
-        "type_name": "BOM",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BOM::RevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Property RevisionId on BOM. Returns string. Read-only.  Property that returns the GUID that represents the last saved revision of this BOM.",
+      "text_for_embedding": "PROPERTY: BOM.RevisionId: string [get]\nDescription: Property RevisionId on BOM. Returns string. Read-only.  Property that returns the GUID that represents the last saved revision of this BOM.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.RevisionId\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "RevisionId",
@@ -49,7 +39,7 @@
     {
       "chunk_id": "BOM::BOMViews",
       "chunk_type": "member",
-      "text_for_embedding": "Property BOMViews on BOM. Returns BOMViews. Read-only.  Property that gets the BOMViews collection object.",
+      "text_for_embedding": "PROPERTY: BOM.BOMViews: BOMViews [get]\nDescription: Property BOMViews on BOM. Returns BOMViews. Read-only.  Property that gets the BOMViews collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.BOMViews\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "BOMViews",
@@ -72,7 +62,7 @@
     {
       "chunk_id": "BOM::PartsOnlyViewEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property PartsOnlyViewEnabled on BOM. Returns bool. Read-write.  Gets and sets whether the parts only BOM view is enabled.",
+      "text_for_embedding": "PROPERTY: BOM.PartsOnlyViewEnabled: bool [get/set]\nDescription: Property PartsOnlyViewEnabled on BOM. Returns bool. Read-write.  Gets and sets whether the parts only BOM view is enabled.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.PartsOnlyViewEnabled\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "PartsOnlyViewEnabled",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "BOM::RequiresUpdate",
       "chunk_type": "member",
-      "text_for_embedding": "Property RequiresUpdate on BOM. Returns bool. Read-only.  Determines whether the BOM requires an update.",
+      "text_for_embedding": "PROPERTY: BOM.RequiresUpdate: bool [get]\nDescription: Property RequiresUpdate on BOM. Returns bool. Read-only.  Determines whether the BOM requires an update.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.RequiresUpdate\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "RequiresUpdate",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "BOM::StructuredViewEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property StructuredViewEnabled on BOM. Returns bool. Read-write.  Gets and sets whether the structured BOM view is enabled.",
+      "text_for_embedding": "PROPERTY: BOM.StructuredViewEnabled: bool [get/set]\nDescription: Property StructuredViewEnabled on BOM. Returns bool. Read-write.  Gets and sets whether the structured BOM view is enabled.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.StructuredViewEnabled\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "StructuredViewEnabled",
@@ -141,7 +131,7 @@
     {
       "chunk_id": "BOM::GetPartNumberMergeSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPartNumberMergeSettings on BOM. Returns void. Parameters: bool MergeEnabled, [MarshalAs(UnmanagedType.SafeArray, string MergeExcludeList. Method that gets the part number row merge settings for the BOM.",
+      "text_for_embedding": "METHOD: BOM.GetPartNumberMergeSettings(bool MergeEnabled, string MergeExcludeList): void\nDescription: Method GetPartNumberMergeSettings on BOM. Returns void. Parameters: bool MergeEnabled, string MergeExcludeList. Method that gets the part number row merge settings for the BOM.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.GetPartNumberMergeSettings\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "GetPartNumberMergeSettings",
@@ -149,7 +139,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BOM.GetPartNumberMergeSettings(bool MergeEnabled, [MarshalAs(UnmanagedType.SafeArray, string MergeExcludeList): void",
+        "signature": "BOM.GetPartNumberMergeSettings(bool MergeEnabled, string MergeExcludeList): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.GetPartNumberMergeSettings",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -158,13 +148,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "BOM::SetPartNumberMergeSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetPartNumberMergeSettings on BOM. Returns void. Parameters: bool MergeEnabled, [MarshalAs(UnmanagedType.Struct), In, object MergeKeys. Method that sets the part number row merge settings for the BOM.",
+      "text_for_embedding": "METHOD: BOM.SetPartNumberMergeSettings(bool MergeEnabled, object MergeKeys): void\nDescription: Method SetPartNumberMergeSettings on BOM. Returns void. Parameters: bool MergeEnabled, object MergeKeys. Method that sets the part number row merge settings for the BOM.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.SetPartNumberMergeSettings\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "SetPartNumberMergeSettings",
@@ -172,7 +162,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BOM.SetPartNumberMergeSettings(bool MergeEnabled, [MarshalAs(UnmanagedType.Struct), In, object MergeKeys): void",
+        "signature": "BOM.SetPartNumberMergeSettings(bool MergeEnabled, object MergeKeys): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.SetPartNumberMergeSettings",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -181,13 +171,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "BOM::StructuredViewFirstLevelOnly",
       "chunk_type": "member",
-      "text_for_embedding": "Property StructuredViewFirstLevelOnly on BOM. Returns bool. Read-write.  Gets and sets whether the structured view is an 'all-level' or a 'first level only' view.",
+      "text_for_embedding": "PROPERTY: BOM.StructuredViewFirstLevelOnly: bool [get/set]\nDescription: Property StructuredViewFirstLevelOnly on BOM. Returns bool. Read-write.  Gets and sets whether the structured view is an 'all-level' or a 'first level only' view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.StructuredViewFirstLevelOnly\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "StructuredViewFirstLevelOnly",
@@ -210,7 +200,7 @@
     {
       "chunk_id": "BOM::StructuredViewDelimiter",
       "chunk_type": "member",
-      "text_for_embedding": "Property StructuredViewDelimiter on BOM. Returns string. Read-write.  Gets and sets the delimiter to use for numbering.&amp;nbsp;This property applies only for an all-level structured view.",
+      "text_for_embedding": "PROPERTY: BOM.StructuredViewDelimiter: string [get/set]\nDescription: Property StructuredViewDelimiter on BOM. Returns string. Read-write.  Gets and sets the delimiter to use for numbering.&amp;nbsp;This property applies only for an all-level structured view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.StructuredViewDelimiter\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "StructuredViewDelimiter",
@@ -233,7 +223,7 @@
     {
       "chunk_id": "BOM::StructuredViewMinimumDigits",
       "chunk_type": "member",
-      "text_for_embedding": "Property StructuredViewMinimumDigits on BOM. Returns int. Read-write.  Gets and sets the minimum number of digits displayed in a 'first level only' structured view.",
+      "text_for_embedding": "PROPERTY: BOM.StructuredViewMinimumDigits: int [get/set]\nDescription: Property StructuredViewMinimumDigits on BOM. Returns int. Read-write.  Gets and sets the minimum number of digits displayed in a 'first level only' structured view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.StructuredViewMinimumDigits\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "StructuredViewMinimumDigits",
@@ -256,7 +246,7 @@
     {
       "chunk_id": "BOM::PartsOnlyViewNumberingScheme",
       "chunk_type": "member",
-      "text_for_embedding": "Property PartsOnlyViewNumberingScheme on BOM. Returns NumberingSchemeEnum. Read-write.  gets and sets the numbering scheme for a 'Parts Only' view.",
+      "text_for_embedding": "PROPERTY: BOM.PartsOnlyViewNumberingScheme: NumberingSchemeEnum [get/set]\nDescription: Property PartsOnlyViewNumberingScheme on BOM. Returns NumberingSchemeEnum. Read-write.  gets and sets the numbering scheme for a 'Parts Only' view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.PartsOnlyViewNumberingScheme\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "PartsOnlyViewNumberingScheme",
@@ -279,7 +269,7 @@
     {
       "chunk_id": "BOM::PartsOnlyViewMinimumDigits",
       "chunk_type": "member",
-      "text_for_embedding": "Property PartsOnlyViewMinimumDigits on BOM. Returns int. Read-write.  Gets and sets the minimum number of digits displayed in a parts only view with the PartsOnlyViewNumberingScheme set to kNumericNumbering.",
+      "text_for_embedding": "PROPERTY: BOM.PartsOnlyViewMinimumDigits: int [get/set]\nDescription: Property PartsOnlyViewMinimumDigits on BOM. Returns int. Read-write.  Gets and sets the minimum number of digits displayed in a parts only view with the PartsOnlyViewNumberingScheme set to kNumericNumbering.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.PartsOnlyViewMinimumDigits\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "PartsOnlyViewMinimumDigits",
@@ -302,7 +292,7 @@
     {
       "chunk_id": "BOM::ImportBOMCustomization",
       "chunk_type": "member",
-      "text_for_embedding": "Method ImportBOMCustomization on BOM. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName. Import BOM column customization as XML file.",
+      "text_for_embedding": "METHOD: BOM.ImportBOMCustomization(string FileName): void\nDescription: Method ImportBOMCustomization on BOM. Returns void. Parameters: string FileName. Import BOM column customization as XML file.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.ImportBOMCustomization\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "ImportBOMCustomization",
@@ -310,7 +300,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BOM.ImportBOMCustomization([MarshalAs(UnmanagedType.BStr), string FileName): void",
+        "signature": "BOM.ImportBOMCustomization(string FileName): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.ImportBOMCustomization",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -319,13 +309,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "BOM::ExportBOMCustomization",
       "chunk_type": "member",
-      "text_for_embedding": "Method ExportBOMCustomization on BOM. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName. Export BOM column customization as XML file.",
+      "text_for_embedding": "METHOD: BOM.ExportBOMCustomization(string FileName): void\nDescription: Method ExportBOMCustomization on BOM. Returns void. Parameters: string FileName. Export BOM column customization as XML file.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.ExportBOMCustomization\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "ExportBOMCustomization",
@@ -333,7 +323,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BOM.ExportBOMCustomization([MarshalAs(UnmanagedType.BStr), string FileName): void",
+        "signature": "BOM.ExportBOMCustomization(string FileName): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.ExportBOMCustomization",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -342,13 +332,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "BOM::GetPartNumberMergeSettings2",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPartNumberMergeSettings2 on BOM. Returns void. Parameters: bool MergeEnabled, [MarshalAs(UnmanagedType.SafeArray, string MergeExcludeList, bool MergeInstanceRows. Gets the part number row merge settings for the BOM.",
+      "text_for_embedding": "METHOD: BOM.GetPartNumberMergeSettings2(bool MergeEnabled, string MergeExcludeList, bool MergeInstanceRows): void\nDescription: Method GetPartNumberMergeSettings2 on BOM. Returns void. Parameters: bool MergeEnabled, string MergeExcludeList, bool MergeInstanceRows. Gets the part number row merge settings for the BOM.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.GetPartNumberMergeSettings2\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "GetPartNumberMergeSettings2",
@@ -356,7 +346,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BOM.GetPartNumberMergeSettings2(bool MergeEnabled, [MarshalAs(UnmanagedType.SafeArray, string MergeExcludeList, bool MergeInstanceRows): void",
+        "signature": "BOM.GetPartNumberMergeSettings2(bool MergeEnabled, string MergeExcludeList, bool MergeInstanceRows): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.GetPartNumberMergeSettings2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -365,13 +355,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "BOM::SetPartNumberMergeSettings2",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetPartNumberMergeSettings2 on BOM. Returns void. Parameters: bool MergeEnabled, [MarshalAs(UnmanagedType.Struct), In, object MergeKeys, [MarshalAs(UnmanagedType.Struct), In, object MergeInstanceRows. Sets the part number row merge settings for the BOM.",
+      "text_for_embedding": "METHOD: BOM.SetPartNumberMergeSettings2(bool MergeEnabled, object MergeKeys, object MergeInstanceRows): void\nDescription: Method SetPartNumberMergeSettings2 on BOM. Returns void. Parameters: bool MergeEnabled, object MergeKeys, object MergeInstanceRows. Sets the part number row merge settings for the BOM.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.SetPartNumberMergeSettings2\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "SetPartNumberMergeSettings2",
@@ -379,7 +369,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BOM.SetPartNumberMergeSettings2(bool MergeEnabled, [MarshalAs(UnmanagedType.Struct), In, object MergeKeys, [MarshalAs(UnmanagedType.Struct), In, object MergeInstanceRows): void",
+        "signature": "BOM.SetPartNumberMergeSettings2(bool MergeEnabled, object MergeKeys, object MergeInstanceRows): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.SetPartNumberMergeSettings2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -388,13 +378,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "BOM::HideSuppressedComponentsInBOM",
       "chunk_type": "member",
-      "text_for_embedding": "Property HideSuppressedComponentsInBOM on BOM. Returns bool. Read-write.  Gets and sets whether to hide the suppressed components in BOM.",
+      "text_for_embedding": "PROPERTY: BOM.HideSuppressedComponentsInBOM: bool [get/set]\nDescription: Property HideSuppressedComponentsInBOM on BOM. Returns bool. Read-write.  Gets and sets whether to hide the suppressed components in BOM.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.HideSuppressedComponentsInBOM\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "HideSuppressedComponentsInBOM",
@@ -417,7 +407,7 @@
     {
       "chunk_id": "BOM::RenumberItemsSequentially",
       "chunk_type": "member",
-      "text_for_embedding": "Property RenumberItemsSequentially on BOM. Returns bool. Read-write.  Gets and sets whether to renumber the items sequentially or not.",
+      "text_for_embedding": "PROPERTY: BOM.RenumberItemsSequentially: bool [get/set]\nDescription: Property RenumberItemsSequentially on BOM. Returns bool. Read-write.  Gets and sets whether to renumber the items sequentially or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > BOM->BOM.RenumberItemsSequentially\nDocument Types: assembly",
       "metadata": {
         "type_name": "BOM",
         "member_name": "RenumberItemsSequentially",

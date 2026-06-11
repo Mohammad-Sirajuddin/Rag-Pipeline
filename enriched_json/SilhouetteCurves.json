@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SilhouetteCurves::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SilhouetteCurves. SilhouetteCurves Collection Object. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, AddSilhouette. Collection of SilhouetteCurve (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.",
-      "metadata": {
-        "type_name": "SilhouetteCurves",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SilhouetteCurves::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on SilhouetteCurves. Returns int. Read-only.  Gets the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: SilhouetteCurves.Count: int [get]\nDescription: Property Count on SilhouetteCurves. Returns int. Read-only.  Gets the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.Count\nDocument Types: part",
       "metadata": {
         "type_name": "SilhouetteCurves",
         "member_name": "Count",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "SilhouetteCurves::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on SilhouetteCurves. Returns SilhouetteCurve by index.",
+      "text_for_embedding": "PROPERTY: SilhouetteCurves.Item: SilhouetteCurve [get]\nDescription: Item indexer on SilhouetteCurves. Returns SilhouetteCurve by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves[index]\nDocument Types: part",
       "metadata": {
         "type_name": "SilhouetteCurves",
         "member_name": "Item",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "SilhouetteCurves::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on SilhouetteCurves. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: SilhouetteCurves.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on SilhouetteCurves. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "SilhouetteCurves",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "SilhouetteCurves::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on SilhouetteCurves. Returns SilhouetteCurve. Parameters: [MarshalAs(UnmanagedType.IDispatch), object FacesOrBody, [MarshalAs(UnmanagedType.IDispatch), object DirectionEntity, bool IncludeCoincidentSilhouettes.",
+      "text_for_embedding": "METHOD: SilhouetteCurves.Add(object FacesOrBody, object DirectionEntity, bool IncludeCoincidentSilhouettes): SilhouetteCurve\nDescription: Method Add on SilhouetteCurves. Returns SilhouetteCurve. Parameters: object FacesOrBody, object DirectionEntity, bool IncludeCoincidentSilhouettes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.Add\nDocument Types: part",
       "metadata": {
         "type_name": "SilhouetteCurves",
         "member_name": "Add",
@@ -107,7 +97,7 @@
         "return_type": "SilhouetteCurve",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SilhouetteCurves.Add([MarshalAs(UnmanagedType.IDispatch), object FacesOrBody, [MarshalAs(UnmanagedType.IDispatch), object DirectionEntity, bool IncludeCoincidentSilhouettes): SilhouetteCurve",
+        "signature": "SilhouetteCurves.Add(object FacesOrBody, object DirectionEntity, bool IncludeCoincidentSilhouettes): SilhouetteCurve",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.Add",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.Add",
@@ -116,13 +106,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "SilhouetteCurves::AddSilhouette",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddSilhouette on SilhouetteCurves. Returns SilhouetteCurve. Parameters: [MarshalAs(UnmanagedType.Interface), SurfaceBody Body, [MarshalAs(UnmanagedType.IDispatch), object DirectionEntity, [MarshalAs(UnmanagedType.Struct), In, object ExcludedFaces, [MarshalAs(UnmanagedType.Struct), In, object ExcludeStraightFaces, [MarshalAs(UnmanagedType.Struct), In, object ExcludeInteralFaces. Method that creates a silhouette curve.",
+      "text_for_embedding": "METHOD: SilhouetteCurves.AddSilhouette(SurfaceBody Body, object DirectionEntity, object ExcludedFaces, object ExcludeStraightFaces, object ExcludeInteralFaces): SilhouetteCurve\nDescription: Method AddSilhouette on SilhouetteCurves. Returns SilhouetteCurve. Parameters: SurfaceBody Body, object DirectionEntity, object ExcludedFaces, object ExcludeStraightFaces, object ExcludeInteralFaces. Method that creates a silhouette curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.AddSilhouette\nDocument Types: part",
       "metadata": {
         "type_name": "SilhouetteCurves",
         "member_name": "AddSilhouette",
@@ -130,7 +120,7 @@
         "return_type": "SilhouetteCurve",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SilhouetteCurves.AddSilhouette([MarshalAs(UnmanagedType.Interface), SurfaceBody Body, [MarshalAs(UnmanagedType.IDispatch), object DirectionEntity, [MarshalAs(UnmanagedType.Struct), In, object ExcludedFaces, [MarshalAs(UnmanagedType.Struct), In, object ExcludeStraightFaces, [MarshalAs(UnmanagedType.Struct), In, object ExcludeInteralFaces): SilhouetteCurve",
+        "signature": "SilhouetteCurves.AddSilhouette(SurfaceBody Body, object DirectionEntity, object ExcludedFaces, object ExcludeStraightFaces, object ExcludeInteralFaces): SilhouetteCurve",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.AddSilhouette",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SilhouetteCurves->SilhouetteCurves.AddSilhouette",
@@ -139,7 +129,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "13"
+        "param_count": "5"
       }
     }
   ]

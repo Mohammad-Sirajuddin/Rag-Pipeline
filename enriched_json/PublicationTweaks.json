@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "PublicationTweaks::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface PublicationTweaks. PublicationTweaks collection object. Inherits: IEnumerable. Properties: Count, TriadOrigin, TriadAlignment, TriadMatrix, HasSelectedComponent, SelectTriadOrigin, SelectTriadAlignment, Local, SelectTrailAnchor, SelectTrailSegment, TrailAnchors, TrailSegments, FullTrailOperationMode, SelectTweakPath, TweakForPreview. Methods: GetEnumerator, Add, CreateTweakDefinition, StartToMonitorTriadOriginSelection, EndToMonitorTriadOriginSelection, ClearTrailInfo, Add2. Collection of PublicationTweak (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.",
-      "metadata": {
-        "type_name": "PublicationTweaks",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "PublicationTweaks::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on PublicationTweaks. Returns int. Read-only.  Gets the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.Count: int [get]\nDescription: Property Count on PublicationTweaks. Returns int. Read-only.  Gets the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.Count\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "Count",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "PublicationTweaks::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on PublicationTweaks. Returns PublicationTweak by index.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.Item: PublicationTweak [get]\nDescription: Item indexer on PublicationTweaks. Returns PublicationTweak by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks[index]\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "Item",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "PublicationTweaks::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on PublicationTweaks. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: PublicationTweaks.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on PublicationTweaks. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.GetEnumerator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "PublicationTweaks::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on PublicationTweaks. Returns PublicationTweak. Parameters: [MarshalAs(UnmanagedType.Interface), PublicationTweakDefinition Definition. Method that adds a new PublicationTweak object.",
+      "text_for_embedding": "METHOD: PublicationTweaks.Add(PublicationTweakDefinition Definition): PublicationTweak\nDescription: Method Add on PublicationTweaks. Returns PublicationTweak. Parameters: PublicationTweakDefinition Definition. Method that adds a new PublicationTweak object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.Add\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "Add",
@@ -106,7 +96,7 @@
         "return_type": "PublicationTweak",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PublicationTweaks.Add([MarshalAs(UnmanagedType.Interface), PublicationTweakDefinition Definition): PublicationTweak",
+        "signature": "PublicationTweaks.Add(PublicationTweakDefinition Definition): PublicationTweak",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.Add",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -115,13 +105,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "PublicationTweaks::CreateTweakDefinition",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateTweakDefinition on PublicationTweaks. Returns PublicationTweakDefinition. Parameters: TweakTypeEnum TweakType, [MarshalAs(UnmanagedType.Interface), ObjectCollection PublicationComponents, [MarshalAs(UnmanagedType.Struct), In, object DirectionOrAxis, [MarshalAs(UnmanagedType.Struct), In, object Distance, [MarshalAs(UnmanagedType.Struct), In, object RotationAngle, [MarshalAs(UnmanagedType.Struct), In, object Transform, [MarshalAs(UnmanagedType.Struct), In, object DisplayTrails, [MarshalAs(UnmanagedType.Struct), In, object StartTime, [MarshalAs(UnmanagedType.Struct), In, object EndTime. Method that creates a PublicationTweakDefinition object.",
+      "text_for_embedding": "METHOD: PublicationTweaks.CreateTweakDefinition(TweakTypeEnum TweakType, ObjectCollection PublicationComponents, object DirectionOrAxis, object Distance, object RotationAngle, object Transform, object DisplayTrails, object StartTime, object EndTime): PublicationTweakDefinition\nDescription: Method CreateTweakDefinition on PublicationTweaks. Returns PublicationTweakDefinition. Parameters: TweakTypeEnum TweakType, ObjectCollection PublicationComponents, object DirectionOrAxis, object Distance, object RotationAngle, object Transform, object DisplayTrails, object StartTime, object EndTime. Method that creates a PublicationTweakDefinition object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.CreateTweakDefinition\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "CreateTweakDefinition",
@@ -129,7 +119,7 @@
         "return_type": "PublicationTweakDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PublicationTweaks.CreateTweakDefinition(TweakTypeEnum TweakType, [MarshalAs(UnmanagedType.Interface), ObjectCollection PublicationComponents, [MarshalAs(UnmanagedType.Struct), In, object DirectionOrAxis, [MarshalAs(UnmanagedType.Struct), In, object Distance, [MarshalAs(UnmanagedType.Struct), In, object RotationAngle, [MarshalAs(UnmanagedType.Struct), In, object Transform, [MarshalAs(UnmanagedType.Struct), In, object DisplayTrails, [MarshalAs(UnmanagedType.Struct), In, object StartTime, [MarshalAs(UnmanagedType.Struct), In, object EndTime): PublicationTweakDefinition",
+        "signature": "PublicationTweaks.CreateTweakDefinition(TweakTypeEnum TweakType, ObjectCollection PublicationComponents, object DirectionOrAxis, object Distance, object RotationAngle, object Transform, object DisplayTrails, object StartTime, object EndTime): PublicationTweakDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.CreateTweakDefinition",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -138,13 +128,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "24"
+        "param_count": "9"
       }
     },
     {
       "chunk_id": "PublicationTweaks::StartToMonitorTriadOriginSelection",
       "chunk_type": "member",
-      "text_for_embedding": "Method StartToMonitorTriadOriginSelection on PublicationTweaks. Returns void. Parameters: no parameters. Method that starts to monitor the selection in an interaction events for triad origin.",
+      "text_for_embedding": "METHOD: PublicationTweaks.StartToMonitorTriadOriginSelection(): void\nDescription: Method StartToMonitorTriadOriginSelection on PublicationTweaks. Returns void. Parameters: no parameters. Method that starts to monitor the selection in an interaction events for triad origin.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.StartToMonitorTriadOriginSelection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "StartToMonitorTriadOriginSelection",
@@ -167,7 +157,7 @@
     {
       "chunk_id": "PublicationTweaks::EndToMonitorTriadOriginSelection",
       "chunk_type": "member",
-      "text_for_embedding": "Method EndToMonitorTriadOriginSelection on PublicationTweaks. Returns void. Parameters: no parameters. Method that ends to monitor the selection in an interaction events for triad origin.",
+      "text_for_embedding": "METHOD: PublicationTweaks.EndToMonitorTriadOriginSelection(): void\nDescription: Method EndToMonitorTriadOriginSelection on PublicationTweaks. Returns void. Parameters: no parameters. Method that ends to monitor the selection in an interaction events for triad origin.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.EndToMonitorTriadOriginSelection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "EndToMonitorTriadOriginSelection",
@@ -190,7 +180,7 @@
     {
       "chunk_id": "PublicationTweaks::TriadOrigin",
       "chunk_type": "member",
-      "text_for_embedding": "Property TriadOrigin on PublicationTweaks. Returns GeometryIntent. Read-write.  Read-write property that gets and sets Origin Geometry Intent.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.TriadOrigin: GeometryIntent [get/set]\nDescription: Property TriadOrigin on PublicationTweaks. Returns GeometryIntent. Read-write.  Read-write property that gets and sets Origin Geometry Intent.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.TriadOrigin\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "TriadOrigin",
@@ -213,7 +203,7 @@
     {
       "chunk_id": "PublicationTweaks::TriadAlignment",
       "chunk_type": "member",
-      "text_for_embedding": "Property TriadAlignment on PublicationTweaks. Returns object. Read-write.  Read-write property that gets and sets Alignment Geometry.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.TriadAlignment: object [get/set]\nDescription: Property TriadAlignment on PublicationTweaks. Returns object. Read-write.  Read-write property that gets and sets Alignment Geometry.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.TriadAlignment\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "TriadAlignment",
@@ -236,7 +226,7 @@
     {
       "chunk_id": "PublicationTweaks::TriadMatrix",
       "chunk_type": "member",
-      "text_for_embedding": "Property TriadMatrix on PublicationTweaks. Returns Matrix. Read-only.  Read-Only property that get triad matrix.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.TriadMatrix: Matrix [get]\nDescription: Property TriadMatrix on PublicationTweaks. Returns Matrix. Read-only.  Read-Only property that get triad matrix.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.TriadMatrix\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "TriadMatrix",
@@ -259,7 +249,7 @@
     {
       "chunk_id": "PublicationTweaks::HasSelectedComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasSelectedComponent on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets whether there is selected component.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.HasSelectedComponent: bool [get/set]\nDescription: Property HasSelectedComponent on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets whether there is selected component.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.HasSelectedComponent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "HasSelectedComponent",
@@ -282,7 +272,7 @@
     {
       "chunk_id": "PublicationTweaks::SelectTriadOrigin",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectTriadOrigin on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select origin.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.SelectTriadOrigin: bool [get/set]\nDescription: Property SelectTriadOrigin on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select origin.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.SelectTriadOrigin\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "SelectTriadOrigin",
@@ -305,7 +295,7 @@
     {
       "chunk_id": "PublicationTweaks::SelectTriadAlignment",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectTriadAlignment on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select alignment.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.SelectTriadAlignment: bool [get/set]\nDescription: Property SelectTriadAlignment on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select alignment.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.SelectTriadAlignment\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "SelectTriadAlignment",
@@ -328,7 +318,7 @@
     {
       "chunk_id": "PublicationTweaks::Local",
       "chunk_type": "member",
-      "text_for_embedding": "Property Local on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets Local/World.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.Local: bool [get/set]\nDescription: Property Local on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets Local/World.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.Local\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "Local",
@@ -351,7 +341,7 @@
     {
       "chunk_id": "PublicationTweaks::SelectTrailAnchor",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectTrailAnchor on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select trail anchor.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.SelectTrailAnchor: bool [get/set]\nDescription: Property SelectTrailAnchor on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select trail anchor.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.SelectTrailAnchor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "SelectTrailAnchor",
@@ -374,7 +364,7 @@
     {
       "chunk_id": "PublicationTweaks::SelectTrailSegment",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectTrailSegment on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select trail segment.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.SelectTrailSegment: bool [get/set]\nDescription: Property SelectTrailSegment on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select trail segment.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.SelectTrailSegment\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "SelectTrailSegment",
@@ -397,7 +387,7 @@
     {
       "chunk_id": "PublicationTweaks::TrailAnchors",
       "chunk_type": "member",
-      "text_for_embedding": "Property TrailAnchors on PublicationTweaks. Returns ObjectCollection. Read-only.  Read-only property that gets trail anchor points.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.TrailAnchors: ObjectCollection [get]\nDescription: Property TrailAnchors on PublicationTweaks. Returns ObjectCollection. Read-only.  Read-only property that gets trail anchor points.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.TrailAnchors\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "TrailAnchors",
@@ -420,7 +410,7 @@
     {
       "chunk_id": "PublicationTweaks::TrailSegments",
       "chunk_type": "member",
-      "text_for_embedding": "Property TrailSegments on PublicationTweaks. Returns ObjectCollection. Read-only.  Read-only property that gets trail segments to delete.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.TrailSegments: ObjectCollection [get]\nDescription: Property TrailSegments on PublicationTweaks. Returns ObjectCollection. Read-only.  Read-only property that gets trail segments to delete.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.TrailSegments\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "TrailSegments",
@@ -443,7 +433,7 @@
     {
       "chunk_id": "PublicationTweaks::FullTrailOperationMode",
       "chunk_type": "member",
-      "text_for_embedding": "Property FullTrailOperationMode on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets whether to add or delete the full trail when edit.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.FullTrailOperationMode: bool [get/set]\nDescription: Property FullTrailOperationMode on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets whether to add or delete the full trail when edit.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.FullTrailOperationMode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "FullTrailOperationMode",
@@ -466,7 +456,7 @@
     {
       "chunk_id": "PublicationTweaks::SelectTweakPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectTweakPath on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select tweak path.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.SelectTweakPath: bool [get/set]\nDescription: Property SelectTweakPath on PublicationTweaks. Returns bool. Read-write.  Read-write property that gets and sets to select tweak path.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.SelectTweakPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "SelectTweakPath",
@@ -489,7 +479,7 @@
     {
       "chunk_id": "PublicationTweaks::TweakForPreview",
       "chunk_type": "member",
-      "text_for_embedding": "Property TweakForPreview on PublicationTweaks. Returns PublicationTweak. Read-write.  Read-write property that gets and sets tweak for preview.",
+      "text_for_embedding": "PROPERTY: PublicationTweaks.TweakForPreview: PublicationTweak [get/set]\nDescription: Property TweakForPreview on PublicationTweaks. Returns PublicationTweak. Read-write.  Read-write property that gets and sets tweak for preview.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.TweakForPreview\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "TweakForPreview",
@@ -512,7 +502,7 @@
     {
       "chunk_id": "PublicationTweaks::ClearTrailInfo",
       "chunk_type": "member",
-      "text_for_embedding": "Method ClearTrailInfo on PublicationTweaks. Returns void. Parameters: no parameters. Method to clear the trail info.",
+      "text_for_embedding": "METHOD: PublicationTweaks.ClearTrailInfo(): void\nDescription: Method ClearTrailInfo on PublicationTweaks. Returns void. Parameters: no parameters. Method to clear the trail info.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.ClearTrailInfo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "ClearTrailInfo",
@@ -535,7 +525,7 @@
     {
       "chunk_id": "PublicationTweaks::Add2",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add2 on PublicationTweaks. Returns PublicationTweak. Parameters: [MarshalAs(UnmanagedType.Interface), PublicationTweakDefinition Definition, bool IsBrepUnattached.",
+      "text_for_embedding": "METHOD: PublicationTweaks.Add2(PublicationTweakDefinition Definition, bool IsBrepUnattached): PublicationTweak\nDescription: Method Add2 on PublicationTweaks. Returns PublicationTweak. Parameters: PublicationTweakDefinition Definition, bool IsBrepUnattached.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.Add2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PublicationTweaks",
         "member_name": "Add2",
@@ -543,7 +533,7 @@
         "return_type": "PublicationTweak",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PublicationTweaks.Add2([MarshalAs(UnmanagedType.Interface), PublicationTweakDefinition Definition, bool IsBrepUnattached): PublicationTweak",
+        "signature": "PublicationTweaks.Add2(PublicationTweakDefinition Definition, bool IsBrepUnattached): PublicationTweak",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication > ActiveStoryboard->Storyboard > Tweaks->PublicationTweaks.Add2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -552,7 +542,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     }
   ]

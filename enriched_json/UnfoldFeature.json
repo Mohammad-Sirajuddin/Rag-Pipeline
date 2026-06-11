@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "UnfoldFeature::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface UnfoldFeature. The UnfoldFeature object (together with it's complementary RefoldFeature object) allows sheet metal features to be added when the model is flat (unfolded) and then the model can be refolded. Properties: Parent, AttributeSets, Name, HealthStatus, Adaptive, RangeBox, Faces, SurfaceBody, Suppressed, Participants, Parameters, Shared, ConsumeInputs, IsOwnedByFeature, OwnedBy, FeatureDimensions, SurfaceBodies, ExtendedName, Appearance, AppearanceSourceType, Bends, StationaryFace, InputSketches, ResultSketches. Methods: Delete, GetRenderStyle, SetRenderStyle, GetReferenceKey, SetEndOfPart, RemoveParticipant, GetSuppressionCondition, SetSuppressionCondition, SetAffectedBodies, Edit.",
-      "metadata": {
-        "type_name": "UnfoldFeature",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "UnfoldFeature::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on UnfoldFeature. Returns ComponentDefinition. Read-only.  Property that returns the parent of the feature.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Parent: ComponentDefinition [get]\nDescription: Property Parent on UnfoldFeature. Returns ComponentDefinition. Read-only.  Property that returns the parent of the feature.\nAccess Path: UnfoldFeature.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Parent",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "UnfoldFeature::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on UnfoldFeature. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on UnfoldFeature. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: UnfoldFeature.AttributeSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "AttributeSets",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "UnfoldFeature::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on UnfoldFeature. Returns string. Read-write.  Gets/Sets the name of this Part Feature within the scope of this Document.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Name: string [get/set]\nDescription: Property Name on UnfoldFeature. Returns string. Read-write.  Gets/Sets the name of this Part Feature within the scope of this Document.\nAccess Path: UnfoldFeature.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Name",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "UnfoldFeature::HealthStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Property HealthStatus on UnfoldFeature. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.HealthStatus: HealthStatusEnum [get]\nDescription: Property HealthStatus on UnfoldFeature. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.\nAccess Path: UnfoldFeature.HealthStatus\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "HealthStatus",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "UnfoldFeature::Adaptive",
       "chunk_type": "member",
-      "text_for_embedding": "Property Adaptive on UnfoldFeature. Returns bool. Read-write.  Gets and sets whether this feature is adaptive or not.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Adaptive: bool [get/set]\nDescription: Property Adaptive on UnfoldFeature. Returns bool. Read-write.  Gets and sets whether this feature is adaptive or not.\nAccess Path: UnfoldFeature.Adaptive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Adaptive",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "UnfoldFeature::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on UnfoldFeature. Returns void. Parameters: bool RetainConsumedSketches, bool RetainDependentFeaturesAndSketches, bool RetainDependentWorkFeatures. Method that deletes the feature. The arguments allow control over which dependent objects are also deleted.",
+      "text_for_embedding": "METHOD: UnfoldFeature.Delete(bool RetainConsumedSketches, bool RetainDependentFeaturesAndSketches, bool RetainDependentWorkFeatures): void\nDescription: Method Delete on UnfoldFeature. Returns void. Parameters: bool RetainConsumedSketches, bool RetainDependentFeaturesAndSketches, bool RetainDependentWorkFeatures. Method that deletes the feature. The arguments allow control over which dependent objects are also deleted.\nAccess Path: UnfoldFeature.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Delete",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "UnfoldFeature::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on UnfoldFeature. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.RangeBox: Box [get]\nDescription: Property RangeBox on UnfoldFeature. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.\nAccess Path: UnfoldFeature.RangeBox\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "RangeBox",
@@ -183,7 +173,7 @@
     {
       "chunk_id": "UnfoldFeature::Faces",
       "chunk_type": "member",
-      "text_for_embedding": "Property Faces on UnfoldFeature. Returns Faces. Read-only.  Property that returns a collection that provides access to all of the faces of the feature. The Faces collection object will return the faces that still currently exist in the part. For example, if a face has been consumed by additional modeling operations it will not be returned.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Faces: Faces [get]\nDescription: Property Faces on UnfoldFeature. Returns Faces. Read-only.  Property that returns a collection that provides access to all of the faces of the feature. The Faces collection object will return the faces that still currently exist in the part. For example, if a face has been consumed by additional modeling operations it will not be returned.\nAccess Path: UnfoldFeature.Faces\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Faces",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "UnfoldFeature::SurfaceBody",
       "chunk_type": "member",
-      "text_for_embedding": "Property SurfaceBody on UnfoldFeature. Returns SurfaceBody. Read-only. ",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.SurfaceBody: SurfaceBody [get]\nDescription: Property SurfaceBody on UnfoldFeature. Returns SurfaceBody. Read-only. \nAccess Path: UnfoldFeature.SurfaceBody\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "SurfaceBody",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "UnfoldFeature::Suppressed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Suppressed on UnfoldFeature. Returns bool. Read-write.  Gets and sets whether this feature is suppressed or not.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Suppressed: bool [get/set]\nDescription: Property Suppressed on UnfoldFeature. Returns bool. Read-write.  Gets and sets whether this feature is suppressed or not.\nAccess Path: UnfoldFeature.Suppressed\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Suppressed",
@@ -252,7 +242,7 @@
     {
       "chunk_id": "UnfoldFeature::GetRenderStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetRenderStyle on UnfoldFeature. Returns RenderStyle. Parameters: StyleSourceTypeEnum StyleSourceType.",
+      "text_for_embedding": "METHOD: UnfoldFeature.GetRenderStyle(StyleSourceTypeEnum StyleSourceType): RenderStyle\nDescription: Method GetRenderStyle on UnfoldFeature. Returns RenderStyle. Parameters: StyleSourceTypeEnum StyleSourceType.\nAccess Path: UnfoldFeature.GetRenderStyle\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "GetRenderStyle",
@@ -275,7 +265,7 @@
     {
       "chunk_id": "UnfoldFeature::SetRenderStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetRenderStyle on UnfoldFeature. Returns void. Parameters: StyleSourceTypeEnum StyleSourceType, [MarshalAs(UnmanagedType.Struct), In, object RenderStyle.",
+      "text_for_embedding": "METHOD: UnfoldFeature.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, object RenderStyle): void\nDescription: Method SetRenderStyle on UnfoldFeature. Returns void. Parameters: StyleSourceTypeEnum StyleSourceType, object RenderStyle.\nAccess Path: UnfoldFeature.SetRenderStyle\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "SetRenderStyle",
@@ -283,7 +273,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UnfoldFeature.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, [MarshalAs(UnmanagedType.Struct), In, object RenderStyle): void",
+        "signature": "UnfoldFeature.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, object RenderStyle): void",
         "access_chain": "UnfoldFeature.SetRenderStyle",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -292,13 +282,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "UnfoldFeature::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on UnfoldFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: UnfoldFeature.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on UnfoldFeature. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: UnfoldFeature.GetReferenceKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "GetReferenceKey",
@@ -306,7 +296,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UnfoldFeature.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "UnfoldFeature.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "UnfoldFeature.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -315,13 +305,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "UnfoldFeature::SetEndOfPart",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetEndOfPart on UnfoldFeature. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from.",
+      "text_for_embedding": "METHOD: UnfoldFeature.SetEndOfPart(bool Before): void\nDescription: Method SetEndOfPart on UnfoldFeature. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from.\nAccess Path: UnfoldFeature.SetEndOfPart\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "SetEndOfPart",
@@ -344,7 +334,7 @@
     {
       "chunk_id": "UnfoldFeature::Participants",
       "chunk_type": "member",
-      "text_for_embedding": "Property Participants on UnfoldFeature. Returns ComponentOccurrencesEnumerator. Read-only.  Property that returns the list of participants for an assembly feature. This list is empty for features in a part.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Participants: ComponentOccurrencesEnumerator [get]\nDescription: Property Participants on UnfoldFeature. Returns ComponentOccurrencesEnumerator. Read-only.  Property that returns the list of participants for an assembly feature. This list is empty for features in a part.\nAccess Path: UnfoldFeature.Participants\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Participants",
@@ -367,7 +357,7 @@
     {
       "chunk_id": "UnfoldFeature::RemoveParticipant",
       "chunk_type": "member",
-      "text_for_embedding": "Method RemoveParticipant on UnfoldFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ComponentOccurrence Occurrence. Method that removes the specified participant from the assembly feature. This method fails for features in a part.",
+      "text_for_embedding": "METHOD: UnfoldFeature.RemoveParticipant(ComponentOccurrence Occurrence): void\nDescription: Method RemoveParticipant on UnfoldFeature. Returns void. Parameters: ComponentOccurrence Occurrence. Method that removes the specified participant from the assembly feature. This method fails for features in a part.\nAccess Path: UnfoldFeature.RemoveParticipant\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "RemoveParticipant",
@@ -375,7 +365,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UnfoldFeature.RemoveParticipant([MarshalAs(UnmanagedType.Interface), ComponentOccurrence Occurrence): void",
+        "signature": "UnfoldFeature.RemoveParticipant(ComponentOccurrence Occurrence): void",
         "access_chain": "UnfoldFeature.RemoveParticipant",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -384,13 +374,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "UnfoldFeature::Parameters",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parameters on UnfoldFeature. Returns ParametersEnumerator. Read-only.  Property that returns all the parameters associated with the feature.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Parameters: ParametersEnumerator [get]\nDescription: Property Parameters on UnfoldFeature. Returns ParametersEnumerator. Read-only.  Property that returns all the parameters associated with the feature.\nAccess Path: UnfoldFeature.Parameters\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Parameters",
@@ -413,7 +403,7 @@
     {
       "chunk_id": "UnfoldFeature::Shared",
       "chunk_type": "member",
-      "text_for_embedding": "Property Shared on UnfoldFeature. Returns bool. Read-write.  Gets and sets whether the part feature is shared or not, applies only to surface features.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Shared: bool [get/set]\nDescription: Property Shared on UnfoldFeature. Returns bool. Read-write.  Gets and sets whether the part feature is shared or not, applies only to surface features.\nAccess Path: UnfoldFeature.Shared\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Shared",
@@ -436,7 +426,7 @@
     {
       "chunk_id": "UnfoldFeature::GetSuppressionCondition",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSuppressionCondition on UnfoldFeature. Returns bool. Parameters: Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression. Method that gets the suppression condition for the feature. The method returns False if no condition has been applied.",
+      "text_for_embedding": "METHOD: UnfoldFeature.GetSuppressionCondition(Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression): bool\nDescription: Method GetSuppressionCondition on UnfoldFeature. Returns bool. Parameters: Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression. Method that gets the suppression condition for the feature. The method returns False if no condition has been applied.\nAccess Path: UnfoldFeature.GetSuppressionCondition\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "GetSuppressionCondition",
@@ -459,7 +449,7 @@
     {
       "chunk_id": "UnfoldFeature::SetSuppressionCondition",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetSuppressionCondition on UnfoldFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Parameter Parameter, ComparisonTypeEnum ComparisonType, [MarshalAs(UnmanagedType.Struct), object Expression. Method that sets the suppression condition for the feature.",
+      "text_for_embedding": "METHOD: UnfoldFeature.SetSuppressionCondition(Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression): void\nDescription: Method SetSuppressionCondition on UnfoldFeature. Returns void. Parameters: Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression. Method that sets the suppression condition for the feature.\nAccess Path: UnfoldFeature.SetSuppressionCondition\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "SetSuppressionCondition",
@@ -467,7 +457,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UnfoldFeature.SetSuppressionCondition([MarshalAs(UnmanagedType.Interface), Parameter Parameter, ComparisonTypeEnum ComparisonType, [MarshalAs(UnmanagedType.Struct), object Expression): void",
+        "signature": "UnfoldFeature.SetSuppressionCondition(Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression): void",
         "access_chain": "UnfoldFeature.SetSuppressionCondition",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -476,13 +466,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "UnfoldFeature::ConsumeInputs",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConsumeInputs on UnfoldFeature. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.ConsumeInputs: bool [get/set]\nDescription: Property ConsumeInputs on UnfoldFeature. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.\nAccess Path: UnfoldFeature.ConsumeInputs\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "ConsumeInputs",
@@ -505,7 +495,7 @@
     {
       "chunk_id": "UnfoldFeature::IsOwnedByFeature",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsOwnedByFeature on UnfoldFeature. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.IsOwnedByFeature: bool [get]\nDescription: Property IsOwnedByFeature on UnfoldFeature. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.\nAccess Path: UnfoldFeature.IsOwnedByFeature\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "IsOwnedByFeature",
@@ -528,7 +518,7 @@
     {
       "chunk_id": "UnfoldFeature::OwnedBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property OwnedBy on UnfoldFeature. Returns PartFeature. Read-only.  Property that returns the owning PartFeature object. This property returns Nothing if the IsOwnedByFeature property returns False.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.OwnedBy: PartFeature [get]\nDescription: Property OwnedBy on UnfoldFeature. Returns PartFeature. Read-only.  Property that returns the owning PartFeature object. This property returns Nothing if the IsOwnedByFeature property returns False.\nAccess Path: UnfoldFeature.OwnedBy\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "OwnedBy",
@@ -551,7 +541,7 @@
     {
       "chunk_id": "UnfoldFeature::FeatureDimensions",
       "chunk_type": "member",
-      "text_for_embedding": "Property FeatureDimensions on UnfoldFeature. Returns FeatureDimensions. Read-only.  Property that returns the FeatureDimensions collection object.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.FeatureDimensions: FeatureDimensions [get]\nDescription: Property FeatureDimensions on UnfoldFeature. Returns FeatureDimensions. Read-only.  Property that returns the FeatureDimensions collection object.\nAccess Path: UnfoldFeature.FeatureDimensions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "FeatureDimensions",
@@ -574,7 +564,7 @@
     {
       "chunk_id": "UnfoldFeature::SurfaceBodies",
       "chunk_type": "member",
-      "text_for_embedding": "Property SurfaceBodies on UnfoldFeature. Returns SurfaceBodies. Read-only.  Property that returns the bodies that this feature has created or modified.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.SurfaceBodies: SurfaceBodies [get]\nDescription: Property SurfaceBodies on UnfoldFeature. Returns SurfaceBodies. Read-only.  Property that returns the bodies that this feature has created or modified.\nAccess Path: UnfoldFeature.SurfaceBodies\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "SurfaceBodies",
@@ -597,7 +587,7 @@
     {
       "chunk_id": "UnfoldFeature::SetAffectedBodies",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetAffectedBodies on UnfoldFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Bodies. Method that sets a collection of SurfaceBody objects affected by this feature.",
+      "text_for_embedding": "METHOD: UnfoldFeature.SetAffectedBodies(ObjectCollection Bodies): void\nDescription: Method SetAffectedBodies on UnfoldFeature. Returns void. Parameters: ObjectCollection Bodies. Method that sets a collection of SurfaceBody objects affected by this feature.\nAccess Path: UnfoldFeature.SetAffectedBodies\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "SetAffectedBodies",
@@ -605,7 +595,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UnfoldFeature.SetAffectedBodies([MarshalAs(UnmanagedType.Interface), ObjectCollection Bodies): void",
+        "signature": "UnfoldFeature.SetAffectedBodies(ObjectCollection Bodies): void",
         "access_chain": "UnfoldFeature.SetAffectedBodies",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -614,13 +604,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "UnfoldFeature::ExtendedName",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExtendedName on UnfoldFeature. Returns string. Read-only.  Read-only property that returns the full feature name including any extended information.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.ExtendedName: string [get]\nDescription: Property ExtendedName on UnfoldFeature. Returns string. Read-only.  Read-only property that returns the full feature name including any extended information.\nAccess Path: UnfoldFeature.ExtendedName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "ExtendedName",
@@ -643,7 +633,7 @@
     {
       "chunk_id": "UnfoldFeature::Appearance",
       "chunk_type": "member",
-      "text_for_embedding": "Property Appearance on UnfoldFeature. Returns Asset. Read-write.  Gets and sets the current appearance of the feature.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Appearance: Asset [get/set]\nDescription: Property Appearance on UnfoldFeature. Returns Asset. Read-write.  Gets and sets the current appearance of the feature.\nAccess Path: UnfoldFeature.Appearance\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Appearance",
@@ -666,7 +656,7 @@
     {
       "chunk_id": "UnfoldFeature::AppearanceSourceType",
       "chunk_type": "member",
-      "text_for_embedding": "Property AppearanceSourceType on UnfoldFeature. Returns AppearanceSourceTypeEnum. Read-write.  Gets and sets the source of the appearance for the feature.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.AppearanceSourceType: AppearanceSourceTypeEnum [get/set]\nDescription: Property AppearanceSourceType on UnfoldFeature. Returns AppearanceSourceTypeEnum. Read-write.  Gets and sets the source of the appearance for the feature.\nAccess Path: UnfoldFeature.AppearanceSourceType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "AppearanceSourceType",
@@ -689,7 +679,7 @@
     {
       "chunk_id": "UnfoldFeature::Bends",
       "chunk_type": "member",
-      "text_for_embedding": "Property Bends on UnfoldFeature. Returns BendsEnumerator. Read-only.  Property that returns the collection of Bend objects unfolded by this feature.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.Bends: BendsEnumerator [get]\nDescription: Property Bends on UnfoldFeature. Returns BendsEnumerator. Read-only.  Property that returns the collection of Bend objects unfolded by this feature.\nAccess Path: UnfoldFeature.Bends\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Bends",
@@ -712,7 +702,7 @@
     {
       "chunk_id": "UnfoldFeature::StationaryFace",
       "chunk_type": "member",
-      "text_for_embedding": "Property StationaryFace on UnfoldFeature. Returns Face. Read-only.  Property that returns the Face object that was specified as the stationary face during creation. This property can return Nothing in the case where the face has been consumed by another operation and no longer exists in the model. Rolling back the state of the model to a point where the face exists will allow you to access it.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.StationaryFace: Face [get]\nDescription: Property StationaryFace on UnfoldFeature. Returns Face. Read-only.  Property that returns the Face object that was specified as the stationary face during creation. This property can return Nothing in the case where the face has been consumed by another operation and no longer exists in the model. Rolling back the state of the model to a point where the face exists will allow you to access it.\nAccess Path: UnfoldFeature.StationaryFace\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "StationaryFace",
@@ -735,7 +725,7 @@
     {
       "chunk_id": "UnfoldFeature::InputSketches",
       "chunk_type": "member",
-      "text_for_embedding": "Property InputSketches on UnfoldFeature. Returns SketchesEnumerator. Read-only.  Property that returns the sketches that were specifies as \\input when creating this feature.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.InputSketches: SketchesEnumerator [get]\nDescription: Property InputSketches on UnfoldFeature. Returns SketchesEnumerator. Read-only.  Property that returns the sketches that were specifies as \\input when creating this feature.\nAccess Path: UnfoldFeature.InputSketches\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "InputSketches",
@@ -758,7 +748,7 @@
     {
       "chunk_id": "UnfoldFeature::ResultSketches",
       "chunk_type": "member",
-      "text_for_embedding": "Property ResultSketches on UnfoldFeature. Returns SketchesEnumerator. Read-only.  Property that returns the sketches that were created as a \\result of this feature. The ReferencedEntity property of the sketches returned will return the input sketch this result is based on.",
+      "text_for_embedding": "PROPERTY: UnfoldFeature.ResultSketches: SketchesEnumerator [get]\nDescription: Property ResultSketches on UnfoldFeature. Returns SketchesEnumerator. Read-only.  Property that returns the sketches that were created as a \\result of this feature. The ReferencedEntity property of the sketches returned will return the input sketch this result is based on.\nAccess Path: UnfoldFeature.ResultSketches\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "ResultSketches",
@@ -781,7 +771,7 @@
     {
       "chunk_id": "UnfoldFeature::Edit",
       "chunk_type": "member",
-      "text_for_embedding": "Method Edit on UnfoldFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Face StationaryFace, [MarshalAs(UnmanagedType.Struct), In, object Bends, [MarshalAs(UnmanagedType.Struct), In, object Sketches. Method that edits an existing unfold feature. The stop node should be positioned immediately before this feature before calling this method so that all of the input is available and in a valid state.",
+      "text_for_embedding": "METHOD: UnfoldFeature.Edit(Face StationaryFace, object Bends, object Sketches): void\nDescription: Method Edit on UnfoldFeature. Returns void. Parameters: Face StationaryFace, object Bends, object Sketches. Method that edits an existing unfold feature. The stop node should be positioned immediately before this feature before calling this method so that all of the input is available and in a valid state.\nAccess Path: UnfoldFeature.Edit\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "UnfoldFeature",
         "member_name": "Edit",
@@ -789,7 +779,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UnfoldFeature.Edit([MarshalAs(UnmanagedType.Interface), Face StationaryFace, [MarshalAs(UnmanagedType.Struct), In, object Bends, [MarshalAs(UnmanagedType.Struct), In, object Sketches): void",
+        "signature": "UnfoldFeature.Edit(Face StationaryFace, object Bends, object Sketches): void",
         "access_chain": "UnfoldFeature.Edit",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -798,7 +788,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "3"
       }
     }
   ]

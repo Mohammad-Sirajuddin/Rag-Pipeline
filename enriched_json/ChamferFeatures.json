@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ChamferFeatures::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ChamferFeatures. The ChamferFeatures collection object provides access to all of the objects in a component definition and provides methods to create additional ChamferFeature objects. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddUsingDistance, AddUsingDistanceAndAngle, AddUsingTwoDistances. Collection of ChamferFeature (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.",
-      "metadata": {
-        "type_name": "ChamferFeatures",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ChamferFeatures::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on ChamferFeatures. Returns ChamferFeature by index.",
+      "text_for_embedding": "PROPERTY: ChamferFeatures.Item: ChamferFeature [get]\nDescription: Item indexer on ChamferFeatures. Returns ChamferFeature by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures[index]\nDocument Types: part",
       "metadata": {
         "type_name": "ChamferFeatures",
         "member_name": "Item",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "ChamferFeatures::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on ChamferFeatures. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: ChamferFeatures.Count: int [get]\nDescription: Property Count on ChamferFeatures. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.Count\nDocument Types: part",
       "metadata": {
         "type_name": "ChamferFeatures",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "ChamferFeatures::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on ChamferFeatures. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: ChamferFeatures.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on ChamferFeatures. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "ChamferFeatures",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "ChamferFeatures::AddUsingDistance",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddUsingDistance on ChamferFeatures. Returns ChamferFeature. Parameters: [MarshalAs(UnmanagedType.Interface), EdgeCollection Edges, [MarshalAs(UnmanagedType.Struct), object Distance, bool AutomaticEdgeChain, bool CornerSetback, bool PreserveAllFeatures. Method that creates a new ChamferFeature defined by a specified distance. The new ChamferFeature is returned.",
+      "text_for_embedding": "METHOD: ChamferFeatures.AddUsingDistance(EdgeCollection Edges, object Distance, bool AutomaticEdgeChain, bool CornerSetback, bool PreserveAllFeatures): ChamferFeature\nDescription: Method AddUsingDistance on ChamferFeatures. Returns ChamferFeature. Parameters: EdgeCollection Edges, object Distance, bool AutomaticEdgeChain, bool CornerSetback, bool PreserveAllFeatures. Method that creates a new ChamferFeature defined by a specified distance. The new ChamferFeature is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingDistance\nDocument Types: part",
       "metadata": {
         "type_name": "ChamferFeatures",
         "member_name": "AddUsingDistance",
@@ -106,7 +96,7 @@
         "return_type": "ChamferFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ChamferFeatures.AddUsingDistance([MarshalAs(UnmanagedType.Interface), EdgeCollection Edges, [MarshalAs(UnmanagedType.Struct), object Distance, bool AutomaticEdgeChain, bool CornerSetback, bool PreserveAllFeatures): ChamferFeature",
+        "signature": "ChamferFeatures.AddUsingDistance(EdgeCollection Edges, object Distance, bool AutomaticEdgeChain, bool CornerSetback, bool PreserveAllFeatures): ChamferFeature",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingDistance",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingDistance",
@@ -115,13 +105,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "ChamferFeatures::AddUsingDistanceAndAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddUsingDistanceAndAngle on ChamferFeatures. Returns ChamferFeature. Parameters: [MarshalAs(UnmanagedType.Interface), EdgeCollection Edges, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Struct), object Distance, [MarshalAs(UnmanagedType.Struct), object Angle, bool AutomaticEdgeChain, bool PreserveAllFeatures. Method that creates a new ChamferFeature that is defined by a distance and at a specified angle to an input face. The new ChamferFeature is returned.",
+      "text_for_embedding": "METHOD: ChamferFeatures.AddUsingDistanceAndAngle(EdgeCollection Edges, Face Face, object Distance, object Angle, bool AutomaticEdgeChain, bool PreserveAllFeatures): ChamferFeature\nDescription: Method AddUsingDistanceAndAngle on ChamferFeatures. Returns ChamferFeature. Parameters: EdgeCollection Edges, Face Face, object Distance, object Angle, bool AutomaticEdgeChain, bool PreserveAllFeatures. Method that creates a new ChamferFeature that is defined by a distance and at a specified angle to an input face. The new ChamferFeature is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingDistanceAndAngle\nDocument Types: part",
       "metadata": {
         "type_name": "ChamferFeatures",
         "member_name": "AddUsingDistanceAndAngle",
@@ -129,7 +119,7 @@
         "return_type": "ChamferFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ChamferFeatures.AddUsingDistanceAndAngle([MarshalAs(UnmanagedType.Interface), EdgeCollection Edges, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Struct), object Distance, [MarshalAs(UnmanagedType.Struct), object Angle, bool AutomaticEdgeChain, bool PreserveAllFeatures): ChamferFeature",
+        "signature": "ChamferFeatures.AddUsingDistanceAndAngle(EdgeCollection Edges, Face Face, object Distance, object Angle, bool AutomaticEdgeChain, bool PreserveAllFeatures): ChamferFeature",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingDistanceAndAngle",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingDistanceAndAngle",
@@ -138,13 +128,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "ChamferFeatures::AddUsingTwoDistances",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddUsingTwoDistances on ChamferFeatures. Returns ChamferFeature. Parameters: [MarshalAs(UnmanagedType.Interface), EdgeCollection Edges, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Struct), object DistanceOne, [MarshalAs(UnmanagedType.Struct), object DistanceTwo, bool AutomaticEdgeChain, bool PreserveAllFeatures. Method that creates a new ChamferFeature that is defined by two distances. The new ChamferFeature is returned.",
+      "text_for_embedding": "METHOD: ChamferFeatures.AddUsingTwoDistances(EdgeCollection Edges, Face Face, object DistanceOne, object DistanceTwo, bool AutomaticEdgeChain, bool PreserveAllFeatures): ChamferFeature\nDescription: Method AddUsingTwoDistances on ChamferFeatures. Returns ChamferFeature. Parameters: EdgeCollection Edges, Face Face, object DistanceOne, object DistanceTwo, bool AutomaticEdgeChain, bool PreserveAllFeatures. Method that creates a new ChamferFeature that is defined by two distances. The new ChamferFeature is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingTwoDistances\nDocument Types: part",
       "metadata": {
         "type_name": "ChamferFeatures",
         "member_name": "AddUsingTwoDistances",
@@ -152,7 +142,7 @@
         "return_type": "ChamferFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ChamferFeatures.AddUsingTwoDistances([MarshalAs(UnmanagedType.Interface), EdgeCollection Edges, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Struct), object DistanceOne, [MarshalAs(UnmanagedType.Struct), object DistanceTwo, bool AutomaticEdgeChain, bool PreserveAllFeatures): ChamferFeature",
+        "signature": "ChamferFeatures.AddUsingTwoDistances(EdgeCollection Edges, Face Face, object DistanceOne, object DistanceTwo, bool AutomaticEdgeChain, bool PreserveAllFeatures): ChamferFeature",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingTwoDistances",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ChamferFeatures->ChamferFeatures.AddUsingTwoDistances",
@@ -161,7 +151,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "6"
       }
     }
   ]

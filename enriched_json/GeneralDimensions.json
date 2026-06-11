@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "GeneralDimensions::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface GeneralDimensions. The GeneralDimensions collection object provides access to all of the general dimensions ( objects) on the sheet. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Retrieve, AddLinear, AddAngular, AddRadius, AddDiameter, GetRetrievableDimensions, AddLinearForeshortened, AddArcLengthForeshortened, AddAngularForeshortened, AddLinear2. Collection of GeneralDimension (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.",
-      "metadata": {
-        "type_name": "GeneralDimensions",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "GeneralDimensions::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on GeneralDimensions. Returns GeneralDimension by index.",
+      "text_for_embedding": "PROPERTY: GeneralDimensions.Item: GeneralDimension [get]\nDescription: Item indexer on GeneralDimensions. Returns GeneralDimension by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "Item",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "GeneralDimensions::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on GeneralDimensions. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: GeneralDimensions.Count: int [get]\nDescription: Property Count on GeneralDimensions. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "GeneralDimensions::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on GeneralDimensions. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: GeneralDimensions.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on GeneralDimensions. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "GeneralDimensions::Retrieve",
       "chunk_type": "member",
-      "text_for_embedding": "Method Retrieve on GeneralDimensions. Returns GeneralDimensionsEnumerator. Parameters: [MarshalAs(UnmanagedType.IDispatch), object ViewOrSketch, [MarshalAs(UnmanagedType.Struct), In, object DimensionsToRetrieve. Method that retrieves sketch and/or model dimensions into the drawing.",
+      "text_for_embedding": "METHOD: GeneralDimensions.Retrieve(object ViewOrSketch, object DimensionsToRetrieve): GeneralDimensionsEnumerator\nDescription: Method Retrieve on GeneralDimensions. Returns GeneralDimensionsEnumerator. Parameters: object ViewOrSketch, object DimensionsToRetrieve. Method that retrieves sketch and/or model dimensions into the drawing.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.Retrieve\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "Retrieve",
@@ -106,7 +96,7 @@
         "return_type": "GeneralDimensionsEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.Retrieve([MarshalAs(UnmanagedType.IDispatch), object ViewOrSketch, [MarshalAs(UnmanagedType.Struct), In, object DimensionsToRetrieve): GeneralDimensionsEnumerator",
+        "signature": "GeneralDimensions.Retrieve(object ViewOrSketch, object DimensionsToRetrieve): GeneralDimensionsEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.Retrieve",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.Retrieve",
         "access_chain_part": "",
@@ -115,13 +105,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeneralDimensions::AddLinear",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddLinear on GeneralDimensions. Returns LinearGeneralDimension. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, DimensionTypeEnum DimensionType, bool ArrowheadsInside, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a linear dimension. Valid intent combinations are: Two points, Two curves, Point and a curve, One linear curve, One arc curve (with DimensionType set to kAlignedDimensionType for chord length and kArcLengthDimensionType for arc length).",
+      "text_for_embedding": "METHOD: GeneralDimensions.AddLinear(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, DimensionTypeEnum DimensionType, bool ArrowheadsInside, object DimensionStyle, object Layer): LinearGeneralDimension\nDescription: Method AddLinear on GeneralDimensions. Returns LinearGeneralDimension. Parameters: Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, DimensionTypeEnum DimensionType, bool ArrowheadsInside, object DimensionStyle, object Layer. Method that creates a linear dimension. Valid intent combinations are: Two points, Two curves, Point and a curve, One linear curve, One arc curve (with DimensionType set to kAlignedDimensionType for chord length and kArcLengthDimensionType for arc length).\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinear\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "AddLinear",
@@ -129,7 +119,7 @@
         "return_type": "LinearGeneralDimension",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.AddLinear([MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, DimensionTypeEnum DimensionType, bool ArrowheadsInside, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): LinearGeneralDimension",
+        "signature": "GeneralDimensions.AddLinear(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, DimensionTypeEnum DimensionType, bool ArrowheadsInside, object DimensionStyle, object Layer): LinearGeneralDimension",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinear",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinear",
         "access_chain_part": "",
@@ -138,13 +128,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "15"
+        "param_count": "7"
       }
     },
     {
       "chunk_id": "GeneralDimensions::AddAngular",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAngular on GeneralDimensions. Returns AngularGeneralDimension. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, [MarshalAs(UnmanagedType.Struct), In, object IntentThree, bool ArrowheadsInside, bool UseQuadrant, bool OppositeAngle, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates an angular dimension. Valid intent combinations are Three points, Two non-parallel linear curves, One arc curve.",
+      "text_for_embedding": "METHOD: GeneralDimensions.AddAngular(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, bool ArrowheadsInside, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer): AngularGeneralDimension\nDescription: Method AddAngular on GeneralDimensions. Returns AngularGeneralDimension. Parameters: Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, bool ArrowheadsInside, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer. Method that creates an angular dimension. Valid intent combinations are Three points, Two non-parallel linear curves, One arc curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddAngular\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "AddAngular",
@@ -152,7 +142,7 @@
         "return_type": "AngularGeneralDimension",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.AddAngular([MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, [MarshalAs(UnmanagedType.Struct), In, object IntentThree, bool ArrowheadsInside, bool UseQuadrant, bool OppositeAngle, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): AngularGeneralDimension",
+        "signature": "GeneralDimensions.AddAngular(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, bool ArrowheadsInside, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer): AngularGeneralDimension",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddAngular",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddAngular",
         "access_chain_part": "",
@@ -161,13 +151,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "19"
+        "param_count": "9"
       }
     },
     {
       "chunk_id": "GeneralDimensions::AddRadius",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddRadius on GeneralDimensions. Returns RadiusGeneralDimension. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool Jogged, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a radius dimension.",
+      "text_for_embedding": "METHOD: GeneralDimensions.AddRadius(Point2d TextOrigin, GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool Jogged, object DimensionStyle, object Layer): RadiusGeneralDimension\nDescription: Method AddRadius on GeneralDimensions. Returns RadiusGeneralDimension. Parameters: Point2d TextOrigin, GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool Jogged, object DimensionStyle, object Layer. Method that creates a radius dimension.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddRadius\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "AddRadius",
@@ -175,7 +165,7 @@
         "return_type": "RadiusGeneralDimension",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.AddRadius([MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool Jogged, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): RadiusGeneralDimension",
+        "signature": "GeneralDimensions.AddRadius(Point2d TextOrigin, GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool Jogged, object DimensionStyle, object Layer): RadiusGeneralDimension",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddRadius",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddRadius",
         "access_chain_part": "",
@@ -184,13 +174,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "13"
+        "param_count": "7"
       }
     },
     {
       "chunk_id": "GeneralDimensions::AddDiameter",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddDiameter on GeneralDimensions. Returns DiameterGeneralDimension. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool SingleDimensionLine, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a diameter dimension.",
+      "text_for_embedding": "METHOD: GeneralDimensions.AddDiameter(Point2d TextOrigin, GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool SingleDimensionLine, object DimensionStyle, object Layer): DiameterGeneralDimension\nDescription: Method AddDiameter on GeneralDimensions. Returns DiameterGeneralDimension. Parameters: Point2d TextOrigin, GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool SingleDimensionLine, object DimensionStyle, object Layer. Method that creates a diameter dimension.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddDiameter\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "AddDiameter",
@@ -198,7 +188,7 @@
         "return_type": "DiameterGeneralDimension",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.AddDiameter([MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool SingleDimensionLine, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): DiameterGeneralDimension",
+        "signature": "GeneralDimensions.AddDiameter(Point2d TextOrigin, GeometryIntent Intent, bool ArrowheadsInside, bool LeaderFromCenter, bool SingleDimensionLine, object DimensionStyle, object Layer): DiameterGeneralDimension",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddDiameter",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddDiameter",
         "access_chain_part": "",
@@ -207,13 +197,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "13"
+        "param_count": "7"
       }
     },
     {
       "chunk_id": "GeneralDimensions::GetRetrievableDimensions",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetRetrievableDimensions on GeneralDimensions. Returns ObjectCollection. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView View, [MarshalAs(UnmanagedType.Struct), In, object ModelObject. Method that returns a collection of objects that represent the valid set of model dimensions that can be retrieved into the input drawing view.",
+      "text_for_embedding": "METHOD: GeneralDimensions.GetRetrievableDimensions(DrawingView View, object ModelObject): ObjectCollection\nDescription: Method GetRetrievableDimensions on GeneralDimensions. Returns ObjectCollection. Parameters: DrawingView View, object ModelObject. Method that returns a collection of objects that represent the valid set of model dimensions that can be retrieved into the input drawing view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.GetRetrievableDimensions\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "GetRetrievableDimensions",
@@ -221,7 +211,7 @@
         "return_type": "ObjectCollection",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.GetRetrievableDimensions([MarshalAs(UnmanagedType.Interface), DrawingView View, [MarshalAs(UnmanagedType.Struct), In, object ModelObject): ObjectCollection",
+        "signature": "GeneralDimensions.GetRetrievableDimensions(DrawingView View, object ModelObject): ObjectCollection",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.GetRetrievableDimensions",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.GetRetrievableDimensions",
         "access_chain_part": "",
@@ -230,13 +220,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeneralDimensions::AddLinearForeshortened",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddLinearForeshortened on GeneralDimensions. Returns LinearGeneralDimension. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentTwo, bool HideSecondArrowhead, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Creates a linear foreshortened dimension on the drawing sheet.",
+      "text_for_embedding": "METHOD: GeneralDimensions.AddLinearForeshortened(Point2d TextOrigin, GeometryIntent IntentOne, GeometryIntent IntentTwo, bool HideSecondArrowhead, object DimensionStyle, object Layer): LinearGeneralDimension\nDescription: Method AddLinearForeshortened on GeneralDimensions. Returns LinearGeneralDimension. Parameters: Point2d TextOrigin, GeometryIntent IntentOne, GeometryIntent IntentTwo, bool HideSecondArrowhead, object DimensionStyle, object Layer. Creates a linear foreshortened dimension on the drawing sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinearForeshortened\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "AddLinearForeshortened",
@@ -244,7 +234,7 @@
         "return_type": "LinearGeneralDimension",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.AddLinearForeshortened([MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentTwo, bool HideSecondArrowhead, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): LinearGeneralDimension",
+        "signature": "GeneralDimensions.AddLinearForeshortened(Point2d TextOrigin, GeometryIntent IntentOne, GeometryIntent IntentTwo, bool HideSecondArrowhead, object DimensionStyle, object Layer): LinearGeneralDimension",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinearForeshortened",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinearForeshortened",
         "access_chain_part": "",
@@ -253,13 +243,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "13"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "GeneralDimensions::AddArcLengthForeshortened",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddArcLengthForeshortened on GeneralDimensions. Returns LinearGeneralDimension. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, [MarshalAs(UnmanagedType.Struct), In, object IntentThree, [MarshalAs(UnmanagedType.Struct), In, object VirtualArcPosition, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Creates an arc length foreshortened dimension on the drawing sheet.",
+      "text_for_embedding": "METHOD: GeneralDimensions.AddArcLengthForeshortened(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, object VirtualArcPosition, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer): LinearGeneralDimension\nDescription: Method AddArcLengthForeshortened on GeneralDimensions. Returns LinearGeneralDimension. Parameters: Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, object VirtualArcPosition, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer. Creates an arc length foreshortened dimension on the drawing sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddArcLengthForeshortened\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "AddArcLengthForeshortened",
@@ -267,7 +257,7 @@
         "return_type": "LinearGeneralDimension",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.AddArcLengthForeshortened([MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, [MarshalAs(UnmanagedType.Struct), In, object IntentThree, [MarshalAs(UnmanagedType.Struct), In, object VirtualArcPosition, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): LinearGeneralDimension",
+        "signature": "GeneralDimensions.AddArcLengthForeshortened(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, object VirtualArcPosition, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer): LinearGeneralDimension",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddArcLengthForeshortened",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddArcLengthForeshortened",
         "access_chain_part": "",
@@ -276,13 +266,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "22"
+        "param_count": "10"
       }
     },
     {
       "chunk_id": "GeneralDimensions::AddAngularForeshortened",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAngularForeshortened on GeneralDimensions. Returns AngularGeneralDimension. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, [MarshalAs(UnmanagedType.Struct), In, object IntentThree, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Creates an angular foreshortened dimension on the drawing sheet.",
+      "text_for_embedding": "METHOD: GeneralDimensions.AddAngularForeshortened(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer): AngularGeneralDimension\nDescription: Method AddAngularForeshortened on GeneralDimensions. Returns AngularGeneralDimension. Parameters: Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer. Creates an angular foreshortened dimension on the drawing sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddAngularForeshortened\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "AddAngularForeshortened",
@@ -290,7 +280,7 @@
         "return_type": "AngularGeneralDimension",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.AddAngularForeshortened([MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, [MarshalAs(UnmanagedType.Struct), In, object IntentThree, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): AngularGeneralDimension",
+        "signature": "GeneralDimensions.AddAngularForeshortened(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, object IntentThree, bool HideSecondArrowhead, bool UseQuadrant, bool OppositeAngle, object DimensionStyle, object Layer): AngularGeneralDimension",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddAngularForeshortened",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddAngularForeshortened",
         "access_chain_part": "",
@@ -299,13 +289,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "19"
+        "param_count": "9"
       }
     },
     {
       "chunk_id": "GeneralDimensions::AddLinear2",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddLinear2 on GeneralDimensions. Returns LinearGeneralDimension. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, DimensionTypeEnum DimensionType, [MarshalAs(UnmanagedType.Struct), In, object AlignmentGeometry, bool ArrowheadsInside, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Creates a linear dimension on the drawing sheet.",
+      "text_for_embedding": "METHOD: GeneralDimensions.AddLinear2(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, DimensionTypeEnum DimensionType, object AlignmentGeometry, bool ArrowheadsInside, object DimensionStyle, object Layer): LinearGeneralDimension\nDescription: Method AddLinear2 on GeneralDimensions. Returns LinearGeneralDimension. Parameters: Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, DimensionTypeEnum DimensionType, object AlignmentGeometry, bool ArrowheadsInside, object DimensionStyle, object Layer. Creates a linear dimension on the drawing sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinear2\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralDimensions",
         "member_name": "AddLinear2",
@@ -313,7 +303,7 @@
         "return_type": "LinearGeneralDimension",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralDimensions.AddLinear2([MarshalAs(UnmanagedType.Interface), Point2d TextOrigin, [MarshalAs(UnmanagedType.Interface), GeometryIntent IntentOne, [MarshalAs(UnmanagedType.Struct), In, object IntentTwo, DimensionTypeEnum DimensionType, [MarshalAs(UnmanagedType.Struct), In, object AlignmentGeometry, bool ArrowheadsInside, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): LinearGeneralDimension",
+        "signature": "GeneralDimensions.AddLinear2(Point2d TextOrigin, GeometryIntent IntentOne, object IntentTwo, DimensionTypeEnum DimensionType, object AlignmentGeometry, bool ArrowheadsInside, object DimensionStyle, object Layer): LinearGeneralDimension",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinear2",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > GeneralDimensions->GeneralDimensions.AddLinear2",
         "access_chain_part": "",
@@ -322,7 +312,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "18"
+        "param_count": "8"
       }
     }
   ]

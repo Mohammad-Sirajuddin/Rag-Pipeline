@@ -6,25 +6,16 @@
   "castable_to": [],
   "element_type": null,
   "access_chain": [
-    "ApprenticeServer",
-    "Open->ApprenticeServerDocument",
+    "Application",
+    "ActiveDocument->_Document",
+    "(inherits)->Document",
     "AttributeManager->AttributeManager"
   ],
   "chunks": [
     {
-      "chunk_id": "AttributeManager::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface AttributeManager. Dynamic attributes provide the ability for a programmer to add any arbitrary data to any persistent object within Autodesk Inventor. Properties: RevisionId. Methods: FindAttributes, FindAttributeSets, FindObjects, FindObjectsByPattern, PurgeAttributeSets, OpenAttributeSets. Access path: ApprenticeServer > Open->ApprenticeServerDocument > AttributeManager->AttributeManager.",
-      "metadata": {
-        "type_name": "AttributeManager",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "AttributeManager::FindAttributes",
       "chunk_type": "member",
-      "text_for_embedding": "Method FindAttributes on AttributeManager. Returns AttributesEnumerator. Parameters: [MarshalAs(UnmanagedType.BStr), string AttributeSetName, [MarshalAs(UnmanagedType.BStr), string AttributeName, [MarshalAs(UnmanagedType.Struct), In, object AttributeValue. Method that returns the Attribute objects that match the search criteria.",
+      "text_for_embedding": "METHOD: AttributeManager.FindAttributes(string AttributeSetName, string AttributeName, object AttributeValue): AttributesEnumerator\nDescription: Method FindAttributes on AttributeManager. Returns AttributesEnumerator. Parameters: string AttributeSetName, string AttributeName, object AttributeValue. Method that returns the Attribute objects that match the search criteria.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.FindAttributes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AttributeManager",
         "member_name": "FindAttributes",
@@ -32,8 +23,8 @@
         "return_type": "AttributesEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AttributeManager.FindAttributes([MarshalAs(UnmanagedType.BStr), string AttributeSetName, [MarshalAs(UnmanagedType.BStr), string AttributeName, [MarshalAs(UnmanagedType.Struct), In, object AttributeValue): AttributesEnumerator",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > AttributeManager->AttributeManager.FindAttributes",
+        "signature": "AttributeManager.FindAttributes(string AttributeSetName, string AttributeName, object AttributeValue): AttributesEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.FindAttributes",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -41,13 +32,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "AttributeManager::FindAttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Method FindAttributeSets on AttributeManager. Returns AttributeSetsEnumerator. Parameters: [MarshalAs(UnmanagedType.BStr), string AttributeSetName, [MarshalAs(UnmanagedType.BStr), string AttributeName, [MarshalAs(UnmanagedType.Struct), In, object AttributeValue. Method that returns attribute sets that have the specified names and values.",
+      "text_for_embedding": "METHOD: AttributeManager.FindAttributeSets(string AttributeSetName, string AttributeName, object AttributeValue): AttributeSetsEnumerator\nDescription: Method FindAttributeSets on AttributeManager. Returns AttributeSetsEnumerator. Parameters: string AttributeSetName, string AttributeName, object AttributeValue. Method that returns attribute sets that have the specified names and values.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.FindAttributeSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AttributeManager",
         "member_name": "FindAttributeSets",
@@ -55,8 +46,8 @@
         "return_type": "AttributeSetsEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AttributeManager.FindAttributeSets([MarshalAs(UnmanagedType.BStr), string AttributeSetName, [MarshalAs(UnmanagedType.BStr), string AttributeName, [MarshalAs(UnmanagedType.Struct), In, object AttributeValue): AttributeSetsEnumerator",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > AttributeManager->AttributeManager.FindAttributeSets",
+        "signature": "AttributeManager.FindAttributeSets(string AttributeSetName, string AttributeName, object AttributeValue): AttributeSetsEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.FindAttributeSets",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -64,13 +55,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "AttributeManager::FindObjects",
       "chunk_type": "member",
-      "text_for_embedding": "Method FindObjects on AttributeManager. Returns ObjectCollection. Parameters: [MarshalAs(UnmanagedType.BStr), string AttributeSetName, [MarshalAs(UnmanagedType.BStr), string AttributeName, [MarshalAs(UnmanagedType.Struct), In, object AttributeValue. Method that returns the objects that have the specified attributes.",
+      "text_for_embedding": "METHOD: AttributeManager.FindObjects(string AttributeSetName, string AttributeName, object AttributeValue): ObjectCollection\nDescription: Method FindObjects on AttributeManager. Returns ObjectCollection. Parameters: string AttributeSetName, string AttributeName, object AttributeValue. Method that returns the objects that have the specified attributes.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.FindObjects\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AttributeManager",
         "member_name": "FindObjects",
@@ -78,8 +69,8 @@
         "return_type": "ObjectCollection",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AttributeManager.FindObjects([MarshalAs(UnmanagedType.BStr), string AttributeSetName, [MarshalAs(UnmanagedType.BStr), string AttributeName, [MarshalAs(UnmanagedType.Struct), In, object AttributeValue): ObjectCollection",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > AttributeManager->AttributeManager.FindObjects",
+        "signature": "AttributeManager.FindObjects(string AttributeSetName, string AttributeName, object AttributeValue): ObjectCollection",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.FindObjects",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -87,13 +78,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "AttributeManager::FindObjectsByPattern",
       "chunk_type": "member",
-      "text_for_embedding": "Method FindObjectsByPattern on AttributeManager. Returns ObjectCollection. Parameters: [MarshalAs(UnmanagedType.BStr), string XPath. Method that returns the objects whose AttributeSets, if converted to XML, satisfy the specified XSL pattern.",
+      "text_for_embedding": "METHOD: AttributeManager.FindObjectsByPattern(string XPath): ObjectCollection\nDescription: Method FindObjectsByPattern on AttributeManager. Returns ObjectCollection. Parameters: string XPath. Method that returns the objects whose AttributeSets, if converted to XML, satisfy the specified XSL pattern.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.FindObjectsByPattern\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AttributeManager",
         "member_name": "FindObjectsByPattern",
@@ -101,8 +92,54 @@
         "return_type": "ObjectCollection",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AttributeManager.FindObjectsByPattern([MarshalAs(UnmanagedType.BStr), string XPath): ObjectCollection",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > AttributeManager->AttributeManager.FindObjectsByPattern",
+        "signature": "AttributeManager.FindObjectsByPattern(string XPath): ObjectCollection",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.FindObjectsByPattern",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "AttributeManager::PurgeAttributeSets",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: AttributeManager.PurgeAttributeSets(string AttributeSetName, bool Preview, object PreviewResult): void\nDescription: Method PurgeAttributeSets on AttributeManager. Returns void. Parameters: string AttributeSetName, bool Preview, object PreviewResult. Method that finds and deletes the AttributeSets of the specified names whose parent cannot be resolved. If preview flag is true, then instead of deleting these AttributeSets, it returns their collection.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.PurgeAttributeSets\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "AttributeManager",
+        "member_name": "PurgeAttributeSets",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "AttributeManager.PurgeAttributeSets(string AttributeSetName, bool Preview, object PreviewResult): void",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.PurgeAttributeSets",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "AttributeManager::OpenAttributeSets",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: AttributeManager.OpenAttributeSets(ObjectCollection Objects, string AttributeSetName): AttributeSetsEnumerator\nDescription: Method OpenAttributeSets on AttributeManager. Returns AttributeSetsEnumerator. Parameters: ObjectCollection Objects, string AttributeSetName. Finds the AttributeSet of the given name for each object in the object collection. If it does not find one, it creates a new AttributeSet. returns the in the same order as the object collection. Using this method is several times faster than accessing AttributeSets for each object individually. OpenAttributeSets works correctly even if the given collection has degenerate objects such as an edge for the apex of a cone. In such a case, OpenAttributeSets succeeds for all the valid objects, and returns NULL objects for the degenerate objects.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.OpenAttributeSets\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "AttributeManager",
+        "member_name": "OpenAttributeSets",
+        "member_kind": "method",
+        "return_type": "AttributeSetsEnumerator",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "AttributeManager.OpenAttributeSets(ObjectCollection Objects, string AttributeSetName): AttributeSetsEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.OpenAttributeSets",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -114,55 +151,9 @@
       }
     },
     {
-      "chunk_id": "AttributeManager::PurgeAttributeSets",
-      "chunk_type": "member",
-      "text_for_embedding": "Method PurgeAttributeSets on AttributeManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string AttributeSetName, bool Preview, [MarshalAs(UnmanagedType.Struct), object PreviewResult. Method that finds and deletes the AttributeSets of the specified names whose parent cannot be resolved. If preview flag is true, then instead of deleting these AttributeSets, it returns their collection.",
-      "metadata": {
-        "type_name": "AttributeManager",
-        "member_name": "PurgeAttributeSets",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "AttributeManager.PurgeAttributeSets([MarshalAs(UnmanagedType.BStr), string AttributeSetName, bool Preview, [MarshalAs(UnmanagedType.Struct), object PreviewResult): void",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > AttributeManager->AttributeManager.PurgeAttributeSets",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "5"
-      }
-    },
-    {
-      "chunk_id": "AttributeManager::OpenAttributeSets",
-      "chunk_type": "member",
-      "text_for_embedding": "Method OpenAttributeSets on AttributeManager. Returns AttributeSetsEnumerator. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Objects, [MarshalAs(UnmanagedType.BStr), string AttributeSetName. Finds the AttributeSet of the given name for each object in the object collection. If it does not find one, it creates a new AttributeSet. returns the in the same order as the object collection. Using this method is several times faster than accessing AttributeSets for each object individually. OpenAttributeSets works correctly even if the given collection has degenerate objects such as an edge for the apex of a cone. In such a case, OpenAttributeSets succeeds for all the valid objects, and returns NULL objects for the degenerate objects.",
-      "metadata": {
-        "type_name": "AttributeManager",
-        "member_name": "OpenAttributeSets",
-        "member_kind": "method",
-        "return_type": "AttributeSetsEnumerator",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "AttributeManager.OpenAttributeSets([MarshalAs(UnmanagedType.Interface), ObjectCollection Objects, [MarshalAs(UnmanagedType.BStr), string AttributeSetName): AttributeSetsEnumerator",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > AttributeManager->AttributeManager.OpenAttributeSets",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
       "chunk_id": "AttributeManager::RevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Property RevisionId on AttributeManager. Returns string. Read-only.  Gets the GUID that represents the last saved revision of this file. Works as a stamp of the contents of this file.",
+      "text_for_embedding": "PROPERTY: AttributeManager.RevisionId: string [get]\nDescription: Property RevisionId on AttributeManager. Returns string. Read-only.  Gets the GUID that represents the last saved revision of this file. Works as a stamp of the contents of this file.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.RevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AttributeManager",
         "member_name": "RevisionId",
@@ -171,7 +162,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "AttributeManager.RevisionId: string [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > AttributeManager->AttributeManager.RevisionId",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > AttributeManager->AttributeManager.RevisionId",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",

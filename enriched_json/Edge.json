@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Edge::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Edge. The Edge object. See the Boundary Representation article in the overviews section. Properties: Parent, Wire, StartVertex, StopVertex, EdgeUses, Faces, IsParamReversed, GeometryType, Geometry, GeometryForm, Evaluator, AttributeSets, TangentiallyConnectedEdges, TransientKey, PointOnEdge, IsTolerant, Tolerance, AssociativeID, CurveType. Methods: GetReferenceKey, CalculateStrokes, GetExistingStrokes, GetExistingStrokeTolerances, GetSourceEdge, GetClosestPointTo, CalculateStrokesWithOptions, get_Curve. Access path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.",
-      "metadata": {
-        "type_name": "Edge",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Edge::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on Edge. Returns SurfaceBody. Read-only.  Property that returns the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: Edge.Parent: SurfaceBody [get]\nDescription: Property Parent on Edge. Returns SurfaceBody. Read-only.  Property that returns the parent object from whom this object can logically be reached.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "Parent",
@@ -49,7 +39,7 @@
     {
       "chunk_id": "Edge::Wire",
       "chunk_type": "member",
-      "text_for_embedding": "Property Wire on Edge. Returns Wire. Read-only.  Get the Wire containing this Edge. Returns Nothing if this Edge does not belong to a Wire.",
+      "text_for_embedding": "PROPERTY: Edge.Wire: Wire [get]\nDescription: Property Wire on Edge. Returns Wire. Read-only.  Get the Wire containing this Edge. Returns Nothing if this Edge does not belong to a Wire.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.Wire\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "Wire",
@@ -72,7 +62,7 @@
     {
       "chunk_id": "Edge::StartVertex",
       "chunk_type": "member",
-      "text_for_embedding": "Property StartVertex on Edge. Returns Vertex. Read-only.  Gets the Vertex referenced at the start of this Edge.",
+      "text_for_embedding": "PROPERTY: Edge.StartVertex: Vertex [get]\nDescription: Property StartVertex on Edge. Returns Vertex. Read-only.  Gets the Vertex referenced at the start of this Edge.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.StartVertex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "StartVertex",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "Edge::StopVertex",
       "chunk_type": "member",
-      "text_for_embedding": "Property StopVertex on Edge. Returns Vertex. Read-only.  Gets the Vertex referenced at the end of this Edge.",
+      "text_for_embedding": "PROPERTY: Edge.StopVertex: Vertex [get]\nDescription: Property StopVertex on Edge. Returns Vertex. Read-only.  Gets the Vertex referenced at the end of this Edge.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.StopVertex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "StopVertex",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "Edge::EdgeUses",
       "chunk_type": "member",
-      "text_for_embedding": "Property EdgeUses on Edge. Returns EdgeUses. Read-only.  Gets the that reference this Edge.",
+      "text_for_embedding": "PROPERTY: Edge.EdgeUses: EdgeUses [get]\nDescription: Property EdgeUses on Edge. Returns EdgeUses. Read-only.  Gets the that reference this Edge.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.EdgeUses\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "EdgeUses",
@@ -141,7 +131,7 @@
     {
       "chunk_id": "Edge::Faces",
       "chunk_type": "member",
-      "text_for_embedding": "Property Faces on Edge. Returns Faces. Read-only.  Property that returns the that this Edge is referenced from.",
+      "text_for_embedding": "PROPERTY: Edge.Faces: Faces [get]\nDescription: Property Faces on Edge. Returns Faces. Read-only.  Property that returns the that this Edge is referenced from.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.Faces\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "Faces",
@@ -164,7 +154,7 @@
     {
       "chunk_id": "Edge::IsParamReversed",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsParamReversed on Edge. Returns bool. Read-only.  Gets whether the parameterization of the geometry obtained from the Geometry property is aligned or opposed to the topological sense of this Edge.",
+      "text_for_embedding": "PROPERTY: Edge.IsParamReversed: bool [get]\nDescription: Property IsParamReversed on Edge. Returns bool. Read-only.  Gets whether the parameterization of the geometry obtained from the Geometry property is aligned or opposed to the topological sense of this Edge.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.IsParamReversed\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "IsParamReversed",
@@ -187,7 +177,7 @@
     {
       "chunk_id": "Edge::GeometryType",
       "chunk_type": "member",
-      "text_for_embedding": "Property GeometryType on Edge. Returns CurveTypeEnum. Read-only.  Get the curve type of the curve that will be returned from the Geometry property.",
+      "text_for_embedding": "PROPERTY: Edge.GeometryType: CurveTypeEnum [get]\nDescription: Property GeometryType on Edge. Returns CurveTypeEnum. Read-only.  Get the curve type of the curve that will be returned from the Geometry property.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GeometryType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "GeometryType",
@@ -210,7 +200,7 @@
     {
       "chunk_id": "Edge::Geometry",
       "chunk_type": "member",
-      "text_for_embedding": "Property Geometry on Edge. Returns object. Read-only.  Property that returns the underlying geometry of the edge (e.g. Arc2D, Circle, Cone etc.)",
+      "text_for_embedding": "PROPERTY: Edge.Geometry: object [get]\nDescription: Property Geometry on Edge. Returns object. Read-only.  Property that returns the underlying geometry of the edge (e.g. Arc2D, Circle, Cone etc.)\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.Geometry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "Geometry",
@@ -233,7 +223,7 @@
     {
       "chunk_id": "Edge::GeometryForm",
       "chunk_type": "member",
-      "text_for_embedding": "Property GeometryForm on Edge. Returns int. Read-only.  Gets the form of the underlying geometry as a combination of one or more CurveGeometryFormEnum values.",
+      "text_for_embedding": "PROPERTY: Edge.GeometryForm: int [get]\nDescription: Property GeometryForm on Edge. Returns int. Read-only.  Gets the form of the underlying geometry as a combination of one or more CurveGeometryFormEnum values.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GeometryForm\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "GeometryForm",
@@ -256,7 +246,7 @@
     {
       "chunk_id": "Edge::Evaluator",
       "chunk_type": "member",
-      "text_for_embedding": "Property Evaluator on Edge. Returns CurveEvaluator. Read-only.  Gets the CurveEvaluator for this Edge.",
+      "text_for_embedding": "PROPERTY: Edge.Evaluator: CurveEvaluator [get]\nDescription: Property Evaluator on Edge. Returns CurveEvaluator. Read-only.  Gets the CurveEvaluator for this Edge.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.Evaluator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "Evaluator",
@@ -279,7 +269,7 @@
     {
       "chunk_id": "Edge::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on Edge. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: Edge.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on Edge. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.AttributeSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "AttributeSets",
@@ -302,7 +292,7 @@
     {
       "chunk_id": "Edge::TangentiallyConnectedEdges",
       "chunk_type": "member",
-      "text_for_embedding": "Property TangentiallyConnectedEdges on Edge. Returns EdgeCollection. Read-only.  Property that returns an that contains the input edge and all tangentially connected edges. The CollectionType of the output EdgeCollection is set to kTangentiallyConnected.",
+      "text_for_embedding": "PROPERTY: Edge.TangentiallyConnectedEdges: EdgeCollection [get]\nDescription: Property TangentiallyConnectedEdges on Edge. Returns EdgeCollection. Read-only.  Property that returns an that contains the input edge and all tangentially connected edges. The CollectionType of the output EdgeCollection is set to kTangentiallyConnected.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.TangentiallyConnectedEdges\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "TangentiallyConnectedEdges",
@@ -325,7 +315,7 @@
     {
       "chunk_id": "Edge::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on Edge. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: Edge.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on Edge. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetReferenceKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "GetReferenceKey",
@@ -333,7 +323,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Edge.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "Edge.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -342,13 +332,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Edge::TransientKey",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransientKey on Edge. Returns int. Read-only.  Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview.",
+      "text_for_embedding": "PROPERTY: Edge.TransientKey: int [get]\nDescription: Property TransientKey on Edge. Returns int. Read-only.  Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.TransientKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "TransientKey",
@@ -371,7 +361,7 @@
     {
       "chunk_id": "Edge::CalculateStrokes",
       "chunk_type": "member",
-      "text_for_embedding": "Method CalculateStrokes on Edge. Returns void. Parameters: double Tolerance, int VertexCount, int SegmentCount, [MarshalAs(UnmanagedType.SafeArray, double VertexCoordinates, [MarshalAs(UnmanagedType.SafeArray, int VertexIndices. Method that calculates the set of strokes that approximate all of the edges of the SurfaceBody, Face or Edge from which the method was called. The Tolerance argument defines the accuracy of the strokes. The output from this method represents a series of line segments, not connected polylines.",
+      "text_for_embedding": "METHOD: Edge.CalculateStrokes(double Tolerance, int VertexCount, int SegmentCount, double VertexCoordinates, int VertexIndices): void\nDescription: Method CalculateStrokes on Edge. Returns void. Parameters: double Tolerance, int VertexCount, int SegmentCount, double VertexCoordinates, int VertexIndices. Method that calculates the set of strokes that approximate all of the edges of the SurfaceBody, Face or Edge from which the method was called. The Tolerance argument defines the accuracy of the strokes. The output from this method represents a series of line segments, not connected polylines.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.CalculateStrokes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "CalculateStrokes",
@@ -379,7 +369,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Edge.CalculateStrokes(double Tolerance, int VertexCount, int SegmentCount, [MarshalAs(UnmanagedType.SafeArray, double VertexCoordinates, [MarshalAs(UnmanagedType.SafeArray, int VertexIndices): void",
+        "signature": "Edge.CalculateStrokes(double Tolerance, int VertexCount, int SegmentCount, double VertexCoordinates, int VertexIndices): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.CalculateStrokes",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -388,13 +378,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "Edge::GetExistingStrokes",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetExistingStrokes on Edge. Returns void. Parameters: double ToleranceIndex, int VertexCount, [MarshalAs(UnmanagedType.SafeArray, double VertexCoordinates, int PolylineCount, [MarshalAs(UnmanagedType.SafeArray, int PolylineLengths. Method that returns the specified set of strokes from the SurfaceBody, Face or Edge the method was called from. Existing strokes are stored to single-precision floating point accuracy. This is typically adequate accuracy for display purposes. If a more accurate result is required you can use the CalculateStrokes method, which will calculate new strokes to a given tolerance at double-precision accuracy. If you are using this method within Apprentice, you can use the DisplayAffinity property to optimize Apprentice for access to strokes. Setting this property to True before you begin to traverse an assembly notifies Apprentice not to load any B-rep entities.",
+      "text_for_embedding": "METHOD: Edge.GetExistingStrokes(double ToleranceIndex, int VertexCount, double VertexCoordinates, int PolylineCount, int PolylineLengths): void\nDescription: Method GetExistingStrokes on Edge. Returns void. Parameters: double ToleranceIndex, int VertexCount, double VertexCoordinates, int PolylineCount, int PolylineLengths. Method that returns the specified set of strokes from the SurfaceBody, Face or Edge the method was called from. Existing strokes are stored to single-precision floating point accuracy. This is typically adequate accuracy for display purposes. If a more accurate result is required you can use the CalculateStrokes method, which will calculate new strokes to a given tolerance at double-precision accuracy. If you are using this method within Apprentice, you can use the DisplayAffinity property to optimize Apprentice for access to strokes. Setting this property to True before you begin to traverse an assembly notifies Apprentice not to load any B-rep entities.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetExistingStrokes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "GetExistingStrokes",
@@ -402,7 +392,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Edge.GetExistingStrokes(double ToleranceIndex, int VertexCount, [MarshalAs(UnmanagedType.SafeArray, double VertexCoordinates, int PolylineCount, [MarshalAs(UnmanagedType.SafeArray, int PolylineLengths): void",
+        "signature": "Edge.GetExistingStrokes(double ToleranceIndex, int VertexCount, double VertexCoordinates, int PolylineCount, int PolylineLengths): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetExistingStrokes",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -411,13 +401,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "Edge::GetExistingStrokeTolerances",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetExistingStrokeTolerances on Edge. Returns void. Parameters: int ToleranceCount, [MarshalAs(UnmanagedType.SafeArray, double ExistingTolerances. Method that gets the tolerances that were used to calculate the existing sets of display strokes. These can be used to determine if any existing strokes have been calculated within your desired accuracy. The tolerance value is also used as an index to specify which set of existing strokes to retrieve when using the GetExistingStrokes method. If you are using this method within Apprentice, you can use the DisplayAffinity property to optimize Apprentice for access to strokes. Setting this property to True before you begin to traverse an assembly notifies Apprentice not to load any B-rep entities.",
+      "text_for_embedding": "METHOD: Edge.GetExistingStrokeTolerances(int ToleranceCount, double ExistingTolerances): void\nDescription: Method GetExistingStrokeTolerances on Edge. Returns void. Parameters: int ToleranceCount, double ExistingTolerances. Method that gets the tolerances that were used to calculate the existing sets of display strokes. These can be used to determine if any existing strokes have been calculated within your desired accuracy. The tolerance value is also used as an index to specify which set of existing strokes to retrieve when using the GetExistingStrokes method. If you are using this method within Apprentice, you can use the DisplayAffinity property to optimize Apprentice for access to strokes. Setting this property to True before you begin to traverse an assembly notifies Apprentice not to load any B-rep entities.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetExistingStrokeTolerances\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "GetExistingStrokeTolerances",
@@ -425,7 +415,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Edge.GetExistingStrokeTolerances(int ToleranceCount, [MarshalAs(UnmanagedType.SafeArray, double ExistingTolerances): void",
+        "signature": "Edge.GetExistingStrokeTolerances(int ToleranceCount, double ExistingTolerances): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetExistingStrokeTolerances",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -434,13 +424,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Edge::PointOnEdge",
       "chunk_type": "member",
-      "text_for_embedding": "Property PointOnEdge on Edge. Returns Point. Read-only.  Property that returns a characteristic somewhere in the middle of the Edge.",
+      "text_for_embedding": "PROPERTY: Edge.PointOnEdge: Point [get]\nDescription: Property PointOnEdge on Edge. Returns Point. Read-only.  Property that returns a characteristic somewhere in the middle of the Edge.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.PointOnEdge\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "PointOnEdge",
@@ -463,7 +453,7 @@
     {
       "chunk_id": "Edge::IsTolerant",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsTolerant on Edge. Returns bool. Read-only.  Indicates if this Edge is using tolerant modeling to allow a non-exact model.",
+      "text_for_embedding": "PROPERTY: Edge.IsTolerant: bool [get]\nDescription: Property IsTolerant on Edge. Returns bool. Read-only.  Indicates if this Edge is using tolerant modeling to allow a non-exact model.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.IsTolerant\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "IsTolerant",
@@ -486,7 +476,7 @@
     {
       "chunk_id": "Edge::Tolerance",
       "chunk_type": "member",
-      "text_for_embedding": "Property Tolerance on Edge. Returns double. Read-only.  Returns the tolerance being used for modeling calculations and this Edge.",
+      "text_for_embedding": "PROPERTY: Edge.Tolerance: double [get]\nDescription: Property Tolerance on Edge. Returns double. Read-only.  Returns the tolerance being used for modeling calculations and this Edge.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.Tolerance\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "Tolerance",
@@ -509,7 +499,7 @@
     {
       "chunk_id": "Edge::GetSourceEdge",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSourceEdge on Edge. Returns Edge. Parameters: bool GetLeafSource. Method that gets the source edge that has been overridden by this edge. The method returns Nothing if this edge is not an override. An error is returned if this method is called on an edge in a part.",
+      "text_for_embedding": "METHOD: Edge.GetSourceEdge(bool GetLeafSource): Edge\nDescription: Method GetSourceEdge on Edge. Returns Edge. Parameters: bool GetLeafSource. Method that gets the source edge that has been overridden by this edge. The method returns Nothing if this edge is not an override. An error is returned if this method is called on an edge in a part.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetSourceEdge\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "GetSourceEdge",
@@ -532,7 +522,7 @@
     {
       "chunk_id": "Edge::GetClosestPointTo",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetClosestPointTo on Edge. Returns Point. Parameters: [MarshalAs(UnmanagedType.Interface), Point InputPoint. Method that returns a point on the edge that is closest to the input point. A single point is returned even if multiple equidistant points are found. To get the u parameter of the returned point on the edge, use Edge.Evaluator.GetParamAtPoint method.",
+      "text_for_embedding": "METHOD: Edge.GetClosestPointTo(Point InputPoint): Point\nDescription: Method GetClosestPointTo on Edge. Returns Point. Parameters: Point InputPoint. Method that returns a point on the edge that is closest to the input point. A single point is returned even if multiple equidistant points are found. To get the u parameter of the returned point on the edge, use Edge.Evaluator.GetParamAtPoint method.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetClosestPointTo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "GetClosestPointTo",
@@ -540,7 +530,7 @@
         "return_type": "Point",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Edge.GetClosestPointTo([MarshalAs(UnmanagedType.Interface), Point InputPoint): Point",
+        "signature": "Edge.GetClosestPointTo(Point InputPoint): Point",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.GetClosestPointTo",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -549,13 +539,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Edge::AssociativeID",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssociativeID on Edge. Returns int. Read-write. ",
+      "text_for_embedding": "PROPERTY: Edge.AssociativeID: int [get/set]\nDescription: Property AssociativeID on Edge. Returns int. Read-write. \nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.AssociativeID\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "AssociativeID",
@@ -578,7 +568,7 @@
     {
       "chunk_id": "Edge::CalculateStrokesWithOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Method CalculateStrokesWithOptions on Edge. Returns void. Parameters: double ChordalTolerance, [MarshalAs(UnmanagedType.Interface), NameValueMap Options, int VertexCount, [MarshalAs(UnmanagedType.SafeArray, double VertexCoordinates, int PolylineCount, [MarshalAs(UnmanagedType.SafeArray, int PolylineLengths. Method that creates a new set of strokes within the specified conditions.",
+      "text_for_embedding": "METHOD: Edge.CalculateStrokesWithOptions(double ChordalTolerance, NameValueMap Options, int VertexCount, double VertexCoordinates, int PolylineCount, int PolylineLengths): void\nDescription: Method CalculateStrokesWithOptions on Edge. Returns void. Parameters: double ChordalTolerance, NameValueMap Options, int VertexCount, double VertexCoordinates, int PolylineCount, int PolylineLengths. Method that creates a new set of strokes within the specified conditions.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.CalculateStrokesWithOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "CalculateStrokesWithOptions",
@@ -586,7 +576,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Edge.CalculateStrokesWithOptions(double ChordalTolerance, [MarshalAs(UnmanagedType.Interface), NameValueMap Options, int VertexCount, [MarshalAs(UnmanagedType.SafeArray, double VertexCoordinates, int PolylineCount, [MarshalAs(UnmanagedType.SafeArray, int PolylineLengths): void",
+        "signature": "Edge.CalculateStrokesWithOptions(double ChordalTolerance, NameValueMap Options, int VertexCount, double VertexCoordinates, int PolylineCount, int PolylineLengths): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.CalculateStrokesWithOptions",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -595,13 +585,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "Edge::CurveType",
       "chunk_type": "member",
-      "text_for_embedding": "Property CurveType on Edge. Returns CurveTypeEnum. Read-only. ",
+      "text_for_embedding": "PROPERTY: Edge.CurveType: CurveTypeEnum [get]\nDescription: Property CurveType on Edge. Returns CurveTypeEnum. Read-only. \nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.CurveType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "CurveType",
@@ -624,7 +614,7 @@
     {
       "chunk_id": "Edge::get_Curve",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_Curve on Edge. Returns object. Parameters: CurveTypeEnum Type.",
+      "text_for_embedding": "METHOD: Edge.get_Curve(CurveTypeEnum Type): object\nDescription: Method get_Curve on Edge. Returns object. Parameters: CurveTypeEnum Type.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Edges->Edges > [index]->Edge.get_Curve\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Edge",
         "member_name": "get_Curve",

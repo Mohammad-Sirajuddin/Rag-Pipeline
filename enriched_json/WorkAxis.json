@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "WorkAxis::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface WorkAxis. Represents a work axis. See here for an overview. Properties: Adaptive, Parent, Construction, Definition, DefinitionType, Dependents, DrivenBy, Grounded, Name, Line, Visible, HealthStatus, AttributeSets, ReferencedEntity, HasReferenceComponent, ReferenceComponent, IsPatternElement, Shared, Consumed, ConsumeInputs, IsParentSketch, ParentSketch, AutoResize, IsOwnedByFeature, OwnedBy, IsCoordinateSystemElement, Exported. Methods: Delete, SetByLine, SetByTwoPlanes, SetByTwoPoints, SetByRevolvedFace, SetByLineAndPlane, SetFixed, SetByAnalyticEdge, GetReferenceKey, SetEndOfPart, SetByLineAndPoint, SetByNormalToSurface, GetSize, SetSize. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.",
-      "metadata": {
-        "type_name": "WorkAxis",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "WorkAxis::Adaptive",
       "chunk_type": "member",
-      "text_for_embedding": "Property Adaptive on WorkAxis. Returns bool. Read-write.  Specifies whether the work axis is adaptive.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Adaptive: bool [get/set]\nDescription: Property Adaptive on WorkAxis. Returns bool. Read-write.  Specifies whether the work axis is adaptive.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Adaptive\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Adaptive",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "WorkAxis::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on WorkAxis. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Parent: ComponentDefinition [get]\nDescription: Property Parent on WorkAxis. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Parent",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "WorkAxis::Construction",
       "chunk_type": "member",
-      "text_for_embedding": "Property Construction on WorkAxis. Returns bool. Read-only.  Boolean property that returns whether the work axis is a construction work axis or not. A construction work axis is hidden from the user and is not displayed graphically or listed in the browser. Some properties and methods of the WorkAxis object will behave differently for a construction work axis. These are Adaptive, Name, and Visible.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Construction: bool [get]\nDescription: Property Construction on WorkAxis. Returns bool. Read-only.  Boolean property that returns whether the work axis is a construction work axis or not. A construction work axis is hidden from the user and is not displayed graphically or listed in the browser. Some properties and methods of the WorkAxis object will behave differently for a construction work axis. These are Adaptive, Name, and Visible.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Construction\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Construction",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "WorkAxis::Definition",
       "chunk_type": "member",
-      "text_for_embedding": "Property Definition on WorkAxis. Returns object. Read-only.  Property that returns one of the work axis definition objects. Which definition object returned will depend on how the work axis is defined. The DefinitionType property can be used to determine the type of definition the Definition property will return.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Definition: object [get]\nDescription: Property Definition on WorkAxis. Returns object. Read-only.  Property that returns one of the work axis definition objects. Which definition object returned will depend on how the work axis is defined. The DefinitionType property can be used to determine the type of definition the Definition property will return.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Definition\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Definition",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "WorkAxis::DefinitionType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DefinitionType on WorkAxis. Returns WorkAxisDefinitionEnum. Read-only.  Property that returns the type of definition that is used to define the work axis. This can be kLineWorkAxis, kTwoPlanesWorkAxis, kTwoPointsWorkAxis, kRevolvedFaceWorkAxis, kNormalToSurfaceWorkAxis, kLineAndPlaneWorkAxis, kLineAndPointWorkAxis, kAnalyticEdgeWorkAxis, kFixedWorkAxis, or kAssemblyWorkAxis.",
+      "text_for_embedding": "PROPERTY: WorkAxis.DefinitionType: WorkAxisDefinitionEnum [get]\nDescription: Property DefinitionType on WorkAxis. Returns WorkAxisDefinitionEnum. Read-only.  Property that returns the type of definition that is used to define the work axis. This can be kLineWorkAxis, kTwoPlanesWorkAxis, kTwoPointsWorkAxis, kRevolvedFaceWorkAxis, kNormalToSurfaceWorkAxis, kLineAndPlaneWorkAxis, kLineAndPointWorkAxis, kAnalyticEdgeWorkAxis, kFixedWorkAxis, or kAssemblyWorkAxis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.DefinitionType\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "DefinitionType",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "WorkAxis::Dependents",
       "chunk_type": "member",
-      "text_for_embedding": "Property Dependents on WorkAxis. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that have a direct dependency on the work axis.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Dependents: ObjectCollection [get]\nDescription: Property Dependents on WorkAxis. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that have a direct dependency on the work axis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Dependents\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Dependents",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "WorkAxis::DrivenBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property DrivenBy on WorkAxis. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that the work axis is dependent on.",
+      "text_for_embedding": "PROPERTY: WorkAxis.DrivenBy: ObjectCollection [get]\nDescription: Property DrivenBy on WorkAxis. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that the work axis is dependent on.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.DrivenBy\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "DrivenBy",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "WorkAxis::Grounded",
       "chunk_type": "member",
-      "text_for_embedding": "Property Grounded on WorkAxis. Returns bool. Read-write.  Gets/Sets the Boolean flag that specifies whether this work axis is grounded or not.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Grounded: bool [get/set]\nDescription: Property Grounded on WorkAxis. Returns bool. Read-write.  Gets/Sets the Boolean flag that specifies whether this work axis is grounded or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Grounded\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Grounded",
@@ -211,7 +201,7 @@
     {
       "chunk_id": "WorkAxis::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on WorkAxis. Returns string. Read-write.  Specifies the name of the work axis.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Name: string [get/set]\nDescription: Property Name on WorkAxis. Returns string. Read-write.  Specifies the name of the work axis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Name\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Name",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "WorkAxis::Line",
       "chunk_type": "member",
-      "text_for_embedding": "Property Line on WorkAxis. Returns Line. Read-only.  Property that returns a Line geometry. The Line object returned provides information about the position and direction of the work axis.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Line: Line [get]\nDescription: Property Line on WorkAxis. Returns Line. Read-only.  Property that returns a Line geometry. The Line object returned provides information about the position and direction of the work axis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Line\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Line",
@@ -257,7 +247,7 @@
     {
       "chunk_id": "WorkAxis::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on WorkAxis. Returns bool. Read-write.  Specifies the visibility of the work axis.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Visible: bool [get/set]\nDescription: Property Visible on WorkAxis. Returns bool. Read-write.  Specifies the visibility of the work axis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Visible\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Visible",
@@ -280,7 +270,7 @@
     {
       "chunk_id": "WorkAxis::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on WorkAxis. Returns void. Parameters: bool RetainDependents. Method that deletes the work axis. Optionally the dependent objects will be deleted. This method will fail in the case where this object was created as a result of a derived part. The HasReferenceComponent property can be used to determine when this is the case.",
+      "text_for_embedding": "METHOD: WorkAxis.Delete(bool RetainDependents): void\nDescription: Method Delete on WorkAxis. Returns void. Parameters: bool RetainDependents. Method that deletes the work axis. Optionally the dependent objects will be deleted. This method will fail in the case where this object was created as a result of a derived part. The HasReferenceComponent property can be used to determine when this is the case.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Delete\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Delete",
@@ -303,7 +293,7 @@
     {
       "chunk_id": "WorkAxis::HealthStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Property HealthStatus on WorkAxis. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.",
+      "text_for_embedding": "PROPERTY: WorkAxis.HealthStatus: HealthStatusEnum [get]\nDescription: Property HealthStatus on WorkAxis. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.HealthStatus\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "HealthStatus",
@@ -326,7 +316,7 @@
     {
       "chunk_id": "WorkAxis::SetByLine",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByLine on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line. Method that redefines the work axis to be based on the input line. This method is not valid when the work axis exists in an Assembly component definition.",
+      "text_for_embedding": "METHOD: WorkAxis.SetByLine(object Line): void\nDescription: Method SetByLine on WorkAxis. Returns void. Parameters: object Line. Method that redefines the work axis to be based on the input line. This method is not valid when the work axis exists in an Assembly component definition.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLine\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetByLine",
@@ -334,7 +324,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetByLine([MarshalAs(UnmanagedType.IDispatch), object Line): void",
+        "signature": "WorkAxis.SetByLine(object Line): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLine",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLine",
@@ -343,13 +333,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "WorkAxis::SetByTwoPlanes",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByTwoPlanes on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2. Method that redefines the work axis to be at the intersection of the two input planes.",
+      "text_for_embedding": "METHOD: WorkAxis.SetByTwoPlanes(object Plane1, object Plane2): void\nDescription: Method SetByTwoPlanes on WorkAxis. Returns void. Parameters: object Plane1, object Plane2. Method that redefines the work axis to be at the intersection of the two input planes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByTwoPlanes\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetByTwoPlanes",
@@ -357,7 +347,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetByTwoPlanes([MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2): void",
+        "signature": "WorkAxis.SetByTwoPlanes(object Plane1, object Plane2): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByTwoPlanes",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByTwoPlanes",
@@ -366,13 +356,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkAxis::SetByTwoPoints",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByTwoPoints on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Point1, [MarshalAs(UnmanagedType.IDispatch), object Point2. Method that redefines the work axis to go between the two input points.",
+      "text_for_embedding": "METHOD: WorkAxis.SetByTwoPoints(object Point1, object Point2): void\nDescription: Method SetByTwoPoints on WorkAxis. Returns void. Parameters: object Point1, object Point2. Method that redefines the work axis to go between the two input points.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByTwoPoints\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetByTwoPoints",
@@ -380,7 +370,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetByTwoPoints([MarshalAs(UnmanagedType.IDispatch), object Point1, [MarshalAs(UnmanagedType.IDispatch), object Point2): void",
+        "signature": "WorkAxis.SetByTwoPoints(object Point1, object Point2): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByTwoPoints",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByTwoPoints",
@@ -389,13 +379,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkAxis::SetByRevolvedFace",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByRevolvedFace on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Face Face. Method that redefines the work axis to be at the axis of the input revolved face.",
+      "text_for_embedding": "METHOD: WorkAxis.SetByRevolvedFace(Face Face): void\nDescription: Method SetByRevolvedFace on WorkAxis. Returns void. Parameters: Face Face. Method that redefines the work axis to be at the axis of the input revolved face.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByRevolvedFace\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetByRevolvedFace",
@@ -403,7 +393,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetByRevolvedFace([MarshalAs(UnmanagedType.Interface), Face Face): void",
+        "signature": "WorkAxis.SetByRevolvedFace(Face Face): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByRevolvedFace",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByRevolvedFace",
@@ -412,13 +402,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "WorkAxis::SetByLineAndPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByLineAndPlane on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Plane. Method that redefines the work axis so that it is along a line defined by projecting the input line onto the input plane along the plane normal.",
+      "text_for_embedding": "METHOD: WorkAxis.SetByLineAndPlane(object Line, object Plane): void\nDescription: Method SetByLineAndPlane on WorkAxis. Returns void. Parameters: object Line, object Plane. Method that redefines the work axis so that it is along a line defined by projecting the input line onto the input plane along the plane normal.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLineAndPlane\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetByLineAndPlane",
@@ -426,7 +416,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetByLineAndPlane([MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Plane): void",
+        "signature": "WorkAxis.SetByLineAndPlane(object Line, object Plane): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLineAndPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLineAndPlane",
@@ -435,13 +425,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkAxis::SetFixed",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetFixed on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Point Point, [MarshalAs(UnmanagedType.Interface), UnitVector Axis. Method that redefines the work axis so it passes through the input point in the direction of the input vector.",
+      "text_for_embedding": "METHOD: WorkAxis.SetFixed(Point Point, UnitVector Axis): void\nDescription: Method SetFixed on WorkAxis. Returns void. Parameters: Point Point, UnitVector Axis. Method that redefines the work axis so it passes through the input point in the direction of the input vector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetFixed\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetFixed",
@@ -449,33 +439,10 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetFixed([MarshalAs(UnmanagedType.Interface), Point Point, [MarshalAs(UnmanagedType.Interface), UnitVector Axis): void",
+        "signature": "WorkAxis.SetFixed(Point Point, UnitVector Axis): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetFixed",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetFixed",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "WorkAxis::SetByAnalyticEdge",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByAnalyticEdge on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Edge Edge. Method that redefines the work axis to be based on the input edge.",
-      "metadata": {
-        "type_name": "WorkAxis",
-        "member_name": "SetByAnalyticEdge",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkAxis.SetByAnalyticEdge([MarshalAs(UnmanagedType.Interface), Edge Edge): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByAnalyticEdge",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByAnalyticEdge",
         "access_chain_assembly": "",
         "doc_types": "part",
         "is_universal": "False",
@@ -485,9 +452,32 @@
       }
     },
     {
+      "chunk_id": "WorkAxis::SetByAnalyticEdge",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkAxis.SetByAnalyticEdge(Edge Edge): void\nDescription: Method SetByAnalyticEdge on WorkAxis. Returns void. Parameters: Edge Edge. Method that redefines the work axis to be based on the input edge.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByAnalyticEdge\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkAxis",
+        "member_name": "SetByAnalyticEdge",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkAxis.SetByAnalyticEdge(Edge Edge): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByAnalyticEdge",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByAnalyticEdge",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
       "chunk_id": "WorkAxis::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on WorkAxis. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: WorkAxis.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on WorkAxis. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.AttributeSets\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "AttributeSets",
@@ -510,7 +500,7 @@
     {
       "chunk_id": "WorkAxis::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: WorkAxis.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on WorkAxis. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.GetReferenceKey\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "GetReferenceKey",
@@ -518,7 +508,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "WorkAxis.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.GetReferenceKey",
@@ -527,13 +517,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkAxis::ReferencedEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedEntity on WorkAxis. Returns WorkAxis. Read-only.  Property indicating the object this entity is dependent on.",
+      "text_for_embedding": "PROPERTY: WorkAxis.ReferencedEntity: WorkAxis [get]\nDescription: Property ReferencedEntity on WorkAxis. Returns WorkAxis. Read-only.  Property indicating the object this entity is dependent on.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.ReferencedEntity\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "ReferencedEntity",
@@ -556,7 +546,7 @@
     {
       "chunk_id": "WorkAxis::HasReferenceComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasReferenceComponent on WorkAxis. Returns bool. Read-only.  Property that specifies if the object was created as the result of a derived part.",
+      "text_for_embedding": "PROPERTY: WorkAxis.HasReferenceComponent: bool [get]\nDescription: Property HasReferenceComponent on WorkAxis. Returns bool. Read-only.  Property that specifies if the object was created as the result of a derived part.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.HasReferenceComponent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "HasReferenceComponent",
@@ -579,7 +569,7 @@
     {
       "chunk_id": "WorkAxis::ReferenceComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferenceComponent on WorkAxis. Returns ReferenceComponent. Read-only.  Property that returns the ReferenceComponent that resulted in the creation of this feature.",
+      "text_for_embedding": "PROPERTY: WorkAxis.ReferenceComponent: ReferenceComponent [get]\nDescription: Property ReferenceComponent on WorkAxis. Returns ReferenceComponent. Read-only.  Property that returns the ReferenceComponent that resulted in the creation of this feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.ReferenceComponent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "ReferenceComponent",
@@ -602,7 +592,7 @@
     {
       "chunk_id": "WorkAxis::SetEndOfPart",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetEndOfPart on WorkAxis. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature.",
+      "text_for_embedding": "METHOD: WorkAxis.SetEndOfPart(bool Before): void\nDescription: Method SetEndOfPart on WorkAxis. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetEndOfPart\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetEndOfPart",
@@ -625,7 +615,7 @@
     {
       "chunk_id": "WorkAxis::IsPatternElement",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsPatternElement on WorkAxis. Returns bool. Read-only.  Property that gets whether the work axis was created by a pattern. If so, edits and delete are not allowed.",
+      "text_for_embedding": "PROPERTY: WorkAxis.IsPatternElement: bool [get]\nDescription: Property IsPatternElement on WorkAxis. Returns bool. Read-only.  Property that gets whether the work axis was created by a pattern. If so, edits and delete are not allowed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.IsPatternElement\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "IsPatternElement",
@@ -648,7 +638,7 @@
     {
       "chunk_id": "WorkAxis::Shared",
       "chunk_type": "member",
-      "text_for_embedding": "Property Shared on WorkAxis. Returns bool. Read-write.  Gets and sets whether the work axis is shared or not.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Shared: bool [get/set]\nDescription: Property Shared on WorkAxis. Returns bool. Read-write.  Gets and sets whether the work axis is shared or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Shared\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Shared",
@@ -671,7 +661,7 @@
     {
       "chunk_id": "WorkAxis::Consumed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Consumed on WorkAxis. Returns bool. Read-only.  Gets whether the WorkAxis is consumed or not.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Consumed: bool [get]\nDescription: Property Consumed on WorkAxis. Returns bool. Read-only.  Gets whether the WorkAxis is consumed or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Consumed\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Consumed",
@@ -694,7 +684,7 @@
     {
       "chunk_id": "WorkAxis::ConsumeInputs",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConsumeInputs on WorkAxis. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.",
+      "text_for_embedding": "PROPERTY: WorkAxis.ConsumeInputs: bool [get/set]\nDescription: Property ConsumeInputs on WorkAxis. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.ConsumeInputs\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "ConsumeInputs",
@@ -717,7 +707,7 @@
     {
       "chunk_id": "WorkAxis::SetByLineAndPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByLineAndPoint on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Point. Method that redefines the work axis so that it is parallel to a line and passes through the input point.",
+      "text_for_embedding": "METHOD: WorkAxis.SetByLineAndPoint(object Line, object Point): void\nDescription: Method SetByLineAndPoint on WorkAxis. Returns void. Parameters: object Line, object Point. Method that redefines the work axis so that it is parallel to a line and passes through the input point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLineAndPoint\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetByLineAndPoint",
@@ -725,7 +715,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetByLineAndPoint([MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Point): void",
+        "signature": "WorkAxis.SetByLineAndPoint(object Line, object Point): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLineAndPoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByLineAndPoint",
@@ -734,13 +724,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkAxis::SetByNormalToSurface",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByNormalToSurface on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Surface, [MarshalAs(UnmanagedType.IDispatch), object Point. Method that redefines the work axis to pass through the input point and be normal to the input surface.",
+      "text_for_embedding": "METHOD: WorkAxis.SetByNormalToSurface(object Surface, object Point): void\nDescription: Method SetByNormalToSurface on WorkAxis. Returns void. Parameters: object Surface, object Point. Method that redefines the work axis to pass through the input point and be normal to the input surface.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByNormalToSurface\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetByNormalToSurface",
@@ -748,7 +738,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetByNormalToSurface([MarshalAs(UnmanagedType.IDispatch), object Surface, [MarshalAs(UnmanagedType.IDispatch), object Point): void",
+        "signature": "WorkAxis.SetByNormalToSurface(object Surface, object Point): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByNormalToSurface",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetByNormalToSurface",
@@ -757,13 +747,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkAxis::IsParentSketch",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsParentSketch on WorkAxis. Returns bool. Read-only.  Property that indicates whether the work axis belongs to a 3d sketch.",
+      "text_for_embedding": "PROPERTY: WorkAxis.IsParentSketch: bool [get]\nDescription: Property IsParentSketch on WorkAxis. Returns bool. Read-only.  Property that indicates whether the work axis belongs to a 3d sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.IsParentSketch\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "IsParentSketch",
@@ -786,7 +776,7 @@
     {
       "chunk_id": "WorkAxis::ParentSketch",
       "chunk_type": "member",
-      "text_for_embedding": "Property ParentSketch on WorkAxis. Returns Sketch3D. Read-only.  Property that returns the parent ComponentDefinition object.",
+      "text_for_embedding": "PROPERTY: WorkAxis.ParentSketch: Sketch3D [get]\nDescription: Property ParentSketch on WorkAxis. Returns Sketch3D. Read-only.  Property that returns the parent ComponentDefinition object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.ParentSketch\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "ParentSketch",
@@ -809,7 +799,7 @@
     {
       "chunk_id": "WorkAxis::AutoResize",
       "chunk_type": "member",
-      "text_for_embedding": "Property AutoResize on WorkAxis. Returns bool. Read-write.  Gets or sets whether this work axis should be resized automatically based on the component size.",
+      "text_for_embedding": "PROPERTY: WorkAxis.AutoResize: bool [get/set]\nDescription: Property AutoResize on WorkAxis. Returns bool. Read-write.  Gets or sets whether this work axis should be resized automatically based on the component size.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.AutoResize\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "AutoResize",
@@ -832,7 +822,7 @@
     {
       "chunk_id": "WorkAxis::GetSize",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSize on WorkAxis. Returns void. Parameters: Point Point1, Point Point2. Method that gets the current size of the displayed graphics for the work axis. The returned points are in model coordinate space.",
+      "text_for_embedding": "METHOD: WorkAxis.GetSize(Point Point1, Point Point2): void\nDescription: Method GetSize on WorkAxis. Returns void. Parameters: Point Point1, Point Point2. Method that gets the current size of the displayed graphics for the work axis. The returned points are in model coordinate space.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.GetSize\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "GetSize",
@@ -855,7 +845,7 @@
     {
       "chunk_id": "WorkAxis::SetSize",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetSize on WorkAxis. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Point Point1, [MarshalAs(UnmanagedType.Interface), Point Point2. Method that sets the current size of the displayed graphics for the work axis.",
+      "text_for_embedding": "METHOD: WorkAxis.SetSize(Point Point1, Point Point2): void\nDescription: Method SetSize on WorkAxis. Returns void. Parameters: Point Point1, Point Point2. Method that sets the current size of the displayed graphics for the work axis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetSize\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "SetSize",
@@ -863,7 +853,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkAxis.SetSize([MarshalAs(UnmanagedType.Interface), Point Point1, [MarshalAs(UnmanagedType.Interface), Point Point2): void",
+        "signature": "WorkAxis.SetSize(Point Point1, Point Point2): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetSize",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.SetSize",
@@ -872,13 +862,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkAxis::IsOwnedByFeature",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsOwnedByFeature on WorkAxis. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.",
+      "text_for_embedding": "PROPERTY: WorkAxis.IsOwnedByFeature: bool [get]\nDescription: Property IsOwnedByFeature on WorkAxis. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.IsOwnedByFeature\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "IsOwnedByFeature",
@@ -901,7 +891,7 @@
     {
       "chunk_id": "WorkAxis::OwnedBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property OwnedBy on WorkAxis. Returns PartFeature. Read-only.  Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False.",
+      "text_for_embedding": "PROPERTY: WorkAxis.OwnedBy: PartFeature [get]\nDescription: Property OwnedBy on WorkAxis. Returns PartFeature. Read-only.  Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.OwnedBy\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "OwnedBy",
@@ -924,7 +914,7 @@
     {
       "chunk_id": "WorkAxis::IsCoordinateSystemElement",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsCoordinateSystemElement on WorkAxis. Returns bool. Read-only.  Property that returns whether the work axis belongs to a coordinate system. If so, edits and delete are not allowed.",
+      "text_for_embedding": "PROPERTY: WorkAxis.IsCoordinateSystemElement: bool [get]\nDescription: Property IsCoordinateSystemElement on WorkAxis. Returns bool. Read-only.  Property that returns whether the work axis belongs to a coordinate system. If so, edits and delete are not allowed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.IsCoordinateSystemElement\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "IsCoordinateSystemElement",
@@ -947,7 +937,7 @@
     {
       "chunk_id": "WorkAxis::Exported",
       "chunk_type": "member",
-      "text_for_embedding": "Property Exported on WorkAxis. Returns bool. Read-write.  Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived.",
+      "text_for_embedding": "PROPERTY: WorkAxis.Exported: bool [get/set]\nDescription: Property Exported on WorkAxis. Returns bool. Read-write.  Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkAxes->WorkAxes > [index]->WorkAxis.Exported\nDocument Types: part",
       "metadata": {
         "type_name": "WorkAxis",
         "member_name": "Exported",

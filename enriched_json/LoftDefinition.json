@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "LoftDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface LoftDefinition. The LoftDefinition object is used to define additional input required for creating loft features. Properties: Centerline, Closed, FirstSectionAngle, FirstSectionCondition, FirstSectionImpact, FirstSectionDirectionReversed, FirstSectionTangentPlane, LastSectionAngle, LastSectionCondition, LastSectionImpact, LastSectionDirectionReversed, LastSectionTangentPlane, LoftRails, LoftSectionDimensions, MapPointCurves, MergeTangentFaces, Operation, Sections, LoftType. Methods: Copy. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.",
-      "metadata": {
-        "type_name": "LoftDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "LoftDefinition::Centerline",
       "chunk_type": "member",
-      "text_for_embedding": "Property Centerline on LoftDefinition. Returns object. Read-write.  Property that specifies the centerline for the loft. Valid objects includes Profile, Profile3D, EdgeLoop and EdgeCollection. When this LoftDefinition is associative with an existing LoftFeature or if it is copied from an LoftDefinition that is associative with a LoftFeature, then set this property you should follow below rules, otherwise an error would occur: If the LoftDefinition.LoftType returns kRegularLoft you can set this property directly. If the LoftDefinition.LoftType returns kLoftWithRails you need to clear the LoftDefinition.LoftRails before setting this property. If the LoftDefinition.LoftType returns kLoftWithAreaGraphSections you need to clear the LoftDefinition.LoftSectionDimensions if any before setting this property,",
+      "text_for_embedding": "PROPERTY: LoftDefinition.Centerline: object [get/set]\nDescription: Property Centerline on LoftDefinition. Returns object. Read-write.  Property that specifies the centerline for the loft. Valid objects includes Profile, Profile3D, EdgeLoop and EdgeCollection. When this LoftDefinition is associative with an existing LoftFeature or if it is copied from an LoftDefinition that is associative with a LoftFeature, then set this property you should follow below rules, otherwise an error would occur: If the LoftDefinition.LoftType returns kRegularLoft you can set this property directly. If the LoftDefinition.LoftType returns kLoftWithRails you need to clear the LoftDefinition.LoftRails before setting this property. If the LoftDefinition.LoftType returns kLoftWithAreaGraphSections you need to clear the LoftDefinition.LoftSectionDimensions if any before setting this property,\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.Centerline\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "Centerline",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "LoftDefinition::Closed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Closed on LoftDefinition. Returns bool. Read-write.  Property that specifies whether the loft needs to be closed or not.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.Closed: bool [get/set]\nDescription: Property Closed on LoftDefinition. Returns bool. Read-write.  Property that specifies whether the loft needs to be closed or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.Closed\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "Closed",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "LoftDefinition::FirstSectionAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Property FirstSectionAngle on LoftDefinition. Returns object. Read-write.  Property that specifies the angle of the loft in relation to the sketch plane of the starting section.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.FirstSectionAngle: object [get/set]\nDescription: Property FirstSectionAngle on LoftDefinition. Returns object. Read-write.  Property that specifies the angle of the loft in relation to the sketch plane of the starting section.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.FirstSectionAngle\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "FirstSectionAngle",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "LoftDefinition::FirstSectionCondition",
       "chunk_type": "member",
-      "text_for_embedding": "Property FirstSectionCondition on LoftDefinition. Returns LoftConditionEnum. Read-write.  Property that specifies the condition of the loft at the starting section.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.FirstSectionCondition: LoftConditionEnum [get/set]\nDescription: Property FirstSectionCondition on LoftDefinition. Returns LoftConditionEnum. Read-write.  Property that specifies the condition of the loft at the starting section.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.FirstSectionCondition\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "FirstSectionCondition",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "LoftDefinition::FirstSectionImpact",
       "chunk_type": "member",
-      "text_for_embedding": "Property FirstSectionImpact on LoftDefinition. Returns object. Read-write.  Property that specifies the impact the starting section's condition has on the shape of the entire loft.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.FirstSectionImpact: object [get/set]\nDescription: Property FirstSectionImpact on LoftDefinition. Returns object. Read-write.  Property that specifies the impact the starting section's condition has on the shape of the entire loft.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.FirstSectionImpact\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "FirstSectionImpact",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "LoftDefinition::FirstSectionDirectionReversed",
       "chunk_type": "member",
-      "text_for_embedding": "Property FirstSectionDirectionReversed on LoftDefinition. Returns bool. Read-write.  Property that specifies whether the takeoff direction for the starting section should be reversed from its default direction.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.FirstSectionDirectionReversed: bool [get/set]\nDescription: Property FirstSectionDirectionReversed on LoftDefinition. Returns bool. Read-write.  Property that specifies whether the takeoff direction for the starting section should be reversed from its default direction.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.FirstSectionDirectionReversed\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "FirstSectionDirectionReversed",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "LoftDefinition::FirstSectionTangentPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Property FirstSectionTangentPlane on LoftDefinition. Returns object. Read-write.  Property that specifies the tangent plane for the starting section in the case that the section is a point.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.FirstSectionTangentPlane: object [get/set]\nDescription: Property FirstSectionTangentPlane on LoftDefinition. Returns object. Read-write.  Property that specifies the tangent plane for the starting section in the case that the section is a point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.FirstSectionTangentPlane\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "FirstSectionTangentPlane",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "LoftDefinition::LastSectionAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Property LastSectionAngle on LoftDefinition. Returns object. Read-write.  Property that specifies the angle of the loft in relation to the sketch plane of the ending section.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.LastSectionAngle: object [get/set]\nDescription: Property LastSectionAngle on LoftDefinition. Returns object. Read-write.  Property that specifies the angle of the loft in relation to the sketch plane of the ending section.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.LastSectionAngle\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "LastSectionAngle",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "LoftDefinition::LastSectionCondition",
       "chunk_type": "member",
-      "text_for_embedding": "Property LastSectionCondition on LoftDefinition. Returns LoftConditionEnum. Read-write.  Property that specifies the condition of the loft at the ending section.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.LastSectionCondition: LoftConditionEnum [get/set]\nDescription: Property LastSectionCondition on LoftDefinition. Returns LoftConditionEnum. Read-write.  Property that specifies the condition of the loft at the ending section.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.LastSectionCondition\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "LastSectionCondition",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "LoftDefinition::LastSectionImpact",
       "chunk_type": "member",
-      "text_for_embedding": "Property LastSectionImpact on LoftDefinition. Returns object. Read-write.  Property that specifies the impact the ending section's condition has on the shape of the entire loft.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.LastSectionImpact: object [get/set]\nDescription: Property LastSectionImpact on LoftDefinition. Returns object. Read-write.  Property that specifies the impact the ending section's condition has on the shape of the entire loft.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.LastSectionImpact\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "LastSectionImpact",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "LoftDefinition::LastSectionDirectionReversed",
       "chunk_type": "member",
-      "text_for_embedding": "Property LastSectionDirectionReversed on LoftDefinition. Returns bool. Read-write.  Property that specifies whether the takeoff direction for the ending section should be reversed from its default direction.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.LastSectionDirectionReversed: bool [get/set]\nDescription: Property LastSectionDirectionReversed on LoftDefinition. Returns bool. Read-write.  Property that specifies whether the takeoff direction for the ending section should be reversed from its default direction.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.LastSectionDirectionReversed\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "LastSectionDirectionReversed",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "LoftDefinition::LastSectionTangentPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Property LastSectionTangentPlane on LoftDefinition. Returns object. Read-write.  Property that specifies the tangent plane for the ending section in the case that the section is a point.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.LastSectionTangentPlane: object [get/set]\nDescription: Property LastSectionTangentPlane on LoftDefinition. Returns object. Read-write.  Property that specifies the tangent plane for the ending section in the case that the section is a point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.LastSectionTangentPlane\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "LastSectionTangentPlane",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "LoftDefinition::LoftRails",
       "chunk_type": "member",
-      "text_for_embedding": "Property LoftRails on LoftDefinition. Returns LoftRails. Read-only.  Read-only property that specifies the rails for the loft. If the LoftDefinition.LoftType is not kRegularLoft or kLoftWithRails then set this property will raise error, you should follow below rules to set this property: If the LoftDefinition.LoftType returns kRegularLoft you can set this property directly. If the LoftDefinition.LoftType returns kLoftWithCenterline you need to clear the LoftDefinition.Centerline before setting this property. If the LoftDefinition.LoftType returns kLoftWithAreaGraphSections you need to clear the LoftDefinition.LoftSectionDimensions if any and LoftDefinition.Centerline before setting this property,",
+      "text_for_embedding": "PROPERTY: LoftDefinition.LoftRails: LoftRails [get]\nDescription: Property LoftRails on LoftDefinition. Returns LoftRails. Read-only.  Read-only property that specifies the rails for the loft. If the LoftDefinition.LoftType is not kRegularLoft or kLoftWithRails then set this property will raise error, you should follow below rules to set this property: If the LoftDefinition.LoftType returns kRegularLoft you can set this property directly. If the LoftDefinition.LoftType returns kLoftWithCenterline you need to clear the LoftDefinition.Centerline before setting this property. If the LoftDefinition.LoftType returns kLoftWithAreaGraphSections you need to clear the LoftDefinition.LoftSectionDimensions if any and LoftDefinition.Centerline before setting this property,\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.LoftRails\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "LoftRails",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "LoftDefinition::LoftSectionDimensions",
       "chunk_type": "member",
-      "text_for_embedding": "Property LoftSectionDimensions on LoftDefinition. Returns LoftSectionDimensions. Read-only.  Read-only property that specifies the placed section dimensions for an area-graph type loft. Before adding new LoftSectionDimension into this collection the LoftDefinition.Centerline should be set first, otherwise an error would occur.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.LoftSectionDimensions: LoftSectionDimensions [get]\nDescription: Property LoftSectionDimensions on LoftDefinition. Returns LoftSectionDimensions. Read-only.  Read-only property that specifies the placed section dimensions for an area-graph type loft. Before adding new LoftSectionDimension into this collection the LoftDefinition.Centerline should be set first, otherwise an error would occur.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.LoftSectionDimensions\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "LoftSectionDimensions",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "LoftDefinition::MapPointCurves",
       "chunk_type": "member",
-      "text_for_embedding": "Property MapPointCurves on LoftDefinition. Returns MapPointCurves. Read-write.  Property that specifies the mapping to use between sections.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.MapPointCurves: MapPointCurves [get/set]\nDescription: Property MapPointCurves on LoftDefinition. Returns MapPointCurves. Read-write.  Property that specifies the mapping to use between sections.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.MapPointCurves\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "MapPointCurves",
@@ -373,7 +363,7 @@
     {
       "chunk_id": "LoftDefinition::MergeTangentFaces",
       "chunk_type": "member",
-      "text_for_embedding": "Property MergeTangentFaces on LoftDefinition. Returns bool. Read-write.  Property that specifies if the tangent faces of the loft should be merged or not.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.MergeTangentFaces: bool [get/set]\nDescription: Property MergeTangentFaces on LoftDefinition. Returns bool. Read-write.  Property that specifies if the tangent faces of the loft should be merged or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.MergeTangentFaces\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "MergeTangentFaces",
@@ -396,7 +386,7 @@
     {
       "chunk_id": "LoftDefinition::Operation",
       "chunk_type": "member",
-      "text_for_embedding": "Property Operation on LoftDefinition. Returns PartFeatureOperationEnum. Read-write.  Property that specifies the type of operation used to add the feature to the model.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.Operation: PartFeatureOperationEnum [get/set]\nDescription: Property Operation on LoftDefinition. Returns PartFeatureOperationEnum. Read-write.  Property that specifies the type of operation used to add the feature to the model.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.Operation\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "Operation",
@@ -419,7 +409,7 @@
     {
       "chunk_id": "LoftDefinition::Sections",
       "chunk_type": "member",
-      "text_for_embedding": "Property Sections on LoftDefinition. Returns ObjectCollection. Read-write.  Property that specifies the sections used for a loft.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.Sections: ObjectCollection [get/set]\nDescription: Property Sections on LoftDefinition. Returns ObjectCollection. Read-write.  Property that specifies the sections used for a loft.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.Sections\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "Sections",
@@ -442,7 +432,7 @@
     {
       "chunk_id": "LoftDefinition::LoftType",
       "chunk_type": "member",
-      "text_for_embedding": "Property LoftType on LoftDefinition. Returns LoftTypeEnum. Read-only.  Property that gets the type of loft feature.",
+      "text_for_embedding": "PROPERTY: LoftDefinition.LoftType: LoftTypeEnum [get]\nDescription: Property LoftType on LoftDefinition. Returns LoftTypeEnum. Read-only.  Property that gets the type of loft feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.LoftType\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "LoftType",
@@ -465,7 +455,7 @@
     {
       "chunk_id": "LoftDefinition::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on LoftDefinition. Returns LoftDefinition. Parameters: no parameters. Method that creates and returns a copy of this loft definition.",
+      "text_for_embedding": "METHOD: LoftDefinition.Copy(): LoftDefinition\nDescription: Method Copy on LoftDefinition. Returns LoftDefinition. Parameters: no parameters. Method that creates and returns a copy of this loft definition.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures > CreateLoftDefinition->LoftDefinition.Copy\nDocument Types: part",
       "metadata": {
         "type_name": "LoftDefinition",
         "member_name": "Copy",

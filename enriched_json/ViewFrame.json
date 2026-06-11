@@ -11,19 +11,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ViewFrame::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ViewFrame. ViewFrame Object. Properties: Parent, ViewTabs, ViewTabGroups, IsDefault, Caption, Top, Left, Height, Width, WindowState. Methods: Arrange, RestorePreviousLayout, Close, Close2, Move. Access path: Application > ActiveViewFrame->ViewFrame.",
-      "metadata": {
-        "type_name": "ViewFrame",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ViewFrame::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ViewFrame. Returns Application. Read-only.  Gets the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: ViewFrame.Parent: Application [get]\nDescription: Property Parent on ViewFrame. Returns Application. Read-only.  Gets the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Parent",
@@ -46,7 +36,7 @@
     {
       "chunk_id": "ViewFrame::Arrange",
       "chunk_type": "member",
-      "text_for_embedding": "Method Arrange on ViewFrame. Returns void. Parameters: ViewTileTypeEnum Value. Method that tiles the views in the view frame window.",
+      "text_for_embedding": "METHOD: ViewFrame.Arrange(ViewTileTypeEnum Value): void\nDescription: Method Arrange on ViewFrame. Returns void. Parameters: ViewTileTypeEnum Value. Method that tiles the views in the view frame window.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Arrange\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Arrange",
@@ -69,7 +59,7 @@
     {
       "chunk_id": "ViewFrame::RestorePreviousLayout",
       "chunk_type": "member",
-      "text_for_embedding": "Method RestorePreviousLayout on ViewFrame. Returns void. Parameters: no parameters. Method that restores the previous layout for this view frame window.",
+      "text_for_embedding": "METHOD: ViewFrame.RestorePreviousLayout(): void\nDescription: Method RestorePreviousLayout on ViewFrame. Returns void. Parameters: no parameters. Method that restores the previous layout for this view frame window.\nAccess Path: Application > ActiveViewFrame->ViewFrame.RestorePreviousLayout\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "RestorePreviousLayout",
@@ -92,7 +82,7 @@
     {
       "chunk_id": "ViewFrame::Close",
       "chunk_type": "member",
-      "text_for_embedding": "Method Close on ViewFrame. Returns void. Parameters: no parameters. Method that closes this view frame.",
+      "text_for_embedding": "METHOD: ViewFrame.Close(): void\nDescription: Method Close on ViewFrame. Returns void. Parameters: no parameters. Method that closes this view frame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Close\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Close",
@@ -115,7 +105,7 @@
     {
       "chunk_id": "ViewFrame::Close2",
       "chunk_type": "member",
-      "text_for_embedding": "Method Close2 on ViewFrame. Returns void. Parameters: bool SaveDocuments, [MarshalAs(UnmanagedType.Struct), In, object DocumentsToSave. Method that closes this view frame. Close a ViewFrame may cause documents to close, use the argument to specify the documents to save if necessary. This does nothing if try to close the default ViewFrame.",
+      "text_for_embedding": "METHOD: ViewFrame.Close2(bool SaveDocuments, object DocumentsToSave): void\nDescription: Method Close2 on ViewFrame. Returns void. Parameters: bool SaveDocuments, object DocumentsToSave. Method that closes this view frame. Close a ViewFrame may cause documents to close, use the argument to specify the documents to save if necessary. This does nothing if try to close the default ViewFrame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Close2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Close2",
@@ -123,7 +113,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ViewFrame.Close2(bool SaveDocuments, [MarshalAs(UnmanagedType.Struct), In, object DocumentsToSave): void",
+        "signature": "ViewFrame.Close2(bool SaveDocuments, object DocumentsToSave): void",
         "access_chain": "Application > ActiveViewFrame->ViewFrame.Close2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -132,13 +122,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ViewFrame::ViewTabs",
       "chunk_type": "member",
-      "text_for_embedding": "Property ViewTabs on ViewFrame. Returns ViewTabsEnumerator. Read-only.  Read-only property that returns the view tabs that are located in this view frame.",
+      "text_for_embedding": "PROPERTY: ViewFrame.ViewTabs: ViewTabsEnumerator [get]\nDescription: Property ViewTabs on ViewFrame. Returns ViewTabsEnumerator. Read-only.  Read-only property that returns the view tabs that are located in this view frame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.ViewTabs\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "ViewTabs",
@@ -161,7 +151,7 @@
     {
       "chunk_id": "ViewFrame::ViewTabGroups",
       "chunk_type": "member",
-      "text_for_embedding": "Property ViewTabGroups on ViewFrame. Returns ViewTabGroupsEnumerator. Read-only.  Read-only property that returns the ViewTabGroupsEnumerator collection object.",
+      "text_for_embedding": "PROPERTY: ViewFrame.ViewTabGroups: ViewTabGroupsEnumerator [get]\nDescription: Property ViewTabGroups on ViewFrame. Returns ViewTabGroupsEnumerator. Read-only.  Read-only property that returns the ViewTabGroupsEnumerator collection object.\nAccess Path: Application > ActiveViewFrame->ViewFrame.ViewTabGroups\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "ViewTabGroups",
@@ -184,7 +174,7 @@
     {
       "chunk_id": "ViewFrame::IsDefault",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsDefault on ViewFrame. Returns bool. Read-only.  Read-only property that returns whether this view frame is the default one.",
+      "text_for_embedding": "PROPERTY: ViewFrame.IsDefault: bool [get]\nDescription: Property IsDefault on ViewFrame. Returns bool. Read-only.  Read-only property that returns whether this view frame is the default one.\nAccess Path: Application > ActiveViewFrame->ViewFrame.IsDefault\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "IsDefault",
@@ -207,7 +197,7 @@
     {
       "chunk_id": "ViewFrame::Caption",
       "chunk_type": "member",
-      "text_for_embedding": "Property Caption on ViewFrame. Returns string. Read-only.  Read-only property that returns the caption of this view frame.",
+      "text_for_embedding": "PROPERTY: ViewFrame.Caption: string [get]\nDescription: Property Caption on ViewFrame. Returns string. Read-only.  Read-only property that returns the caption of this view frame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Caption\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Caption",
@@ -230,7 +220,7 @@
     {
       "chunk_id": "ViewFrame::Top",
       "chunk_type": "member",
-      "text_for_embedding": "Property Top on ViewFrame. Returns int. Read-only.  Read-only property that returns the distance between the top edge of the screen and top edge of the view frame.",
+      "text_for_embedding": "PROPERTY: ViewFrame.Top: int [get]\nDescription: Property Top on ViewFrame. Returns int. Read-only.  Read-only property that returns the distance between the top edge of the screen and top edge of the view frame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Top\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Top",
@@ -253,7 +243,7 @@
     {
       "chunk_id": "ViewFrame::Left",
       "chunk_type": "member",
-      "text_for_embedding": "Property Left on ViewFrame. Returns int. Read-only.  Read-only property that returns the distance between the left edge of the screen and left edge of the view frame.",
+      "text_for_embedding": "PROPERTY: ViewFrame.Left: int [get]\nDescription: Property Left on ViewFrame. Returns int. Read-only.  Read-only property that returns the distance between the left edge of the screen and left edge of the view frame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Left\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Left",
@@ -276,7 +266,7 @@
     {
       "chunk_id": "ViewFrame::Height",
       "chunk_type": "member",
-      "text_for_embedding": "Property Height on ViewFrame. Returns int. Read-write.  Read-write property that gets and sets the height of the view frame.",
+      "text_for_embedding": "PROPERTY: ViewFrame.Height: int [get/set]\nDescription: Property Height on ViewFrame. Returns int. Read-write.  Read-write property that gets and sets the height of the view frame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Height\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Height",
@@ -299,7 +289,7 @@
     {
       "chunk_id": "ViewFrame::Width",
       "chunk_type": "member",
-      "text_for_embedding": "Property Width on ViewFrame. Returns int. Read-write.  Read-write property that gets and sets the width of the view frame.",
+      "text_for_embedding": "PROPERTY: ViewFrame.Width: int [get/set]\nDescription: Property Width on ViewFrame. Returns int. Read-write.  Read-write property that gets and sets the width of the view frame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Width\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Width",
@@ -322,7 +312,7 @@
     {
       "chunk_id": "ViewFrame::Move",
       "chunk_type": "member",
-      "text_for_embedding": "Method Move on ViewFrame. Returns void. Parameters: int Top, int Left, int Height, int Width.",
+      "text_for_embedding": "METHOD: ViewFrame.Move(int Top, int Left, int Height, int Width): void\nDescription: Method Move on ViewFrame. Returns void. Parameters: int Top, int Left, int Height, int Width.\nAccess Path: Application > ActiveViewFrame->ViewFrame.Move\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "Move",
@@ -345,7 +335,7 @@
     {
       "chunk_id": "ViewFrame::WindowState",
       "chunk_type": "member",
-      "text_for_embedding": "Property WindowState on ViewFrame. Returns WindowsSizeEnum. Read-write.  Read-write property that gets and sets the window state of this view frame.",
+      "text_for_embedding": "PROPERTY: ViewFrame.WindowState: WindowsSizeEnum [get/set]\nDescription: Property WindowState on ViewFrame. Returns WindowsSizeEnum. Read-write.  Read-write property that gets and sets the window state of this view frame.\nAccess Path: Application > ActiveViewFrame->ViewFrame.WindowState\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ViewFrame",
         "member_name": "WindowState",

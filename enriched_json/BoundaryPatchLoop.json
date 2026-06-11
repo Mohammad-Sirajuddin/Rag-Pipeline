@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BoundaryPatchLoop::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BoundaryPatchLoop. The BoundaryPatchLoop object is used to define a boundary loop for a boundary patch feature. Properties: BoundaryPath. Methods: GetBoundaryCondition, SetBoundaryCondition, Delete, GetBoundaryTangentWeight, SetBoundaryTangentWeight. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.",
-      "metadata": {
-        "type_name": "BoundaryPatchLoop",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BoundaryPatchLoop::BoundaryPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property BoundaryPath on BoundaryPatchLoop. Returns object. Read-write.  Property that gets and sets the boundary path for a boundary patch loop.",
+      "text_for_embedding": "PROPERTY: BoundaryPatchLoop.BoundaryPath: object [get/set]\nDescription: Property BoundaryPath on BoundaryPatchLoop. Returns object. Read-write.  Property that gets and sets the boundary path for a boundary patch loop.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.BoundaryPath\nDocument Types: part",
       "metadata": {
         "type_name": "BoundaryPatchLoop",
         "member_name": "BoundaryPath",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "BoundaryPatchLoop::GetBoundaryCondition",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetBoundaryCondition on BoundaryPatchLoop. Returns BoundaryPatchConditionEnum. Parameters: [MarshalAs(UnmanagedType.IDispatch), object BoundaryPathEntity. Method that gets the boundary condition for the specified boundary path loop entity.",
+      "text_for_embedding": "METHOD: BoundaryPatchLoop.GetBoundaryCondition(object BoundaryPathEntity): BoundaryPatchConditionEnum\nDescription: Method GetBoundaryCondition on BoundaryPatchLoop. Returns BoundaryPatchConditionEnum. Parameters: object BoundaryPathEntity. Method that gets the boundary condition for the specified boundary path loop entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.GetBoundaryCondition\nDocument Types: part",
       "metadata": {
         "type_name": "BoundaryPatchLoop",
         "member_name": "GetBoundaryCondition",
@@ -61,10 +51,33 @@
         "return_type": "BoundaryPatchConditionEnum",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BoundaryPatchLoop.GetBoundaryCondition([MarshalAs(UnmanagedType.IDispatch), object BoundaryPathEntity): BoundaryPatchConditionEnum",
+        "signature": "BoundaryPatchLoop.GetBoundaryCondition(object BoundaryPathEntity): BoundaryPatchConditionEnum",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.GetBoundaryCondition",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.GetBoundaryCondition",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "BoundaryPatchLoop::SetBoundaryCondition",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: BoundaryPatchLoop.SetBoundaryCondition(object BoundaryPathEntity, BoundaryPatchConditionEnum BoundaryPathCondition): void\nDescription: Method SetBoundaryCondition on BoundaryPatchLoop. Returns void. Parameters: object BoundaryPathEntity, BoundaryPatchConditionEnum BoundaryPathCondition. Method that sets the boundary condition for the specified boundary path loop entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.SetBoundaryCondition\nDocument Types: part",
+      "metadata": {
+        "type_name": "BoundaryPatchLoop",
+        "member_name": "SetBoundaryCondition",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BoundaryPatchLoop.SetBoundaryCondition(object BoundaryPathEntity, BoundaryPatchConditionEnum BoundaryPathCondition): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.SetBoundaryCondition",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.SetBoundaryCondition",
         "access_chain_assembly": "",
         "doc_types": "part",
         "is_universal": "False",
@@ -74,32 +87,9 @@
       }
     },
     {
-      "chunk_id": "BoundaryPatchLoop::SetBoundaryCondition",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetBoundaryCondition on BoundaryPatchLoop. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object BoundaryPathEntity, BoundaryPatchConditionEnum BoundaryPathCondition. Method that sets the boundary condition for the specified boundary path loop entity.",
-      "metadata": {
-        "type_name": "BoundaryPatchLoop",
-        "member_name": "SetBoundaryCondition",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "BoundaryPatchLoop.SetBoundaryCondition([MarshalAs(UnmanagedType.IDispatch), object BoundaryPathEntity, BoundaryPatchConditionEnum BoundaryPathCondition): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.SetBoundaryCondition",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.SetBoundaryCondition",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "3"
-      }
-    },
-    {
       "chunk_id": "BoundaryPatchLoop::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on BoundaryPatchLoop. Returns void. Parameters: no parameters. Method that deletes this boundary patch loop.",
+      "text_for_embedding": "METHOD: BoundaryPatchLoop.Delete(): void\nDescription: Method Delete on BoundaryPatchLoop. Returns void. Parameters: no parameters. Method that deletes this boundary patch loop.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.Delete\nDocument Types: part",
       "metadata": {
         "type_name": "BoundaryPatchLoop",
         "member_name": "Delete",
@@ -122,7 +112,7 @@
     {
       "chunk_id": "BoundaryPatchLoop::GetBoundaryTangentWeight",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetBoundaryTangentWeight on BoundaryPatchLoop. Returns object. Parameters: [MarshalAs(UnmanagedType.IDispatch), object BoundaryPathEntity. Method that gets the tangent weight for the specified boundary path loop entity.",
+      "text_for_embedding": "METHOD: BoundaryPatchLoop.GetBoundaryTangentWeight(object BoundaryPathEntity): object\nDescription: Method GetBoundaryTangentWeight on BoundaryPatchLoop. Returns object. Parameters: object BoundaryPathEntity. Method that gets the tangent weight for the specified boundary path loop entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.GetBoundaryTangentWeight\nDocument Types: part",
       "metadata": {
         "type_name": "BoundaryPatchLoop",
         "member_name": "GetBoundaryTangentWeight",
@@ -130,7 +120,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BoundaryPatchLoop.GetBoundaryTangentWeight([MarshalAs(UnmanagedType.IDispatch), object BoundaryPathEntity): object",
+        "signature": "BoundaryPatchLoop.GetBoundaryTangentWeight(object BoundaryPathEntity): object",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.GetBoundaryTangentWeight",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.GetBoundaryTangentWeight",
@@ -139,13 +129,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "BoundaryPatchLoop::SetBoundaryTangentWeight",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetBoundaryTangentWeight on BoundaryPatchLoop. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object BoundaryPathEntity, [MarshalAs(UnmanagedType.Struct), object BoundaryPathTangentWeight. Method that sets the tangetn weight for the specified boundary path loop entity.",
+      "text_for_embedding": "METHOD: BoundaryPatchLoop.SetBoundaryTangentWeight(object BoundaryPathEntity, object BoundaryPathTangentWeight): void\nDescription: Method SetBoundaryTangentWeight on BoundaryPatchLoop. Returns void. Parameters: object BoundaryPathEntity, object BoundaryPathTangentWeight. Method that sets the tangetn weight for the specified boundary path loop entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.SetBoundaryTangentWeight\nDocument Types: part",
       "metadata": {
         "type_name": "BoundaryPatchLoop",
         "member_name": "SetBoundaryTangentWeight",
@@ -153,7 +143,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BoundaryPatchLoop.SetBoundaryTangentWeight([MarshalAs(UnmanagedType.IDispatch), object BoundaryPathEntity, [MarshalAs(UnmanagedType.Struct), object BoundaryPathTangentWeight): void",
+        "signature": "BoundaryPatchLoop.SetBoundaryTangentWeight(object BoundaryPathEntity, object BoundaryPathTangentWeight): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.SetBoundaryTangentWeight",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > BoundaryPatchFeatures->BoundaryPatchFeatures > CreateBoundaryPatchDefinition->BoundaryPatchDefinition > BoundaryPatchLoops->BoundaryPatchLoops > [index]->BoundaryPatchLoop.SetBoundaryTangentWeight",
@@ -162,7 +152,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     }
   ]

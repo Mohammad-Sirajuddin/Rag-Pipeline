@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "InventorServerObject::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface InventorServerObject. InventorServer Object. Properties: Documents, SoftwareVersion, ApplicationEvents, ModelingEvents, SketchEvents, StyleEvents, RepresentationEvents, AssemblyEvents, _PublicationEvents, FileAccessEvents, ModelStateEvents, Preferences, ApplicationAddIns, FileLocations, TransactionManager, ChangeManager, Locale, LanguageName, TransientGeometry, TransientObjects, UserName, VBE, VBAProjects, FileManager, AssemblyOptions, GeneralOptions, SketchOptions, PartOptions, Sketch3DOptions, DrawingOptions, SaveOptions, FileOptions, HardwareOptions, ContentCenter, iFeatureOptions, NotebookOptions, DisplayOptions, MeasureTools, InstallPath, CurrentUserAppDataPath, AllUsersAppDataPath, LanguageTools, Ready, UnitsOfMeasure, TransientBRep, SupportsFileManagement, ErrorManager, ContentCenterOptions, StylesManager, _CanReplayTranscript, ... and 27 more. Methods: GetTemplateFile, _ConstructInternalNameAndFileVersion, CreateInternalName, GetInterfaceObject, GetInterfaceObject32, ConstructInternalNameAndRevisionId, ReserveLicense, UnreserveLicense, get__IsRegistryEntry, get__RegistryEntry, _SetRegistryEntry, _DeleteRegistryEntry, _ReplayTranscript, _MigrateStylesLibrary, _LogExceptionDump, _GetShapeManagerVersion, LicenseChallenge, LicenseResponse, get__IsFileVersionSupported, get__IsInventorFile, get__DefaultDocType, _CanMigrateCustomSettings, _MigrateCustomSettings, GetPluginLicenseManager, GetPluginLicenseManager2.",
-      "metadata": {
-        "type_name": "InventorServerObject",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "InventorServerObject::Documents",
       "chunk_type": "member",
-      "text_for_embedding": "Property Documents on InventorServerObject. Returns Documents. Read-only.  Gets all the in-memory documents in a collection.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.Documents: Documents [get]\nDescription: Property Documents on InventorServerObject. Returns Documents. Read-only.  Gets all the in-memory documents in a collection.\nAccess Path: InventorServerObject.Documents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "Documents",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "InventorServerObject::GetTemplateFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetTemplateFile on InventorServerObject. Returns string. Parameters: DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, [MarshalAs(UnmanagedType.Struct), In, object DocumentSubType.",
+      "text_for_embedding": "METHOD: InventorServerObject.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType): string\nDescription: Method GetTemplateFile on InventorServerObject. Returns string. Parameters: DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType.\nAccess Path: InventorServerObject.GetTemplateFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "GetTemplateFile",
@@ -53,7 +43,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, [MarshalAs(UnmanagedType.Struct), In, object DocumentSubType): string",
+        "signature": "InventorServerObject.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType): string",
         "access_chain": "InventorServerObject.GetTemplateFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -62,13 +52,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "InventorServerObject::SoftwareVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Property SoftwareVersion on InventorServerObject. Returns SoftwareVersion. Read-only.  Gets the object that encapsulates the version of the current software.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.SoftwareVersion: SoftwareVersion [get]\nDescription: Property SoftwareVersion on InventorServerObject. Returns SoftwareVersion. Read-only.  Gets the object that encapsulates the version of the current software.\nAccess Path: InventorServerObject.SoftwareVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "SoftwareVersion",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "InventorServerObject::ApplicationEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property ApplicationEvents on InventorServerObject. Returns ApplicationEvents. Read-only.  Property that returns the ApplicationEvents object. This object supports a set of events that are application-centric.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ApplicationEvents: ApplicationEvents [get]\nDescription: Property ApplicationEvents on InventorServerObject. Returns ApplicationEvents. Read-only.  Property that returns the ApplicationEvents object. This object supports a set of events that are application-centric.\nAccess Path: InventorServerObject.ApplicationEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ApplicationEvents",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "InventorServerObject::ModelingEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property ModelingEvents on InventorServerObject. Returns ModelingEvents. Read-only.  Property that returns the ModelingEvents object. This object supports a set of events that are common to parts and assemblies.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ModelingEvents: ModelingEvents [get]\nDescription: Property ModelingEvents on InventorServerObject. Returns ModelingEvents. Read-only.  Property that returns the ModelingEvents object. This object supports a set of events that are common to parts and assemblies.\nAccess Path: InventorServerObject.ModelingEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ModelingEvents",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "InventorServerObject::SketchEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEvents on InventorServerObject. Returns SketchEvents. Read-only.  Property that returns the SketchEvents object. This object supports a set of 2d and 3d sketch-related events that are common to parts, assemblies and drawings.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.SketchEvents: SketchEvents [get]\nDescription: Property SketchEvents on InventorServerObject. Returns SketchEvents. Read-only.  Property that returns the SketchEvents object. This object supports a set of 2d and 3d sketch-related events that are common to parts, assemblies and drawings.\nAccess Path: InventorServerObject.SketchEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "SketchEvents",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "InventorServerObject::StyleEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property StyleEvents on InventorServerObject. Returns StyleEvents. Read-only.  Property that returns the StyleEvents object. This object supports a set of events that relate to styles.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.StyleEvents: StyleEvents [get]\nDescription: Property StyleEvents on InventorServerObject. Returns StyleEvents. Read-only.  Property that returns the StyleEvents object. This object supports a set of events that relate to styles.\nAccess Path: InventorServerObject.StyleEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "StyleEvents",
@@ -183,7 +173,7 @@
     {
       "chunk_id": "InventorServerObject::RepresentationEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property RepresentationEvents on InventorServerObject. Returns RepresentationEvents. Read-only.  Property that returns the RepresentationEvents object. This object supports a set of events related to design view and positional representations that are assembly centric.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.RepresentationEvents: RepresentationEvents [get]\nDescription: Property RepresentationEvents on InventorServerObject. Returns RepresentationEvents. Read-only.  Property that returns the RepresentationEvents object. This object supports a set of events related to design view and positional representations that are assembly centric.\nAccess Path: InventorServerObject.RepresentationEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "RepresentationEvents",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "InventorServerObject::AssemblyEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssemblyEvents on InventorServerObject. Returns AssemblyEvents. Read-only.  Property that returns the AssemblyEvents object. This object supports a set of events that are assembly centric.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.AssemblyEvents: AssemblyEvents [get]\nDescription: Property AssemblyEvents on InventorServerObject. Returns AssemblyEvents. Read-only.  Property that returns the AssemblyEvents object. This object supports a set of events that are assembly centric.\nAccess Path: InventorServerObject.AssemblyEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "AssemblyEvents",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "InventorServerObject::_PublicationEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property _PublicationEvents on InventorServerObject. Returns PublicationEvents. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._PublicationEvents: PublicationEvents [get]\nDescription: Property _PublicationEvents on InventorServerObject. Returns PublicationEvents. Read-only. \nAccess Path: InventorServerObject._PublicationEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_PublicationEvents",
@@ -252,7 +242,7 @@
     {
       "chunk_id": "InventorServerObject::FileAccessEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileAccessEvents on InventorServerObject. Returns FileAccessEvents. Read-only.  Property that returns the FileAccessEvents object. This object supports a set of events that are fired as a result of a file being accessed.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.FileAccessEvents: FileAccessEvents [get]\nDescription: Property FileAccessEvents on InventorServerObject. Returns FileAccessEvents. Read-only.  Property that returns the FileAccessEvents object. This object supports a set of events that are fired as a result of a file being accessed.\nAccess Path: InventorServerObject.FileAccessEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "FileAccessEvents",
@@ -275,7 +265,7 @@
     {
       "chunk_id": "InventorServerObject::ModelStateEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property ModelStateEvents on InventorServerObject. Returns ModelStateEvents. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ModelStateEvents: ModelStateEvents [get]\nDescription: Property ModelStateEvents on InventorServerObject. Returns ModelStateEvents. Read-only. \nAccess Path: InventorServerObject.ModelStateEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ModelStateEvents",
@@ -298,7 +288,7 @@
     {
       "chunk_id": "InventorServerObject::Preferences",
       "chunk_type": "member",
-      "text_for_embedding": "Property Preferences on InventorServerObject. Returns ObjectsEnumeratorByVariant. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.Preferences: ObjectsEnumeratorByVariant [get]\nDescription: Property Preferences on InventorServerObject. Returns ObjectsEnumeratorByVariant. Read-only. \nAccess Path: InventorServerObject.Preferences\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "Preferences",
@@ -321,7 +311,7 @@
     {
       "chunk_id": "InventorServerObject::ApplicationAddIns",
       "chunk_type": "member",
-      "text_for_embedding": "Property ApplicationAddIns on InventorServerObject. Returns ApplicationAddIns. Read-only.  Property that returns the ApplicationAddIns object. This object provides access to the Add-Ins currently installed.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ApplicationAddIns: ApplicationAddIns [get]\nDescription: Property ApplicationAddIns on InventorServerObject. Returns ApplicationAddIns. Read-only.  Property that returns the ApplicationAddIns object. This object provides access to the Add-Ins currently installed.\nAccess Path: InventorServerObject.ApplicationAddIns\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ApplicationAddIns",
@@ -344,7 +334,7 @@
     {
       "chunk_id": "InventorServerObject::FileLocations",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileLocations on InventorServerObject. Returns FileLocations. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.FileLocations: FileLocations [get]\nDescription: Property FileLocations on InventorServerObject. Returns FileLocations. Read-only. \nAccess Path: InventorServerObject.FileLocations\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "FileLocations",
@@ -367,7 +357,7 @@
     {
       "chunk_id": "InventorServerObject::TransactionManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransactionManager on InventorServerObject. Returns TransactionManager. Read-only.  Gets the TransactionManager object that controls all the database transactions taking place in the system.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.TransactionManager: TransactionManager [get]\nDescription: Property TransactionManager on InventorServerObject. Returns TransactionManager. Read-only.  Gets the TransactionManager object that controls all the database transactions taking place in the system.\nAccess Path: InventorServerObject.TransactionManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "TransactionManager",
@@ -390,7 +380,7 @@
     {
       "chunk_id": "InventorServerObject::ChangeManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property ChangeManager on InventorServerObject. Returns ChangeManager. Read-only.  Gets the ChangeManager object. The ChangeManager object manages the processes involved in making changes to data and recording the change process.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ChangeManager: ChangeManager [get]\nDescription: Property ChangeManager on InventorServerObject. Returns ChangeManager. Read-only.  Gets the ChangeManager object. The ChangeManager object manages the processes involved in making changes to data and recording the change process.\nAccess Path: InventorServerObject.ChangeManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ChangeManager",
@@ -413,7 +403,7 @@
     {
       "chunk_id": "InventorServerObject::_ConstructInternalNameAndFileVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Method _ConstructInternalNameAndFileVersion on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, [MarshalAs(UnmanagedType.BStr), string Revision, string InternalName, string FileVersion.",
+      "text_for_embedding": "METHOD: InventorServerObject._ConstructInternalNameAndFileVersion(string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion): void\nDescription: Method _ConstructInternalNameAndFileVersion on InventorServerObject. Returns void. Parameters: string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion.\nAccess Path: InventorServerObject._ConstructInternalNameAndFileVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_ConstructInternalNameAndFileVersion",
@@ -421,7 +411,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject._ConstructInternalNameAndFileVersion([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, [MarshalAs(UnmanagedType.BStr), string Revision, string InternalName, string FileVersion): void",
+        "signature": "InventorServerObject._ConstructInternalNameAndFileVersion(string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion): void",
         "access_chain": "InventorServerObject._ConstructInternalNameAndFileVersion",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -430,13 +420,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "InventorServerObject::CreateInternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateInternalName on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, string InternalName.",
+      "text_for_embedding": "METHOD: InventorServerObject.CreateInternalName(string Name, string Number, string Custom, string InternalName): void\nDescription: Method CreateInternalName on InventorServerObject. Returns void. Parameters: string Name, string Number, string Custom, string InternalName.\nAccess Path: InventorServerObject.CreateInternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "CreateInternalName",
@@ -444,7 +434,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.CreateInternalName([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, string InternalName): void",
+        "signature": "InventorServerObject.CreateInternalName(string Name, string Number, string Custom, string InternalName): void",
         "access_chain": "InventorServerObject.CreateInternalName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -453,13 +443,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "InventorServerObject::Locale",
       "chunk_type": "member",
-      "text_for_embedding": "Property Locale on InventorServerObject. Returns int. Read-only.  Property that returns the Locale Id currently in use in Autodesk Inventor, along with a string name of the language. Calling GetLocaleInfo with the LocaleId should give you further information.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.Locale: int [get]\nDescription: Property Locale on InventorServerObject. Returns int. Read-only.  Property that returns the Locale Id currently in use in Autodesk Inventor, along with a string name of the language. Calling GetLocaleInfo with the LocaleId should give you further information.\nAccess Path: InventorServerObject.Locale\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "Locale",
@@ -482,7 +472,7 @@
     {
       "chunk_id": "InventorServerObject::LanguageName",
       "chunk_type": "member",
-      "text_for_embedding": "Property LanguageName on InventorServerObject. Returns string. Read-only.  Gets the language currently in use in Autodesk Inventor.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.LanguageName: string [get]\nDescription: Property LanguageName on InventorServerObject. Returns string. Read-only.  Gets the language currently in use in Autodesk Inventor.\nAccess Path: InventorServerObject.LanguageName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "LanguageName",
@@ -505,7 +495,7 @@
     {
       "chunk_id": "InventorServerObject::TransientGeometry",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransientGeometry on InventorServerObject. Returns TransientGeometry. Read-only.  Gets the object through which all transient geometry objects can be constructed.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.TransientGeometry: TransientGeometry [get]\nDescription: Property TransientGeometry on InventorServerObject. Returns TransientGeometry. Read-only.  Gets the object through which all transient geometry objects can be constructed.\nAccess Path: InventorServerObject.TransientGeometry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "TransientGeometry",
@@ -528,7 +518,7 @@
     {
       "chunk_id": "InventorServerObject::TransientObjects",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransientObjects on InventorServerObject. Returns TransientObjects. Read-only.  Gets the object through which all general transient objects are created.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.TransientObjects: TransientObjects [get]\nDescription: Property TransientObjects on InventorServerObject. Returns TransientObjects. Read-only.  Gets the object through which all general transient objects are created.\nAccess Path: InventorServerObject.TransientObjects\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "TransientObjects",
@@ -551,7 +541,7 @@
     {
       "chunk_id": "InventorServerObject::UserName",
       "chunk_type": "member",
-      "text_for_embedding": "Property UserName on InventorServerObject. Returns string. Read-write.  Gets/sets the string that identifies the current user. Autodesk Inventor saves its own copy of this name per user and can thus be manipulated without affecting the rest of the OS.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.UserName: string [get/set]\nDescription: Property UserName on InventorServerObject. Returns string. Read-write.  Gets/sets the string that identifies the current user. Autodesk Inventor saves its own copy of this name per user and can thus be manipulated without affecting the rest of the OS.\nAccess Path: InventorServerObject.UserName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "UserName",
@@ -574,7 +564,7 @@
     {
       "chunk_id": "InventorServerObject::VBE",
       "chunk_type": "member",
-      "text_for_embedding": "Property VBE on InventorServerObject. Returns object. Read-only.  Gets the top-level automation pointer to VBA's IDE.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.VBE: object [get]\nDescription: Property VBE on InventorServerObject. Returns object. Read-only.  Gets the top-level automation pointer to VBA's IDE.\nAccess Path: InventorServerObject.VBE\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "VBE",
@@ -597,7 +587,7 @@
     {
       "chunk_id": "InventorServerObject::VBAProjects",
       "chunk_type": "member",
-      "text_for_embedding": "Property VBAProjects on InventorServerObject. Returns InventorVBAProjects. Read-only.  Property that returns Autodesk Inventor's VBA projects collection.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.VBAProjects: InventorVBAProjects [get]\nDescription: Property VBAProjects on InventorServerObject. Returns InventorVBAProjects. Read-only.  Property that returns Autodesk Inventor's VBA projects collection.\nAccess Path: InventorServerObject.VBAProjects\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "VBAProjects",
@@ -620,7 +610,7 @@
     {
       "chunk_id": "InventorServerObject::FileManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileManager on InventorServerObject. Returns FileManager. Read-only.  Property that returns the FileManager object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.FileManager: FileManager [get]\nDescription: Property FileManager on InventorServerObject. Returns FileManager. Read-only.  Property that returns the FileManager object.\nAccess Path: InventorServerObject.FileManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "FileManager",
@@ -643,7 +633,7 @@
     {
       "chunk_id": "InventorServerObject::GetInterfaceObject",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetInterfaceObject on InventorServerObject. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string ProgIDorCLSID. Constructs and returns the IUnknown object for the specified ProgID or CLSID.",
+      "text_for_embedding": "METHOD: InventorServerObject.GetInterfaceObject(string ProgIDorCLSID): object\nDescription: Method GetInterfaceObject on InventorServerObject. Returns object. Parameters: string ProgIDorCLSID. Constructs and returns the IUnknown object for the specified ProgID or CLSID.\nAccess Path: InventorServerObject.GetInterfaceObject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "GetInterfaceObject",
@@ -651,7 +641,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.GetInterfaceObject([MarshalAs(UnmanagedType.BStr), string ProgIDorCLSID): object",
+        "signature": "InventorServerObject.GetInterfaceObject(string ProgIDorCLSID): object",
         "access_chain": "InventorServerObject.GetInterfaceObject",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -660,13 +650,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "InventorServerObject::GetInterfaceObject32",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetInterfaceObject32 on InventorServerObject. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string ProgIDorCLSID. In 32-bit Autodesk Inventor, this method always returns the same object as GetInterfaceObject.",
+      "text_for_embedding": "METHOD: InventorServerObject.GetInterfaceObject32(string ProgIDorCLSID): object\nDescription: Method GetInterfaceObject32 on InventorServerObject. Returns object. Parameters: string ProgIDorCLSID. In 32-bit Autodesk Inventor, this method always returns the same object as GetInterfaceObject.\nAccess Path: InventorServerObject.GetInterfaceObject32\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "GetInterfaceObject32",
@@ -674,7 +664,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.GetInterfaceObject32([MarshalAs(UnmanagedType.BStr), string ProgIDorCLSID): object",
+        "signature": "InventorServerObject.GetInterfaceObject32(string ProgIDorCLSID): object",
         "access_chain": "InventorServerObject.GetInterfaceObject32",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -683,13 +673,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "InventorServerObject::AssemblyOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssemblyOptions on InventorServerObject. Returns AssemblyOptions. Read-only.  Property that returns the AssemblyOptions object. The AssemblyOptions object provides access to various assembly related application level options. This is somewhat equivalent to the Assembly tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.AssemblyOptions: AssemblyOptions [get]\nDescription: Property AssemblyOptions on InventorServerObject. Returns AssemblyOptions. Read-only.  Property that returns the AssemblyOptions object. The AssemblyOptions object provides access to various assembly related application level options. This is somewhat equivalent to the Assembly tab of the Application Options dialog.\nAccess Path: InventorServerObject.AssemblyOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "AssemblyOptions",
@@ -712,7 +702,7 @@
     {
       "chunk_id": "InventorServerObject::GeneralOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property GeneralOptions on InventorServerObject. Returns GeneralOptions. Read-only.  Property that returns the GeneralOptions object. The GeneralOptions object provides access to various application level options. This is somewhat equivalent to the General tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.GeneralOptions: GeneralOptions [get]\nDescription: Property GeneralOptions on InventorServerObject. Returns GeneralOptions. Read-only.  Property that returns the GeneralOptions object. The GeneralOptions object provides access to various application level options. This is somewhat equivalent to the General tab of the Application Options dialog.\nAccess Path: InventorServerObject.GeneralOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "GeneralOptions",
@@ -735,7 +725,7 @@
     {
       "chunk_id": "InventorServerObject::SketchOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchOptions on InventorServerObject. Returns SketchOptions. Read-only.  Property that returns the SketchOptions object. The SketchOptions object provides access to various 2D sketch related application level options. This is somewhat equivalent to the 2D Sketch portion on the Sketch tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.SketchOptions: SketchOptions [get]\nDescription: Property SketchOptions on InventorServerObject. Returns SketchOptions. Read-only.  Property that returns the SketchOptions object. The SketchOptions object provides access to various 2D sketch related application level options. This is somewhat equivalent to the 2D Sketch portion on the Sketch tab of the Application Options dialog.\nAccess Path: InventorServerObject.SketchOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "SketchOptions",
@@ -758,7 +748,7 @@
     {
       "chunk_id": "InventorServerObject::PartOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property PartOptions on InventorServerObject. Returns PartOptions. Read-only.  Property that returns the PartOptions object. The PartOptions object provides access to various part related application level options. This is somewhat equivalent to the Part tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.PartOptions: PartOptions [get]\nDescription: Property PartOptions on InventorServerObject. Returns PartOptions. Read-only.  Property that returns the PartOptions object. The PartOptions object provides access to various part related application level options. This is somewhat equivalent to the Part tab of the Application Options dialog.\nAccess Path: InventorServerObject.PartOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "PartOptions",
@@ -781,7 +771,7 @@
     {
       "chunk_id": "InventorServerObject::Sketch3DOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property Sketch3DOptions on InventorServerObject. Returns Sketch3DOptions. Read-only.  Property that returns the Sketch3DOptions object. The Sketch3DOptions object provides access to various 3D sketch related application level options. This is somewhat equivalent to the 3D Sketch portion on the Sketch tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.Sketch3DOptions: Sketch3DOptions [get]\nDescription: Property Sketch3DOptions on InventorServerObject. Returns Sketch3DOptions. Read-only.  Property that returns the Sketch3DOptions object. The Sketch3DOptions object provides access to various 3D sketch related application level options. This is somewhat equivalent to the 3D Sketch portion on the Sketch tab of the Application Options dialog.\nAccess Path: InventorServerObject.Sketch3DOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "Sketch3DOptions",
@@ -804,7 +794,7 @@
     {
       "chunk_id": "InventorServerObject::DrawingOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property DrawingOptions on InventorServerObject. Returns DrawingOptions. Read-only.  Property that returns the DrawingOptions object. The DrawingOptions object provides access to various drawing related application level options. This is somewhat equivalent to the Drawing tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.DrawingOptions: DrawingOptions [get]\nDescription: Property DrawingOptions on InventorServerObject. Returns DrawingOptions. Read-only.  Property that returns the DrawingOptions object. The DrawingOptions object provides access to various drawing related application level options. This is somewhat equivalent to the Drawing tab of the Application Options dialog.\nAccess Path: InventorServerObject.DrawingOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "DrawingOptions",
@@ -827,7 +817,7 @@
     {
       "chunk_id": "InventorServerObject::SaveOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property SaveOptions on InventorServerObject. Returns SaveOptions. Read-only.  Property that returns the SaveOptions object. The SaveOptions object provides access to various save related application level options. This is somewhat equivalent to the Save tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.SaveOptions: SaveOptions [get]\nDescription: Property SaveOptions on InventorServerObject. Returns SaveOptions. Read-only.  Property that returns the SaveOptions object. The SaveOptions object provides access to various save related application level options. This is somewhat equivalent to the Save tab of the Application Options dialog.\nAccess Path: InventorServerObject.SaveOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "SaveOptions",
@@ -850,7 +840,7 @@
     {
       "chunk_id": "InventorServerObject::FileOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileOptions on InventorServerObject. Returns FileOptions. Read-only.  Property that returns the FileOptions object. The FileOptions object provides access to various file related application level options. This is somewhat equivalent to the File tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.FileOptions: FileOptions [get]\nDescription: Property FileOptions on InventorServerObject. Returns FileOptions. Read-only.  Property that returns the FileOptions object. The FileOptions object provides access to various file related application level options. This is somewhat equivalent to the File tab of the Application Options dialog.\nAccess Path: InventorServerObject.FileOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "FileOptions",
@@ -873,7 +863,7 @@
     {
       "chunk_id": "InventorServerObject::HardwareOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property HardwareOptions on InventorServerObject. Returns HardwareOptions. Read-only.  Gets the Hardware Options.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.HardwareOptions: HardwareOptions [get]\nDescription: Property HardwareOptions on InventorServerObject. Returns HardwareOptions. Read-only.  Gets the Hardware Options.\nAccess Path: InventorServerObject.HardwareOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "HardwareOptions",
@@ -896,7 +886,7 @@
     {
       "chunk_id": "InventorServerObject::ContentCenter",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContentCenter on InventorServerObject. Returns ContentCenter. Read-only.  Property that returns the ContentCenter object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ContentCenter: ContentCenter [get]\nDescription: Property ContentCenter on InventorServerObject. Returns ContentCenter. Read-only.  Property that returns the ContentCenter object.\nAccess Path: InventorServerObject.ContentCenter\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ContentCenter",
@@ -919,7 +909,7 @@
     {
       "chunk_id": "InventorServerObject::iFeatureOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property iFeatureOptions on InventorServerObject. Returns iFeatureOptions. Read-only.  Property that returns the iFeatureOptions object. The iFeatureOptions object provides access to various iFeature related application level options. This is somewhat equivalent to the iFeature tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.iFeatureOptions: iFeatureOptions [get]\nDescription: Property iFeatureOptions on InventorServerObject. Returns iFeatureOptions. Read-only.  Property that returns the iFeatureOptions object. The iFeatureOptions object provides access to various iFeature related application level options. This is somewhat equivalent to the iFeature tab of the Application Options dialog.\nAccess Path: InventorServerObject.iFeatureOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "iFeatureOptions",
@@ -942,7 +932,7 @@
     {
       "chunk_id": "InventorServerObject::NotebookOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property NotebookOptions on InventorServerObject. Returns NotebookOptions. Read-only.  Property that returns the NotebookOptions object. The NotebookOptions object provides access to various notebook related application level options. This is somewhat equivalent to the Notebook tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.NotebookOptions: NotebookOptions [get]\nDescription: Property NotebookOptions on InventorServerObject. Returns NotebookOptions. Read-only.  Property that returns the NotebookOptions object. The NotebookOptions object provides access to various notebook related application level options. This is somewhat equivalent to the Notebook tab of the Application Options dialog.\nAccess Path: InventorServerObject.NotebookOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "NotebookOptions",
@@ -965,7 +955,7 @@
     {
       "chunk_id": "InventorServerObject::DisplayOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayOptions on InventorServerObject. Returns DisplayOptions. Read-only.  Gets the Display Options.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.DisplayOptions: DisplayOptions [get]\nDescription: Property DisplayOptions on InventorServerObject. Returns DisplayOptions. Read-only.  Gets the Display Options.\nAccess Path: InventorServerObject.DisplayOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "DisplayOptions",
@@ -988,7 +978,7 @@
     {
       "chunk_id": "InventorServerObject::MeasureTools",
       "chunk_type": "member",
-      "text_for_embedding": "Property MeasureTools on InventorServerObject. Returns MeasureTools. Read-only.  Returns the MeasureTools object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.MeasureTools: MeasureTools [get]\nDescription: Property MeasureTools on InventorServerObject. Returns MeasureTools. Read-only.  Returns the MeasureTools object.\nAccess Path: InventorServerObject.MeasureTools\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "MeasureTools",
@@ -1011,7 +1001,7 @@
     {
       "chunk_id": "InventorServerObject::ConstructInternalNameAndRevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Method ConstructInternalNameAndRevisionId on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string InternalNameToken, [MarshalAs(UnmanagedType.BStr), string RevisionIdToken, string InternalName, string RevisionId. Constructs and returns the Internal Name and Revision Identifier",
+      "text_for_embedding": "METHOD: InventorServerObject.ConstructInternalNameAndRevisionId(string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId): void\nDescription: Method ConstructInternalNameAndRevisionId on InventorServerObject. Returns void. Parameters: string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId. Constructs and returns the Internal Name and Revision Identifier\nAccess Path: InventorServerObject.ConstructInternalNameAndRevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ConstructInternalNameAndRevisionId",
@@ -1019,7 +1009,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.ConstructInternalNameAndRevisionId([MarshalAs(UnmanagedType.BStr), string InternalNameToken, [MarshalAs(UnmanagedType.BStr), string RevisionIdToken, string InternalName, string RevisionId): void",
+        "signature": "InventorServerObject.ConstructInternalNameAndRevisionId(string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId): void",
         "access_chain": "InventorServerObject.ConstructInternalNameAndRevisionId",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1028,13 +1018,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "InventorServerObject::InstallPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property InstallPath on InventorServerObject. Returns string. Read-only.  Property that returns the full path where Inventor/Apprentice is installed.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.InstallPath: string [get]\nDescription: Property InstallPath on InventorServerObject. Returns string. Read-only.  Property that returns the full path where Inventor/Apprentice is installed.\nAccess Path: InventorServerObject.InstallPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "InstallPath",
@@ -1057,7 +1047,7 @@
     {
       "chunk_id": "InventorServerObject::CurrentUserAppDataPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property CurrentUserAppDataPath on InventorServerObject. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.CurrentUserAppDataPath: string [get]\nDescription: Property CurrentUserAppDataPath on InventorServerObject. Returns string. Read-only. \nAccess Path: InventorServerObject.CurrentUserAppDataPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "CurrentUserAppDataPath",
@@ -1080,7 +1070,7 @@
     {
       "chunk_id": "InventorServerObject::AllUsersAppDataPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllUsersAppDataPath on InventorServerObject. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.AllUsersAppDataPath: string [get]\nDescription: Property AllUsersAppDataPath on InventorServerObject. Returns string. Read-only. \nAccess Path: InventorServerObject.AllUsersAppDataPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "AllUsersAppDataPath",
@@ -1103,7 +1093,7 @@
     {
       "chunk_id": "InventorServerObject::LanguageTools",
       "chunk_type": "member",
-      "text_for_embedding": "Property LanguageTools on InventorServerObject. Returns LanguageTools. Read-only.  Property that returns the LanguageTools object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.LanguageTools: LanguageTools [get]\nDescription: Property LanguageTools on InventorServerObject. Returns LanguageTools. Read-only.  Property that returns the LanguageTools object.\nAccess Path: InventorServerObject.LanguageTools\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "LanguageTools",
@@ -1126,7 +1116,7 @@
     {
       "chunk_id": "InventorServerObject::Ready",
       "chunk_type": "member",
-      "text_for_embedding": "Property Ready on InventorServerObject. Returns bool. Read-only.  Boolean property indicating whether Inventor has completed its initialization. This includes initialization of all the Add-ins loaded at startup.This property should be used in conjunction with the ApplicationEvents.OnReady event.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.Ready: bool [get]\nDescription: Property Ready on InventorServerObject. Returns bool. Read-only.  Boolean property indicating whether Inventor has completed its initialization. This includes initialization of all the Add-ins loaded at startup.This property should be used in conjunction with the ApplicationEvents.OnReady event.\nAccess Path: InventorServerObject.Ready\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "Ready",
@@ -1149,7 +1139,7 @@
     {
       "chunk_id": "InventorServerObject::UnitsOfMeasure",
       "chunk_type": "member",
-      "text_for_embedding": "Property UnitsOfMeasure on InventorServerObject. Returns UnitsOfMeasure. Read-only.  Property that returns the UnitsOfMeasure object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.UnitsOfMeasure: UnitsOfMeasure [get]\nDescription: Property UnitsOfMeasure on InventorServerObject. Returns UnitsOfMeasure. Read-only.  Property that returns the UnitsOfMeasure object.\nAccess Path: InventorServerObject.UnitsOfMeasure\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "UnitsOfMeasure",
@@ -1172,7 +1162,7 @@
     {
       "chunk_id": "InventorServerObject::TransientBRep",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransientBRep on InventorServerObject. Returns TransientBRep. Read-only.  Property that returns the TransientBRep object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.TransientBRep: TransientBRep [get]\nDescription: Property TransientBRep on InventorServerObject. Returns TransientBRep. Read-only.  Property that returns the TransientBRep object.\nAccess Path: InventorServerObject.TransientBRep\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "TransientBRep",
@@ -1195,7 +1185,7 @@
     {
       "chunk_id": "InventorServerObject::ReserveLicense",
       "chunk_type": "member",
-      "text_for_embedding": "Method ReserveLicense on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId. Informs Inventor/Apprentice that a license should be retained for this instance of the application. Used to prevent idle detection from returning the seat license to the license pool. Requires a call to UnreserveLicense with the same ClientID to allow license reclamation to resume.",
+      "text_for_embedding": "METHOD: InventorServerObject.ReserveLicense(string ClientId): void\nDescription: Method ReserveLicense on InventorServerObject. Returns void. Parameters: string ClientId. Informs Inventor/Apprentice that a license should be retained for this instance of the application. Used to prevent idle detection from returning the seat license to the license pool. Requires a call to UnreserveLicense with the same ClientID to allow license reclamation to resume.\nAccess Path: InventorServerObject.ReserveLicense\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ReserveLicense",
@@ -1203,7 +1193,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.ReserveLicense([MarshalAs(UnmanagedType.BStr), string ClientId): void",
+        "signature": "InventorServerObject.ReserveLicense(string ClientId): void",
         "access_chain": "InventorServerObject.ReserveLicense",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1212,13 +1202,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "InventorServerObject::UnreserveLicense",
       "chunk_type": "member",
-      "text_for_embedding": "Method UnreserveLicense on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId. Informs Inventor/Apprentice that normal seat license reclamation can resume. Use this method when extended processing for which a license was reserved completes. Do not use without a previous call to ReserveLicense using the same ClientID.",
+      "text_for_embedding": "METHOD: InventorServerObject.UnreserveLicense(string ClientId): void\nDescription: Method UnreserveLicense on InventorServerObject. Returns void. Parameters: string ClientId. Informs Inventor/Apprentice that normal seat license reclamation can resume. Use this method when extended processing for which a license was reserved completes. Do not use without a previous call to ReserveLicense using the same ClientID.\nAccess Path: InventorServerObject.UnreserveLicense\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "UnreserveLicense",
@@ -1226,7 +1216,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.UnreserveLicense([MarshalAs(UnmanagedType.BStr), string ClientId): void",
+        "signature": "InventorServerObject.UnreserveLicense(string ClientId): void",
         "access_chain": "InventorServerObject.UnreserveLicense",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1235,13 +1225,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "InventorServerObject::SupportsFileManagement",
       "chunk_type": "member",
-      "text_for_embedding": "Property SupportsFileManagement on InventorServerObject. Returns bool. Read-write.  Gets/Sets whether a file management AddIn is present.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.SupportsFileManagement: bool [get/set]\nDescription: Property SupportsFileManagement on InventorServerObject. Returns bool. Read-write.  Gets/Sets whether a file management AddIn is present.\nAccess Path: InventorServerObject.SupportsFileManagement\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "SupportsFileManagement",
@@ -1264,7 +1254,7 @@
     {
       "chunk_id": "InventorServerObject::ErrorManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property ErrorManager on InventorServerObject. Returns ErrorManager. Read-only.  Property that returns the ErrorManager object. This object can be used to get errors that occurred during an API call, add to Inventor's errors or to display them.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ErrorManager: ErrorManager [get]\nDescription: Property ErrorManager on InventorServerObject. Returns ErrorManager. Read-only.  Property that returns the ErrorManager object. This object can be used to get errors that occurred during an API call, add to Inventor's errors or to display them.\nAccess Path: InventorServerObject.ErrorManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ErrorManager",
@@ -1287,7 +1277,7 @@
     {
       "chunk_id": "InventorServerObject::ContentCenterOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContentCenterOptions on InventorServerObject. Returns ContentCenterOptions. Read-only.  Returns the ContentCenterOptions object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ContentCenterOptions: ContentCenterOptions [get]\nDescription: Property ContentCenterOptions on InventorServerObject. Returns ContentCenterOptions. Read-only.  Returns the ContentCenterOptions object.\nAccess Path: InventorServerObject.ContentCenterOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ContentCenterOptions",
@@ -1310,7 +1300,7 @@
     {
       "chunk_id": "InventorServerObject::StylesManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property StylesManager on InventorServerObject. Returns StylesManager. Read-only.  Gets the StylesManager object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.StylesManager: StylesManager [get]\nDescription: Property StylesManager on InventorServerObject. Returns StylesManager. Read-only.  Gets the StylesManager object.\nAccess Path: InventorServerObject.StylesManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "StylesManager",
@@ -1333,7 +1323,7 @@
     {
       "chunk_id": "InventorServerObject::get__IsRegistryEntry",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__IsRegistryEntry on InventorServerObject. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive.",
+      "text_for_embedding": "METHOD: InventorServerObject.get__IsRegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): bool\nDescription: Method get__IsRegistryEntry on InventorServerObject. Returns bool. Parameters: string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive.\nAccess Path: InventorServerObject.get__IsRegistryEntry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "get__IsRegistryEntry",
@@ -1341,7 +1331,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.get__IsRegistryEntry([MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive): bool",
+        "signature": "InventorServerObject.get__IsRegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): bool",
         "access_chain": "InventorServerObject.get__IsRegistryEntry",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1350,13 +1340,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "InventorServerObject::get__RegistryEntry",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__RegistryEntry on InventorServerObject. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive.",
+      "text_for_embedding": "METHOD: InventorServerObject.get__RegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): object\nDescription: Method get__RegistryEntry on InventorServerObject. Returns object. Parameters: string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive.\nAccess Path: InventorServerObject.get__RegistryEntry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "get__RegistryEntry",
@@ -1364,7 +1354,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.get__RegistryEntry([MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive): object",
+        "signature": "InventorServerObject.get__RegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): object",
         "access_chain": "InventorServerObject.get__RegistryEntry",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1373,13 +1363,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "InventorServerObject::_SetRegistryEntry",
       "chunk_type": "member",
-      "text_for_embedding": "Method _SetRegistryEntry on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, [MarshalAs(UnmanagedType.Struct), object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry.",
+      "text_for_embedding": "METHOD: InventorServerObject._SetRegistryEntry(string SubKey, string ValueName, object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry): void\nDescription: Method _SetRegistryEntry on InventorServerObject. Returns void. Parameters: string SubKey, string ValueName, object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry.\nAccess Path: InventorServerObject._SetRegistryEntry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_SetRegistryEntry",
@@ -1387,7 +1377,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject._SetRegistryEntry([MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, [MarshalAs(UnmanagedType.Struct), object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry): void",
+        "signature": "InventorServerObject._SetRegistryEntry(string SubKey, string ValueName, object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry): void",
         "access_chain": "InventorServerObject._SetRegistryEntry",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1396,13 +1386,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "InventorServerObject::_DeleteRegistryEntry",
       "chunk_type": "member",
-      "text_for_embedding": "Method _DeleteRegistryEntry on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive.",
+      "text_for_embedding": "METHOD: InventorServerObject._DeleteRegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): void\nDescription: Method _DeleteRegistryEntry on InventorServerObject. Returns void. Parameters: string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive.\nAccess Path: InventorServerObject._DeleteRegistryEntry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_DeleteRegistryEntry",
@@ -1410,7 +1400,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject._DeleteRegistryEntry([MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive): void",
+        "signature": "InventorServerObject._DeleteRegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): void",
         "access_chain": "InventorServerObject._DeleteRegistryEntry",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1419,13 +1409,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "InventorServerObject::_CanReplayTranscript",
       "chunk_type": "member",
-      "text_for_embedding": "Property _CanReplayTranscript on InventorServerObject. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._CanReplayTranscript: bool [get]\nDescription: Property _CanReplayTranscript on InventorServerObject. Returns bool. Read-only. \nAccess Path: InventorServerObject._CanReplayTranscript\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_CanReplayTranscript",
@@ -1448,7 +1438,7 @@
     {
       "chunk_id": "InventorServerObject::_ReplayTranscript",
       "chunk_type": "member",
-      "text_for_embedding": "Method _ReplayTranscript on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string TranscriptFileName.",
+      "text_for_embedding": "METHOD: InventorServerObject._ReplayTranscript(string TranscriptFileName): void\nDescription: Method _ReplayTranscript on InventorServerObject. Returns void. Parameters: string TranscriptFileName.\nAccess Path: InventorServerObject._ReplayTranscript\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_ReplayTranscript",
@@ -1456,7 +1446,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject._ReplayTranscript([MarshalAs(UnmanagedType.BStr), string TranscriptFileName): void",
+        "signature": "InventorServerObject._ReplayTranscript(string TranscriptFileName): void",
         "access_chain": "InventorServerObject._ReplayTranscript",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1465,13 +1455,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "InventorServerObject::_TranscriptAPIChanges",
       "chunk_type": "member",
-      "text_for_embedding": "Property _TranscriptAPIChanges on InventorServerObject. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._TranscriptAPIChanges: bool [get/set]\nDescription: Property _TranscriptAPIChanges on InventorServerObject. Returns bool. Read-write. \nAccess Path: InventorServerObject._TranscriptAPIChanges\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_TranscriptAPIChanges",
@@ -1494,7 +1484,7 @@
     {
       "chunk_id": "InventorServerObject::_DebugInstrumentation",
       "chunk_type": "member",
-      "text_for_embedding": "Property _DebugInstrumentation on InventorServerObject. Returns DebugInstrumentation. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._DebugInstrumentation: DebugInstrumentation [get]\nDescription: Property _DebugInstrumentation on InventorServerObject. Returns DebugInstrumentation. Read-only. \nAccess Path: InventorServerObject._DebugInstrumentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_DebugInstrumentation",
@@ -1517,7 +1507,7 @@
     {
       "chunk_id": "InventorServerObject::_TestIO",
       "chunk_type": "member",
-      "text_for_embedding": "Property _TestIO on InventorServerObject. Returns object. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._TestIO: object [get/set]\nDescription: Property _TestIO on InventorServerObject. Returns object. Read-write. \nAccess Path: InventorServerObject._TestIO\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_TestIO",
@@ -1540,7 +1530,7 @@
     {
       "chunk_id": "InventorServerObject::_AppPerformanceMonitor",
       "chunk_type": "member",
-      "text_for_embedding": "Property _AppPerformanceMonitor on InventorServerObject. Returns _AppPerformanceMonitor. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._AppPerformanceMonitor: _AppPerformanceMonitor [get]\nDescription: Property _AppPerformanceMonitor on InventorServerObject. Returns _AppPerformanceMonitor. Read-only. \nAccess Path: InventorServerObject._AppPerformanceMonitor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_AppPerformanceMonitor",
@@ -1563,7 +1553,7 @@
     {
       "chunk_id": "InventorServerObject::_ForceMigrationOnOpen",
       "chunk_type": "member",
-      "text_for_embedding": "Property _ForceMigrationOnOpen on InventorServerObject. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._ForceMigrationOnOpen: bool [get/set]\nDescription: Property _ForceMigrationOnOpen on InventorServerObject. Returns bool. Read-write. \nAccess Path: InventorServerObject._ForceMigrationOnOpen\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_ForceMigrationOnOpen",
@@ -1586,7 +1576,7 @@
     {
       "chunk_id": "InventorServerObject::_UpdateAnnotationsOnSheetActivate",
       "chunk_type": "member",
-      "text_for_embedding": "Property _UpdateAnnotationsOnSheetActivate on InventorServerObject. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._UpdateAnnotationsOnSheetActivate: bool [get/set]\nDescription: Property _UpdateAnnotationsOnSheetActivate on InventorServerObject. Returns bool. Read-write. \nAccess Path: InventorServerObject._UpdateAnnotationsOnSheetActivate\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_UpdateAnnotationsOnSheetActivate",
@@ -1609,7 +1599,7 @@
     {
       "chunk_id": "InventorServerObject::_HarvestStylesOnOpen",
       "chunk_type": "member",
-      "text_for_embedding": "Property _HarvestStylesOnOpen on InventorServerObject. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._HarvestStylesOnOpen: bool [get/set]\nDescription: Property _HarvestStylesOnOpen on InventorServerObject. Returns bool. Read-write. \nAccess Path: InventorServerObject._HarvestStylesOnOpen\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_HarvestStylesOnOpen",
@@ -1632,7 +1622,7 @@
     {
       "chunk_id": "InventorServerObject::_MigrateStylesLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Method _MigrateStylesLibrary on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string LibraryPath, string Result, int NumLibraries.",
+      "text_for_embedding": "METHOD: InventorServerObject._MigrateStylesLibrary(string LibraryPath, string Result, int NumLibraries): void\nDescription: Method _MigrateStylesLibrary on InventorServerObject. Returns void. Parameters: string LibraryPath, string Result, int NumLibraries.\nAccess Path: InventorServerObject._MigrateStylesLibrary\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_MigrateStylesLibrary",
@@ -1640,7 +1630,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject._MigrateStylesLibrary([MarshalAs(UnmanagedType.BStr), string LibraryPath, string Result, int NumLibraries): void",
+        "signature": "InventorServerObject._MigrateStylesLibrary(string LibraryPath, string Result, int NumLibraries): void",
         "access_chain": "InventorServerObject._MigrateStylesLibrary",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1649,13 +1639,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "InventorServerObject::_PurgeStylesOnOpen",
       "chunk_type": "member",
-      "text_for_embedding": "Property _PurgeStylesOnOpen on InventorServerObject. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._PurgeStylesOnOpen: bool [get/set]\nDescription: Property _PurgeStylesOnOpen on InventorServerObject. Returns bool. Read-write. \nAccess Path: InventorServerObject._PurgeStylesOnOpen\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_PurgeStylesOnOpen",
@@ -1678,7 +1668,7 @@
     {
       "chunk_id": "InventorServerObject::_LogExceptionDump",
       "chunk_type": "member",
-      "text_for_embedding": "Method _LogExceptionDump on InventorServerObject. Returns void. Parameters: int Value.",
+      "text_for_embedding": "METHOD: InventorServerObject._LogExceptionDump(int Value): void\nDescription: Method _LogExceptionDump on InventorServerObject. Returns void. Parameters: int Value.\nAccess Path: InventorServerObject._LogExceptionDump\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_LogExceptionDump",
@@ -1701,7 +1691,7 @@
     {
       "chunk_id": "InventorServerObject::TestManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property TestManager on InventorServerObject. Returns TestManager. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.TestManager: TestManager [get]\nDescription: Property TestManager on InventorServerObject. Returns TestManager. Read-only. \nAccess Path: InventorServerObject.TestManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "TestManager",
@@ -1724,7 +1714,7 @@
     {
       "chunk_id": "InventorServerObject::DesignProjectManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property DesignProjectManager on InventorServerObject. Returns DesignProjectManager. Read-only.  Gets the design project manager object.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.DesignProjectManager: DesignProjectManager [get]\nDescription: Property DesignProjectManager on InventorServerObject. Returns DesignProjectManager. Read-only.  Gets the design project manager object.\nAccess Path: InventorServerObject.DesignProjectManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "DesignProjectManager",
@@ -1747,7 +1737,7 @@
     {
       "chunk_id": "InventorServerObject::PresentationOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property PresentationOptions on InventorServerObject. Returns PresentationOptions. Read-only.  Gets the Presentation Options.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.PresentationOptions: PresentationOptions [get]\nDescription: Property PresentationOptions on InventorServerObject. Returns PresentationOptions. Read-only.  Gets the Presentation Options.\nAccess Path: InventorServerObject.PresentationOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "PresentationOptions",
@@ -1770,7 +1760,7 @@
     {
       "chunk_id": "InventorServerObject::ActiveAppearanceLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveAppearanceLibrary on InventorServerObject. Returns AssetLibrary. Read-write.  Read-write property that gets and sets the library whose contents is listed in the appearances drop-down list in the QAT (Quick Access Toolbar)_at the top of the Inventor window.&amp;nbsp;The initial active appearance is defined by the active project.&amp;nbsp;Using this property you can override the project appearance.&amp;nbsp;When a new project is activated the active appearance will be determined by the activated project.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ActiveAppearanceLibrary: AssetLibrary [get/set]\nDescription: Property ActiveAppearanceLibrary on InventorServerObject. Returns AssetLibrary. Read-write.  Read-write property that gets and sets the library whose contents is listed in the appearances drop-down list in the QAT (Quick Access Toolbar)_at the top of the Inventor window.&amp;nbsp;The initial active appearance is defined by the active project.&amp;nbsp;Using this property you can override the project appearance.&amp;nbsp;When a new project is activated the active appearance will be determined by the activated project.\nAccess Path: InventorServerObject.ActiveAppearanceLibrary\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ActiveAppearanceLibrary",
@@ -1793,7 +1783,7 @@
     {
       "chunk_id": "InventorServerObject::ActiveMaterialLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveMaterialLibrary on InventorServerObject. Returns AssetLibrary. Read-write.  Gets and sets the library whose contents is listed in the materials drop-down list in the QAT(Quick Access Toolbar) at the top of the Inventor window.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ActiveMaterialLibrary: AssetLibrary [get/set]\nDescription: Property ActiveMaterialLibrary on InventorServerObject. Returns AssetLibrary. Read-write.  Gets and sets the library whose contents is listed in the materials drop-down list in the QAT(Quick Access Toolbar) at the top of the Inventor window.\nAccess Path: InventorServerObject.ActiveMaterialLibrary\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ActiveMaterialLibrary",
@@ -1816,7 +1806,7 @@
     {
       "chunk_id": "InventorServerObject::AssetLibraries",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssetLibraries on InventorServerObject. Returns AssetLibraries. Read-only.  Gets AssetLibraries collection object. This collection provides access to the all of the appearance and material libraries.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.AssetLibraries: AssetLibraries [get]\nDescription: Property AssetLibraries on InventorServerObject. Returns AssetLibraries. Read-only.  Gets AssetLibraries collection object. This collection provides access to the all of the appearance and material libraries.\nAccess Path: InventorServerObject.AssetLibraries\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "AssetLibraries",
@@ -1839,7 +1829,7 @@
     {
       "chunk_id": "InventorServerObject::FavoriteAssets",
       "chunk_type": "member",
-      "text_for_embedding": "Property FavoriteAssets on InventorServerObject. Returns AssetsEnumerator. Read-only.  Gets the set of favorite assets. This includes both appearance and material assets.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.FavoriteAssets: AssetsEnumerator [get]\nDescription: Property FavoriteAssets on InventorServerObject. Returns AssetsEnumerator. Read-only.  Gets the set of favorite assets. This includes both appearance and material assets.\nAccess Path: InventorServerObject.FavoriteAssets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "FavoriteAssets",
@@ -1862,7 +1852,7 @@
     {
       "chunk_id": "InventorServerObject::MaterialDisplayUnits",
       "chunk_type": "member",
-      "text_for_embedding": "Property MaterialDisplayUnits on InventorServerObject. Returns MaterialDisplayUnitsEnum. Read-write.  Gets and sets the units that are used in the user interface when working with materials.",
+      "text_for_embedding": "PROPERTY: InventorServerObject.MaterialDisplayUnits: MaterialDisplayUnitsEnum [get/set]\nDescription: Property MaterialDisplayUnits on InventorServerObject. Returns MaterialDisplayUnitsEnum. Read-write.  Gets and sets the units that are used in the user interface when working with materials.\nAccess Path: InventorServerObject.MaterialDisplayUnits\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "MaterialDisplayUnits",
@@ -1885,7 +1875,7 @@
     {
       "chunk_id": "InventorServerObject::ActiveColorScheme",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveColorScheme on InventorServerObject. Returns ColorScheme. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ActiveColorScheme: ColorScheme [get]\nDescription: Property ActiveColorScheme on InventorServerObject. Returns ColorScheme. Read-only. \nAccess Path: InventorServerObject.ActiveColorScheme\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ActiveColorScheme",
@@ -1908,7 +1898,7 @@
     {
       "chunk_id": "InventorServerObject::ColorSchemes",
       "chunk_type": "member",
-      "text_for_embedding": "Property ColorSchemes on InventorServerObject. Returns ColorSchemes. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ColorSchemes: ColorSchemes [get]\nDescription: Property ColorSchemes on InventorServerObject. Returns ColorSchemes. Read-only. \nAccess Path: InventorServerObject.ColorSchemes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ColorSchemes",
@@ -1931,7 +1921,7 @@
     {
       "chunk_id": "InventorServerObject::iLogicOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property iLogicOptions on InventorServerObject. Returns iLogicOptions. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.iLogicOptions: iLogicOptions [get]\nDescription: Property iLogicOptions on InventorServerObject. Returns iLogicOptions. Read-only. \nAccess Path: InventorServerObject.iLogicOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "iLogicOptions",
@@ -1954,7 +1944,7 @@
     {
       "chunk_id": "InventorServerObject::_GetShapeManagerVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Method _GetShapeManagerVersion on InventorServerObject. Returns void. Parameters: int MajorVersion, int MinorVersion, int PointVersion.",
+      "text_for_embedding": "METHOD: InventorServerObject._GetShapeManagerVersion(int MajorVersion, int MinorVersion, int PointVersion): void\nDescription: Method _GetShapeManagerVersion on InventorServerObject. Returns void. Parameters: int MajorVersion, int MinorVersion, int PointVersion.\nAccess Path: InventorServerObject._GetShapeManagerVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_GetShapeManagerVersion",
@@ -1977,7 +1967,7 @@
     {
       "chunk_id": "InventorServerObject::_SuppressFileDirtyEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property _SuppressFileDirtyEvents on InventorServerObject. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._SuppressFileDirtyEvents: bool [get/set]\nDescription: Property _SuppressFileDirtyEvents on InventorServerObject. Returns bool. Read-write. \nAccess Path: InventorServerObject._SuppressFileDirtyEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_SuppressFileDirtyEvents",
@@ -2000,7 +1990,7 @@
     {
       "chunk_id": "InventorServerObject::LicenseChallenge",
       "chunk_type": "member",
-      "text_for_embedding": "Method LicenseChallenge on InventorServerObject. Returns string. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: InventorServerObject.LicenseChallenge(): string\nDescription: Method LicenseChallenge on InventorServerObject. Returns string. Parameters: no parameters.\nAccess Path: InventorServerObject.LicenseChallenge\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "LicenseChallenge",
@@ -2023,7 +2013,7 @@
     {
       "chunk_id": "InventorServerObject::LicenseResponse",
       "chunk_type": "member",
-      "text_for_embedding": "Method LicenseResponse on InventorServerObject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Response.",
+      "text_for_embedding": "METHOD: InventorServerObject.LicenseResponse(string Response): void\nDescription: Method LicenseResponse on InventorServerObject. Returns void. Parameters: string Response.\nAccess Path: InventorServerObject.LicenseResponse\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "LicenseResponse",
@@ -2031,7 +2021,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.LicenseResponse([MarshalAs(UnmanagedType.BStr), string Response): void",
+        "signature": "InventorServerObject.LicenseResponse(string Response): void",
         "access_chain": "InventorServerObject.LicenseResponse",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2040,13 +2030,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "InventorServerObject::_TranscriptFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property _TranscriptFileName on InventorServerObject. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._TranscriptFileName: string [get]\nDescription: Property _TranscriptFileName on InventorServerObject. Returns string. Read-only. \nAccess Path: InventorServerObject._TranscriptFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_TranscriptFileName",
@@ -2069,7 +2059,7 @@
     {
       "chunk_id": "InventorServerObject::ReferenceKeyEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferenceKeyEvents on InventorServerObject. Returns ReferenceKeyEvents. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject.ReferenceKeyEvents: ReferenceKeyEvents [get]\nDescription: Property ReferenceKeyEvents on InventorServerObject. Returns ReferenceKeyEvents. Read-only. \nAccess Path: InventorServerObject.ReferenceKeyEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "ReferenceKeyEvents",
@@ -2092,7 +2082,7 @@
     {
       "chunk_id": "InventorServerObject::_DefaultPrinter3DName",
       "chunk_type": "member",
-      "text_for_embedding": "Property _DefaultPrinter3DName on InventorServerObject. Returns string. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._DefaultPrinter3DName: string [get/set]\nDescription: Property _DefaultPrinter3DName on InventorServerObject. Returns string. Read-write. \nAccess Path: InventorServerObject._DefaultPrinter3DName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_DefaultPrinter3DName",
@@ -2115,7 +2105,7 @@
     {
       "chunk_id": "InventorServerObject::get__IsFileVersionSupported",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__IsFileVersionSupported on InventorServerObject. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName.",
+      "text_for_embedding": "METHOD: InventorServerObject.get__IsFileVersionSupported(string FileName): bool\nDescription: Method get__IsFileVersionSupported on InventorServerObject. Returns bool. Parameters: string FileName.\nAccess Path: InventorServerObject.get__IsFileVersionSupported\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "get__IsFileVersionSupported",
@@ -2123,7 +2113,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.get__IsFileVersionSupported([MarshalAs(UnmanagedType.BStr), string FileName): bool",
+        "signature": "InventorServerObject.get__IsFileVersionSupported(string FileName): bool",
         "access_chain": "InventorServerObject.get__IsFileVersionSupported",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2132,13 +2122,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "InventorServerObject::_IsReplayingTranscript",
       "chunk_type": "member",
-      "text_for_embedding": "Property _IsReplayingTranscript on InventorServerObject. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._IsReplayingTranscript: bool [get]\nDescription: Property _IsReplayingTranscript on InventorServerObject. Returns bool. Read-only. \nAccess Path: InventorServerObject._IsReplayingTranscript\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_IsReplayingTranscript",
@@ -2161,7 +2151,7 @@
     {
       "chunk_id": "InventorServerObject::get__IsInventorFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__IsInventorFile on InventorServerObject. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName.",
+      "text_for_embedding": "METHOD: InventorServerObject.get__IsInventorFile(string FileName): bool\nDescription: Method get__IsInventorFile on InventorServerObject. Returns bool. Parameters: string FileName.\nAccess Path: InventorServerObject.get__IsInventorFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "get__IsInventorFile",
@@ -2169,8 +2159,31 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.get__IsInventorFile([MarshalAs(UnmanagedType.BStr), string FileName): bool",
+        "signature": "InventorServerObject.get__IsInventorFile(string FileName): bool",
         "access_chain": "InventorServerObject.get__IsInventorFile",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "InventorServerObject::get__DefaultDocType",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: InventorServerObject.get__DefaultDocType(string FileName, DocumentTypeEnum Result): bool\nDescription: Method get__DefaultDocType on InventorServerObject. Returns bool. Parameters: string FileName, DocumentTypeEnum Result.\nAccess Path: InventorServerObject.get__DefaultDocType\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "InventorServerObject",
+        "member_name": "get__DefaultDocType",
+        "member_kind": "method",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "InventorServerObject.get__DefaultDocType(string FileName, DocumentTypeEnum Result): bool",
+        "access_chain": "InventorServerObject.get__DefaultDocType",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -2182,32 +2195,9 @@
       }
     },
     {
-      "chunk_id": "InventorServerObject::get__DefaultDocType",
-      "chunk_type": "member",
-      "text_for_embedding": "Method get__DefaultDocType on InventorServerObject. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, DocumentTypeEnum Result.",
-      "metadata": {
-        "type_name": "InventorServerObject",
-        "member_name": "get__DefaultDocType",
-        "member_kind": "method",
-        "return_type": "bool",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "InventorServerObject.get__DefaultDocType([MarshalAs(UnmanagedType.BStr), string FileName, DocumentTypeEnum Result): bool",
-        "access_chain": "InventorServerObject.get__DefaultDocType",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "3"
-      }
-    },
-    {
       "chunk_id": "InventorServerObject::_IsTranscriptingOn",
       "chunk_type": "member",
-      "text_for_embedding": "Property _IsTranscriptingOn on InventorServerObject. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._IsTranscriptingOn: bool [get/set]\nDescription: Property _IsTranscriptingOn on InventorServerObject. Returns bool. Read-write. \nAccess Path: InventorServerObject._IsTranscriptingOn\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_IsTranscriptingOn",
@@ -2230,7 +2220,7 @@
     {
       "chunk_id": "InventorServerObject::_CanMigrateCustomSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method _CanMigrateCustomSettings on InventorServerObject. Returns bool. Parameters: CustomSettingsTypeEnum CustomSettingsType, [MarshalAs(UnmanagedType.BStr), string FromBuildIdentifier.",
+      "text_for_embedding": "METHOD: InventorServerObject._CanMigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier): bool\nDescription: Method _CanMigrateCustomSettings on InventorServerObject. Returns bool. Parameters: CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier.\nAccess Path: InventorServerObject._CanMigrateCustomSettings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_CanMigrateCustomSettings",
@@ -2238,7 +2228,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject._CanMigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, [MarshalAs(UnmanagedType.BStr), string FromBuildIdentifier): bool",
+        "signature": "InventorServerObject._CanMigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier): bool",
         "access_chain": "InventorServerObject._CanMigrateCustomSettings",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2247,13 +2237,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "InventorServerObject::_MigrateCustomSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method _MigrateCustomSettings on InventorServerObject. Returns bool. Parameters: CustomSettingsTypeEnum CustomSettingsType, [MarshalAs(UnmanagedType.BStr), string FromBuildIdentifier.",
+      "text_for_embedding": "METHOD: InventorServerObject._MigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier): bool\nDescription: Method _MigrateCustomSettings on InventorServerObject. Returns bool. Parameters: CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier.\nAccess Path: InventorServerObject._MigrateCustomSettings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_MigrateCustomSettings",
@@ -2261,7 +2251,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject._MigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, [MarshalAs(UnmanagedType.BStr), string FromBuildIdentifier): bool",
+        "signature": "InventorServerObject._MigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier): bool",
         "access_chain": "InventorServerObject._MigrateCustomSettings",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2270,13 +2260,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "InventorServerObject::_CustomDataEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property _CustomDataEvents on InventorServerObject. Returns CustomDataEvents. Read-only. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._CustomDataEvents: CustomDataEvents [get]\nDescription: Property _CustomDataEvents on InventorServerObject. Returns CustomDataEvents. Read-only. \nAccess Path: InventorServerObject._CustomDataEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_CustomDataEvents",
@@ -2299,7 +2289,7 @@
     {
       "chunk_id": "InventorServerObject::_LibraryDocumentModifiable",
       "chunk_type": "member",
-      "text_for_embedding": "Property _LibraryDocumentModifiable on InventorServerObject. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: InventorServerObject._LibraryDocumentModifiable: bool [get/set]\nDescription: Property _LibraryDocumentModifiable on InventorServerObject. Returns bool. Read-write. \nAccess Path: InventorServerObject._LibraryDocumentModifiable\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "_LibraryDocumentModifiable",
@@ -2322,7 +2312,7 @@
     {
       "chunk_id": "InventorServerObject::GetPluginLicenseManager",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPluginLicenseManager on InventorServerObject. Returns PluginLicenseManager. Parameters: [MarshalAs(UnmanagedType.BStr), string ProductKey, [MarshalAs(UnmanagedType.BStr), string ProductVersion, [MarshalAs(UnmanagedType.Struct), In, object BrandingImagePath.",
+      "text_for_embedding": "METHOD: InventorServerObject.GetPluginLicenseManager(string ProductKey, string ProductVersion, object BrandingImagePath): PluginLicenseManager\nDescription: Method GetPluginLicenseManager on InventorServerObject. Returns PluginLicenseManager. Parameters: string ProductKey, string ProductVersion, object BrandingImagePath.\nAccess Path: InventorServerObject.GetPluginLicenseManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "GetPluginLicenseManager",
@@ -2330,7 +2320,7 @@
         "return_type": "PluginLicenseManager",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.GetPluginLicenseManager([MarshalAs(UnmanagedType.BStr), string ProductKey, [MarshalAs(UnmanagedType.BStr), string ProductVersion, [MarshalAs(UnmanagedType.Struct), In, object BrandingImagePath): PluginLicenseManager",
+        "signature": "InventorServerObject.GetPluginLicenseManager(string ProductKey, string ProductVersion, object BrandingImagePath): PluginLicenseManager",
         "access_chain": "InventorServerObject.GetPluginLicenseManager",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2339,13 +2329,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "InventorServerObject::GetPluginLicenseManager2",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPluginLicenseManager2 on InventorServerObject. Returns PluginLicenseManager. Parameters: [MarshalAs(UnmanagedType.BStr), string FeatureId, [MarshalAs(UnmanagedType.Struct), In, object Options.",
+      "text_for_embedding": "METHOD: InventorServerObject.GetPluginLicenseManager2(string FeatureId, object Options): PluginLicenseManager\nDescription: Method GetPluginLicenseManager2 on InventorServerObject. Returns PluginLicenseManager. Parameters: string FeatureId, object Options.\nAccess Path: InventorServerObject.GetPluginLicenseManager2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorServerObject",
         "member_name": "GetPluginLicenseManager2",
@@ -2353,7 +2343,7 @@
         "return_type": "PluginLicenseManager",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorServerObject.GetPluginLicenseManager2([MarshalAs(UnmanagedType.BStr), string FeatureId, [MarshalAs(UnmanagedType.Struct), In, object Options): PluginLicenseManager",
+        "signature": "InventorServerObject.GetPluginLicenseManager2(string FeatureId, object Options): PluginLicenseManager",
         "access_chain": "InventorServerObject.GetPluginLicenseManager2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2362,7 +2352,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     }
   ]

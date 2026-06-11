@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ParameterTables::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ParameterTables. Creates and provides access to the parameters that were created as a result of reading in a spreadsheet. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddExcelTable. Collection of ParameterTable (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables.",
-      "metadata": {
-        "type_name": "ParameterTables",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ParameterTables::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on ParameterTables. Returns ParameterTable by index.",
+      "text_for_embedding": "PROPERTY: ParameterTables.Item: ParameterTable [get]\nDescription: Item indexer on ParameterTables. Returns ParameterTable by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTables",
         "member_name": "Item",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "ParameterTables::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on ParameterTables. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: ParameterTables.Count: int [get]\nDescription: Property Count on ParameterTables. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTables",
         "member_name": "Count",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "ParameterTables::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on ParameterTables. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: ParameterTables.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on ParameterTables. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTables",
         "member_name": "GetEnumerator",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "ParameterTables::AddExcelTable",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddExcelTable on ParameterTables. Returns ParameterTable. Parameters: [MarshalAs(UnmanagedType.BStr), string ExcelDocument, [MarshalAs(UnmanagedType.BStr), string StartCell, bool Link. Method that creates a new ParameterTable object, given an existing Excel document as input. Returns the resulting ParameterTable object. The first sheet in the Excel document is used.",
+      "text_for_embedding": "METHOD: ParameterTables.AddExcelTable(string ExcelDocument, string StartCell, bool Link): ParameterTable\nDescription: Method AddExcelTable on ParameterTables. Returns ParameterTable. Parameters: string ExcelDocument, string StartCell, bool Link. Method that creates a new ParameterTable object, given an existing Excel document as input. Returns the resulting ParameterTable object. The first sheet in the Excel document is used.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables.AddExcelTable\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTables",
         "member_name": "AddExcelTable",
@@ -105,7 +95,7 @@
         "return_type": "ParameterTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ParameterTables.AddExcelTable([MarshalAs(UnmanagedType.BStr), string ExcelDocument, [MarshalAs(UnmanagedType.BStr), string StartCell, bool Link): ParameterTable",
+        "signature": "ParameterTables.AddExcelTable(string ExcelDocument, string StartCell, bool Link): ParameterTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables.AddExcelTable",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables.AddExcelTable",
         "access_chain_part": "",
@@ -114,7 +104,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     }
   ]

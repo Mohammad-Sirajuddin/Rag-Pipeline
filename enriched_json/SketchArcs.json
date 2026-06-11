@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SketchArcs::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SketchArcs. The SketchArcs object provides access to all the objects in a sketch and provides methods to create additional sketch arcs. See the article in the overviews section. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddByCenterStartEndPoint, AddByCenterStartSweepAngle, AddByThreePoints, AddByFillet. Collection of SketchArc (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.",
-      "metadata": {
-        "type_name": "SketchArcs",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SketchArcs::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on SketchArcs. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: SketchArcs.Count: int [get]\nDescription: Property Count on SketchArcs. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchArcs",
         "member_name": "Count",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "SketchArcs::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on SketchArcs. Returns SketchArc by index.",
+      "text_for_embedding": "PROPERTY: SketchArcs.Item: SketchArc [get]\nDescription: Item indexer on SketchArcs. Returns SketchArc by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchArcs",
         "member_name": "Item",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "SketchArcs::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on SketchArcs. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: SketchArcs.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on SketchArcs. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchArcs",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "SketchArcs::AddByCenterStartEndPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByCenterStartEndPoint on SketchArcs. Returns SketchArc. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint, bool CounterClockwise. Method that creates a new sketch arc defined by a center point and two points defining the start and end. The input points can be a combination of existing sketch points or Point2d objects. In the case where a sketch points is input, the arc will be attached to the sketch point. The sweep direction of the arc from the start to end point is determined by the CounterClockwise argument. The radius of the arc is determined by the start point. If the input for the start point is a sketch point, the arc will be tied to the sketch point. The second point, whether it is a sketch point or coordinate point defines the sweep of the arc. In the case where a sketch point is input and it is on the arc, the arc will be tied to the sketch point.",
+      "text_for_embedding": "METHOD: SketchArcs.AddByCenterStartEndPoint(object CenterPoint, object StartPoint, object EndPoint, bool CounterClockwise): SketchArc\nDescription: Method AddByCenterStartEndPoint on SketchArcs. Returns SketchArc. Parameters: object CenterPoint, object StartPoint, object EndPoint, bool CounterClockwise. Method that creates a new sketch arc defined by a center point and two points defining the start and end. The input points can be a combination of existing sketch points or Point2d objects. In the case where a sketch points is input, the arc will be attached to the sketch point. The sweep direction of the arc from the start to end point is determined by the CounterClockwise argument. The radius of the arc is determined by the start point. If the input for the start point is a sketch point, the arc will be tied to the sketch point. The second point, whether it is a sketch point or coordinate point defines the sweep of the arc. In the case where a sketch point is input and it is on the arc, the arc will be tied to the sketch point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByCenterStartEndPoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchArcs",
         "member_name": "AddByCenterStartEndPoint",
@@ -107,7 +97,7 @@
         "return_type": "SketchArc",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchArcs.AddByCenterStartEndPoint([MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint, bool CounterClockwise): SketchArc",
+        "signature": "SketchArcs.AddByCenterStartEndPoint(object CenterPoint, object StartPoint, object EndPoint, bool CounterClockwise): SketchArc",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByCenterStartEndPoint",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByCenterStartEndPoint",
         "access_chain_part": "",
@@ -116,13 +106,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "SketchArcs::AddByCenterStartSweepAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByCenterStartSweepAngle on SketchArcs. Returns SketchArc. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, double Radius, double StartAngle, double SweepAngle. Method that creates a new sketch arc using the input point and angles.",
+      "text_for_embedding": "METHOD: SketchArcs.AddByCenterStartSweepAngle(object CenterPoint, double Radius, double StartAngle, double SweepAngle): SketchArc\nDescription: Method AddByCenterStartSweepAngle on SketchArcs. Returns SketchArc. Parameters: object CenterPoint, double Radius, double StartAngle, double SweepAngle. Method that creates a new sketch arc using the input point and angles.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByCenterStartSweepAngle\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchArcs",
         "member_name": "AddByCenterStartSweepAngle",
@@ -130,7 +120,7 @@
         "return_type": "SketchArc",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchArcs.AddByCenterStartSweepAngle([MarshalAs(UnmanagedType.IDispatch), object CenterPoint, double Radius, double StartAngle, double SweepAngle): SketchArc",
+        "signature": "SketchArcs.AddByCenterStartSweepAngle(object CenterPoint, double Radius, double StartAngle, double SweepAngle): SketchArc",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByCenterStartSweepAngle",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByCenterStartSweepAngle",
         "access_chain_part": "",
@@ -139,13 +129,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "SketchArcs::AddByThreePoints",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByThreePoints on SketchArcs. Returns SketchArc. Parameters: [MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.Interface), Point2d MidPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint. Method that creates a new sketch arc that passes through the three input points.",
+      "text_for_embedding": "METHOD: SketchArcs.AddByThreePoints(object StartPoint, Point2d MidPoint, object EndPoint): SketchArc\nDescription: Method AddByThreePoints on SketchArcs. Returns SketchArc. Parameters: object StartPoint, Point2d MidPoint, object EndPoint. Method that creates a new sketch arc that passes through the three input points.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByThreePoints\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchArcs",
         "member_name": "AddByThreePoints",
@@ -153,7 +143,7 @@
         "return_type": "SketchArc",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchArcs.AddByThreePoints([MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.Interface), Point2d MidPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint): SketchArc",
+        "signature": "SketchArcs.AddByThreePoints(object StartPoint, Point2d MidPoint, object EndPoint): SketchArc",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByThreePoints",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByThreePoints",
         "access_chain_part": "",
@@ -162,13 +152,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "SketchArcs::AddByFillet",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByFillet on SketchArcs. Returns SketchArc. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, [MarshalAs(UnmanagedType.Struct), object Radius, [MarshalAs(UnmanagedType.Interface), Point2d PointOnEntityOne, [MarshalAs(UnmanagedType.Interface), Point2d PointOnEntityTwo. Method that creates a new sketch arc as a fillet between two sketch entities.",
+      "text_for_embedding": "METHOD: SketchArcs.AddByFillet(SketchEntity EntityOne, SketchEntity EntityTwo, object Radius, Point2d PointOnEntityOne, Point2d PointOnEntityTwo): SketchArc\nDescription: Method AddByFillet on SketchArcs. Returns SketchArc. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo, object Radius, Point2d PointOnEntityOne, Point2d PointOnEntityTwo. Method that creates a new sketch arc as a fillet between two sketch entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByFillet\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchArcs",
         "member_name": "AddByFillet",
@@ -176,7 +166,7 @@
         "return_type": "SketchArc",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchArcs.AddByFillet([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, [MarshalAs(UnmanagedType.Struct), object Radius, [MarshalAs(UnmanagedType.Interface), Point2d PointOnEntityOne, [MarshalAs(UnmanagedType.Interface), Point2d PointOnEntityTwo): SketchArc",
+        "signature": "SketchArcs.AddByFillet(SketchEntity EntityOne, SketchEntity EntityTwo, object Radius, Point2d PointOnEntityOne, Point2d PointOnEntityTwo): SketchArc",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByFillet",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchArcs->SketchArcs.AddByFillet",
         "access_chain_part": "",
@@ -185,7 +175,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "5"
       }
     }
   ]

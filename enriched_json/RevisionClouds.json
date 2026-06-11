@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "RevisionClouds::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface RevisionClouds. RevisionClouds Object. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, CreateRevisionCloudDefinition. Collection of RevisionCloud (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.",
-      "metadata": {
-        "type_name": "RevisionClouds",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "RevisionClouds::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on RevisionClouds. Returns RevisionCloud by index.",
+      "text_for_embedding": "PROPERTY: RevisionClouds.Item: RevisionCloud [get]\nDescription: Item indexer on RevisionClouds. Returns RevisionCloud by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "RevisionClouds",
         "member_name": "Item",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "RevisionClouds::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on RevisionClouds. Returns int. Read-only.  Gets the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: RevisionClouds.Count: int [get]\nDescription: Property Count on RevisionClouds. Returns int. Read-only.  Gets the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "RevisionClouds",
         "member_name": "Count",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "RevisionClouds::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on RevisionClouds. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: RevisionClouds.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on RevisionClouds. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "RevisionClouds",
         "member_name": "GetEnumerator",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "RevisionClouds::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on RevisionClouds. Returns RevisionCloud. Parameters: [MarshalAs(UnmanagedType.Interface), RevisionCloudDefinition Definition, [MarshalAs(UnmanagedType.Struct), In, object Name. Method that creates a new revision cloud.",
+      "text_for_embedding": "METHOD: RevisionClouds.Add(RevisionCloudDefinition Definition, object Name): RevisionCloud\nDescription: Method Add on RevisionClouds. Returns RevisionCloud. Parameters: RevisionCloudDefinition Definition, object Name. Method that creates a new revision cloud.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "RevisionClouds",
         "member_name": "Add",
@@ -105,7 +95,7 @@
         "return_type": "RevisionCloud",
         "chunk_type": "member",
         "type": "method",
-        "signature": "RevisionClouds.Add([MarshalAs(UnmanagedType.Interface), RevisionCloudDefinition Definition, [MarshalAs(UnmanagedType.Struct), In, object Name): RevisionCloud",
+        "signature": "RevisionClouds.Add(RevisionCloudDefinition Definition, object Name): RevisionCloud",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.Add",
         "access_chain_part": "",
@@ -114,13 +104,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "RevisionClouds::CreateRevisionCloudDefinition",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateRevisionCloudDefinition on RevisionClouds. Returns RevisionCloudDefinition. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection ControlPoints, [MarshalAs(UnmanagedType.Struct), In, object Layer, bool Inverted. Method that creates a new RevisionCloudDefinition object.",
+      "text_for_embedding": "METHOD: RevisionClouds.CreateRevisionCloudDefinition(ObjectCollection ControlPoints, object Layer, bool Inverted): RevisionCloudDefinition\nDescription: Method CreateRevisionCloudDefinition on RevisionClouds. Returns RevisionCloudDefinition. Parameters: ObjectCollection ControlPoints, object Layer, bool Inverted. Method that creates a new RevisionCloudDefinition object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.CreateRevisionCloudDefinition\nDocument Types: drawing",
       "metadata": {
         "type_name": "RevisionClouds",
         "member_name": "CreateRevisionCloudDefinition",
@@ -128,7 +118,7 @@
         "return_type": "RevisionCloudDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "RevisionClouds.CreateRevisionCloudDefinition([MarshalAs(UnmanagedType.Interface), ObjectCollection ControlPoints, [MarshalAs(UnmanagedType.Struct), In, object Layer, bool Inverted): RevisionCloudDefinition",
+        "signature": "RevisionClouds.CreateRevisionCloudDefinition(ObjectCollection ControlPoints, object Layer, bool Inverted): RevisionCloudDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.CreateRevisionCloudDefinition",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > RevisionClouds->RevisionClouds.CreateRevisionCloudDefinition",
         "access_chain_part": "",
@@ -137,7 +127,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     }
   ]

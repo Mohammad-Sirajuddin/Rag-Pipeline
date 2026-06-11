@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ShellDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ShellDefinition. The ShellDefinition object is used to define all of the input required for fillet features. It is also used to query and edit existing shell features. Properties: Direction, FaceSetCount, Parent, Thickness, InputFaces, ApproximationType, ApproximationOptimized, ApproximationTolerance. Methods: get_FaceSetItem, AddThicknessFaceSet, Copy. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.",
-      "metadata": {
-        "type_name": "ShellDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ShellDefinition::Direction",
       "chunk_type": "member",
-      "text_for_embedding": "Property Direction on ShellDefinition. Returns ShellDirectionEnum. Read-write.  Gets and sets the shell boundary relative to part face.",
+      "text_for_embedding": "PROPERTY: ShellDefinition.Direction: ShellDirectionEnum [get/set]\nDescription: Property Direction on ShellDefinition. Returns ShellDirectionEnum. Read-write.  Gets and sets the shell boundary relative to part face.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Direction\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "Direction",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "ShellDefinition::FaceSetCount",
       "chunk_type": "member",
-      "text_for_embedding": "Property FaceSetCount on ShellDefinition. Returns int. Read-only.  Property that specifies the number of face sets currently defined in the defintion.",
+      "text_for_embedding": "PROPERTY: ShellDefinition.FaceSetCount: int [get]\nDescription: Property FaceSetCount on ShellDefinition. Returns int. Read-only.  Property that specifies the number of face sets currently defined in the defintion.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.FaceSetCount\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "FaceSetCount",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "ShellDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ShellDefinition. Returns ShellFeature. Read-only.  Property that returns the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: ShellDefinition.Parent: ShellFeature [get]\nDescription: Property Parent on ShellDefinition. Returns ShellFeature. Read-only.  Property that returns the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "Parent",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "ShellDefinition::Thickness",
       "chunk_type": "member",
-      "text_for_embedding": "Property Thickness on ShellDefinition. Returns Parameter. Read-only.  Property that returns the parameter that controls the thickness of the shell. This property will return Nothing if the shell feature has not been created yet.",
+      "text_for_embedding": "PROPERTY: ShellDefinition.Thickness: Parameter [get]\nDescription: Property Thickness on ShellDefinition. Returns Parameter. Read-only.  Property that returns the parameter that controls the thickness of the shell. This property will return Nothing if the shell feature has not been created yet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Thickness\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "Thickness",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "ShellDefinition::get_FaceSetItem",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_FaceSetItem on ShellDefinition. Returns ShellThicknessFaceSet. Parameters: int Index.",
+      "text_for_embedding": "METHOD: ShellDefinition.get_FaceSetItem(int Index): ShellThicknessFaceSet\nDescription: Method get_FaceSetItem on ShellDefinition. Returns ShellThicknessFaceSet. Parameters: int Index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.get_FaceSetItem\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "get_FaceSetItem",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "ShellDefinition::InputFaces",
       "chunk_type": "member",
-      "text_for_embedding": "Property InputFaces on ShellDefinition. Returns FaceCollection. Read-write.  Gets and sets the faces that were specified to create or edit the Shell feature.",
+      "text_for_embedding": "PROPERTY: ShellDefinition.InputFaces: FaceCollection [get/set]\nDescription: Property InputFaces on ShellDefinition. Returns FaceCollection. Read-write.  Gets and sets the faces that were specified to create or edit the Shell feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.InputFaces\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "InputFaces",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "ShellDefinition::AddThicknessFaceSet",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddThicknessFaceSet on ShellDefinition. Returns ShellThicknessFaceSet. Parameters: [MarshalAs(UnmanagedType.Interface), FaceCollection Faces, [MarshalAs(UnmanagedType.Struct), object Thickness. Method that creates a new thickness face set. The new ShellThicknessFaceSet is returned.",
+      "text_for_embedding": "METHOD: ShellDefinition.AddThicknessFaceSet(FaceCollection Faces, object Thickness): ShellThicknessFaceSet\nDescription: Method AddThicknessFaceSet on ShellDefinition. Returns ShellThicknessFaceSet. Parameters: FaceCollection Faces, object Thickness. Method that creates a new thickness face set. The new ShellThicknessFaceSet is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.AddThicknessFaceSet\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "AddThicknessFaceSet",
@@ -174,7 +164,7 @@
         "return_type": "ShellThicknessFaceSet",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ShellDefinition.AddThicknessFaceSet([MarshalAs(UnmanagedType.Interface), FaceCollection Faces, [MarshalAs(UnmanagedType.Struct), object Thickness): ShellThicknessFaceSet",
+        "signature": "ShellDefinition.AddThicknessFaceSet(FaceCollection Faces, object Thickness): ShellThicknessFaceSet",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.AddThicknessFaceSet",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.AddThicknessFaceSet",
@@ -183,13 +173,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ShellDefinition::ApproximationType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ApproximationType on ShellDefinition. Returns FeatureApproximationTypeEnum. Read-write.  Gets and sets the approximation method used for the feature.",
+      "text_for_embedding": "PROPERTY: ShellDefinition.ApproximationType: FeatureApproximationTypeEnum [get/set]\nDescription: Property ApproximationType on ShellDefinition. Returns FeatureApproximationTypeEnum. Read-write.  Gets and sets the approximation method used for the feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationType\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "ApproximationType",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "ShellDefinition::ApproximationOptimized",
       "chunk_type": "member",
-      "text_for_embedding": "Property ApproximationOptimized on ShellDefinition. Returns bool. Read-write.  Gets and sets whether the approximation is optimized.",
+      "text_for_embedding": "PROPERTY: ShellDefinition.ApproximationOptimized: bool [get/set]\nDescription: Property ApproximationOptimized on ShellDefinition. Returns bool. Read-write.  Gets and sets whether the approximation is optimized.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationOptimized\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "ApproximationOptimized",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "ShellDefinition::ApproximationTolerance",
       "chunk_type": "member",
-      "text_for_embedding": "Property ApproximationTolerance on ShellDefinition. Returns double. Read-write.  Gets and sets the approximation tolerance.",
+      "text_for_embedding": "PROPERTY: ShellDefinition.ApproximationTolerance: double [get/set]\nDescription: Property ApproximationTolerance on ShellDefinition. Returns double. Read-write.  Gets and sets the approximation tolerance.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.ApproximationTolerance\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "ApproximationTolerance",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "ShellDefinition::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on ShellDefinition. Returns ShellDefinition. Parameters: no parameters. Method that returns a copy of the ShellDefinition object.",
+      "text_for_embedding": "METHOD: ShellDefinition.Copy(): ShellDefinition\nDescription: Method Copy on ShellDefinition. Returns ShellDefinition. Parameters: no parameters. Method that returns a copy of the ShellDefinition object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ShellFeatures->ShellFeatures > CreateShellDefinition->ShellDefinition.Copy\nDocument Types: part",
       "metadata": {
         "type_name": "ShellDefinition",
         "member_name": "Copy",

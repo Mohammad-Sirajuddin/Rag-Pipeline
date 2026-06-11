@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "CustomTables::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface CustomTables. The CustomTables object contains the collection of objects for a given Sheet. See the Custom Tables overview for more information. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, CreateTableFormat, AddBendTable, AddBendTableWithOptions, AddConfigurationTable, AddExcelTable, AddCSVTable. Collection of CustomTable (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.",
-      "metadata": {
-        "type_name": "CustomTables",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "CustomTables::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on CustomTables. Returns CustomTable by index.",
+      "text_for_embedding": "PROPERTY: CustomTables.Item: CustomTable [get]\nDescription: Item indexer on CustomTables. Returns CustomTable by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "Item",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "CustomTables::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on CustomTables. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: CustomTables.Count: int [get]\nDescription: Property Count on CustomTables. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "Count",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "CustomTables::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on CustomTables. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: CustomTables.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on CustomTables. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "GetEnumerator",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "CustomTables::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on CustomTables. Returns CustomTable. Parameters: [MarshalAs(UnmanagedType.BStr), string Title, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, int NumberOfColumns, int NumberOfRows, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string ColumnTitles, [MarshalAs(UnmanagedType.Struct), In, object Contents, [MarshalAs(UnmanagedType.Struct), In, object ColumnWidths, [MarshalAs(UnmanagedType.Struct), In, object RowHeights, [MarshalAs(UnmanagedType.Struct), In, object MoreInfo. Method that creates a new CustomTable. The new created CustomTable is returned.",
+      "text_for_embedding": "METHOD: CustomTables.Add(string Title, Point2d PlacementPoint, int NumberOfColumns, int NumberOfRows, string ColumnTitles, object Contents, object ColumnWidths, object RowHeights, object MoreInfo): CustomTable\nDescription: Method Add on CustomTables. Returns CustomTable. Parameters: string Title, Point2d PlacementPoint, int NumberOfColumns, int NumberOfRows, string ColumnTitles, object Contents, object ColumnWidths, object RowHeights, object MoreInfo. Method that creates a new CustomTable. The new created CustomTable is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "Add",
@@ -105,7 +95,7 @@
         "return_type": "CustomTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CustomTables.Add([MarshalAs(UnmanagedType.BStr), string Title, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, int NumberOfColumns, int NumberOfRows, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string ColumnTitles, [MarshalAs(UnmanagedType.Struct), In, object Contents, [MarshalAs(UnmanagedType.Struct), In, object ColumnWidths, [MarshalAs(UnmanagedType.Struct), In, object RowHeights, [MarshalAs(UnmanagedType.Struct), In, object MoreInfo): CustomTable",
+        "signature": "CustomTables.Add(string Title, Point2d PlacementPoint, int NumberOfColumns, int NumberOfRows, string ColumnTitles, object Contents, object ColumnWidths, object RowHeights, object MoreInfo): CustomTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.Add",
         "access_chain_part": "",
@@ -114,13 +104,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "22"
+        "param_count": "9"
       }
     },
     {
       "chunk_id": "CustomTables::CreateTableFormat",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateTableFormat on CustomTables. Returns TableFormat. Parameters: no parameters. Method that creates a TableFormat object.",
+      "text_for_embedding": "METHOD: CustomTables.CreateTableFormat(): TableFormat\nDescription: Method CreateTableFormat on CustomTables. Returns TableFormat. Parameters: no parameters. Method that creates a TableFormat object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.CreateTableFormat\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "CreateTableFormat",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "CustomTables::AddBendTable",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddBendTable on CustomTables. Returns CustomTable. Parameters: [MarshalAs(UnmanagedType.BStr), string SheetMetalFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string Title, [MarshalAs(UnmanagedType.Struct), In, object Columns, bool BendIDNumericFormat, [MarshalAs(UnmanagedType.BStr), string BendIDPrefix.",
+      "text_for_embedding": "METHOD: CustomTables.AddBendTable(string SheetMetalFileName, Point2d PlacementPoint, string Title, object Columns, bool BendIDNumericFormat, string BendIDPrefix): CustomTable\nDescription: Method AddBendTable on CustomTables. Returns CustomTable. Parameters: string SheetMetalFileName, Point2d PlacementPoint, string Title, object Columns, bool BendIDNumericFormat, string BendIDPrefix.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddBendTable\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "AddBendTable",
@@ -151,7 +141,7 @@
         "return_type": "CustomTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CustomTables.AddBendTable([MarshalAs(UnmanagedType.BStr), string SheetMetalFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string Title, [MarshalAs(UnmanagedType.Struct), In, object Columns, bool BendIDNumericFormat, [MarshalAs(UnmanagedType.BStr), string BendIDPrefix): CustomTable",
+        "signature": "CustomTables.AddBendTable(string SheetMetalFileName, Point2d PlacementPoint, string Title, object Columns, bool BendIDNumericFormat, string BendIDPrefix): CustomTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddBendTable",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddBendTable",
         "access_chain_part": "",
@@ -160,13 +150,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "12"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "CustomTables::AddBendTableWithOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddBendTableWithOptions on CustomTables. Returns CustomTable. Parameters: [MarshalAs(UnmanagedType.BStr), string SheetMetalFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.Struct), In, object Options. Method that creates a new bend table. The newly created CustomTable is returned.",
+      "text_for_embedding": "METHOD: CustomTables.AddBendTableWithOptions(string SheetMetalFileName, Point2d PlacementPoint, object Options): CustomTable\nDescription: Method AddBendTableWithOptions on CustomTables. Returns CustomTable. Parameters: string SheetMetalFileName, Point2d PlacementPoint, object Options. Method that creates a new bend table. The newly created CustomTable is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddBendTableWithOptions\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "AddBendTableWithOptions",
@@ -174,7 +164,7 @@
         "return_type": "CustomTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CustomTables.AddBendTableWithOptions([MarshalAs(UnmanagedType.BStr), string SheetMetalFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.Struct), In, object Options): CustomTable",
+        "signature": "CustomTables.AddBendTableWithOptions(string SheetMetalFileName, Point2d PlacementPoint, object Options): CustomTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddBendTableWithOptions",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddBendTableWithOptions",
         "access_chain_part": "",
@@ -183,13 +173,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "CustomTables::AddConfigurationTable",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddConfigurationTable on CustomTables. Returns CustomTable. Parameters: [MarshalAs(UnmanagedType.BStr), string ConfigurationFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string Title, [MarshalAs(UnmanagedType.Struct), In, object Columns. Method that creates a new configuration (iPart/iAssembly) table. The newly created CustomTable is returned.",
+      "text_for_embedding": "METHOD: CustomTables.AddConfigurationTable(string ConfigurationFileName, Point2d PlacementPoint, string Title, object Columns): CustomTable\nDescription: Method AddConfigurationTable on CustomTables. Returns CustomTable. Parameters: string ConfigurationFileName, Point2d PlacementPoint, string Title, object Columns. Method that creates a new configuration (iPart/iAssembly) table. The newly created CustomTable is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddConfigurationTable\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "AddConfigurationTable",
@@ -197,7 +187,7 @@
         "return_type": "CustomTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CustomTables.AddConfigurationTable([MarshalAs(UnmanagedType.BStr), string ConfigurationFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string Title, [MarshalAs(UnmanagedType.Struct), In, object Columns): CustomTable",
+        "signature": "CustomTables.AddConfigurationTable(string ConfigurationFileName, Point2d PlacementPoint, string Title, object Columns): CustomTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddConfigurationTable",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddConfigurationTable",
         "access_chain_part": "",
@@ -206,13 +196,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "CustomTables::AddExcelTable",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddExcelTable on CustomTables. Returns CustomTable. Parameters: [MarshalAs(UnmanagedType.BStr), string ExcelFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string Title, [MarshalAs(UnmanagedType.BStr), string StartCell, int ColumnHeaderRow. Method that creates a new custom table based on an excel file. The newly created CustomTable is returned.",
+      "text_for_embedding": "METHOD: CustomTables.AddExcelTable(string ExcelFileName, Point2d PlacementPoint, string Title, string StartCell, int ColumnHeaderRow): CustomTable\nDescription: Method AddExcelTable on CustomTables. Returns CustomTable. Parameters: string ExcelFileName, Point2d PlacementPoint, string Title, string StartCell, int ColumnHeaderRow. Method that creates a new custom table based on an excel file. The newly created CustomTable is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddExcelTable\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "AddExcelTable",
@@ -220,7 +210,7 @@
         "return_type": "CustomTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CustomTables.AddExcelTable([MarshalAs(UnmanagedType.BStr), string ExcelFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string Title, [MarshalAs(UnmanagedType.BStr), string StartCell, int ColumnHeaderRow): CustomTable",
+        "signature": "CustomTables.AddExcelTable(string ExcelFileName, Point2d PlacementPoint, string Title, string StartCell, int ColumnHeaderRow): CustomTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddExcelTable",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddExcelTable",
         "access_chain_part": "",
@@ -229,13 +219,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "CustomTables::AddCSVTable",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddCSVTable on CustomTables. Returns CustomTable. Parameters: [MarshalAs(UnmanagedType.BStr), string CSVFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string Title, bool UseFirstRowForHeaders. Method that creates a new custom table based on a CSV (comma delimited) file. The newly created CustomTable is returned.",
+      "text_for_embedding": "METHOD: CustomTables.AddCSVTable(string CSVFileName, Point2d PlacementPoint, string Title, bool UseFirstRowForHeaders): CustomTable\nDescription: Method AddCSVTable on CustomTables. Returns CustomTable. Parameters: string CSVFileName, Point2d PlacementPoint, string Title, bool UseFirstRowForHeaders. Method that creates a new custom table based on a CSV (comma delimited) file. The newly created CustomTable is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddCSVTable\nDocument Types: drawing",
       "metadata": {
         "type_name": "CustomTables",
         "member_name": "AddCSVTable",
@@ -243,7 +233,7 @@
         "return_type": "CustomTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CustomTables.AddCSVTable([MarshalAs(UnmanagedType.BStr), string CSVFileName, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string Title, bool UseFirstRowForHeaders): CustomTable",
+        "signature": "CustomTables.AddCSVTable(string CSVFileName, Point2d PlacementPoint, string Title, bool UseFirstRowForHeaders): CustomTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddCSVTable",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CustomTables->CustomTables.AddCSVTable",
         "access_chain_part": "",
@@ -252,7 +242,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     }
   ]

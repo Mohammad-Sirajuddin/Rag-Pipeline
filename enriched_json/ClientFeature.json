@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ClientFeature::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ClientFeature. The ClientFeature object represents a client feature in a part or an assembly document. A client feature is stored in Inventor's data model, and it's behaviors are provided jointly by Inventor and the client. It is an object that can composite other objects, and it can persist client graphics with a document. Properties: Parent, AttributeSets, Name, HealthStatus, Adaptive, RangeBox, Faces, SurfaceBody, Suppressed, Participants, Parameters, Shared, ConsumeInputs, IsOwnedByFeature, OwnedBy, FeatureDimensions, SurfaceBodies, ExtendedName, Appearance, AppearanceSourceType, ClientId, Definition, BrowserNode, HiddenParameters, RequiresUpdate. Methods: Delete, GetRenderStyle, SetRenderStyle, GetReferenceKey, SetEndOfPart, RemoveParticipant, GetSuppressionCondition, SetSuppressionCondition, SetAffectedBodies. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.",
-      "metadata": {
-        "type_name": "ClientFeature",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ClientFeature::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ClientFeature. Returns ComponentDefinition. Read-only.  Property that returns the parent of the feature.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Parent: ComponentDefinition [get]\nDescription: Property Parent on ClientFeature. Returns ComponentDefinition. Read-only.  Property that returns the parent of the feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "ClientFeature::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on ClientFeature. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: ClientFeature.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on ClientFeature. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.AttributeSets\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "AttributeSets",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "ClientFeature::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on ClientFeature. Returns string. Read-write.  Gets/Sets the name of this Part Feature within the scope of this Document.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Name: string [get/set]\nDescription: Property Name on ClientFeature. Returns string. Read-write.  Gets/Sets the name of this Part Feature within the scope of this Document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Name\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Name",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "ClientFeature::HealthStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Property HealthStatus on ClientFeature. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.",
+      "text_for_embedding": "PROPERTY: ClientFeature.HealthStatus: HealthStatusEnum [get]\nDescription: Property HealthStatus on ClientFeature. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.HealthStatus\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "HealthStatus",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "ClientFeature::Adaptive",
       "chunk_type": "member",
-      "text_for_embedding": "Property Adaptive on ClientFeature. Returns bool. Read-write.  Gets and sets whether this feature is adaptive or not.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Adaptive: bool [get/set]\nDescription: Property Adaptive on ClientFeature. Returns bool. Read-write.  Gets and sets whether this feature is adaptive or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Adaptive\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Adaptive",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "ClientFeature::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on ClientFeature. Returns void. Parameters: bool RetainConsumedSketches, bool RetainDependentFeaturesAndSketches, bool RetainDependentWorkFeatures. Method that deletes the feature. The arguments allow control over which dependent objects are also deleted.",
+      "text_for_embedding": "METHOD: ClientFeature.Delete(bool RetainConsumedSketches, bool RetainDependentFeaturesAndSketches, bool RetainDependentWorkFeatures): void\nDescription: Method Delete on ClientFeature. Returns void. Parameters: bool RetainConsumedSketches, bool RetainDependentFeaturesAndSketches, bool RetainDependentWorkFeatures. Method that deletes the feature. The arguments allow control over which dependent objects are also deleted.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Delete\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Delete",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "ClientFeature::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on ClientFeature. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: ClientFeature.RangeBox: Box [get]\nDescription: Property RangeBox on ClientFeature. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.RangeBox\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "RangeBox",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "ClientFeature::Faces",
       "chunk_type": "member",
-      "text_for_embedding": "Property Faces on ClientFeature. Returns Faces. Read-only.  Property that returns a collection that provides access to all of the faces of the feature. The Faces collection object will return the faces that still currently exist in the part. For example, if a face has been consumed by additional modeling operations it will not be returned.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Faces: Faces [get]\nDescription: Property Faces on ClientFeature. Returns Faces. Read-only.  Property that returns a collection that provides access to all of the faces of the feature. The Faces collection object will return the faces that still currently exist in the part. For example, if a face has been consumed by additional modeling operations it will not be returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Faces\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Faces",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "ClientFeature::SurfaceBody",
       "chunk_type": "member",
-      "text_for_embedding": "Property SurfaceBody on ClientFeature. Returns SurfaceBody. Read-only. ",
+      "text_for_embedding": "PROPERTY: ClientFeature.SurfaceBody: SurfaceBody [get]\nDescription: Property SurfaceBody on ClientFeature. Returns SurfaceBody. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SurfaceBody\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "SurfaceBody",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "ClientFeature::Suppressed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Suppressed on ClientFeature. Returns bool. Read-write.  Gets and sets whether this feature is suppressed or not.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Suppressed: bool [get/set]\nDescription: Property Suppressed on ClientFeature. Returns bool. Read-write.  Gets and sets whether this feature is suppressed or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Suppressed\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Suppressed",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "ClientFeature::GetRenderStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetRenderStyle on ClientFeature. Returns RenderStyle. Parameters: StyleSourceTypeEnum StyleSourceType.",
+      "text_for_embedding": "METHOD: ClientFeature.GetRenderStyle(StyleSourceTypeEnum StyleSourceType): RenderStyle\nDescription: Method GetRenderStyle on ClientFeature. Returns RenderStyle. Parameters: StyleSourceTypeEnum StyleSourceType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.GetRenderStyle\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "GetRenderStyle",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "ClientFeature::SetRenderStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetRenderStyle on ClientFeature. Returns void. Parameters: StyleSourceTypeEnum StyleSourceType, [MarshalAs(UnmanagedType.Struct), In, object RenderStyle.",
+      "text_for_embedding": "METHOD: ClientFeature.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, object RenderStyle): void\nDescription: Method SetRenderStyle on ClientFeature. Returns void. Parameters: StyleSourceTypeEnum StyleSourceType, object RenderStyle.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetRenderStyle\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "SetRenderStyle",
@@ -289,7 +279,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientFeature.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, [MarshalAs(UnmanagedType.Struct), In, object RenderStyle): void",
+        "signature": "ClientFeature.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, object RenderStyle): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetRenderStyle",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetRenderStyle",
@@ -298,13 +288,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ClientFeature::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on ClientFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: ClientFeature.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on ClientFeature. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.GetReferenceKey\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "GetReferenceKey",
@@ -312,7 +302,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientFeature.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "ClientFeature.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.GetReferenceKey",
@@ -321,13 +311,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ClientFeature::SetEndOfPart",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetEndOfPart on ClientFeature. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from.",
+      "text_for_embedding": "METHOD: ClientFeature.SetEndOfPart(bool Before): void\nDescription: Method SetEndOfPart on ClientFeature. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetEndOfPart\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "SetEndOfPart",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "ClientFeature::Participants",
       "chunk_type": "member",
-      "text_for_embedding": "Property Participants on ClientFeature. Returns ComponentOccurrencesEnumerator. Read-only.  Property that returns the list of participants for an assembly feature. This list is empty for features in a part.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Participants: ComponentOccurrencesEnumerator [get]\nDescription: Property Participants on ClientFeature. Returns ComponentOccurrencesEnumerator. Read-only.  Property that returns the list of participants for an assembly feature. This list is empty for features in a part.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Participants\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Participants",
@@ -373,7 +363,7 @@
     {
       "chunk_id": "ClientFeature::RemoveParticipant",
       "chunk_type": "member",
-      "text_for_embedding": "Method RemoveParticipant on ClientFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ComponentOccurrence Occurrence. Method that removes the specified participant from the assembly feature. This method fails for features in a part.",
+      "text_for_embedding": "METHOD: ClientFeature.RemoveParticipant(ComponentOccurrence Occurrence): void\nDescription: Method RemoveParticipant on ClientFeature. Returns void. Parameters: ComponentOccurrence Occurrence. Method that removes the specified participant from the assembly feature. This method fails for features in a part.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.RemoveParticipant\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "RemoveParticipant",
@@ -381,7 +371,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientFeature.RemoveParticipant([MarshalAs(UnmanagedType.Interface), ComponentOccurrence Occurrence): void",
+        "signature": "ClientFeature.RemoveParticipant(ComponentOccurrence Occurrence): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.RemoveParticipant",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.RemoveParticipant",
@@ -390,13 +380,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "ClientFeature::Parameters",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parameters on ClientFeature. Returns ParametersEnumerator. Read-only.  Property that returns all the parameters associated with the feature.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Parameters: ParametersEnumerator [get]\nDescription: Property Parameters on ClientFeature. Returns ParametersEnumerator. Read-only.  Property that returns all the parameters associated with the feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Parameters\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Parameters",
@@ -419,7 +409,7 @@
     {
       "chunk_id": "ClientFeature::Shared",
       "chunk_type": "member",
-      "text_for_embedding": "Property Shared on ClientFeature. Returns bool. Read-write.  Gets and sets whether the part feature is shared or not, applies only to surface features.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Shared: bool [get/set]\nDescription: Property Shared on ClientFeature. Returns bool. Read-write.  Gets and sets whether the part feature is shared or not, applies only to surface features.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Shared\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Shared",
@@ -442,7 +432,7 @@
     {
       "chunk_id": "ClientFeature::GetSuppressionCondition",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSuppressionCondition on ClientFeature. Returns bool. Parameters: Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression. Method that gets the suppression condition for the feature. The method returns False if no condition has been applied.",
+      "text_for_embedding": "METHOD: ClientFeature.GetSuppressionCondition(Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression): bool\nDescription: Method GetSuppressionCondition on ClientFeature. Returns bool. Parameters: Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression. Method that gets the suppression condition for the feature. The method returns False if no condition has been applied.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.GetSuppressionCondition\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "GetSuppressionCondition",
@@ -465,7 +455,7 @@
     {
       "chunk_id": "ClientFeature::SetSuppressionCondition",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetSuppressionCondition on ClientFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Parameter Parameter, ComparisonTypeEnum ComparisonType, [MarshalAs(UnmanagedType.Struct), object Expression. Method that sets the suppression condition for the feature.",
+      "text_for_embedding": "METHOD: ClientFeature.SetSuppressionCondition(Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression): void\nDescription: Method SetSuppressionCondition on ClientFeature. Returns void. Parameters: Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression. Method that sets the suppression condition for the feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetSuppressionCondition\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "SetSuppressionCondition",
@@ -473,7 +463,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientFeature.SetSuppressionCondition([MarshalAs(UnmanagedType.Interface), Parameter Parameter, ComparisonTypeEnum ComparisonType, [MarshalAs(UnmanagedType.Struct), object Expression): void",
+        "signature": "ClientFeature.SetSuppressionCondition(Parameter Parameter, ComparisonTypeEnum ComparisonType, object Expression): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetSuppressionCondition",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetSuppressionCondition",
@@ -482,13 +472,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ClientFeature::ConsumeInputs",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConsumeInputs on ClientFeature. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.",
+      "text_for_embedding": "PROPERTY: ClientFeature.ConsumeInputs: bool [get/set]\nDescription: Property ConsumeInputs on ClientFeature. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.ConsumeInputs\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "ConsumeInputs",
@@ -511,7 +501,7 @@
     {
       "chunk_id": "ClientFeature::IsOwnedByFeature",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsOwnedByFeature on ClientFeature. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.",
+      "text_for_embedding": "PROPERTY: ClientFeature.IsOwnedByFeature: bool [get]\nDescription: Property IsOwnedByFeature on ClientFeature. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.IsOwnedByFeature\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "IsOwnedByFeature",
@@ -534,7 +524,7 @@
     {
       "chunk_id": "ClientFeature::OwnedBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property OwnedBy on ClientFeature. Returns PartFeature. Read-only.  Property that returns the owning PartFeature object. This property returns Nothing if the IsOwnedByFeature property returns False.",
+      "text_for_embedding": "PROPERTY: ClientFeature.OwnedBy: PartFeature [get]\nDescription: Property OwnedBy on ClientFeature. Returns PartFeature. Read-only.  Property that returns the owning PartFeature object. This property returns Nothing if the IsOwnedByFeature property returns False.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.OwnedBy\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "OwnedBy",
@@ -557,7 +547,7 @@
     {
       "chunk_id": "ClientFeature::FeatureDimensions",
       "chunk_type": "member",
-      "text_for_embedding": "Property FeatureDimensions on ClientFeature. Returns FeatureDimensions. Read-only.  Property that returns the FeatureDimensions collection object.",
+      "text_for_embedding": "PROPERTY: ClientFeature.FeatureDimensions: FeatureDimensions [get]\nDescription: Property FeatureDimensions on ClientFeature. Returns FeatureDimensions. Read-only.  Property that returns the FeatureDimensions collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.FeatureDimensions\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "FeatureDimensions",
@@ -580,7 +570,7 @@
     {
       "chunk_id": "ClientFeature::SurfaceBodies",
       "chunk_type": "member",
-      "text_for_embedding": "Property SurfaceBodies on ClientFeature. Returns SurfaceBodies. Read-only.  Property that returns the bodies that this feature has created or modified.",
+      "text_for_embedding": "PROPERTY: ClientFeature.SurfaceBodies: SurfaceBodies [get]\nDescription: Property SurfaceBodies on ClientFeature. Returns SurfaceBodies. Read-only.  Property that returns the bodies that this feature has created or modified.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SurfaceBodies\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "SurfaceBodies",
@@ -603,7 +593,7 @@
     {
       "chunk_id": "ClientFeature::SetAffectedBodies",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetAffectedBodies on ClientFeature. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Bodies. Method that sets a collection of SurfaceBody objects affected by this feature.",
+      "text_for_embedding": "METHOD: ClientFeature.SetAffectedBodies(ObjectCollection Bodies): void\nDescription: Method SetAffectedBodies on ClientFeature. Returns void. Parameters: ObjectCollection Bodies. Method that sets a collection of SurfaceBody objects affected by this feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetAffectedBodies\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "SetAffectedBodies",
@@ -611,7 +601,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientFeature.SetAffectedBodies([MarshalAs(UnmanagedType.Interface), ObjectCollection Bodies): void",
+        "signature": "ClientFeature.SetAffectedBodies(ObjectCollection Bodies): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetAffectedBodies",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.SetAffectedBodies",
@@ -620,13 +610,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "ClientFeature::ExtendedName",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExtendedName on ClientFeature. Returns string. Read-only.  Read-only property that returns the full feature name including any extended information.",
+      "text_for_embedding": "PROPERTY: ClientFeature.ExtendedName: string [get]\nDescription: Property ExtendedName on ClientFeature. Returns string. Read-only.  Read-only property that returns the full feature name including any extended information.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.ExtendedName\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "ExtendedName",
@@ -649,7 +639,7 @@
     {
       "chunk_id": "ClientFeature::Appearance",
       "chunk_type": "member",
-      "text_for_embedding": "Property Appearance on ClientFeature. Returns Asset. Read-write.  Gets and sets the current appearance of the feature.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Appearance: Asset [get/set]\nDescription: Property Appearance on ClientFeature. Returns Asset. Read-write.  Gets and sets the current appearance of the feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Appearance\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Appearance",
@@ -672,7 +662,7 @@
     {
       "chunk_id": "ClientFeature::AppearanceSourceType",
       "chunk_type": "member",
-      "text_for_embedding": "Property AppearanceSourceType on ClientFeature. Returns AppearanceSourceTypeEnum. Read-write.  Gets and sets the source of the appearance for the feature.",
+      "text_for_embedding": "PROPERTY: ClientFeature.AppearanceSourceType: AppearanceSourceTypeEnum [get/set]\nDescription: Property AppearanceSourceType on ClientFeature. Returns AppearanceSourceTypeEnum. Read-write.  Gets and sets the source of the appearance for the feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.AppearanceSourceType\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "AppearanceSourceType",
@@ -695,7 +685,7 @@
     {
       "chunk_id": "ClientFeature::ClientId",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientId on ClientFeature. Returns string. Read-only.  Property that returns the string that uniquely identifies the client. This is the CLSID of the AddIn in a string form, e.g. \"{C9A6C580-3817-11D0-BE4E-080036E87B02}\".",
+      "text_for_embedding": "PROPERTY: ClientFeature.ClientId: string [get]\nDescription: Property ClientId on ClientFeature. Returns string. Read-only.  Property that returns the string that uniquely identifies the client. This is the CLSID of the AddIn in a string form, e.g. \"{C9A6C580-3817-11D0-BE4E-080036E87B02}\".\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.ClientId\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "ClientId",
@@ -718,7 +708,7 @@
     {
       "chunk_id": "ClientFeature::Definition",
       "chunk_type": "member",
-      "text_for_embedding": "Property Definition on ClientFeature. Returns ClientFeatureDefinition. Read-only.  Property that returns the ClientFeatureDefinition object that specifies the various inputs used to create the feature.",
+      "text_for_embedding": "PROPERTY: ClientFeature.Definition: ClientFeatureDefinition [get]\nDescription: Property Definition on ClientFeature. Returns ClientFeatureDefinition. Read-only.  Property that returns the ClientFeatureDefinition object that specifies the various inputs used to create the feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.Definition\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "Definition",
@@ -741,7 +731,7 @@
     {
       "chunk_id": "ClientFeature::BrowserNode",
       "chunk_type": "member",
-      "text_for_embedding": "Property BrowserNode on ClientFeature. Returns BrowserNode. Read-only.  Property that returns the BrowserNode object in the model browser associated with this client feature.",
+      "text_for_embedding": "PROPERTY: ClientFeature.BrowserNode: BrowserNode [get]\nDescription: Property BrowserNode on ClientFeature. Returns BrowserNode. Read-only.  Property that returns the BrowserNode object in the model browser associated with this client feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.BrowserNode\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "BrowserNode",
@@ -764,7 +754,7 @@
     {
       "chunk_id": "ClientFeature::HiddenParameters",
       "chunk_type": "member",
-      "text_for_embedding": "Property HiddenParameters on ClientFeature. Returns ObjectCollection. Read-write.  Read-write property that gets and sets the collection of Parameters that are to be hidden from the user.",
+      "text_for_embedding": "PROPERTY: ClientFeature.HiddenParameters: ObjectCollection [get/set]\nDescription: Property HiddenParameters on ClientFeature. Returns ObjectCollection. Read-write.  Read-write property that gets and sets the collection of Parameters that are to be hidden from the user.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.HiddenParameters\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "HiddenParameters",
@@ -787,7 +777,7 @@
     {
       "chunk_id": "ClientFeature::RequiresUpdate",
       "chunk_type": "member",
-      "text_for_embedding": "Property RequiresUpdate on ClientFeature. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: ClientFeature.RequiresUpdate: bool [get/set]\nDescription: Property RequiresUpdate on ClientFeature. Returns bool. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > ClientFeatures->ClientFeatures > [index]->ClientFeature.RequiresUpdate\nDocument Types: part",
       "metadata": {
         "type_name": "ClientFeature",
         "member_name": "RequiresUpdate",

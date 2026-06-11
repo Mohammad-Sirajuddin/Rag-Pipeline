@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SearchBox::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SearchBox. Represents a search box in the browser. Properties: Parent, SearchBoxEvents, Enabled, SearchFilter, SearchText, Visible. Methods: Search. Access path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.",
-      "metadata": {
-        "type_name": "SearchBox",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SearchBox::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on SearchBox. Returns BrowserPane. Read-only.  Gets the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: SearchBox.Parent: BrowserPane [get]\nDescription: Property Parent on SearchBox. Returns BrowserPane. Read-only.  Gets the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "SearchBox",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "SearchBox::SearchBoxEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property SearchBoxEvents on SearchBox. Returns SearchBoxEvents. Read-only.  Read-only property that returns a SearchBoxEvents object.",
+      "text_for_embedding": "PROPERTY: SearchBox.SearchBoxEvents: SearchBoxEvents [get]\nDescription: Property SearchBoxEvents on SearchBox. Returns SearchBoxEvents. Read-only.  Read-only property that returns a SearchBoxEvents object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.SearchBoxEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "SearchBox",
         "member_name": "SearchBoxEvents",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "SearchBox::Enabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property Enabled on SearchBox. Returns bool. Read-write.  Read-write property that gets and sets whether the search box is enabled or not.",
+      "text_for_embedding": "PROPERTY: SearchBox.Enabled: bool [get/set]\nDescription: Property Enabled on SearchBox. Returns bool. Read-write.  Read-write property that gets and sets whether the search box is enabled or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.Enabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "SearchBox",
         "member_name": "Enabled",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "SearchBox::SearchFilter",
       "chunk_type": "member",
-      "text_for_embedding": "Property SearchFilter on SearchBox. Returns SearchBoxFilterEnum. Read-only.  Read-only property that returns the search box filter. This could be a bit-mask defining various of filters. Set this to 0 will clear the search filter.",
+      "text_for_embedding": "PROPERTY: SearchBox.SearchFilter: SearchBoxFilterEnum [get]\nDescription: Property SearchFilter on SearchBox. Returns SearchBoxFilterEnum. Read-only.  Read-only property that returns the search box filter. This could be a bit-mask defining various of filters. Set this to 0 will clear the search filter.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.SearchFilter\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "SearchBox",
         "member_name": "SearchFilter",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "SearchBox::SearchText",
       "chunk_type": "member",
-      "text_for_embedding": "Property SearchText on SearchBox. Returns string. Read-only.  Read-only property that returns the search text.",
+      "text_for_embedding": "PROPERTY: SearchBox.SearchText: string [get]\nDescription: Property SearchText on SearchBox. Returns string. Read-only.  Read-only property that returns the search text.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.SearchText\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "SearchBox",
         "member_name": "SearchText",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "SearchBox::Search",
       "chunk_type": "member",
-      "text_for_embedding": "Method Search on SearchBox. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string SearchText, [MarshalAs(UnmanagedType.Struct), In, object SearchOptions. Method that start to search text.",
+      "text_for_embedding": "METHOD: SearchBox.Search(string SearchText, object SearchOptions): void\nDescription: Method Search on SearchBox. Returns void. Parameters: string SearchText, object SearchOptions. Method that start to search text.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.Search\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "SearchBox",
         "member_name": "Search",
@@ -151,7 +141,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SearchBox.Search([MarshalAs(UnmanagedType.BStr), string SearchText, [MarshalAs(UnmanagedType.Struct), In, object SearchOptions): void",
+        "signature": "SearchBox.Search(string SearchText, object SearchOptions): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.Search",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -160,13 +150,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "SearchBox::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on SearchBox. Returns bool. Read-write.  Read-write property that gets and sets whether the search box is displayed or hidden.",
+      "text_for_embedding": "PROPERTY: SearchBox.Visible: bool [get/set]\nDescription: Property Visible on SearchBox. Returns bool. Read-write.  Read-write property that gets and sets whether the search box is displayed or hidden.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > SearchBox->SearchBox.Visible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "SearchBox",
         "member_name": "Visible",

@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ChoiceAssetValue::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ChoiceAssetValue. The ChoiceAssetValue object represents an asset value that consists of several pre-defined choices. Typically these are represented in the UI as a combo box, but they are also often used to indicate the two states of a check box. Properties: Parent, DisplayName, IsReadOnly, Name, ValueType, Value. Methods: GetChoices.",
-      "metadata": {
-        "type_name": "ChoiceAssetValue",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ChoiceAssetValue::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ChoiceAssetValue. Returns Asset. Read-only.  Read-only property that returns the parent Asset object.",
+      "text_for_embedding": "PROPERTY: ChoiceAssetValue.Parent: Asset [get]\nDescription: Property Parent on ChoiceAssetValue. Returns Asset. Read-only.  Read-only property that returns the parent Asset object.\nAccess Path: ChoiceAssetValue.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ChoiceAssetValue",
         "member_name": "Parent",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "ChoiceAssetValue::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on ChoiceAssetValue. Returns string. Read-only.  Gets the name of this value as seen in the Material or Appearance Browser. This can change based on the current Inventor language.",
+      "text_for_embedding": "PROPERTY: ChoiceAssetValue.DisplayName: string [get]\nDescription: Property DisplayName on ChoiceAssetValue. Returns string. Read-only.  Gets the name of this value as seen in the Material or Appearance Browser. This can change based on the current Inventor language.\nAccess Path: ChoiceAssetValue.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ChoiceAssetValue",
         "member_name": "DisplayName",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "ChoiceAssetValue::IsReadOnly",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsReadOnly on ChoiceAssetValue. Returns bool. Read-only.  Gets the boolean flag that indicates if this asset value is read-only. If True any attempted edits will fail.",
+      "text_for_embedding": "PROPERTY: ChoiceAssetValue.IsReadOnly: bool [get]\nDescription: Property IsReadOnly on ChoiceAssetValue. Returns bool. Read-only.  Gets the boolean flag that indicates if this asset value is read-only. If True any attempted edits will fail.\nAccess Path: ChoiceAssetValue.IsReadOnly\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ChoiceAssetValue",
         "member_name": "IsReadOnly",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "ChoiceAssetValue::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on ChoiceAssetValue. Returns string. Read-only.  Gets the key name of the value. This name will remain constant for all languages and is the name used as input to the Item property or the Asset object.",
+      "text_for_embedding": "PROPERTY: ChoiceAssetValue.Name: string [get]\nDescription: Property Name on ChoiceAssetValue. Returns string. Read-only.  Gets the key name of the value. This name will remain constant for all languages and is the name used as input to the Item property or the Asset object.\nAccess Path: ChoiceAssetValue.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ChoiceAssetValue",
         "member_name": "Name",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "ChoiceAssetValue::ValueType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ValueType on ChoiceAssetValue. Returns AssetValueTypeEnum. Read-only.  Read-only property that returns the data type that the Value property for this AssetValue object will return.",
+      "text_for_embedding": "PROPERTY: ChoiceAssetValue.ValueType: AssetValueTypeEnum [get]\nDescription: Property ValueType on ChoiceAssetValue. Returns AssetValueTypeEnum. Read-only.  Read-only property that returns the data type that the Value property for this AssetValue object will return.\nAccess Path: ChoiceAssetValue.ValueType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ChoiceAssetValue",
         "member_name": "ValueType",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "ChoiceAssetValue::GetChoices",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetChoices on ChoiceAssetValue. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, string Names, [MarshalAs(UnmanagedType.SafeArray, string Choices. Method that returns the valid choices associated with this value.",
+      "text_for_embedding": "METHOD: ChoiceAssetValue.GetChoices(string Names, string Choices): void\nDescription: Method GetChoices on ChoiceAssetValue. Returns void. Parameters: string Names, string Choices. Method that returns the valid choices associated with this value.\nAccess Path: ChoiceAssetValue.GetChoices\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ChoiceAssetValue",
         "member_name": "GetChoices",
@@ -145,7 +135,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ChoiceAssetValue.GetChoices([MarshalAs(UnmanagedType.SafeArray, string Names, [MarshalAs(UnmanagedType.SafeArray, string Choices): void",
+        "signature": "ChoiceAssetValue.GetChoices(string Names, string Choices): void",
         "access_chain": "ChoiceAssetValue.GetChoices",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -154,13 +144,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ChoiceAssetValue::Value",
       "chunk_type": "member",
-      "text_for_embedding": "Property Value on ChoiceAssetValue. Returns string. Read-write.  Gets and sets the currently selected choice from the set of choices. The value is a string that matches the name of a valid choice. These names can be obtained by GetChoices method.",
+      "text_for_embedding": "PROPERTY: ChoiceAssetValue.Value: string [get/set]\nDescription: Property Value on ChoiceAssetValue. Returns string. Read-write.  Gets and sets the currently selected choice from the set of choices. The value is a string that matches the name of a valid choice. These names can be obtained by GetChoices method.\nAccess Path: ChoiceAssetValue.Value\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ChoiceAssetValue",
         "member_name": "Value",

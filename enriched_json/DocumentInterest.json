@@ -6,26 +6,17 @@
   "castable_to": [],
   "element_type": null,
   "access_chain": [
-    "ApprenticeServer",
-    "Open->ApprenticeServerDocument",
+    "Application",
+    "ActiveDocument->_Document",
+    "(inherits)->Document",
     "DocumentInterests->DocumentInterests",
     "[index]->DocumentInterest"
   ],
   "chunks": [
     {
-      "chunk_id": "DocumentInterest::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface DocumentInterest. Provides a means for an application to register an interest in a document. In order words, to flag the document as containing application-specific data, and to set the data version (for example, so Inventor can determine whether data migration is required and so fire the appropriate event). Properties: ClientId, Name, InterestType, DataVersion, ClientData. Methods: Delete. Access path: ApprenticeServer > Open->ApprenticeServerDocument > DocumentInterests->DocumentInterests > [index]->DocumentInterest.",
-      "metadata": {
-        "type_name": "DocumentInterest",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "DocumentInterest::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on DocumentInterest. Returns void. Parameters: no parameters. Method that deletes the DocumentInterest object.",
+      "text_for_embedding": "METHOD: DocumentInterest.Delete(): void\nDescription: Method Delete on DocumentInterest. Returns void. Parameters: no parameters. Method that deletes the DocumentInterest object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DocumentInterest",
         "member_name": "Delete",
@@ -34,7 +25,7 @@
         "chunk_type": "member",
         "type": "method",
         "signature": "DocumentInterest.Delete(): void",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > DocumentInterests->DocumentInterests > [index]->DocumentInterest.Delete",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.Delete",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -48,7 +39,7 @@
     {
       "chunk_id": "DocumentInterest::ClientId",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientId on DocumentInterest. Returns string. Read-only.  Property that returns the ClientId associated with the DocumentInterest indicating the owner of this object.",
+      "text_for_embedding": "PROPERTY: DocumentInterest.ClientId: string [get]\nDescription: Property ClientId on DocumentInterest. Returns string. Read-only.  Property that returns the ClientId associated with the DocumentInterest indicating the owner of this object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.ClientId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DocumentInterest",
         "member_name": "ClientId",
@@ -57,7 +48,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "DocumentInterest.ClientId: string [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > DocumentInterests->DocumentInterests > [index]->DocumentInterest.ClientId",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.ClientId",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -71,7 +62,7 @@
     {
       "chunk_id": "DocumentInterest::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on DocumentInterest. Returns string. Read-only.  Property that returns the non-localized name associated with this interest.",
+      "text_for_embedding": "PROPERTY: DocumentInterest.Name: string [get]\nDescription: Property Name on DocumentInterest. Returns string. Read-only.  Property that returns the non-localized name associated with this interest.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DocumentInterest",
         "member_name": "Name",
@@ -80,7 +71,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "DocumentInterest.Name: string [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > DocumentInterests->DocumentInterests > [index]->DocumentInterest.Name",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.Name",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -94,7 +85,7 @@
     {
       "chunk_id": "DocumentInterest::InterestType",
       "chunk_type": "member",
-      "text_for_embedding": "Property InterestType on DocumentInterest. Returns DocumentInterestTypeEnum. Read-write.  Gets/Sets the type of interest that the client has in this document.",
+      "text_for_embedding": "PROPERTY: DocumentInterest.InterestType: DocumentInterestTypeEnum [get/set]\nDescription: Property InterestType on DocumentInterest. Returns DocumentInterestTypeEnum. Read-write.  Gets/Sets the type of interest that the client has in this document.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.InterestType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DocumentInterest",
         "member_name": "InterestType",
@@ -103,7 +94,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "DocumentInterest.InterestType: DocumentInterestTypeEnum [get/set]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > DocumentInterests->DocumentInterests > [index]->DocumentInterest.InterestType",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.InterestType",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -117,7 +108,7 @@
     {
       "chunk_id": "DocumentInterest::DataVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Property DataVersion on DocumentInterest. Returns int. Read-write.  Gets/Sets the current data version of the document. If the property returns -1 or is set to -1, this is assumed to be a 'non-migrating' type of interest.",
+      "text_for_embedding": "PROPERTY: DocumentInterest.DataVersion: int [get/set]\nDescription: Property DataVersion on DocumentInterest. Returns int. Read-write.  Gets/Sets the current data version of the document. If the property returns -1 or is set to -1, this is assumed to be a 'non-migrating' type of interest.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.DataVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DocumentInterest",
         "member_name": "DataVersion",
@@ -126,7 +117,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "DocumentInterest.DataVersion: int [get/set]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > DocumentInterests->DocumentInterests > [index]->DocumentInterest.DataVersion",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.DataVersion",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -140,7 +131,7 @@
     {
       "chunk_id": "DocumentInterest::ClientData",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientData on DocumentInterest. Returns string. Read-write.  Gets/Sets additional data that the client would like to store with the interest. This string is not interpreted by Inventor.",
+      "text_for_embedding": "PROPERTY: DocumentInterest.ClientData: string [get/set]\nDescription: Property ClientData on DocumentInterest. Returns string. Read-write.  Gets/Sets additional data that the client would like to store with the interest. This string is not interpreted by Inventor.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.ClientData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DocumentInterest",
         "member_name": "ClientData",
@@ -149,7 +140,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "DocumentInterest.ClientData: string [get/set]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > DocumentInterests->DocumentInterests > [index]->DocumentInterest.ClientData",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > DocumentInterests->DocumentInterests > [index]->DocumentInterest.ClientData",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",

@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ColorAssetValue::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ColorAssetValue. The ColorAssetValue object represents an asset value that consists of a color. The Value property will return and must be set with a Color object. Properties: Parent, DisplayName, IsReadOnly, Name, ValueType, ConnectedTexture, HasConnectedTexture, Value, HasMultipleValues, Values.",
-      "metadata": {
-        "type_name": "ColorAssetValue",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ColorAssetValue::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ColorAssetValue. Returns Asset. Read-only.  Read-only property that returns the parent Asset object.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.Parent: Asset [get]\nDescription: Property Parent on ColorAssetValue. Returns Asset. Read-only.  Read-only property that returns the parent Asset object.\nAccess Path: ColorAssetValue.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "Parent",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "ColorAssetValue::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on ColorAssetValue. Returns string. Read-only.  Gets the name of this value as seen in the Material or Appearance Browser. This can change based on the current Inventor language.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.DisplayName: string [get]\nDescription: Property DisplayName on ColorAssetValue. Returns string. Read-only.  Gets the name of this value as seen in the Material or Appearance Browser. This can change based on the current Inventor language.\nAccess Path: ColorAssetValue.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "DisplayName",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "ColorAssetValue::IsReadOnly",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsReadOnly on ColorAssetValue. Returns bool. Read-only.  Gets the boolean flag that indicates if this asset value is read-only. If True any attempted edits will fail.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.IsReadOnly: bool [get]\nDescription: Property IsReadOnly on ColorAssetValue. Returns bool. Read-only.  Gets the boolean flag that indicates if this asset value is read-only. If True any attempted edits will fail.\nAccess Path: ColorAssetValue.IsReadOnly\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "IsReadOnly",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "ColorAssetValue::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on ColorAssetValue. Returns string. Read-only.  Gets the key name of the value. This name will remain constant for all languages and is the name used as input to the Item property or the Asset object.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.Name: string [get]\nDescription: Property Name on ColorAssetValue. Returns string. Read-only.  Gets the key name of the value. This name will remain constant for all languages and is the name used as input to the Item property or the Asset object.\nAccess Path: ColorAssetValue.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "Name",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "ColorAssetValue::ValueType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ValueType on ColorAssetValue. Returns AssetValueTypeEnum. Read-only.  Read-only property that returns the data type that the Value property for this AssetValue object will return.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.ValueType: AssetValueTypeEnum [get]\nDescription: Property ValueType on ColorAssetValue. Returns AssetValueTypeEnum. Read-only.  Read-only property that returns the data type that the Value property for this AssetValue object will return.\nAccess Path: ColorAssetValue.ValueType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "ValueType",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "ColorAssetValue::ConnectedTexture",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConnectedTexture on ColorAssetValue. Returns AssetTexture. Read-only.  Gets the associated texture, if one exists. The HasConnectedTexture property controls if there is an associated texture or not. If the library is writable you can edit the texture. If not texture exists, this property will return Nothing.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.ConnectedTexture: AssetTexture [get]\nDescription: Property ConnectedTexture on ColorAssetValue. Returns AssetTexture. Read-only.  Gets the associated texture, if one exists. The HasConnectedTexture property controls if there is an associated texture or not. If the library is writable you can edit the texture. If not texture exists, this property will return Nothing.\nAccess Path: ColorAssetValue.ConnectedTexture\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "ConnectedTexture",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "ColorAssetValue::HasConnectedTexture",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasConnectedTexture on ColorAssetValue. Returns bool. Read-write.  Read-write property that indicates if the color has been overridden using a texture.&amp;nbsp;Setting this property to False will remove the texture so that a basic color is used.&amp;nbsp;Setting this property to True will connect a texture to this color which you can then edit to create the desired texture.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.HasConnectedTexture: bool [get/set]\nDescription: Property HasConnectedTexture on ColorAssetValue. Returns bool. Read-write.  Read-write property that indicates if the color has been overridden using a texture.&amp;nbsp;Setting this property to False will remove the texture so that a basic color is used.&amp;nbsp;Setting this property to True will connect a texture to this color which you can then edit to create the desired texture.\nAccess Path: ColorAssetValue.HasConnectedTexture\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "HasConnectedTexture",
@@ -183,7 +173,7 @@
     {
       "chunk_id": "ColorAssetValue::Value",
       "chunk_type": "member",
-      "text_for_embedding": "Property Value on ColorAssetValue. Returns Color. Read-write.  Gets and sets this asset value. The value of this property should be ignored if the HasConnectedTexture property is ture. Setting this will remove any associated texture, if there is one.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.Value: Color [get/set]\nDescription: Property Value on ColorAssetValue. Returns Color. Read-write.  Gets and sets this asset value. The value of this property should be ignored if the HasConnectedTexture property is ture. Setting this will remove any associated texture, if there is one.\nAccess Path: ColorAssetValue.Value\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "Value",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "ColorAssetValue::HasMultipleValues",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasMultipleValues on ColorAssetValue. Returns bool. Read-only.  Gets the boolean flag that indicates if this value has multiple values or not.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.HasMultipleValues: bool [get]\nDescription: Property HasMultipleValues on ColorAssetValue. Returns bool. Read-only.  Gets the boolean flag that indicates if this value has multiple values or not.\nAccess Path: ColorAssetValue.HasMultipleValues\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "HasMultipleValues",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "ColorAssetValue::Values",
       "chunk_type": "member",
-      "text_for_embedding": "Property Values on ColorAssetValue. Returns Color[]. Read-write.  Gets and sets the values associated with this asset value. HasMultipleValues property indicates if this property will be returning more than one value.",
+      "text_for_embedding": "PROPERTY: ColorAssetValue.Values: Color[] [get/set]\nDescription: Property Values on ColorAssetValue. Returns Color[]. Read-write.  Gets and sets the values associated with this asset value. HasMultipleValues property indicates if this property will be returning more than one value.\nAccess Path: ColorAssetValue.Values\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ColorAssetValue",
         "member_name": "Values",

@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SketchedSymbolDefinitions::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SketchedSymbolDefinitions. The SketchedSymbolDefinitions collection object provides access to all the existing objects in a drawing document and provides methods to create additional sketched symbol definitions. See the article in the overviews section. Inherits: IEnumerable. Properties: Count, SketchedSymbolDefinitionLibraries. Methods: GetEnumerator, Add, AddFromLibrary, SaveAllToLibrary. Collection of SketchedSymbolDefinition (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.",
-      "metadata": {
-        "type_name": "SketchedSymbolDefinitions",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SketchedSymbolDefinitions::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on SketchedSymbolDefinitions. Returns SketchedSymbolDefinition by index.",
+      "text_for_embedding": "PROPERTY: SketchedSymbolDefinitions.Item: SketchedSymbolDefinition [get]\nDescription: Item indexer on SketchedSymbolDefinitions. Returns SketchedSymbolDefinition by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchedSymbolDefinitions",
         "member_name": "Item",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "SketchedSymbolDefinitions::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on SketchedSymbolDefinitions. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: SketchedSymbolDefinitions.Count: int [get]\nDescription: Property Count on SketchedSymbolDefinitions. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchedSymbolDefinitions",
         "member_name": "Count",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "SketchedSymbolDefinitions::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on SketchedSymbolDefinitions. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: SketchedSymbolDefinitions.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on SketchedSymbolDefinitions. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchedSymbolDefinitions",
         "member_name": "GetEnumerator",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "SketchedSymbolDefinitions::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on SketchedSymbolDefinitions. Returns SketchedSymbolDefinition. Parameters: [MarshalAs(UnmanagedType.BStr), string Name. Method that creates a new sketched symbol definition. This method will fail in the case where a sketch is currently active. You can check for this case using the ActiveEditObject property of the Application object to see if a sketch is active.",
+      "text_for_embedding": "METHOD: SketchedSymbolDefinitions.Add(string Name): SketchedSymbolDefinition\nDescription: Method Add on SketchedSymbolDefinitions. Returns SketchedSymbolDefinition. Parameters: string Name. Method that creates a new sketched symbol definition. This method will fail in the case where a sketch is currently active. You can check for this case using the ActiveEditObject property of the Application object to see if a sketch is active.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchedSymbolDefinitions",
         "member_name": "Add",
@@ -104,7 +94,7 @@
         "return_type": "SketchedSymbolDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchedSymbolDefinitions.Add([MarshalAs(UnmanagedType.BStr), string Name): SketchedSymbolDefinition",
+        "signature": "SketchedSymbolDefinitions.Add(string Name): SketchedSymbolDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.Add",
         "access_chain_part": "",
@@ -113,13 +103,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "SketchedSymbolDefinitions::SketchedSymbolDefinitionLibraries",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchedSymbolDefinitionLibraries on SketchedSymbolDefinitions. Returns SketchedSymbolDefinitionLibraries. Read-only.  Read-only property that returns the SketchedSymbolDefinitionLibraries collection object.",
+      "text_for_embedding": "PROPERTY: SketchedSymbolDefinitions.SketchedSymbolDefinitionLibraries: SketchedSymbolDefinitionLibraries [get]\nDescription: Property SketchedSymbolDefinitionLibraries on SketchedSymbolDefinitions. Returns SketchedSymbolDefinitionLibraries. Read-only.  Read-only property that returns the SketchedSymbolDefinitionLibraries collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.SketchedSymbolDefinitionLibraries\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchedSymbolDefinitions",
         "member_name": "SketchedSymbolDefinitionLibraries",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "SketchedSymbolDefinitions::AddFromLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddFromLibrary on SketchedSymbolDefinitions. Returns SketchedSymbolDefinition. Parameters: [MarshalAs(UnmanagedType.Struct), object SketchedSymbolDefinitionLibrary, [MarshalAs(UnmanagedType.BStr), string SketchedSymbolDefinitionName, [MarshalAs(UnmanagedType.Struct), In, object ReplaceExisting. Imports a new sketched symbol definition from library.",
+      "text_for_embedding": "METHOD: SketchedSymbolDefinitions.AddFromLibrary(object SketchedSymbolDefinitionLibrary, string SketchedSymbolDefinitionName, object ReplaceExisting): SketchedSymbolDefinition\nDescription: Method AddFromLibrary on SketchedSymbolDefinitions. Returns SketchedSymbolDefinition. Parameters: object SketchedSymbolDefinitionLibrary, string SketchedSymbolDefinitionName, object ReplaceExisting. Imports a new sketched symbol definition from library.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.AddFromLibrary\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchedSymbolDefinitions",
         "member_name": "AddFromLibrary",
@@ -150,7 +140,7 @@
         "return_type": "SketchedSymbolDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchedSymbolDefinitions.AddFromLibrary([MarshalAs(UnmanagedType.Struct), object SketchedSymbolDefinitionLibrary, [MarshalAs(UnmanagedType.BStr), string SketchedSymbolDefinitionName, [MarshalAs(UnmanagedType.Struct), In, object ReplaceExisting): SketchedSymbolDefinition",
+        "signature": "SketchedSymbolDefinitions.AddFromLibrary(object SketchedSymbolDefinitionLibrary, string SketchedSymbolDefinitionName, object ReplaceExisting): SketchedSymbolDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.AddFromLibrary",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.AddFromLibrary",
         "access_chain_part": "",
@@ -159,13 +149,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "SketchedSymbolDefinitions::SaveAllToLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveAllToLibrary on SketchedSymbolDefinitions. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object TargetSketchedSymbolDefinitionLibrary, [MarshalAs(UnmanagedType.Struct), In, object RetainResourceFolderStructure, [MarshalAs(UnmanagedType.Struct), In, object DestinationFolder, [MarshalAs(UnmanagedType.Struct), In, object ReplaceExisting. Saves all the sketched symbol definitions in current document to the specified library.",
+      "text_for_embedding": "METHOD: SketchedSymbolDefinitions.SaveAllToLibrary(object TargetSketchedSymbolDefinitionLibrary, object RetainResourceFolderStructure, object DestinationFolder, object ReplaceExisting): void\nDescription: Method SaveAllToLibrary on SketchedSymbolDefinitions. Returns void. Parameters: object TargetSketchedSymbolDefinitionLibrary, object RetainResourceFolderStructure, object DestinationFolder, object ReplaceExisting. Saves all the sketched symbol definitions in current document to the specified library.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.SaveAllToLibrary\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchedSymbolDefinitions",
         "member_name": "SaveAllToLibrary",
@@ -173,7 +163,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchedSymbolDefinitions.SaveAllToLibrary([MarshalAs(UnmanagedType.Struct), object TargetSketchedSymbolDefinitionLibrary, [MarshalAs(UnmanagedType.Struct), In, object RetainResourceFolderStructure, [MarshalAs(UnmanagedType.Struct), In, object DestinationFolder, [MarshalAs(UnmanagedType.Struct), In, object ReplaceExisting): void",
+        "signature": "SketchedSymbolDefinitions.SaveAllToLibrary(object TargetSketchedSymbolDefinitionLibrary, object RetainResourceFolderStructure, object DestinationFolder, object ReplaceExisting): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.SaveAllToLibrary",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > SketchedSymbolDefinitions->SketchedSymbolDefinitions.SaveAllToLibrary",
         "access_chain_part": "",
@@ -182,7 +172,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "11"
+        "param_count": "4"
       }
     }
   ]

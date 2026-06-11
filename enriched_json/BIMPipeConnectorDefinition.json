@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BIMPipeConnectorDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BIMPipeConnectorDefinition. BIMPipeConnectorDefinition object. Properties: Parent, ConnectorShape, Direction, Geometry, Origin, AllowSlopeAdjustment, ConnectionType, Description, Diameter, DiameterOverride, FlowConfiguration, FlowDirection, FlowValue, LossMethod, LossValue, NominalDiameter, SystemType, ExposeFlowValueAsParameter, FlowValueParameter, ExposeLossValueAsParameter, LossValueParameter, ExposeAllowSlopeAdjustmentAsParameter, AllowSlopeAdjustmentParameter, ExposeDescriptionAsParameter, DescriptionParameter. Methods: ReverseDirection, SetShape. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.",
-      "metadata": {
-        "type_name": "BIMPipeConnectorDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BIMPipeConnectorDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on BIMPipeConnectorDefinition. Returns BIMConnector. Read-only.  Property that returns the parent BIMConnector that this definition is associated with.&amp;nbsp;If the definition was created using one of the Create methods this property will return Nothing since the definition isn’t associated with a connector yet.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.Parent: BIMConnector [get]\nDescription: Property Parent on BIMPipeConnectorDefinition. Returns BIMConnector. Read-only.  Property that returns the parent BIMConnector that this definition is associated with.&amp;nbsp;If the definition was created using one of the Create methods this property will return Nothing since the definition isn’t associated with a connector yet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::ConnectorShape",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConnectorShape on BIMPipeConnectorDefinition. Returns BIMConnectorShapeEnum. Read-only.  Read-only property that specifies the shape of the connector.&amp;nbsp;To change the shape, use the SetShape method.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.ConnectorShape: BIMConnectorShapeEnum [get]\nDescription: Property ConnectorShape on BIMPipeConnectorDefinition. Returns BIMConnectorShapeEnum. Read-only.  Read-only property that specifies the shape of the connector.&amp;nbsp;To change the shape, use the SetShape method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.ConnectorShape\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "ConnectorShape",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::Direction",
       "chunk_type": "member",
-      "text_for_embedding": "Property Direction on BIMPipeConnectorDefinition. Returns UnitVector. Read-only.  Read-only property that indicates the direction of the connection.&amp;nbsp;This property will return Nothing in the case where a valid set of referenced geometries have not yet been defined.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.Direction: UnitVector [get]\nDescription: Property Direction on BIMPipeConnectorDefinition. Returns UnitVector. Read-only.  Read-only property that indicates the direction of the connection.&amp;nbsp;This property will return Nothing in the case where a valid set of referenced geometries have not yet been defined.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.Direction\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "Direction",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::Geometry",
       "chunk_type": "member",
-      "text_for_embedding": "Property Geometry on BIMPipeConnectorDefinition. Returns ObjectCollection. Read-only.  Read-only property that gets the geometry that defines the shape of the connection.&amp;nbsp;The returned collection is independent of the connector and any changes made to the contents of the collection will not affect the connector.&amp;nbsp;To change the geometry or the shape of the connector use the SetShape method.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.Geometry: ObjectCollection [get]\nDescription: Property Geometry on BIMPipeConnectorDefinition. Returns ObjectCollection. Read-only.  Read-only property that gets the geometry that defines the shape of the connection.&amp;nbsp;The returned collection is independent of the connector and any changes made to the contents of the collection will not affect the connector.&amp;nbsp;To change the geometry or the shape of the connector use the SetShape method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.Geometry\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "Geometry",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::ReverseDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Method ReverseDirection on BIMPipeConnectorDefinition. Returns void. Parameters: no parameters. Method that will reverse the direction of the connection.",
+      "text_for_embedding": "METHOD: BIMPipeConnectorDefinition.ReverseDirection(): void\nDescription: Method ReverseDirection on BIMPipeConnectorDefinition. Returns void. Parameters: no parameters. Method that will reverse the direction of the connection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.ReverseDirection\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "ReverseDirection",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::SetShape",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetShape on BIMPipeConnectorDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape. Method that used to set the shape of the connector.",
+      "text_for_embedding": "METHOD: BIMPipeConnectorDefinition.SetShape(ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape): void\nDescription: Method SetShape on BIMPipeConnectorDefinition. Returns void. Parameters: ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape. Method that used to set the shape of the connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.SetShape\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "SetShape",
@@ -151,7 +141,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BIMPipeConnectorDefinition.SetShape([MarshalAs(UnmanagedType.Interface), ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape): void",
+        "signature": "BIMPipeConnectorDefinition.SetShape(ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.SetShape",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.SetShape",
@@ -160,13 +150,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "BIMPipeConnectorDefinition::Origin",
       "chunk_type": "member",
-      "text_for_embedding": "Property Origin on BIMPipeConnectorDefinition. Returns Point. Read-only.  Read-only property that returns the origin of the connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.Origin: Point [get]\nDescription: Property Origin on BIMPipeConnectorDefinition. Returns Point. Read-only.  Read-only property that returns the origin of the connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.Origin\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "Origin",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::AllowSlopeAdjustment",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllowSlopeAdjustment on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether or not slope adjustment is allowed for this connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.AllowSlopeAdjustment: bool [get/set]\nDescription: Property AllowSlopeAdjustment on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether or not slope adjustment is allowed for this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.AllowSlopeAdjustment\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "AllowSlopeAdjustment",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::ConnectionType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConnectionType on BIMPipeConnectorDefinition. Returns BIMPipeConnectionTypeEnum. Read-write.  Read-write property that gets and sets the connection type for this connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.ConnectionType: BIMPipeConnectionTypeEnum [get/set]\nDescription: Property ConnectionType on BIMPipeConnectorDefinition. Returns BIMPipeConnectionTypeEnum. Read-write.  Read-write property that gets and sets the connection type for this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.ConnectionType\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "ConnectionType",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::Description",
       "chunk_type": "member",
-      "text_for_embedding": "Property Description on BIMPipeConnectorDefinition. Returns string. Read-write.  Read-write property that gets and sets the description of this connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.Description: string [get/set]\nDescription: Property Description on BIMPipeConnectorDefinition. Returns string. Read-write.  Read-write property that gets and sets the description of this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.Description\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "Description",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::Diameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property Diameter on BIMPipeConnectorDefinition. Returns object. Read-only.  Read-only property that provides access to the connector diameter. When the BIMPipeConnectorDefinition object has been created using the CreateBIMPipeConnectorDefinition method, this property returns a Double indicating the diameter, (in centimeters), of the connector as defined by the input geometry. After the definition object has been used to create a connector, this property returns a parameter that defines the diameter of the connector. To change the diameter of an existing connector you can either edit the geometry that’s controlling the diameter or set the override diameter using the DiameterOverride property.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.Diameter: object [get]\nDescription: Property Diameter on BIMPipeConnectorDefinition. Returns object. Read-only.  Read-only property that provides access to the connector diameter. When the BIMPipeConnectorDefinition object has been created using the CreateBIMPipeConnectorDefinition method, this property returns a Double indicating the diameter, (in centimeters), of the connector as defined by the input geometry. After the definition object has been used to create a connector, this property returns a parameter that defines the diameter of the connector. To change the diameter of an existing connector you can either edit the geometry that’s controlling the diameter or set the override diameter using the DiameterOverride property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.Diameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "Diameter",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::DiameterOverride",
       "chunk_type": "member",
-      "text_for_embedding": "Property DiameterOverride on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the diameter override for this connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.DiameterOverride: object [get/set]\nDescription: Property DiameterOverride on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the diameter override for this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.DiameterOverride\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "DiameterOverride",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::FlowConfiguration",
       "chunk_type": "member",
-      "text_for_embedding": "Property FlowConfiguration on BIMPipeConnectorDefinition. Returns BIMPipeFlowConfigurationEnum. Read-write.  Read-write property that gets and sets the flow configuration used for this connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.FlowConfiguration: BIMPipeFlowConfigurationEnum [get/set]\nDescription: Property FlowConfiguration on BIMPipeConnectorDefinition. Returns BIMPipeFlowConfigurationEnum. Read-write.  Read-write property that gets and sets the flow configuration used for this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.FlowConfiguration\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "FlowConfiguration",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::FlowDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Property FlowDirection on BIMPipeConnectorDefinition. Returns BIMFlowDirectionEnum. Read-write.  Read-write property that gets and sets the flow direction for this pipe connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.FlowDirection: BIMFlowDirectionEnum [get/set]\nDescription: Property FlowDirection on BIMPipeConnectorDefinition. Returns BIMFlowDirectionEnum. Read-write.  Read-write property that gets and sets the flow direction for this pipe connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.FlowDirection\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "FlowDirection",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::FlowValue",
       "chunk_type": "member",
-      "text_for_embedding": "Property FlowValue on BIMPipeConnectorDefinition. Returns double. Read-write.  Read-write property that gets and sets the value for the flow.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.FlowValue: double [get/set]\nDescription: Property FlowValue on BIMPipeConnectorDefinition. Returns double. Read-write.  Read-write property that gets and sets the value for the flow.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.FlowValue\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "FlowValue",
@@ -373,7 +363,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::LossMethod",
       "chunk_type": "member",
-      "text_for_embedding": "Property LossMethod on BIMPipeConnectorDefinition. Returns BIMPipeLossMethodEnum. Read-write.  Read-write property that gets and sets the loss method used for this connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.LossMethod: BIMPipeLossMethodEnum [get/set]\nDescription: Property LossMethod on BIMPipeConnectorDefinition. Returns BIMPipeLossMethodEnum. Read-write.  Read-write property that gets and sets the loss method used for this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.LossMethod\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "LossMethod",
@@ -396,7 +386,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::LossValue",
       "chunk_type": "member",
-      "text_for_embedding": "Property LossValue on BIMPipeConnectorDefinition. Returns double. Read-write.  Read-write property that gets and sets the value for the loss method.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.LossValue: double [get/set]\nDescription: Property LossValue on BIMPipeConnectorDefinition. Returns double. Read-write.  Read-write property that gets and sets the value for the loss method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.LossValue\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "LossValue",
@@ -419,7 +409,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::NominalDiameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property NominalDiameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that provides access to the nominal diameter of the pipe connection.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.NominalDiameter: object [get/set]\nDescription: Property NominalDiameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that provides access to the nominal diameter of the pipe connection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.NominalDiameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "NominalDiameter",
@@ -442,7 +432,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::SystemType",
       "chunk_type": "member",
-      "text_for_embedding": "Property SystemType on BIMPipeConnectorDefinition. Returns BIMPipeSystemTypeEnum. Read-write.  Read-write property that specifies the system type for this connector.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.SystemType: BIMPipeSystemTypeEnum [get/set]\nDescription: Property SystemType on BIMPipeConnectorDefinition. Returns BIMPipeSystemTypeEnum. Read-write.  Read-write property that specifies the system type for this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.SystemType\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "SystemType",
@@ -465,7 +455,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::ExposeFlowValueAsParameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExposeFlowValueAsParameter on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets if expose the flow value as parameter.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.ExposeFlowValueAsParameter: bool [get/set]\nDescription: Property ExposeFlowValueAsParameter on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets if expose the flow value as parameter.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.ExposeFlowValueAsParameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "ExposeFlowValueAsParameter",
@@ -488,7 +478,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::FlowValueParameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property FlowValueParameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the flow value with expression or parameter.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.FlowValueParameter: object [get/set]\nDescription: Property FlowValueParameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the flow value with expression or parameter.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.FlowValueParameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "FlowValueParameter",
@@ -511,7 +501,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::ExposeLossValueAsParameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExposeLossValueAsParameter on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets if expose the loss value as parameter.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.ExposeLossValueAsParameter: bool [get/set]\nDescription: Property ExposeLossValueAsParameter on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets if expose the loss value as parameter.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.ExposeLossValueAsParameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "ExposeLossValueAsParameter",
@@ -534,7 +524,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::LossValueParameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property LossValueParameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the loss value with expression or parameter.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.LossValueParameter: object [get/set]\nDescription: Property LossValueParameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the loss value with expression or parameter.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.LossValueParameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "LossValueParameter",
@@ -557,7 +547,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::ExposeAllowSlopeAdjustmentAsParameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExposeAllowSlopeAdjustmentAsParameter on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets if expose the AllowSlopeAdjustment as parameter.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.ExposeAllowSlopeAdjustmentAsParameter: bool [get/set]\nDescription: Property ExposeAllowSlopeAdjustmentAsParameter on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets if expose the AllowSlopeAdjustment as parameter.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.ExposeAllowSlopeAdjustmentAsParameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "ExposeAllowSlopeAdjustmentAsParameter",
@@ -580,7 +570,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::AllowSlopeAdjustmentParameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllowSlopeAdjustmentParameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the AllowSlopeAdjustment with expression or parameter.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.AllowSlopeAdjustmentParameter: object [get/set]\nDescription: Property AllowSlopeAdjustmentParameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the AllowSlopeAdjustment with expression or parameter.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.AllowSlopeAdjustmentParameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "AllowSlopeAdjustmentParameter",
@@ -603,7 +593,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::ExposeDescriptionAsParameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExposeDescriptionAsParameter on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets if expose the description as parameter.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.ExposeDescriptionAsParameter: bool [get/set]\nDescription: Property ExposeDescriptionAsParameter on BIMPipeConnectorDefinition. Returns bool. Read-write.  Read-write property that gets and sets if expose the description as parameter.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.ExposeDescriptionAsParameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "ExposeDescriptionAsParameter",
@@ -626,7 +616,7 @@
     {
       "chunk_id": "BIMPipeConnectorDefinition::DescriptionParameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property DescriptionParameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the description with expression or parameter.",
+      "text_for_embedding": "PROPERTY: BIMPipeConnectorDefinition.DescriptionParameter: object [get/set]\nDescription: Property DescriptionParameter on BIMPipeConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the description with expression or parameter.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreatePipeConnectorDefinition->BIMPipeConnectorDefinition.DescriptionParameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMPipeConnectorDefinition",
         "member_name": "DescriptionParameter",

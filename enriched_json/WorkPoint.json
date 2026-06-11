@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "WorkPoint::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface WorkPoint. Represents a work point. See here for an overview. Properties: Adaptive, Parent, Construction, Definition, DefinitionType, Dependents, DrivenBy, Grounded, Name, Point, Visible, HealthStatus, AttributeSets, ReferencedEntity, HasReferenceComponent, ReferenceComponent, IsPatternElement, Shared, Consumed, ConsumeInputs, IsOwnedByFeature, OwnedBy, IsParentSketch, ParentSketch, IsCoordinateSystemElement, Exported. Methods: Delete, SetByThreePlanes, SetByTwoLines, SetByCurveAndEntity, SetByPoint, SetByMidPoint, SetFixed, SetByTorusCenterPoint, SetBySphereCenterPoint, GetReferenceKey, SetEndOfPart, SetAtCentroid. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.",
-      "metadata": {
-        "type_name": "WorkPoint",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "WorkPoint::Adaptive",
       "chunk_type": "member",
-      "text_for_embedding": "Property Adaptive on WorkPoint. Returns bool. Read-write.  Specifies whether the work point is adaptive.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Adaptive: bool [get/set]\nDescription: Property Adaptive on WorkPoint. Returns bool. Read-write.  Specifies whether the work point is adaptive.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Adaptive\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Adaptive",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "WorkPoint::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on WorkPoint. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Parent: ComponentDefinition [get]\nDescription: Property Parent on WorkPoint. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Parent",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "WorkPoint::Construction",
       "chunk_type": "member",
-      "text_for_embedding": "Property Construction on WorkPoint. Returns bool. Read-only.  Boolean property that returns whether the work point is a construction work point or not. A construction work point is hidden from the user and is not displayed graphically or listed in the browser. Some properties and methods of the WorkPoint object will behave differently for a construction work point. These are Adaptive, Name, and Visible.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Construction: bool [get]\nDescription: Property Construction on WorkPoint. Returns bool. Read-only.  Boolean property that returns whether the work point is a construction work point or not. A construction work point is hidden from the user and is not displayed graphically or listed in the browser. Some properties and methods of the WorkPoint object will behave differently for a construction work point. These are Adaptive, Name, and Visible.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Construction\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Construction",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "WorkPoint::Definition",
       "chunk_type": "member",
-      "text_for_embedding": "Property Definition on WorkPoint. Returns object. Read-only.  Property that returns one of the work point definition objects. Which definition object returned will depend on how the work point is defined. The DefinitionType property can be used to determine the type of definition the Definition property will return.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Definition: object [get]\nDescription: Property Definition on WorkPoint. Returns object. Read-only.  Property that returns one of the work point definition objects. Which definition object returned will depend on how the work point is defined. The DefinitionType property can be used to determine the type of definition the Definition property will return.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Definition\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Definition",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "WorkPoint::DefinitionType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DefinitionType on WorkPoint. Returns WorkPointDefinitionEnum. Read-only.  Property that returns the type of definition that is used to define the work axis. This can be kThreePlanesWorkPoint, kTwoLinesWorkPoint, kCurveAndEntityWorkPoint, kPointWorkPoint, kMidPointWorkPoint, kNonLinearEdgeWorkPoint, kCentroidWorkPoint, kFixedWorkPoint, kTorusCenterPointWorkPoint and kAssemblyWorkPoint.",
+      "text_for_embedding": "PROPERTY: WorkPoint.DefinitionType: WorkPointDefinitionEnum [get]\nDescription: Property DefinitionType on WorkPoint. Returns WorkPointDefinitionEnum. Read-only.  Property that returns the type of definition that is used to define the work axis. This can be kThreePlanesWorkPoint, kTwoLinesWorkPoint, kCurveAndEntityWorkPoint, kPointWorkPoint, kMidPointWorkPoint, kNonLinearEdgeWorkPoint, kCentroidWorkPoint, kFixedWorkPoint, kTorusCenterPointWorkPoint and kAssemblyWorkPoint.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.DefinitionType\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "DefinitionType",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "WorkPoint::Dependents",
       "chunk_type": "member",
-      "text_for_embedding": "Property Dependents on WorkPoint. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that have a direct dependency on the work point.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Dependents: ObjectCollection [get]\nDescription: Property Dependents on WorkPoint. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that have a direct dependency on the work point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Dependents\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Dependents",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "WorkPoint::DrivenBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property DrivenBy on WorkPoint. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that the work point is dependent on.",
+      "text_for_embedding": "PROPERTY: WorkPoint.DrivenBy: ObjectCollection [get]\nDescription: Property DrivenBy on WorkPoint. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that the work point is dependent on.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.DrivenBy\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "DrivenBy",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "WorkPoint::Grounded",
       "chunk_type": "member",
-      "text_for_embedding": "Property Grounded on WorkPoint. Returns bool. Read-write.  Gets/Sets the Boolean flag that specifies whether this work point is grounded or not.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Grounded: bool [get/set]\nDescription: Property Grounded on WorkPoint. Returns bool. Read-write.  Gets/Sets the Boolean flag that specifies whether this work point is grounded or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Grounded\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Grounded",
@@ -211,7 +201,7 @@
     {
       "chunk_id": "WorkPoint::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on WorkPoint. Returns string. Read-write.  Specifies the name of the work point.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Name: string [get/set]\nDescription: Property Name on WorkPoint. Returns string. Read-write.  Specifies the name of the work point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Name\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Name",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "WorkPoint::Point",
       "chunk_type": "member",
-      "text_for_embedding": "Property Point on WorkPoint. Returns Point. Read-only.  Property that returns a Point geometry object. The Point object returned provides information about the position of the work point.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Point: Point [get]\nDescription: Property Point on WorkPoint. Returns Point. Read-only.  Property that returns a Point geometry object. The Point object returned provides information about the position of the work point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Point\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Point",
@@ -257,7 +247,7 @@
     {
       "chunk_id": "WorkPoint::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on WorkPoint. Returns bool. Read-write.  Specifies the visibility of the work point.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Visible: bool [get/set]\nDescription: Property Visible on WorkPoint. Returns bool. Read-write.  Specifies the visibility of the work point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Visible\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Visible",
@@ -280,7 +270,7 @@
     {
       "chunk_id": "WorkPoint::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on WorkPoint. Returns void. Parameters: bool RetainDependents. Method that deletes the work point. Optionally the dependent objects will be deleted. This method will fail in the case where this object was created as a result of a derived part. The HasReferenceComponent property can be used to determine when this is the case.",
+      "text_for_embedding": "METHOD: WorkPoint.Delete(bool RetainDependents): void\nDescription: Method Delete on WorkPoint. Returns void. Parameters: bool RetainDependents. Method that deletes the work point. Optionally the dependent objects will be deleted. This method will fail in the case where this object was created as a result of a derived part. The HasReferenceComponent property can be used to determine when this is the case.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Delete\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Delete",
@@ -303,7 +293,7 @@
     {
       "chunk_id": "WorkPoint::HealthStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Property HealthStatus on WorkPoint. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.",
+      "text_for_embedding": "PROPERTY: WorkPoint.HealthStatus: HealthStatusEnum [get]\nDescription: Property HealthStatus on WorkPoint. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.HealthStatus\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "HealthStatus",
@@ -326,7 +316,7 @@
     {
       "chunk_id": "WorkPoint::SetByThreePlanes",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByThreePlanes on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, [MarshalAs(UnmanagedType.IDispatch), object Plane3. Method that redefines the work point to be at the intersection of the three input planes.",
+      "text_for_embedding": "METHOD: WorkPoint.SetByThreePlanes(object Plane1, object Plane2, object Plane3): void\nDescription: Method SetByThreePlanes on WorkPoint. Returns void. Parameters: object Plane1, object Plane2, object Plane3. Method that redefines the work point to be at the intersection of the three input planes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByThreePlanes\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetByThreePlanes",
@@ -334,7 +324,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetByThreePlanes([MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, [MarshalAs(UnmanagedType.IDispatch), object Plane3): void",
+        "signature": "WorkPoint.SetByThreePlanes(object Plane1, object Plane2, object Plane3): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByThreePlanes",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByThreePlanes",
@@ -343,13 +333,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPoint::SetByTwoLines",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByTwoLines on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line1, [MarshalAs(UnmanagedType.IDispatch), object Line2. Method that redefines the work point to be at the intersection of the two input lines.",
+      "text_for_embedding": "METHOD: WorkPoint.SetByTwoLines(object Line1, object Line2): void\nDescription: Method SetByTwoLines on WorkPoint. Returns void. Parameters: object Line1, object Line2. Method that redefines the work point to be at the intersection of the two input lines.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByTwoLines\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetByTwoLines",
@@ -357,7 +347,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetByTwoLines([MarshalAs(UnmanagedType.IDispatch), object Line1, [MarshalAs(UnmanagedType.IDispatch), object Line2): void",
+        "signature": "WorkPoint.SetByTwoLines(object Line1, object Line2): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByTwoLines",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByTwoLines",
@@ -366,13 +356,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkPoint::SetByCurveAndEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByCurveAndEntity on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Curve, [MarshalAs(UnmanagedType.IDispatch), object Entity, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint. Method that redefines a work point to be at the intersection of the input curve and an entity.",
+      "text_for_embedding": "METHOD: WorkPoint.SetByCurveAndEntity(object Curve, object Entity, object ProximityPoint): void\nDescription: Method SetByCurveAndEntity on WorkPoint. Returns void. Parameters: object Curve, object Entity, object ProximityPoint. Method that redefines a work point to be at the intersection of the input curve and an entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByCurveAndEntity\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetByCurveAndEntity",
@@ -380,7 +370,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetByCurveAndEntity([MarshalAs(UnmanagedType.IDispatch), object Curve, [MarshalAs(UnmanagedType.IDispatch), object Entity, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint): void",
+        "signature": "WorkPoint.SetByCurveAndEntity(object Curve, object Entity, object ProximityPoint): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByCurveAndEntity",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByCurveAndEntity",
@@ -389,13 +379,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPoint::SetByPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByPoint on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Point. Method that redefines the work point to be at the input point.",
+      "text_for_embedding": "METHOD: WorkPoint.SetByPoint(object Point): void\nDescription: Method SetByPoint on WorkPoint. Returns void. Parameters: object Point. Method that redefines the work point to be at the input point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByPoint\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetByPoint",
@@ -403,7 +393,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetByPoint([MarshalAs(UnmanagedType.IDispatch), object Point): void",
+        "signature": "WorkPoint.SetByPoint(object Point): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByPoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByPoint",
@@ -412,13 +402,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "WorkPoint::SetByMidPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByMidPoint on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Edge Edge. Method that redefines the work point to be at the midpoint of the input edge.",
+      "text_for_embedding": "METHOD: WorkPoint.SetByMidPoint(Edge Edge): void\nDescription: Method SetByMidPoint on WorkPoint. Returns void. Parameters: Edge Edge. Method that redefines the work point to be at the midpoint of the input edge.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByMidPoint\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetByMidPoint",
@@ -426,7 +416,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetByMidPoint([MarshalAs(UnmanagedType.Interface), Edge Edge): void",
+        "signature": "WorkPoint.SetByMidPoint(Edge Edge): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByMidPoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByMidPoint",
@@ -435,13 +425,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "WorkPoint::SetFixed",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetFixed on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Point Point. Method that redefines the work point to be at the position specified by the input point.",
+      "text_for_embedding": "METHOD: WorkPoint.SetFixed(Point Point): void\nDescription: Method SetFixed on WorkPoint. Returns void. Parameters: Point Point. Method that redefines the work point to be at the position specified by the input point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetFixed\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetFixed",
@@ -449,7 +439,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetFixed([MarshalAs(UnmanagedType.Interface), Point Point): void",
+        "signature": "WorkPoint.SetFixed(Point Point): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetFixed",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetFixed",
@@ -458,13 +448,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "WorkPoint::SetByTorusCenterPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByTorusCenterPoint on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Face Face. Method that redefines the work point to be at the center of the torus specified by the input face.",
+      "text_for_embedding": "METHOD: WorkPoint.SetByTorusCenterPoint(Face Face): void\nDescription: Method SetByTorusCenterPoint on WorkPoint. Returns void. Parameters: Face Face. Method that redefines the work point to be at the center of the torus specified by the input face.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByTorusCenterPoint\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetByTorusCenterPoint",
@@ -472,7 +462,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetByTorusCenterPoint([MarshalAs(UnmanagedType.Interface), Face Face): void",
+        "signature": "WorkPoint.SetByTorusCenterPoint(Face Face): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByTorusCenterPoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetByTorusCenterPoint",
@@ -481,13 +471,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "WorkPoint::SetBySphereCenterPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetBySphereCenterPoint on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Face Face. Redefines the work point to be at the center of the Sphere specified by the input face.",
+      "text_for_embedding": "METHOD: WorkPoint.SetBySphereCenterPoint(Face Face): void\nDescription: Method SetBySphereCenterPoint on WorkPoint. Returns void. Parameters: Face Face. Redefines the work point to be at the center of the Sphere specified by the input face.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetBySphereCenterPoint\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetBySphereCenterPoint",
@@ -495,7 +485,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetBySphereCenterPoint([MarshalAs(UnmanagedType.Interface), Face Face): void",
+        "signature": "WorkPoint.SetBySphereCenterPoint(Face Face): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetBySphereCenterPoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetBySphereCenterPoint",
@@ -504,13 +494,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "WorkPoint::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on WorkPoint. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: WorkPoint.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on WorkPoint. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.AttributeSets\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "AttributeSets",
@@ -533,7 +523,7 @@
     {
       "chunk_id": "WorkPoint::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: WorkPoint.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on WorkPoint. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.GetReferenceKey\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "GetReferenceKey",
@@ -541,7 +531,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "WorkPoint.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.GetReferenceKey",
@@ -550,13 +540,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkPoint::ReferencedEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedEntity on WorkPoint. Returns WorkPoint. Read-only.  Property that returns the referenced WorkPoint in the case where this work point was created using a referenced component. An example of this is when a work point is selected as part of a derived part. The HasReferenceComponent property indicates if this work point is based on a referenced component or not. This property returns Nothing in the case where it is not based on a referenced component.",
+      "text_for_embedding": "PROPERTY: WorkPoint.ReferencedEntity: WorkPoint [get]\nDescription: Property ReferencedEntity on WorkPoint. Returns WorkPoint. Read-only.  Property that returns the referenced WorkPoint in the case where this work point was created using a referenced component. An example of this is when a work point is selected as part of a derived part. The HasReferenceComponent property indicates if this work point is based on a referenced component or not. This property returns Nothing in the case where it is not based on a referenced component.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.ReferencedEntity\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "ReferencedEntity",
@@ -579,7 +569,7 @@
     {
       "chunk_id": "WorkPoint::HasReferenceComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasReferenceComponent on WorkPoint. Returns bool. Read-only.  Property that specifies if the object was created as the result of a derived part.",
+      "text_for_embedding": "PROPERTY: WorkPoint.HasReferenceComponent: bool [get]\nDescription: Property HasReferenceComponent on WorkPoint. Returns bool. Read-only.  Property that specifies if the object was created as the result of a derived part.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.HasReferenceComponent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "HasReferenceComponent",
@@ -602,7 +592,7 @@
     {
       "chunk_id": "WorkPoint::ReferenceComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferenceComponent on WorkPoint. Returns ReferenceComponent. Read-only.  Property that returns the ReferenceComponent that resulted in the creation of this feature.",
+      "text_for_embedding": "PROPERTY: WorkPoint.ReferenceComponent: ReferenceComponent [get]\nDescription: Property ReferenceComponent on WorkPoint. Returns ReferenceComponent. Read-only.  Property that returns the ReferenceComponent that resulted in the creation of this feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.ReferenceComponent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "ReferenceComponent",
@@ -625,7 +615,7 @@
     {
       "chunk_id": "WorkPoint::SetEndOfPart",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetEndOfPart on WorkPoint. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature.",
+      "text_for_embedding": "METHOD: WorkPoint.SetEndOfPart(bool Before): void\nDescription: Method SetEndOfPart on WorkPoint. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetEndOfPart\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetEndOfPart",
@@ -648,7 +638,7 @@
     {
       "chunk_id": "WorkPoint::IsPatternElement",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsPatternElement on WorkPoint. Returns bool. Read-only.  Property that gets whether the work point was created by a pattern. If so, edits and delete are not allowed.",
+      "text_for_embedding": "PROPERTY: WorkPoint.IsPatternElement: bool [get]\nDescription: Property IsPatternElement on WorkPoint. Returns bool. Read-only.  Property that gets whether the work point was created by a pattern. If so, edits and delete are not allowed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.IsPatternElement\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "IsPatternElement",
@@ -671,7 +661,7 @@
     {
       "chunk_id": "WorkPoint::Shared",
       "chunk_type": "member",
-      "text_for_embedding": "Property Shared on WorkPoint. Returns bool. Read-write.  Gets and sets whether the work point is shared or not.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Shared: bool [get/set]\nDescription: Property Shared on WorkPoint. Returns bool. Read-write.  Gets and sets whether the work point is shared or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Shared\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Shared",
@@ -694,7 +684,7 @@
     {
       "chunk_id": "WorkPoint::Consumed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Consumed on WorkPoint. Returns bool. Read-only.  Gets whether the WorkPoint is consumed or not.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Consumed: bool [get]\nDescription: Property Consumed on WorkPoint. Returns bool. Read-only.  Gets whether the WorkPoint is consumed or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Consumed\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Consumed",
@@ -717,7 +707,7 @@
     {
       "chunk_id": "WorkPoint::ConsumeInputs",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConsumeInputs on WorkPoint. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.",
+      "text_for_embedding": "PROPERTY: WorkPoint.ConsumeInputs: bool [get/set]\nDescription: Property ConsumeInputs on WorkPoint. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.ConsumeInputs\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "ConsumeInputs",
@@ -740,7 +730,7 @@
     {
       "chunk_id": "WorkPoint::IsOwnedByFeature",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsOwnedByFeature on WorkPoint. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.",
+      "text_for_embedding": "PROPERTY: WorkPoint.IsOwnedByFeature: bool [get]\nDescription: Property IsOwnedByFeature on WorkPoint. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.IsOwnedByFeature\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "IsOwnedByFeature",
@@ -763,7 +753,7 @@
     {
       "chunk_id": "WorkPoint::OwnedBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property OwnedBy on WorkPoint. Returns PartFeature. Read-only.  Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False.",
+      "text_for_embedding": "PROPERTY: WorkPoint.OwnedBy: PartFeature [get]\nDescription: Property OwnedBy on WorkPoint. Returns PartFeature. Read-only.  Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.OwnedBy\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "OwnedBy",
@@ -786,7 +776,7 @@
     {
       "chunk_id": "WorkPoint::IsParentSketch",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsParentSketch on WorkPoint. Returns bool. Read-only.  Property that indicates whether the work point belongs to a 3d sketch.",
+      "text_for_embedding": "PROPERTY: WorkPoint.IsParentSketch: bool [get]\nDescription: Property IsParentSketch on WorkPoint. Returns bool. Read-only.  Property that indicates whether the work point belongs to a 3d sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.IsParentSketch\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "IsParentSketch",
@@ -809,7 +799,7 @@
     {
       "chunk_id": "WorkPoint::ParentSketch",
       "chunk_type": "member",
-      "text_for_embedding": "Property ParentSketch on WorkPoint. Returns Sketch3D. Read-only.  Property that returns the parent ComponentDefinition object.",
+      "text_for_embedding": "PROPERTY: WorkPoint.ParentSketch: Sketch3D [get]\nDescription: Property ParentSketch on WorkPoint. Returns Sketch3D. Read-only.  Property that returns the parent ComponentDefinition object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.ParentSketch\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "ParentSketch",
@@ -832,7 +822,7 @@
     {
       "chunk_id": "WorkPoint::SetAtCentroid",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetAtCentroid on WorkPoint. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Entities. Method that redefines a work point to be located at the centroid of the input entities.",
+      "text_for_embedding": "METHOD: WorkPoint.SetAtCentroid(object Entities): void\nDescription: Method SetAtCentroid on WorkPoint. Returns void. Parameters: object Entities. Method that redefines a work point to be located at the centroid of the input entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetAtCentroid\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "SetAtCentroid",
@@ -840,7 +830,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPoint.SetAtCentroid([MarshalAs(UnmanagedType.IDispatch), object Entities): void",
+        "signature": "WorkPoint.SetAtCentroid(object Entities): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetAtCentroid",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.SetAtCentroid",
@@ -849,13 +839,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "WorkPoint::IsCoordinateSystemElement",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsCoordinateSystemElement on WorkPoint. Returns bool. Read-only.  Property that returns whether the work point belongs to a coordinate system. If so, edits and delete are not allowed.",
+      "text_for_embedding": "PROPERTY: WorkPoint.IsCoordinateSystemElement: bool [get]\nDescription: Property IsCoordinateSystemElement on WorkPoint. Returns bool. Read-only.  Property that returns whether the work point belongs to a coordinate system. If so, edits and delete are not allowed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.IsCoordinateSystemElement\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "IsCoordinateSystemElement",
@@ -878,7 +868,7 @@
     {
       "chunk_id": "WorkPoint::Exported",
       "chunk_type": "member",
-      "text_for_embedding": "Property Exported on WorkPoint. Returns bool. Read-write.  Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived.",
+      "text_for_embedding": "PROPERTY: WorkPoint.Exported: bool [get/set]\nDescription: Property Exported on WorkPoint. Returns bool. Read-write.  Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPoints->WorkPoints > [index]->WorkPoint.Exported\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPoint",
         "member_name": "Exported",

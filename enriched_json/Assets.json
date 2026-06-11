@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Assets::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Assets. The Assets collection object provides access to assets within a library and supports the creation of new assets. Depending on where the Assets object was obtained from it will provide access to different types of assets. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add. Collection of Asset (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > Assets->Assets.",
-      "metadata": {
-        "type_name": "Assets",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Assets::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on Assets. Returns int. Read-only.  Gets the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: Assets.Count: int [get]\nDescription: Property Count on Assets. Returns int. Read-only.  Gets the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > Assets->Assets.Count\nDocument Types: part",
       "metadata": {
         "type_name": "Assets",
         "member_name": "Count",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "Assets::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on Assets. Returns Asset by index.",
+      "text_for_embedding": "PROPERTY: Assets.Item: Asset [get]\nDescription: Item indexer on Assets. Returns Asset by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > Assets->Assets[index]\nDocument Types: part",
       "metadata": {
         "type_name": "Assets",
         "member_name": "Item",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "Assets::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on Assets. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: Assets.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on Assets. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > Assets->Assets.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "Assets",
         "member_name": "GetEnumerator",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "Assets::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on Assets. Returns Asset. Parameters: AssetTypeEnum AssetType, [MarshalAs(UnmanagedType.BStr), string LocalType, [MarshalAs(UnmanagedType.Struct), In, object Reserved, [MarshalAs(UnmanagedType.Struct), In, object DisplayName. Method that creates a new asset. The new created Asset object is returned. Currently only material and appearance assets can be created. When a material asset is created a physical asset is automatically created that is associated with it that you can edit.",
+      "text_for_embedding": "METHOD: Assets.Add(AssetTypeEnum AssetType, string LocalType, object Reserved, object DisplayName): Asset\nDescription: Method Add on Assets. Returns Asset. Parameters: AssetTypeEnum AssetType, string LocalType, object Reserved, object DisplayName. Method that creates a new asset. The new created Asset object is returned. Currently only material and appearance assets can be created. When a material asset is created a physical asset is automatically created that is associated with it that you can edit.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > Assets->Assets.Add\nDocument Types: part",
       "metadata": {
         "type_name": "Assets",
         "member_name": "Add",
@@ -104,7 +94,7 @@
         "return_type": "Asset",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Assets.Add(AssetTypeEnum AssetType, [MarshalAs(UnmanagedType.BStr), string LocalType, [MarshalAs(UnmanagedType.Struct), In, object Reserved, [MarshalAs(UnmanagedType.Struct), In, object DisplayName): Asset",
+        "signature": "Assets.Add(AssetTypeEnum AssetType, string LocalType, object Reserved, object DisplayName): Asset",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > Assets->Assets.Add",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > Assets->Assets.Add",
@@ -113,7 +103,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "4"
       }
     }
   ]

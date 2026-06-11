@@ -11,19 +11,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "CommandManager::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface CommandManager. The CommandManager object provides functionality that interacts with the various user interaction events. See here for an overview. Properties: Parent, _ActiveCommand, ActiveCommand, SelectionActive, UserInputEvents, CommandCategories, ControlDefinitions. Methods: get_CommandEnabled, StartCommand, StopActiveCommand, StopAllActiveCommands, StartExecutable, PeekPrivateEvent, PostPrivateEvent, ClearPrivateEvents, _PostPrivateEvent, CreateInteractionEvents, DoPreSelect, DoStopPreSelect, DoSelect, DoUnSelect, PromptMessage, Pick, CreateDragContext, CreateMiniToolbar, _PromptMessage. Access path: Application > CommandManager->CommandManager.",
-      "metadata": {
-        "type_name": "CommandManager",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "CommandManager::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on CommandManager. Returns Application. Read-only.  Property that returns the parent document of the object.",
+      "text_for_embedding": "PROPERTY: CommandManager.Parent: Application [get]\nDescription: Property Parent on CommandManager. Returns Application. Read-only.  Property that returns the parent document of the object.\nAccess Path: Application > CommandManager->CommandManager.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "Parent",
@@ -46,7 +36,7 @@
     {
       "chunk_id": "CommandManager::get_CommandEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_CommandEnabled on CommandManager. Returns bool. Parameters: CommandIDEnum BuiltInCommandId.",
+      "text_for_embedding": "METHOD: CommandManager.get_CommandEnabled(CommandIDEnum BuiltInCommandId): bool\nDescription: Method get_CommandEnabled on CommandManager. Returns bool. Parameters: CommandIDEnum BuiltInCommandId.\nAccess Path: Application > CommandManager->CommandManager.get_CommandEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "get_CommandEnabled",
@@ -69,7 +59,7 @@
     {
       "chunk_id": "CommandManager::StartCommand",
       "chunk_type": "member",
-      "text_for_embedding": "Method StartCommand on CommandManager. Returns void. Parameters: CommandIDEnum BuiltInCommandId.",
+      "text_for_embedding": "METHOD: CommandManager.StartCommand(CommandIDEnum BuiltInCommandId): void\nDescription: Method StartCommand on CommandManager. Returns void. Parameters: CommandIDEnum BuiltInCommandId.\nAccess Path: Application > CommandManager->CommandManager.StartCommand\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "StartCommand",
@@ -92,7 +82,7 @@
     {
       "chunk_id": "CommandManager::_ActiveCommand",
       "chunk_type": "member",
-      "text_for_embedding": "Property _ActiveCommand on CommandManager. Returns CommandIDEnum. Read-only. ",
+      "text_for_embedding": "PROPERTY: CommandManager._ActiveCommand: CommandIDEnum [get]\nDescription: Property _ActiveCommand on CommandManager. Returns CommandIDEnum. Read-only. \nAccess Path: Application > CommandManager->CommandManager._ActiveCommand\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "_ActiveCommand",
@@ -115,7 +105,7 @@
     {
       "chunk_id": "CommandManager::ActiveCommand",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveCommand on CommandManager. Returns string. Read-only.  Gets the active command (one that is currently running).",
+      "text_for_embedding": "PROPERTY: CommandManager.ActiveCommand: string [get]\nDescription: Property ActiveCommand on CommandManager. Returns string. Read-only.  Gets the active command (one that is currently running).\nAccess Path: Application > CommandManager->CommandManager.ActiveCommand\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "ActiveCommand",
@@ -138,7 +128,7 @@
     {
       "chunk_id": "CommandManager::StopActiveCommand",
       "chunk_type": "member",
-      "text_for_embedding": "Method StopActiveCommand on CommandManager. Returns void. Parameters: no parameters. Method that causes the currently running command to be terminated.",
+      "text_for_embedding": "METHOD: CommandManager.StopActiveCommand(): void\nDescription: Method StopActiveCommand on CommandManager. Returns void. Parameters: no parameters. Method that causes the currently running command to be terminated.\nAccess Path: Application > CommandManager->CommandManager.StopActiveCommand\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "StopActiveCommand",
@@ -161,7 +151,7 @@
     {
       "chunk_id": "CommandManager::StopAllActiveCommands",
       "chunk_type": "member",
-      "text_for_embedding": "Method StopAllActiveCommands on CommandManager. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: CommandManager.StopAllActiveCommands(): void\nDescription: Method StopAllActiveCommands on CommandManager. Returns void. Parameters: no parameters.\nAccess Path: Application > CommandManager->CommandManager.StopAllActiveCommands\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "StopAllActiveCommands",
@@ -184,7 +174,7 @@
     {
       "chunk_id": "CommandManager::StartExecutable",
       "chunk_type": "member",
-      "text_for_embedding": "Method StartExecutable on CommandManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string ExecutableName, [MarshalAs(UnmanagedType.BStr), string Parameters. Method that causes the specified executable to be run. Using the Parameters argument you can also pass arguments to the executable.",
+      "text_for_embedding": "METHOD: CommandManager.StartExecutable(string ExecutableName, string Parameters): void\nDescription: Method StartExecutable on CommandManager. Returns void. Parameters: string ExecutableName, string Parameters. Method that causes the specified executable to be run. Using the Parameters argument you can also pass arguments to the executable.\nAccess Path: Application > CommandManager->CommandManager.StartExecutable\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "StartExecutable",
@@ -192,7 +182,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager.StartExecutable([MarshalAs(UnmanagedType.BStr), string ExecutableName, [MarshalAs(UnmanagedType.BStr), string Parameters): void",
+        "signature": "CommandManager.StartExecutable(string ExecutableName, string Parameters): void",
         "access_chain": "Application > CommandManager->CommandManager.StartExecutable",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -201,13 +191,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "CommandManager::PeekPrivateEvent",
       "chunk_type": "member",
-      "text_for_embedding": "Method PeekPrivateEvent on CommandManager. Returns void. Parameters: PrivateEventTypeEnum DataType, object Data. Method that queries data contained by Autodesk Inventor's internal clipboard.",
+      "text_for_embedding": "METHOD: CommandManager.PeekPrivateEvent(PrivateEventTypeEnum DataType, object Data): void\nDescription: Method PeekPrivateEvent on CommandManager. Returns void. Parameters: PrivateEventTypeEnum DataType, object Data. Method that queries data contained by Autodesk Inventor's internal clipboard.\nAccess Path: Application > CommandManager->CommandManager.PeekPrivateEvent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "PeekPrivateEvent",
@@ -230,7 +220,7 @@
     {
       "chunk_id": "CommandManager::PostPrivateEvent",
       "chunk_type": "member",
-      "text_for_embedding": "Method PostPrivateEvent on CommandManager. Returns void. Parameters: PrivateEventTypeEnum DataType, [MarshalAs(UnmanagedType.Struct), object Data. Method that posts data onto Autodesk Inventor's internal clipboard. Certain commands that usually obtain information using a dialog, i.e. Open, Save, etc., look first to see if data is on the clipboard before displaying the dialog. If valid information is on the clipboard the command will use it instead of displaying the dialog and asking the user to specify the filename.",
+      "text_for_embedding": "METHOD: CommandManager.PostPrivateEvent(PrivateEventTypeEnum DataType, object Data): void\nDescription: Method PostPrivateEvent on CommandManager. Returns void. Parameters: PrivateEventTypeEnum DataType, object Data. Method that posts data onto Autodesk Inventor's internal clipboard. Certain commands that usually obtain information using a dialog, i.e. Open, Save, etc., look first to see if data is on the clipboard before displaying the dialog. If valid information is on the clipboard the command will use it instead of displaying the dialog and asking the user to specify the filename.\nAccess Path: Application > CommandManager->CommandManager.PostPrivateEvent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "PostPrivateEvent",
@@ -238,7 +228,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager.PostPrivateEvent(PrivateEventTypeEnum DataType, [MarshalAs(UnmanagedType.Struct), object Data): void",
+        "signature": "CommandManager.PostPrivateEvent(PrivateEventTypeEnum DataType, object Data): void",
         "access_chain": "Application > CommandManager->CommandManager.PostPrivateEvent",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -247,13 +237,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "CommandManager::ClearPrivateEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Method ClearPrivateEvents on CommandManager. Returns void. Parameters: no parameters. Clears the contents of Autodesk Inventor's internal clipboard.",
+      "text_for_embedding": "METHOD: CommandManager.ClearPrivateEvents(): void\nDescription: Method ClearPrivateEvents on CommandManager. Returns void. Parameters: no parameters. Clears the contents of Autodesk Inventor's internal clipboard.\nAccess Path: Application > CommandManager->CommandManager.ClearPrivateEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "ClearPrivateEvents",
@@ -276,7 +266,7 @@
     {
       "chunk_id": "CommandManager::_PostPrivateEvent",
       "chunk_type": "member",
-      "text_for_embedding": "Method _PostPrivateEvent on CommandManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Tag, [MarshalAs(UnmanagedType.Struct), object Data.",
+      "text_for_embedding": "METHOD: CommandManager._PostPrivateEvent(string Tag, object Data): void\nDescription: Method _PostPrivateEvent on CommandManager. Returns void. Parameters: string Tag, object Data.\nAccess Path: Application > CommandManager->CommandManager._PostPrivateEvent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "_PostPrivateEvent",
@@ -284,7 +274,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager._PostPrivateEvent([MarshalAs(UnmanagedType.BStr), string Tag, [MarshalAs(UnmanagedType.Struct), object Data): void",
+        "signature": "CommandManager._PostPrivateEvent(string Tag, object Data): void",
         "access_chain": "Application > CommandManager->CommandManager._PostPrivateEvent",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -293,13 +283,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "CommandManager::CreateInteractionEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateInteractionEvents on CommandManager. Returns InteractionEvents. Parameters: no parameters. Method that creates and returns a new InteractionEvents object. The InteractionEvents object is created for document that is currently active.",
+      "text_for_embedding": "METHOD: CommandManager.CreateInteractionEvents(): InteractionEvents\nDescription: Method CreateInteractionEvents on CommandManager. Returns InteractionEvents. Parameters: no parameters. Method that creates and returns a new InteractionEvents object. The InteractionEvents object is created for document that is currently active.\nAccess Path: Application > CommandManager->CommandManager.CreateInteractionEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "CreateInteractionEvents",
@@ -322,7 +312,7 @@
     {
       "chunk_id": "CommandManager::SelectionActive",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectionActive on CommandManager. Returns bool. Read-only.  Property that informs the client if Autodesk Inventor is currently in selection mode or not. This may be used, for example, by clients to test if calling the DoSelect (and related) methods will have any effect or not.",
+      "text_for_embedding": "PROPERTY: CommandManager.SelectionActive: bool [get]\nDescription: Property SelectionActive on CommandManager. Returns bool. Read-only.  Property that informs the client if Autodesk Inventor is currently in selection mode or not. This may be used, for example, by clients to test if calling the DoSelect (and related) methods will have any effect or not.\nAccess Path: Application > CommandManager->CommandManager.SelectionActive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "SelectionActive",
@@ -345,7 +335,7 @@
     {
       "chunk_id": "CommandManager::DoPreSelect",
       "chunk_type": "member",
-      "text_for_embedding": "Method DoPreSelect on CommandManager. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Entity. Method that causes Autodesk Inventor to go through the pre-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the pre-select notification just like a native pre-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects.",
+      "text_for_embedding": "METHOD: CommandManager.DoPreSelect(object Entity): void\nDescription: Method DoPreSelect on CommandManager. Returns void. Parameters: object Entity. Method that causes Autodesk Inventor to go through the pre-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the pre-select notification just like a native pre-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects.\nAccess Path: Application > CommandManager->CommandManager.DoPreSelect\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "DoPreSelect",
@@ -353,7 +343,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager.DoPreSelect([MarshalAs(UnmanagedType.IDispatch), object Entity): void",
+        "signature": "CommandManager.DoPreSelect(object Entity): void",
         "access_chain": "Application > CommandManager->CommandManager.DoPreSelect",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -362,13 +352,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "CommandManager::DoStopPreSelect",
       "chunk_type": "member",
-      "text_for_embedding": "Method DoStopPreSelect on CommandManager. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Entity. Method that causes Autodesk Inventor to go through the stop pre-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the stop pre-select notification just like a native stop pre-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects.",
+      "text_for_embedding": "METHOD: CommandManager.DoStopPreSelect(object Entity): void\nDescription: Method DoStopPreSelect on CommandManager. Returns void. Parameters: object Entity. Method that causes Autodesk Inventor to go through the stop pre-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the stop pre-select notification just like a native stop pre-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects.\nAccess Path: Application > CommandManager->CommandManager.DoStopPreSelect\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "DoStopPreSelect",
@@ -376,7 +366,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager.DoStopPreSelect([MarshalAs(UnmanagedType.IDispatch), object Entity): void",
+        "signature": "CommandManager.DoStopPreSelect(object Entity): void",
         "access_chain": "Application > CommandManager->CommandManager.DoStopPreSelect",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -385,13 +375,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "CommandManager::DoSelect",
       "chunk_type": "member",
-      "text_for_embedding": "Method DoSelect on CommandManager. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Entity. Method that causes Autodesk Inventor to go through the selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the select notification just like a native selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects.",
+      "text_for_embedding": "METHOD: CommandManager.DoSelect(object Entity): void\nDescription: Method DoSelect on CommandManager. Returns void. Parameters: object Entity. Method that causes Autodesk Inventor to go through the selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the select notification just like a native selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects.\nAccess Path: Application > CommandManager->CommandManager.DoSelect\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "DoSelect",
@@ -399,7 +389,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager.DoSelect([MarshalAs(UnmanagedType.IDispatch), object Entity): void",
+        "signature": "CommandManager.DoSelect(object Entity): void",
         "access_chain": "Application > CommandManager->CommandManager.DoSelect",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -408,13 +398,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "CommandManager::DoUnSelect",
       "chunk_type": "member",
-      "text_for_embedding": "Method DoUnSelect on CommandManager. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Entity. Method that causes Autodesk Inventor to go through the de-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the de-select notification just like a native de-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects.",
+      "text_for_embedding": "METHOD: CommandManager.DoUnSelect(object Entity): void\nDescription: Method DoUnSelect on CommandManager. Returns void. Parameters: object Entity. Method that causes Autodesk Inventor to go through the de-selection protocol, including firing of corresponding event out the active InteractionEvents object if one is active. If a native Autodesk Inventor command is active and is in a selection mode, it gets the de-select notification just like a native de-selection happened. This method is useful when you want to perform picking outside of the graphic window. For example if you have a browser that has icons that represent selectable objects you can cause the selection behavior to happen as the user navigates through your browser and selects objects.\nAccess Path: Application > CommandManager->CommandManager.DoUnSelect\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "DoUnSelect",
@@ -422,7 +412,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager.DoUnSelect([MarshalAs(UnmanagedType.IDispatch), object Entity): void",
+        "signature": "CommandManager.DoUnSelect(object Entity): void",
         "access_chain": "Application > CommandManager->CommandManager.DoUnSelect",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -431,13 +421,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "CommandManager::UserInputEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property UserInputEvents on CommandManager. Returns UserInputEvents. Read-only.  Property that returns the object that fires events on all user input (commands, keyboard, mouse, etc.).",
+      "text_for_embedding": "PROPERTY: CommandManager.UserInputEvents: UserInputEvents [get]\nDescription: Property UserInputEvents on CommandManager. Returns UserInputEvents. Read-only.  Property that returns the object that fires events on all user input (commands, keyboard, mouse, etc.).\nAccess Path: Application > CommandManager->CommandManager.UserInputEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "UserInputEvents",
@@ -460,7 +450,7 @@
     {
       "chunk_id": "CommandManager::CommandCategories",
       "chunk_type": "member",
-      "text_for_embedding": "Property CommandCategories on CommandManager. Returns CommandCategories. Read-only.  Property that returns the collection.",
+      "text_for_embedding": "PROPERTY: CommandManager.CommandCategories: CommandCategories [get]\nDescription: Property CommandCategories on CommandManager. Returns CommandCategories. Read-only.  Property that returns the collection.\nAccess Path: Application > CommandManager->CommandManager.CommandCategories\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "CommandCategories",
@@ -483,7 +473,7 @@
     {
       "chunk_id": "CommandManager::ControlDefinitions",
       "chunk_type": "member",
-      "text_for_embedding": "Property ControlDefinitions on CommandManager. Returns ControlDefinitions. Read-only.  Property that returns the ControlDefinitions collection.",
+      "text_for_embedding": "PROPERTY: CommandManager.ControlDefinitions: ControlDefinitions [get]\nDescription: Property ControlDefinitions on CommandManager. Returns ControlDefinitions. Read-only.  Property that returns the ControlDefinitions collection.\nAccess Path: Application > CommandManager->CommandManager.ControlDefinitions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "ControlDefinitions",
@@ -506,7 +496,7 @@
     {
       "chunk_id": "CommandManager::PromptMessage",
       "chunk_type": "member",
-      "text_for_embedding": "Method PromptMessage on CommandManager. Returns int. Parameters: [MarshalAs(UnmanagedType.BStr), string Prompt, int Buttons, [MarshalAs(UnmanagedType.Struct), In, object Title, [MarshalAs(UnmanagedType.Struct), In, object DefaultAnswer, [MarshalAs(UnmanagedType.Struct), In, object Restrictions, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings. This method allows the developer to put up prompt messages (unless the user has suppressed this prompt) much like the Visual Basic MsgBox functionality.",
+      "text_for_embedding": "METHOD: CommandManager.PromptMessage(string Prompt, int Buttons, object Title, object DefaultAnswer, object Restrictions, object PromptStrings): int\nDescription: Method PromptMessage on CommandManager. Returns int. Parameters: string Prompt, int Buttons, object Title, object DefaultAnswer, object Restrictions, object PromptStrings. This method allows the developer to put up prompt messages (unless the user has suppressed this prompt) much like the Visual Basic MsgBox functionality.\nAccess Path: Application > CommandManager->CommandManager.PromptMessage\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "PromptMessage",
@@ -514,7 +504,7 @@
         "return_type": "int",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager.PromptMessage([MarshalAs(UnmanagedType.BStr), string Prompt, int Buttons, [MarshalAs(UnmanagedType.Struct), In, object Title, [MarshalAs(UnmanagedType.Struct), In, object DefaultAnswer, [MarshalAs(UnmanagedType.Struct), In, object Restrictions, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings): int",
+        "signature": "CommandManager.PromptMessage(string Prompt, int Buttons, object Title, object DefaultAnswer, object Restrictions, object PromptStrings): int",
         "access_chain": "Application > CommandManager->CommandManager.PromptMessage",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -523,13 +513,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "15"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "CommandManager::Pick",
       "chunk_type": "member",
-      "text_for_embedding": "Method Pick on CommandManager. Returns object. Parameters: SelectionFilterEnum Filter, [MarshalAs(UnmanagedType.BStr), string PromptText. Method that allows the user to pick a single entity.",
+      "text_for_embedding": "METHOD: CommandManager.Pick(SelectionFilterEnum Filter, string PromptText): object\nDescription: Method Pick on CommandManager. Returns object. Parameters: SelectionFilterEnum Filter, string PromptText. Method that allows the user to pick a single entity.\nAccess Path: Application > CommandManager->CommandManager.Pick\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "Pick",
@@ -537,7 +527,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager.Pick(SelectionFilterEnum Filter, [MarshalAs(UnmanagedType.BStr), string PromptText): object",
+        "signature": "CommandManager.Pick(SelectionFilterEnum Filter, string PromptText): object",
         "access_chain": "Application > CommandManager->CommandManager.Pick",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -546,13 +536,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "CommandManager::CreateDragContext",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateDragContext on CommandManager. Returns DragContext. Parameters: no parameters. Method that creates a new DragContext object.",
+      "text_for_embedding": "METHOD: CommandManager.CreateDragContext(): DragContext\nDescription: Method CreateDragContext on CommandManager. Returns DragContext. Parameters: no parameters. Method that creates a new DragContext object.\nAccess Path: Application > CommandManager->CommandManager.CreateDragContext\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "CreateDragContext",
@@ -575,7 +565,7 @@
     {
       "chunk_id": "CommandManager::CreateMiniToolbar",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateMiniToolbar on CommandManager. Returns MiniToolbar. Parameters: no parameters. Method that creates a MiniToolbar object.",
+      "text_for_embedding": "METHOD: CommandManager.CreateMiniToolbar(): MiniToolbar\nDescription: Method CreateMiniToolbar on CommandManager. Returns MiniToolbar. Parameters: no parameters. Method that creates a MiniToolbar object.\nAccess Path: Application > CommandManager->CommandManager.CreateMiniToolbar\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "CreateMiniToolbar",
@@ -598,7 +588,7 @@
     {
       "chunk_id": "CommandManager::_PromptMessage",
       "chunk_type": "member",
-      "text_for_embedding": "Method _PromptMessage on CommandManager. Returns int. Parameters: [MarshalAs(UnmanagedType.BStr), string MessageID.",
+      "text_for_embedding": "METHOD: CommandManager._PromptMessage(string MessageID): int\nDescription: Method _PromptMessage on CommandManager. Returns int. Parameters: string MessageID.\nAccess Path: Application > CommandManager->CommandManager._PromptMessage\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandManager",
         "member_name": "_PromptMessage",
@@ -606,7 +596,7 @@
         "return_type": "int",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandManager._PromptMessage([MarshalAs(UnmanagedType.BStr), string MessageID): int",
+        "signature": "CommandManager._PromptMessage(string MessageID): int",
         "access_chain": "Application > CommandManager->CommandManager._PromptMessage",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -615,7 +605,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     }
   ]

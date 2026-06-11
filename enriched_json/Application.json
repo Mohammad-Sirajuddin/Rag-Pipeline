@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Application::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Application. Returns the top-level parent application object. When used the context of Inventor, an Application object is returned. When used in the context of Apprentice, an ApprenticeServer object is returned. Properties: Documents, SoftwareVersion, ApplicationEvents, ModelingEvents, SketchEvents, StyleEvents, RepresentationEvents, AssemblyEvents, _PublicationEvents, FileAccessEvents, ModelStateEvents, Preferences, ApplicationAddIns, FileLocations, TransactionManager, ChangeManager, Locale, LanguageName, TransientGeometry, TransientObjects, UserName, VBE, VBAProjects, FileManager, AssemblyOptions, GeneralOptions, SketchOptions, PartOptions, Sketch3DOptions, DrawingOptions, SaveOptions, FileOptions, HardwareOptions, ContentCenter, iFeatureOptions, NotebookOptions, DisplayOptions, MeasureTools, InstallPath, CurrentUserAppDataPath, AllUsersAppDataPath, LanguageTools, Ready, UnitsOfMeasure, TransientBRep, SupportsFileManagement, ErrorManager, ContentCenterOptions, StylesManager, _CanReplayTranscript, ... and 77 more. Methods: GetTemplateFile, _ConstructInternalNameAndFileVersion, CreateInternalName, GetInterfaceObject, GetInterfaceObject32, ConstructInternalNameAndRevisionId, ReserveLicense, UnreserveLicense, get__IsRegistryEntry, get__RegistryEntry, _SetRegistryEntry, _DeleteRegistryEntry, _ReplayTranscript, _MigrateStylesLibrary, _LogExceptionDump, _GetShapeManagerVersion, LicenseChallenge, LicenseResponse, get__IsFileVersionSupported, get__IsInventorFile, get__DefaultDocType, _CanMigrateCustomSettings, _MigrateCustomSettings, GetPluginLicenseManager, GetPluginLicenseManager2, Quit, GetAppFrameExtents, GetMDIClientAreaExtents, WriteCIPWaypoint, Move, CreateFileDialog, get_LicenseManager, CreateProgressBar, Login, ShowMyHomeWindow, GetSubscriptionEnablerStatus, CreateFactoryTableDialog, RefreshRibbonForComparison, ExportApplicationOptions, ImportApplicationOptions, UseAutoCADRelatedSettings, UseInventorSettings, GetMaterialXFromAsset.",
-      "metadata": {
-        "type_name": "Application",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Application::Documents",
       "chunk_type": "member",
-      "text_for_embedding": "Property Documents on Application. Returns Documents. Read-only.  Gets all the in-memory documents in a collection.",
+      "text_for_embedding": "PROPERTY: Application.Documents: Documents [get]\nDescription: Property Documents on Application. Returns Documents. Read-only.  Gets all the in-memory documents in a collection.\nAccess Path: Application.Documents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Documents",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "Application::GetTemplateFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetTemplateFile on Application. Returns string. Parameters: DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, [MarshalAs(UnmanagedType.Struct), In, object DocumentSubType.",
+      "text_for_embedding": "METHOD: Application.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType): string\nDescription: Method GetTemplateFile on Application. Returns string. Parameters: DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType.\nAccess Path: Application.GetTemplateFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetTemplateFile",
@@ -53,7 +43,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, [MarshalAs(UnmanagedType.Struct), In, object DocumentSubType): string",
+        "signature": "Application.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType): string",
         "access_chain": "Application.GetTemplateFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -62,13 +52,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "Application::SoftwareVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Property SoftwareVersion on Application. Returns SoftwareVersion. Read-only.  Gets the object that encapsulates the version of the current software.",
+      "text_for_embedding": "PROPERTY: Application.SoftwareVersion: SoftwareVersion [get]\nDescription: Property SoftwareVersion on Application. Returns SoftwareVersion. Read-only.  Gets the object that encapsulates the version of the current software.\nAccess Path: Application.SoftwareVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "SoftwareVersion",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "Application::ApplicationEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property ApplicationEvents on Application. Returns ApplicationEvents. Read-only.  Property that returns the ApplicationEvents object. This object supports a set of events that are application-centric.",
+      "text_for_embedding": "PROPERTY: Application.ApplicationEvents: ApplicationEvents [get]\nDescription: Property ApplicationEvents on Application. Returns ApplicationEvents. Read-only.  Property that returns the ApplicationEvents object. This object supports a set of events that are application-centric.\nAccess Path: Application.ApplicationEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ApplicationEvents",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "Application::ModelingEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property ModelingEvents on Application. Returns ModelingEvents. Read-only.  Property that returns the ModelingEvents object. This object supports a set of events that are common to parts and assemblies.",
+      "text_for_embedding": "PROPERTY: Application.ModelingEvents: ModelingEvents [get]\nDescription: Property ModelingEvents on Application. Returns ModelingEvents. Read-only.  Property that returns the ModelingEvents object. This object supports a set of events that are common to parts and assemblies.\nAccess Path: Application.ModelingEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ModelingEvents",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "Application::SketchEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEvents on Application. Returns SketchEvents. Read-only.  Property that returns the SketchEvents object. This object supports a set of 2d and 3d sketch-related events that are common to parts, assemblies and drawings.",
+      "text_for_embedding": "PROPERTY: Application.SketchEvents: SketchEvents [get]\nDescription: Property SketchEvents on Application. Returns SketchEvents. Read-only.  Property that returns the SketchEvents object. This object supports a set of 2d and 3d sketch-related events that are common to parts, assemblies and drawings.\nAccess Path: Application.SketchEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "SketchEvents",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "Application::StyleEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property StyleEvents on Application. Returns StyleEvents. Read-only.  Property that returns the StyleEvents object. This object supports a set of events that relate to styles.",
+      "text_for_embedding": "PROPERTY: Application.StyleEvents: StyleEvents [get]\nDescription: Property StyleEvents on Application. Returns StyleEvents. Read-only.  Property that returns the StyleEvents object. This object supports a set of events that relate to styles.\nAccess Path: Application.StyleEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "StyleEvents",
@@ -183,7 +173,7 @@
     {
       "chunk_id": "Application::RepresentationEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property RepresentationEvents on Application. Returns RepresentationEvents. Read-only.  Property that returns the RepresentationEvents object. This object supports a set of events related to design view and positional representations that are assembly centric.",
+      "text_for_embedding": "PROPERTY: Application.RepresentationEvents: RepresentationEvents [get]\nDescription: Property RepresentationEvents on Application. Returns RepresentationEvents. Read-only.  Property that returns the RepresentationEvents object. This object supports a set of events related to design view and positional representations that are assembly centric.\nAccess Path: Application.RepresentationEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "RepresentationEvents",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "Application::AssemblyEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssemblyEvents on Application. Returns AssemblyEvents. Read-only.  Property that returns the AssemblyEvents object. This object supports a set of events that are assembly centric.",
+      "text_for_embedding": "PROPERTY: Application.AssemblyEvents: AssemblyEvents [get]\nDescription: Property AssemblyEvents on Application. Returns AssemblyEvents. Read-only.  Property that returns the AssemblyEvents object. This object supports a set of events that are assembly centric.\nAccess Path: Application.AssemblyEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "AssemblyEvents",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "Application::_PublicationEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property _PublicationEvents on Application. Returns PublicationEvents. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application._PublicationEvents: PublicationEvents [get]\nDescription: Property _PublicationEvents on Application. Returns PublicationEvents. Read-only. \nAccess Path: Application._PublicationEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_PublicationEvents",
@@ -252,7 +242,7 @@
     {
       "chunk_id": "Application::FileAccessEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileAccessEvents on Application. Returns FileAccessEvents. Read-only.  Property that returns the FileAccessEvents object. This object supports a set of events that are fired as a result of a file being accessed.",
+      "text_for_embedding": "PROPERTY: Application.FileAccessEvents: FileAccessEvents [get]\nDescription: Property FileAccessEvents on Application. Returns FileAccessEvents. Read-only.  Property that returns the FileAccessEvents object. This object supports a set of events that are fired as a result of a file being accessed.\nAccess Path: Application.FileAccessEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "FileAccessEvents",
@@ -275,7 +265,7 @@
     {
       "chunk_id": "Application::ModelStateEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property ModelStateEvents on Application. Returns ModelStateEvents. Read-only.  Read-only property that returns the ModelStateEvents object.",
+      "text_for_embedding": "PROPERTY: Application.ModelStateEvents: ModelStateEvents [get]\nDescription: Property ModelStateEvents on Application. Returns ModelStateEvents. Read-only.  Read-only property that returns the ModelStateEvents object.\nAccess Path: Application.ModelStateEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ModelStateEvents",
@@ -298,7 +288,7 @@
     {
       "chunk_id": "Application::Preferences",
       "chunk_type": "member",
-      "text_for_embedding": "Property Preferences on Application. Returns ObjectsEnumeratorByVariant. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.Preferences: ObjectsEnumeratorByVariant [get]\nDescription: Property Preferences on Application. Returns ObjectsEnumeratorByVariant. Read-only. \nAccess Path: Application.Preferences\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Preferences",
@@ -321,7 +311,7 @@
     {
       "chunk_id": "Application::ApplicationAddIns",
       "chunk_type": "member",
-      "text_for_embedding": "Property ApplicationAddIns on Application. Returns ApplicationAddIns. Read-only.  Property that returns the ApplicationAddIns object. This object provides access to the Add-Ins currently installed.",
+      "text_for_embedding": "PROPERTY: Application.ApplicationAddIns: ApplicationAddIns [get]\nDescription: Property ApplicationAddIns on Application. Returns ApplicationAddIns. Read-only.  Property that returns the ApplicationAddIns object. This object provides access to the Add-Ins currently installed.\nAccess Path: Application.ApplicationAddIns\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ApplicationAddIns",
@@ -344,7 +334,7 @@
     {
       "chunk_id": "Application::FileLocations",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileLocations on Application. Returns FileLocations. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.FileLocations: FileLocations [get]\nDescription: Property FileLocations on Application. Returns FileLocations. Read-only. \nAccess Path: Application.FileLocations\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "FileLocations",
@@ -367,7 +357,7 @@
     {
       "chunk_id": "Application::TransactionManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransactionManager on Application. Returns TransactionManager. Read-only.  Gets the TransactionManager object that controls all the database transactions taking place in the system.",
+      "text_for_embedding": "PROPERTY: Application.TransactionManager: TransactionManager [get]\nDescription: Property TransactionManager on Application. Returns TransactionManager. Read-only.  Gets the TransactionManager object that controls all the database transactions taking place in the system.\nAccess Path: Application.TransactionManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "TransactionManager",
@@ -390,7 +380,7 @@
     {
       "chunk_id": "Application::ChangeManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property ChangeManager on Application. Returns ChangeManager. Read-only.  Gets the ChangeManager object. The ChangeManager object manages the processes involved in making changes to data and recording the change process.",
+      "text_for_embedding": "PROPERTY: Application.ChangeManager: ChangeManager [get]\nDescription: Property ChangeManager on Application. Returns ChangeManager. Read-only.  Gets the ChangeManager object. The ChangeManager object manages the processes involved in making changes to data and recording the change process.\nAccess Path: Application.ChangeManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ChangeManager",
@@ -413,7 +403,7 @@
     {
       "chunk_id": "Application::_ConstructInternalNameAndFileVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Method _ConstructInternalNameAndFileVersion on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, [MarshalAs(UnmanagedType.BStr), string Revision, string InternalName, string FileVersion.",
+      "text_for_embedding": "METHOD: Application._ConstructInternalNameAndFileVersion(string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion): void\nDescription: Method _ConstructInternalNameAndFileVersion on Application. Returns void. Parameters: string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion.\nAccess Path: Application._ConstructInternalNameAndFileVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_ConstructInternalNameAndFileVersion",
@@ -421,7 +411,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application._ConstructInternalNameAndFileVersion([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, [MarshalAs(UnmanagedType.BStr), string Revision, string InternalName, string FileVersion): void",
+        "signature": "Application._ConstructInternalNameAndFileVersion(string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion): void",
         "access_chain": "Application._ConstructInternalNameAndFileVersion",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -430,13 +420,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "Application::CreateInternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateInternalName on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, string InternalName.",
+      "text_for_embedding": "METHOD: Application.CreateInternalName(string Name, string Number, string Custom, string InternalName): void\nDescription: Method CreateInternalName on Application. Returns void. Parameters: string Name, string Number, string Custom, string InternalName.\nAccess Path: Application.CreateInternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "CreateInternalName",
@@ -444,7 +434,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.CreateInternalName([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, string InternalName): void",
+        "signature": "Application.CreateInternalName(string Name, string Number, string Custom, string InternalName): void",
         "access_chain": "Application.CreateInternalName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -453,13 +443,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "Application::Locale",
       "chunk_type": "member",
-      "text_for_embedding": "Property Locale on Application. Returns int. Read-only.  Property that returns the Locale Id currently in use in Autodesk Inventor, along with a string name of the language. Calling GetLocaleInfo with the LocaleId should give you further information.",
+      "text_for_embedding": "PROPERTY: Application.Locale: int [get]\nDescription: Property Locale on Application. Returns int. Read-only.  Property that returns the Locale Id currently in use in Autodesk Inventor, along with a string name of the language. Calling GetLocaleInfo with the LocaleId should give you further information.\nAccess Path: Application.Locale\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Locale",
@@ -482,7 +472,7 @@
     {
       "chunk_id": "Application::LanguageName",
       "chunk_type": "member",
-      "text_for_embedding": "Property LanguageName on Application. Returns string. Read-only.  Gets the language currently in use in Autodesk Inventor.",
+      "text_for_embedding": "PROPERTY: Application.LanguageName: string [get]\nDescription: Property LanguageName on Application. Returns string. Read-only.  Gets the language currently in use in Autodesk Inventor.\nAccess Path: Application.LanguageName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "LanguageName",
@@ -505,7 +495,7 @@
     {
       "chunk_id": "Application::TransientGeometry",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransientGeometry on Application. Returns TransientGeometry. Read-only.  Gets the object through which all transient geometry objects can be constructed.",
+      "text_for_embedding": "PROPERTY: Application.TransientGeometry: TransientGeometry [get]\nDescription: Property TransientGeometry on Application. Returns TransientGeometry. Read-only.  Gets the object through which all transient geometry objects can be constructed.\nAccess Path: Application.TransientGeometry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "TransientGeometry",
@@ -528,7 +518,7 @@
     {
       "chunk_id": "Application::TransientObjects",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransientObjects on Application. Returns TransientObjects. Read-only.  Gets the object through which all general transient objects are created.",
+      "text_for_embedding": "PROPERTY: Application.TransientObjects: TransientObjects [get]\nDescription: Property TransientObjects on Application. Returns TransientObjects. Read-only.  Gets the object through which all general transient objects are created.\nAccess Path: Application.TransientObjects\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "TransientObjects",
@@ -551,7 +541,7 @@
     {
       "chunk_id": "Application::UserName",
       "chunk_type": "member",
-      "text_for_embedding": "Property UserName on Application. Returns string. Read-write.  Gets/sets the string that identifies the current user. Autodesk Inventor saves its own copy of this name per user and can thus be manipulated without affecting the rest of the OS.",
+      "text_for_embedding": "PROPERTY: Application.UserName: string [get/set]\nDescription: Property UserName on Application. Returns string. Read-write.  Gets/sets the string that identifies the current user. Autodesk Inventor saves its own copy of this name per user and can thus be manipulated without affecting the rest of the OS.\nAccess Path: Application.UserName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "UserName",
@@ -574,7 +564,7 @@
     {
       "chunk_id": "Application::VBE",
       "chunk_type": "member",
-      "text_for_embedding": "Property VBE on Application. Returns object. Read-only.  Gets the top-level automation pointer to VBA's IDE.",
+      "text_for_embedding": "PROPERTY: Application.VBE: object [get]\nDescription: Property VBE on Application. Returns object. Read-only.  Gets the top-level automation pointer to VBA's IDE.\nAccess Path: Application.VBE\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "VBE",
@@ -597,7 +587,7 @@
     {
       "chunk_id": "Application::VBAProjects",
       "chunk_type": "member",
-      "text_for_embedding": "Property VBAProjects on Application. Returns InventorVBAProjects. Read-only.  Property that returns Autodesk Inventor's VBA projects collection.",
+      "text_for_embedding": "PROPERTY: Application.VBAProjects: InventorVBAProjects [get]\nDescription: Property VBAProjects on Application. Returns InventorVBAProjects. Read-only.  Property that returns Autodesk Inventor's VBA projects collection.\nAccess Path: Application.VBAProjects\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "VBAProjects",
@@ -620,7 +610,7 @@
     {
       "chunk_id": "Application::FileManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileManager on Application. Returns FileManager. Read-only.  Property that returns the FileManager object.",
+      "text_for_embedding": "PROPERTY: Application.FileManager: FileManager [get]\nDescription: Property FileManager on Application. Returns FileManager. Read-only.  Property that returns the FileManager object.\nAccess Path: Application.FileManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "FileManager",
@@ -643,7 +633,7 @@
     {
       "chunk_id": "Application::GetInterfaceObject",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetInterfaceObject on Application. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string ProgIDorCLSID. Constructs and returns the IUnknown object for the specified ProgID or CLSID.",
+      "text_for_embedding": "METHOD: Application.GetInterfaceObject(string ProgIDorCLSID): object\nDescription: Method GetInterfaceObject on Application. Returns object. Parameters: string ProgIDorCLSID. Constructs and returns the IUnknown object for the specified ProgID or CLSID.\nAccess Path: Application.GetInterfaceObject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetInterfaceObject",
@@ -651,7 +641,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.GetInterfaceObject([MarshalAs(UnmanagedType.BStr), string ProgIDorCLSID): object",
+        "signature": "Application.GetInterfaceObject(string ProgIDorCLSID): object",
         "access_chain": "Application.GetInterfaceObject",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -660,13 +650,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::GetInterfaceObject32",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetInterfaceObject32 on Application. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string ProgIDorCLSID. In 32-bit Autodesk Inventor, this method always returns the same object as GetInterfaceObject.",
+      "text_for_embedding": "METHOD: Application.GetInterfaceObject32(string ProgIDorCLSID): object\nDescription: Method GetInterfaceObject32 on Application. Returns object. Parameters: string ProgIDorCLSID. In 32-bit Autodesk Inventor, this method always returns the same object as GetInterfaceObject.\nAccess Path: Application.GetInterfaceObject32\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetInterfaceObject32",
@@ -674,7 +664,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.GetInterfaceObject32([MarshalAs(UnmanagedType.BStr), string ProgIDorCLSID): object",
+        "signature": "Application.GetInterfaceObject32(string ProgIDorCLSID): object",
         "access_chain": "Application.GetInterfaceObject32",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -683,13 +673,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::AssemblyOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssemblyOptions on Application. Returns AssemblyOptions. Read-only.  Property that returns the AssemblyOptions object. The AssemblyOptions object provides access to various assembly related application level options. This is somewhat equivalent to the Assembly tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.AssemblyOptions: AssemblyOptions [get]\nDescription: Property AssemblyOptions on Application. Returns AssemblyOptions. Read-only.  Property that returns the AssemblyOptions object. The AssemblyOptions object provides access to various assembly related application level options. This is somewhat equivalent to the Assembly tab of the Application Options dialog.\nAccess Path: Application.AssemblyOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "AssemblyOptions",
@@ -712,7 +702,7 @@
     {
       "chunk_id": "Application::GeneralOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property GeneralOptions on Application. Returns GeneralOptions. Read-only.  Property that returns the GeneralOptions object. The GeneralOptions object provides access to various application level options. This is somewhat equivalent to the General tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.GeneralOptions: GeneralOptions [get]\nDescription: Property GeneralOptions on Application. Returns GeneralOptions. Read-only.  Property that returns the GeneralOptions object. The GeneralOptions object provides access to various application level options. This is somewhat equivalent to the General tab of the Application Options dialog.\nAccess Path: Application.GeneralOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GeneralOptions",
@@ -735,7 +725,7 @@
     {
       "chunk_id": "Application::SketchOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchOptions on Application. Returns SketchOptions. Read-only.  Property that returns the SketchOptions object. The SketchOptions object provides access to various 2D sketch related application level options. This is somewhat equivalent to the 2D Sketch portion on the Sketch tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.SketchOptions: SketchOptions [get]\nDescription: Property SketchOptions on Application. Returns SketchOptions. Read-only.  Property that returns the SketchOptions object. The SketchOptions object provides access to various 2D sketch related application level options. This is somewhat equivalent to the 2D Sketch portion on the Sketch tab of the Application Options dialog.\nAccess Path: Application.SketchOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "SketchOptions",
@@ -758,7 +748,7 @@
     {
       "chunk_id": "Application::PartOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property PartOptions on Application. Returns PartOptions. Read-only.  Property that returns the PartOptions object. The PartOptions object provides access to various part related application level options. This is somewhat equivalent to the Part tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.PartOptions: PartOptions [get]\nDescription: Property PartOptions on Application. Returns PartOptions. Read-only.  Property that returns the PartOptions object. The PartOptions object provides access to various part related application level options. This is somewhat equivalent to the Part tab of the Application Options dialog.\nAccess Path: Application.PartOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "PartOptions",
@@ -781,7 +771,7 @@
     {
       "chunk_id": "Application::Sketch3DOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property Sketch3DOptions on Application. Returns Sketch3DOptions. Read-only.  Property that returns the Sketch3DOptions object. The Sketch3DOptions object provides access to various 3D sketch related application level options. This is somewhat equivalent to the 3D Sketch portion on the Sketch tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.Sketch3DOptions: Sketch3DOptions [get]\nDescription: Property Sketch3DOptions on Application. Returns Sketch3DOptions. Read-only.  Property that returns the Sketch3DOptions object. The Sketch3DOptions object provides access to various 3D sketch related application level options. This is somewhat equivalent to the 3D Sketch portion on the Sketch tab of the Application Options dialog.\nAccess Path: Application.Sketch3DOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Sketch3DOptions",
@@ -804,7 +794,7 @@
     {
       "chunk_id": "Application::DrawingOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property DrawingOptions on Application. Returns DrawingOptions. Read-only.  Property that returns the DrawingOptions object. The DrawingOptions object provides access to various drawing related application level options. This is somewhat equivalent to the Drawing tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.DrawingOptions: DrawingOptions [get]\nDescription: Property DrawingOptions on Application. Returns DrawingOptions. Read-only.  Property that returns the DrawingOptions object. The DrawingOptions object provides access to various drawing related application level options. This is somewhat equivalent to the Drawing tab of the Application Options dialog.\nAccess Path: Application.DrawingOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "DrawingOptions",
@@ -827,7 +817,7 @@
     {
       "chunk_id": "Application::SaveOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property SaveOptions on Application. Returns SaveOptions. Read-only.  Property that returns the SaveOptions object. The SaveOptions object provides access to various save related application level options. This is somewhat equivalent to the Save tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.SaveOptions: SaveOptions [get]\nDescription: Property SaveOptions on Application. Returns SaveOptions. Read-only.  Property that returns the SaveOptions object. The SaveOptions object provides access to various save related application level options. This is somewhat equivalent to the Save tab of the Application Options dialog.\nAccess Path: Application.SaveOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "SaveOptions",
@@ -850,7 +840,7 @@
     {
       "chunk_id": "Application::FileOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileOptions on Application. Returns FileOptions. Read-only.  Property that returns the FileOptions object. The FileOptions object provides access to various file related application level options. This is somewhat equivalent to the File tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.FileOptions: FileOptions [get]\nDescription: Property FileOptions on Application. Returns FileOptions. Read-only.  Property that returns the FileOptions object. The FileOptions object provides access to various file related application level options. This is somewhat equivalent to the File tab of the Application Options dialog.\nAccess Path: Application.FileOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "FileOptions",
@@ -873,7 +863,7 @@
     {
       "chunk_id": "Application::HardwareOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property HardwareOptions on Application. Returns HardwareOptions. Read-only.  Gets the Hardware Options.",
+      "text_for_embedding": "PROPERTY: Application.HardwareOptions: HardwareOptions [get]\nDescription: Property HardwareOptions on Application. Returns HardwareOptions. Read-only.  Gets the Hardware Options.\nAccess Path: Application.HardwareOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "HardwareOptions",
@@ -896,7 +886,7 @@
     {
       "chunk_id": "Application::ContentCenter",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContentCenter on Application. Returns ContentCenter. Read-only.  Property that returns the ContentCenter object.",
+      "text_for_embedding": "PROPERTY: Application.ContentCenter: ContentCenter [get]\nDescription: Property ContentCenter on Application. Returns ContentCenter. Read-only.  Property that returns the ContentCenter object.\nAccess Path: Application.ContentCenter\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ContentCenter",
@@ -919,7 +909,7 @@
     {
       "chunk_id": "Application::iFeatureOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property iFeatureOptions on Application. Returns iFeatureOptions. Read-only.  Property that returns the iFeatureOptions object. The iFeatureOptions object provides access to various iFeature related application level options. This is somewhat equivalent to the iFeature tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.iFeatureOptions: iFeatureOptions [get]\nDescription: Property iFeatureOptions on Application. Returns iFeatureOptions. Read-only.  Property that returns the iFeatureOptions object. The iFeatureOptions object provides access to various iFeature related application level options. This is somewhat equivalent to the iFeature tab of the Application Options dialog.\nAccess Path: Application.iFeatureOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "iFeatureOptions",
@@ -942,7 +932,7 @@
     {
       "chunk_id": "Application::NotebookOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property NotebookOptions on Application. Returns NotebookOptions. Read-only.  Property that returns the NotebookOptions object. The NotebookOptions object provides access to various notebook related application level options. This is somewhat equivalent to the Notebook tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.NotebookOptions: NotebookOptions [get]\nDescription: Property NotebookOptions on Application. Returns NotebookOptions. Read-only.  Property that returns the NotebookOptions object. The NotebookOptions object provides access to various notebook related application level options. This is somewhat equivalent to the Notebook tab of the Application Options dialog.\nAccess Path: Application.NotebookOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "NotebookOptions",
@@ -965,7 +955,7 @@
     {
       "chunk_id": "Application::DisplayOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayOptions on Application. Returns DisplayOptions. Read-only.  Gets the Display Options.",
+      "text_for_embedding": "PROPERTY: Application.DisplayOptions: DisplayOptions [get]\nDescription: Property DisplayOptions on Application. Returns DisplayOptions. Read-only.  Gets the Display Options.\nAccess Path: Application.DisplayOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "DisplayOptions",
@@ -988,7 +978,7 @@
     {
       "chunk_id": "Application::MeasureTools",
       "chunk_type": "member",
-      "text_for_embedding": "Property MeasureTools on Application. Returns MeasureTools. Read-only.  Returns the MeasureTools object.",
+      "text_for_embedding": "PROPERTY: Application.MeasureTools: MeasureTools [get]\nDescription: Property MeasureTools on Application. Returns MeasureTools. Read-only.  Returns the MeasureTools object.\nAccess Path: Application.MeasureTools\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "MeasureTools",
@@ -1011,7 +1001,7 @@
     {
       "chunk_id": "Application::ConstructInternalNameAndRevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Method ConstructInternalNameAndRevisionId on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string InternalNameToken, [MarshalAs(UnmanagedType.BStr), string RevisionIdToken, string InternalName, string RevisionId. Constructs and returns the Internal Name and Revision Identifier",
+      "text_for_embedding": "METHOD: Application.ConstructInternalNameAndRevisionId(string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId): void\nDescription: Method ConstructInternalNameAndRevisionId on Application. Returns void. Parameters: string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId. Constructs and returns the Internal Name and Revision Identifier\nAccess Path: Application.ConstructInternalNameAndRevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ConstructInternalNameAndRevisionId",
@@ -1019,7 +1009,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.ConstructInternalNameAndRevisionId([MarshalAs(UnmanagedType.BStr), string InternalNameToken, [MarshalAs(UnmanagedType.BStr), string RevisionIdToken, string InternalName, string RevisionId): void",
+        "signature": "Application.ConstructInternalNameAndRevisionId(string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId): void",
         "access_chain": "Application.ConstructInternalNameAndRevisionId",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1028,13 +1018,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "Application::InstallPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property InstallPath on Application. Returns string. Read-only.  Property that returns the full path where Inventor/Apprentice is installed.",
+      "text_for_embedding": "PROPERTY: Application.InstallPath: string [get]\nDescription: Property InstallPath on Application. Returns string. Read-only.  Property that returns the full path where Inventor/Apprentice is installed.\nAccess Path: Application.InstallPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "InstallPath",
@@ -1057,7 +1047,7 @@
     {
       "chunk_id": "Application::CurrentUserAppDataPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property CurrentUserAppDataPath on Application. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.CurrentUserAppDataPath: string [get]\nDescription: Property CurrentUserAppDataPath on Application. Returns string. Read-only. \nAccess Path: Application.CurrentUserAppDataPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "CurrentUserAppDataPath",
@@ -1080,7 +1070,7 @@
     {
       "chunk_id": "Application::AllUsersAppDataPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllUsersAppDataPath on Application. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.AllUsersAppDataPath: string [get]\nDescription: Property AllUsersAppDataPath on Application. Returns string. Read-only. \nAccess Path: Application.AllUsersAppDataPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "AllUsersAppDataPath",
@@ -1103,7 +1093,7 @@
     {
       "chunk_id": "Application::LanguageTools",
       "chunk_type": "member",
-      "text_for_embedding": "Property LanguageTools on Application. Returns LanguageTools. Read-only.  Property that returns the LanguageTools object.",
+      "text_for_embedding": "PROPERTY: Application.LanguageTools: LanguageTools [get]\nDescription: Property LanguageTools on Application. Returns LanguageTools. Read-only.  Property that returns the LanguageTools object.\nAccess Path: Application.LanguageTools\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "LanguageTools",
@@ -1126,7 +1116,7 @@
     {
       "chunk_id": "Application::Ready",
       "chunk_type": "member",
-      "text_for_embedding": "Property Ready on Application. Returns bool. Read-only.  Boolean property indicating whether Inventor has completed its initialization. This includes initialization of all the Add-ins loaded at startup.This property should be used in conjunction with the ApplicationEvents.OnReady event.",
+      "text_for_embedding": "PROPERTY: Application.Ready: bool [get]\nDescription: Property Ready on Application. Returns bool. Read-only.  Boolean property indicating whether Inventor has completed its initialization. This includes initialization of all the Add-ins loaded at startup.This property should be used in conjunction with the ApplicationEvents.OnReady event.\nAccess Path: Application.Ready\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Ready",
@@ -1149,7 +1139,7 @@
     {
       "chunk_id": "Application::UnitsOfMeasure",
       "chunk_type": "member",
-      "text_for_embedding": "Property UnitsOfMeasure on Application. Returns UnitsOfMeasure. Read-only.  Property that returns the UnitsOfMeasure object.",
+      "text_for_embedding": "PROPERTY: Application.UnitsOfMeasure: UnitsOfMeasure [get]\nDescription: Property UnitsOfMeasure on Application. Returns UnitsOfMeasure. Read-only.  Property that returns the UnitsOfMeasure object.\nAccess Path: Application.UnitsOfMeasure\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "UnitsOfMeasure",
@@ -1172,7 +1162,7 @@
     {
       "chunk_id": "Application::TransientBRep",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransientBRep on Application. Returns TransientBRep. Read-only.  Property that returns the TransientBRep object.",
+      "text_for_embedding": "PROPERTY: Application.TransientBRep: TransientBRep [get]\nDescription: Property TransientBRep on Application. Returns TransientBRep. Read-only.  Property that returns the TransientBRep object.\nAccess Path: Application.TransientBRep\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "TransientBRep",
@@ -1195,7 +1185,7 @@
     {
       "chunk_id": "Application::ReserveLicense",
       "chunk_type": "member",
-      "text_for_embedding": "Method ReserveLicense on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId. Informs Inventor/Apprentice that a license should be retained for this instance of the application. Used to prevent idle detection from returning the seat license to the license pool. Requires a call to UnreserveLicense with the same ClientID to allow license reclamation to resume.",
+      "text_for_embedding": "METHOD: Application.ReserveLicense(string ClientId): void\nDescription: Method ReserveLicense on Application. Returns void. Parameters: string ClientId. Informs Inventor/Apprentice that a license should be retained for this instance of the application. Used to prevent idle detection from returning the seat license to the license pool. Requires a call to UnreserveLicense with the same ClientID to allow license reclamation to resume.\nAccess Path: Application.ReserveLicense\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ReserveLicense",
@@ -1203,7 +1193,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.ReserveLicense([MarshalAs(UnmanagedType.BStr), string ClientId): void",
+        "signature": "Application.ReserveLicense(string ClientId): void",
         "access_chain": "Application.ReserveLicense",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1212,13 +1202,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::UnreserveLicense",
       "chunk_type": "member",
-      "text_for_embedding": "Method UnreserveLicense on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId. Informs Inventor/Apprentice that normal seat license reclamation can resume. Use this method when extended processing for which a license was reserved completes. Do not use without a previous call to ReserveLicense using the same ClientID.",
+      "text_for_embedding": "METHOD: Application.UnreserveLicense(string ClientId): void\nDescription: Method UnreserveLicense on Application. Returns void. Parameters: string ClientId. Informs Inventor/Apprentice that normal seat license reclamation can resume. Use this method when extended processing for which a license was reserved completes. Do not use without a previous call to ReserveLicense using the same ClientID.\nAccess Path: Application.UnreserveLicense\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "UnreserveLicense",
@@ -1226,7 +1216,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.UnreserveLicense([MarshalAs(UnmanagedType.BStr), string ClientId): void",
+        "signature": "Application.UnreserveLicense(string ClientId): void",
         "access_chain": "Application.UnreserveLicense",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1235,13 +1225,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::SupportsFileManagement",
       "chunk_type": "member",
-      "text_for_embedding": "Property SupportsFileManagement on Application. Returns bool. Read-write.  Gets/Sets whether a file management AddIn is present.",
+      "text_for_embedding": "PROPERTY: Application.SupportsFileManagement: bool [get/set]\nDescription: Property SupportsFileManagement on Application. Returns bool. Read-write.  Gets/Sets whether a file management AddIn is present.\nAccess Path: Application.SupportsFileManagement\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "SupportsFileManagement",
@@ -1264,7 +1254,7 @@
     {
       "chunk_id": "Application::ErrorManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property ErrorManager on Application. Returns ErrorManager. Read-only.  Property that returns the ErrorManager object. This object can be used to get errors that occurred during an API call, add to Inventor's errors or to display them.",
+      "text_for_embedding": "PROPERTY: Application.ErrorManager: ErrorManager [get]\nDescription: Property ErrorManager on Application. Returns ErrorManager. Read-only.  Property that returns the ErrorManager object. This object can be used to get errors that occurred during an API call, add to Inventor's errors or to display them.\nAccess Path: Application.ErrorManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ErrorManager",
@@ -1287,7 +1277,7 @@
     {
       "chunk_id": "Application::ContentCenterOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContentCenterOptions on Application. Returns ContentCenterOptions. Read-only.  Returns the ContentCenterOptions object.",
+      "text_for_embedding": "PROPERTY: Application.ContentCenterOptions: ContentCenterOptions [get]\nDescription: Property ContentCenterOptions on Application. Returns ContentCenterOptions. Read-only.  Returns the ContentCenterOptions object.\nAccess Path: Application.ContentCenterOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ContentCenterOptions",
@@ -1310,7 +1300,7 @@
     {
       "chunk_id": "Application::StylesManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property StylesManager on Application. Returns StylesManager. Read-only.  Gets the StylesManager object.",
+      "text_for_embedding": "PROPERTY: Application.StylesManager: StylesManager [get]\nDescription: Property StylesManager on Application. Returns StylesManager. Read-only.  Gets the StylesManager object.\nAccess Path: Application.StylesManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "StylesManager",
@@ -1333,7 +1323,7 @@
     {
       "chunk_id": "Application::get__IsRegistryEntry",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__IsRegistryEntry on Application. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive.",
+      "text_for_embedding": "METHOD: Application.get__IsRegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): bool\nDescription: Method get__IsRegistryEntry on Application. Returns bool. Parameters: string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive.\nAccess Path: Application.get__IsRegistryEntry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "get__IsRegistryEntry",
@@ -1341,7 +1331,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.get__IsRegistryEntry([MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive): bool",
+        "signature": "Application.get__IsRegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): bool",
         "access_chain": "Application.get__IsRegistryEntry",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1350,13 +1340,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Application::get__RegistryEntry",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__RegistryEntry on Application. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive.",
+      "text_for_embedding": "METHOD: Application.get__RegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): object\nDescription: Method get__RegistryEntry on Application. Returns object. Parameters: string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive.\nAccess Path: Application.get__RegistryEntry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "get__RegistryEntry",
@@ -1364,7 +1354,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.get__RegistryEntry([MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive): object",
+        "signature": "Application.get__RegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): object",
         "access_chain": "Application.get__RegistryEntry",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1373,13 +1363,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Application::_SetRegistryEntry",
       "chunk_type": "member",
-      "text_for_embedding": "Method _SetRegistryEntry on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, [MarshalAs(UnmanagedType.Struct), object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry.",
+      "text_for_embedding": "METHOD: Application._SetRegistryEntry(string SubKey, string ValueName, object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry): void\nDescription: Method _SetRegistryEntry on Application. Returns void. Parameters: string SubKey, string ValueName, object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry.\nAccess Path: Application._SetRegistryEntry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_SetRegistryEntry",
@@ -1387,7 +1377,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application._SetRegistryEntry([MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, [MarshalAs(UnmanagedType.Struct), object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry): void",
+        "signature": "Application._SetRegistryEntry(string SubKey, string ValueName, object Value, _RegistryHiveTypeEnum RegistryHive, bool RefreshWithEntry): void",
         "access_chain": "Application._SetRegistryEntry",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1396,13 +1386,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "Application::_DeleteRegistryEntry",
       "chunk_type": "member",
-      "text_for_embedding": "Method _DeleteRegistryEntry on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive.",
+      "text_for_embedding": "METHOD: Application._DeleteRegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): void\nDescription: Method _DeleteRegistryEntry on Application. Returns void. Parameters: string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive.\nAccess Path: Application._DeleteRegistryEntry\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_DeleteRegistryEntry",
@@ -1410,7 +1400,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application._DeleteRegistryEntry([MarshalAs(UnmanagedType.BStr), string SubKey, [MarshalAs(UnmanagedType.BStr), string ValueName, _RegistryHiveTypeEnum RegistryHive): void",
+        "signature": "Application._DeleteRegistryEntry(string SubKey, string ValueName, _RegistryHiveTypeEnum RegistryHive): void",
         "access_chain": "Application._DeleteRegistryEntry",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1419,13 +1409,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Application::_CanReplayTranscript",
       "chunk_type": "member",
-      "text_for_embedding": "Property _CanReplayTranscript on Application. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application._CanReplayTranscript: bool [get]\nDescription: Property _CanReplayTranscript on Application. Returns bool. Read-only. \nAccess Path: Application._CanReplayTranscript\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_CanReplayTranscript",
@@ -1448,7 +1438,7 @@
     {
       "chunk_id": "Application::_ReplayTranscript",
       "chunk_type": "member",
-      "text_for_embedding": "Method _ReplayTranscript on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string TranscriptFileName.",
+      "text_for_embedding": "METHOD: Application._ReplayTranscript(string TranscriptFileName): void\nDescription: Method _ReplayTranscript on Application. Returns void. Parameters: string TranscriptFileName.\nAccess Path: Application._ReplayTranscript\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_ReplayTranscript",
@@ -1456,7 +1446,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application._ReplayTranscript([MarshalAs(UnmanagedType.BStr), string TranscriptFileName): void",
+        "signature": "Application._ReplayTranscript(string TranscriptFileName): void",
         "access_chain": "Application._ReplayTranscript",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1465,13 +1455,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::_TranscriptAPIChanges",
       "chunk_type": "member",
-      "text_for_embedding": "Property _TranscriptAPIChanges on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._TranscriptAPIChanges: bool [get/set]\nDescription: Property _TranscriptAPIChanges on Application. Returns bool. Read-write. \nAccess Path: Application._TranscriptAPIChanges\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_TranscriptAPIChanges",
@@ -1494,7 +1484,7 @@
     {
       "chunk_id": "Application::_DebugInstrumentation",
       "chunk_type": "member",
-      "text_for_embedding": "Property _DebugInstrumentation on Application. Returns DebugInstrumentation. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application._DebugInstrumentation: DebugInstrumentation [get]\nDescription: Property _DebugInstrumentation on Application. Returns DebugInstrumentation. Read-only. \nAccess Path: Application._DebugInstrumentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_DebugInstrumentation",
@@ -1517,7 +1507,7 @@
     {
       "chunk_id": "Application::_TestIO",
       "chunk_type": "member",
-      "text_for_embedding": "Property _TestIO on Application. Returns object. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._TestIO: object [get/set]\nDescription: Property _TestIO on Application. Returns object. Read-write. \nAccess Path: Application._TestIO\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_TestIO",
@@ -1540,7 +1530,7 @@
     {
       "chunk_id": "Application::_AppPerformanceMonitor",
       "chunk_type": "member",
-      "text_for_embedding": "Property _AppPerformanceMonitor on Application. Returns _AppPerformanceMonitor. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application._AppPerformanceMonitor: _AppPerformanceMonitor [get]\nDescription: Property _AppPerformanceMonitor on Application. Returns _AppPerformanceMonitor. Read-only. \nAccess Path: Application._AppPerformanceMonitor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_AppPerformanceMonitor",
@@ -1563,7 +1553,7 @@
     {
       "chunk_id": "Application::_ForceMigrationOnOpen",
       "chunk_type": "member",
-      "text_for_embedding": "Property _ForceMigrationOnOpen on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._ForceMigrationOnOpen: bool [get/set]\nDescription: Property _ForceMigrationOnOpen on Application. Returns bool. Read-write. \nAccess Path: Application._ForceMigrationOnOpen\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_ForceMigrationOnOpen",
@@ -1586,7 +1576,7 @@
     {
       "chunk_id": "Application::_UpdateAnnotationsOnSheetActivate",
       "chunk_type": "member",
-      "text_for_embedding": "Property _UpdateAnnotationsOnSheetActivate on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._UpdateAnnotationsOnSheetActivate: bool [get/set]\nDescription: Property _UpdateAnnotationsOnSheetActivate on Application. Returns bool. Read-write. \nAccess Path: Application._UpdateAnnotationsOnSheetActivate\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_UpdateAnnotationsOnSheetActivate",
@@ -1609,7 +1599,7 @@
     {
       "chunk_id": "Application::_HarvestStylesOnOpen",
       "chunk_type": "member",
-      "text_for_embedding": "Property _HarvestStylesOnOpen on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._HarvestStylesOnOpen: bool [get/set]\nDescription: Property _HarvestStylesOnOpen on Application. Returns bool. Read-write. \nAccess Path: Application._HarvestStylesOnOpen\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_HarvestStylesOnOpen",
@@ -1632,7 +1622,7 @@
     {
       "chunk_id": "Application::_MigrateStylesLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Method _MigrateStylesLibrary on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string LibraryPath, string Result, int NumLibraries.",
+      "text_for_embedding": "METHOD: Application._MigrateStylesLibrary(string LibraryPath, string Result, int NumLibraries): void\nDescription: Method _MigrateStylesLibrary on Application. Returns void. Parameters: string LibraryPath, string Result, int NumLibraries.\nAccess Path: Application._MigrateStylesLibrary\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_MigrateStylesLibrary",
@@ -1640,7 +1630,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application._MigrateStylesLibrary([MarshalAs(UnmanagedType.BStr), string LibraryPath, string Result, int NumLibraries): void",
+        "signature": "Application._MigrateStylesLibrary(string LibraryPath, string Result, int NumLibraries): void",
         "access_chain": "Application._MigrateStylesLibrary",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1649,13 +1639,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Application::_PurgeStylesOnOpen",
       "chunk_type": "member",
-      "text_for_embedding": "Property _PurgeStylesOnOpen on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._PurgeStylesOnOpen: bool [get/set]\nDescription: Property _PurgeStylesOnOpen on Application. Returns bool. Read-write. \nAccess Path: Application._PurgeStylesOnOpen\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_PurgeStylesOnOpen",
@@ -1678,7 +1668,7 @@
     {
       "chunk_id": "Application::_LogExceptionDump",
       "chunk_type": "member",
-      "text_for_embedding": "Method _LogExceptionDump on Application. Returns void. Parameters: int Value.",
+      "text_for_embedding": "METHOD: Application._LogExceptionDump(int Value): void\nDescription: Method _LogExceptionDump on Application. Returns void. Parameters: int Value.\nAccess Path: Application._LogExceptionDump\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_LogExceptionDump",
@@ -1701,7 +1691,7 @@
     {
       "chunk_id": "Application::TestManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property TestManager on Application. Returns TestManager. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.TestManager: TestManager [get]\nDescription: Property TestManager on Application. Returns TestManager. Read-only. \nAccess Path: Application.TestManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "TestManager",
@@ -1724,7 +1714,7 @@
     {
       "chunk_id": "Application::DesignProjectManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property DesignProjectManager on Application. Returns DesignProjectManager. Read-only.  Gets the design project manager object.",
+      "text_for_embedding": "PROPERTY: Application.DesignProjectManager: DesignProjectManager [get]\nDescription: Property DesignProjectManager on Application. Returns DesignProjectManager. Read-only.  Gets the design project manager object.\nAccess Path: Application.DesignProjectManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "DesignProjectManager",
@@ -1747,7 +1737,7 @@
     {
       "chunk_id": "Application::PresentationOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property PresentationOptions on Application. Returns PresentationOptions. Read-only.  Gets the Presentation Options.",
+      "text_for_embedding": "PROPERTY: Application.PresentationOptions: PresentationOptions [get]\nDescription: Property PresentationOptions on Application. Returns PresentationOptions. Read-only.  Gets the Presentation Options.\nAccess Path: Application.PresentationOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "PresentationOptions",
@@ -1770,7 +1760,7 @@
     {
       "chunk_id": "Application::ActiveAppearanceLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveAppearanceLibrary on Application. Returns AssetLibrary. Read-write.  Read-write property that gets and sets the library whose contents is listed in the appearances drop-down list in the QAT (Quick Access Toolbar)_at the top of the Inventor window.&amp;nbsp;The initial active appearance is defined by the active project.&amp;nbsp;Using this property you can override the project appearance.&amp;nbsp;When a new project is activated the active appearance will be determined by the activated project.",
+      "text_for_embedding": "PROPERTY: Application.ActiveAppearanceLibrary: AssetLibrary [get/set]\nDescription: Property ActiveAppearanceLibrary on Application. Returns AssetLibrary. Read-write.  Read-write property that gets and sets the library whose contents is listed in the appearances drop-down list in the QAT (Quick Access Toolbar)_at the top of the Inventor window.&amp;nbsp;The initial active appearance is defined by the active project.&amp;nbsp;Using this property you can override the project appearance.&amp;nbsp;When a new project is activated the active appearance will be determined by the activated project.\nAccess Path: Application.ActiveAppearanceLibrary\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveAppearanceLibrary",
@@ -1793,7 +1783,7 @@
     {
       "chunk_id": "Application::ActiveMaterialLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveMaterialLibrary on Application. Returns AssetLibrary. Read-write.  Gets and sets the library whose contents is listed in the materials drop-down list in the QAT(Quick Access Toolbar) at the top of the Inventor window.",
+      "text_for_embedding": "PROPERTY: Application.ActiveMaterialLibrary: AssetLibrary [get/set]\nDescription: Property ActiveMaterialLibrary on Application. Returns AssetLibrary. Read-write.  Gets and sets the library whose contents is listed in the materials drop-down list in the QAT(Quick Access Toolbar) at the top of the Inventor window.\nAccess Path: Application.ActiveMaterialLibrary\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveMaterialLibrary",
@@ -1816,7 +1806,7 @@
     {
       "chunk_id": "Application::AssetLibraries",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssetLibraries on Application. Returns AssetLibraries. Read-only.  Gets AssetLibraries collection object. This collection provides access to the all of the appearance and material libraries.",
+      "text_for_embedding": "PROPERTY: Application.AssetLibraries: AssetLibraries [get]\nDescription: Property AssetLibraries on Application. Returns AssetLibraries. Read-only.  Gets AssetLibraries collection object. This collection provides access to the all of the appearance and material libraries.\nAccess Path: Application.AssetLibraries\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "AssetLibraries",
@@ -1839,7 +1829,7 @@
     {
       "chunk_id": "Application::FavoriteAssets",
       "chunk_type": "member",
-      "text_for_embedding": "Property FavoriteAssets on Application. Returns AssetsEnumerator. Read-only.  Gets the set of favorite assets. This includes both appearance and material assets.",
+      "text_for_embedding": "PROPERTY: Application.FavoriteAssets: AssetsEnumerator [get]\nDescription: Property FavoriteAssets on Application. Returns AssetsEnumerator. Read-only.  Gets the set of favorite assets. This includes both appearance and material assets.\nAccess Path: Application.FavoriteAssets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "FavoriteAssets",
@@ -1862,7 +1852,7 @@
     {
       "chunk_id": "Application::MaterialDisplayUnits",
       "chunk_type": "member",
-      "text_for_embedding": "Property MaterialDisplayUnits on Application. Returns MaterialDisplayUnitsEnum. Read-write.  Gets and sets the units that are used in the user interface when working with materials.",
+      "text_for_embedding": "PROPERTY: Application.MaterialDisplayUnits: MaterialDisplayUnitsEnum [get/set]\nDescription: Property MaterialDisplayUnits on Application. Returns MaterialDisplayUnitsEnum. Read-write.  Gets and sets the units that are used in the user interface when working with materials.\nAccess Path: Application.MaterialDisplayUnits\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "MaterialDisplayUnits",
@@ -1885,7 +1875,7 @@
     {
       "chunk_id": "Application::ActiveColorScheme",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveColorScheme on Application. Returns ColorScheme. Read-only.  Property that returns the ColorScheme that is currently active.",
+      "text_for_embedding": "PROPERTY: Application.ActiveColorScheme: ColorScheme [get]\nDescription: Property ActiveColorScheme on Application. Returns ColorScheme. Read-only.  Property that returns the ColorScheme that is currently active.\nAccess Path: Application.ActiveColorScheme\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveColorScheme",
@@ -1908,7 +1898,7 @@
     {
       "chunk_id": "Application::ColorSchemes",
       "chunk_type": "member",
-      "text_for_embedding": "Property ColorSchemes on Application. Returns ColorSchemes. Read-only.  Property that returns the ColorSchemes object. The ColorSchemes object provides access to the color schemes. This is somewhat equivalent to the Colors tab of the Application Options dialog.",
+      "text_for_embedding": "PROPERTY: Application.ColorSchemes: ColorSchemes [get]\nDescription: Property ColorSchemes on Application. Returns ColorSchemes. Read-only.  Property that returns the ColorSchemes object. The ColorSchemes object provides access to the color schemes. This is somewhat equivalent to the Colors tab of the Application Options dialog.\nAccess Path: Application.ColorSchemes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ColorSchemes",
@@ -1931,7 +1921,7 @@
     {
       "chunk_id": "Application::iLogicOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property iLogicOptions on Application. Returns iLogicOptions. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.iLogicOptions: iLogicOptions [get]\nDescription: Property iLogicOptions on Application. Returns iLogicOptions. Read-only. \nAccess Path: Application.iLogicOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "iLogicOptions",
@@ -1954,7 +1944,7 @@
     {
       "chunk_id": "Application::_GetShapeManagerVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Method _GetShapeManagerVersion on Application. Returns void. Parameters: int MajorVersion, int MinorVersion, int PointVersion.",
+      "text_for_embedding": "METHOD: Application._GetShapeManagerVersion(int MajorVersion, int MinorVersion, int PointVersion): void\nDescription: Method _GetShapeManagerVersion on Application. Returns void. Parameters: int MajorVersion, int MinorVersion, int PointVersion.\nAccess Path: Application._GetShapeManagerVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_GetShapeManagerVersion",
@@ -1977,7 +1967,7 @@
     {
       "chunk_id": "Application::_SuppressFileDirtyEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property _SuppressFileDirtyEvents on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._SuppressFileDirtyEvents: bool [get/set]\nDescription: Property _SuppressFileDirtyEvents on Application. Returns bool. Read-write. \nAccess Path: Application._SuppressFileDirtyEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_SuppressFileDirtyEvents",
@@ -2000,7 +1990,7 @@
     {
       "chunk_id": "Application::LicenseChallenge",
       "chunk_type": "member",
-      "text_for_embedding": "Method LicenseChallenge on Application. Returns string. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: Application.LicenseChallenge(): string\nDescription: Method LicenseChallenge on Application. Returns string. Parameters: no parameters.\nAccess Path: Application.LicenseChallenge\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "LicenseChallenge",
@@ -2023,7 +2013,7 @@
     {
       "chunk_id": "Application::LicenseResponse",
       "chunk_type": "member",
-      "text_for_embedding": "Method LicenseResponse on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Response.",
+      "text_for_embedding": "METHOD: Application.LicenseResponse(string Response): void\nDescription: Method LicenseResponse on Application. Returns void. Parameters: string Response.\nAccess Path: Application.LicenseResponse\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "LicenseResponse",
@@ -2031,7 +2021,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.LicenseResponse([MarshalAs(UnmanagedType.BStr), string Response): void",
+        "signature": "Application.LicenseResponse(string Response): void",
         "access_chain": "Application.LicenseResponse",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2040,13 +2030,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::_TranscriptFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property _TranscriptFileName on Application. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application._TranscriptFileName: string [get]\nDescription: Property _TranscriptFileName on Application. Returns string. Read-only. \nAccess Path: Application._TranscriptFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_TranscriptFileName",
@@ -2069,7 +2059,7 @@
     {
       "chunk_id": "Application::ReferenceKeyEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferenceKeyEvents on Application. Returns ReferenceKeyEvents. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.ReferenceKeyEvents: ReferenceKeyEvents [get]\nDescription: Property ReferenceKeyEvents on Application. Returns ReferenceKeyEvents. Read-only. \nAccess Path: Application.ReferenceKeyEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ReferenceKeyEvents",
@@ -2092,7 +2082,7 @@
     {
       "chunk_id": "Application::_DefaultPrinter3DName",
       "chunk_type": "member",
-      "text_for_embedding": "Property _DefaultPrinter3DName on Application. Returns string. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._DefaultPrinter3DName: string [get/set]\nDescription: Property _DefaultPrinter3DName on Application. Returns string. Read-write. \nAccess Path: Application._DefaultPrinter3DName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_DefaultPrinter3DName",
@@ -2115,7 +2105,7 @@
     {
       "chunk_id": "Application::get__IsFileVersionSupported",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__IsFileVersionSupported on Application. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName.",
+      "text_for_embedding": "METHOD: Application.get__IsFileVersionSupported(string FileName): bool\nDescription: Method get__IsFileVersionSupported on Application. Returns bool. Parameters: string FileName.\nAccess Path: Application.get__IsFileVersionSupported\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "get__IsFileVersionSupported",
@@ -2123,7 +2113,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.get__IsFileVersionSupported([MarshalAs(UnmanagedType.BStr), string FileName): bool",
+        "signature": "Application.get__IsFileVersionSupported(string FileName): bool",
         "access_chain": "Application.get__IsFileVersionSupported",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2132,13 +2122,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::_IsReplayingTranscript",
       "chunk_type": "member",
-      "text_for_embedding": "Property _IsReplayingTranscript on Application. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application._IsReplayingTranscript: bool [get]\nDescription: Property _IsReplayingTranscript on Application. Returns bool. Read-only. \nAccess Path: Application._IsReplayingTranscript\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_IsReplayingTranscript",
@@ -2161,7 +2151,7 @@
     {
       "chunk_id": "Application::get__IsInventorFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__IsInventorFile on Application. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName.",
+      "text_for_embedding": "METHOD: Application.get__IsInventorFile(string FileName): bool\nDescription: Method get__IsInventorFile on Application. Returns bool. Parameters: string FileName.\nAccess Path: Application.get__IsInventorFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "get__IsInventorFile",
@@ -2169,8 +2159,31 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.get__IsInventorFile([MarshalAs(UnmanagedType.BStr), string FileName): bool",
+        "signature": "Application.get__IsInventorFile(string FileName): bool",
         "access_chain": "Application.get__IsInventorFile",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "Application::get__DefaultDocType",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: Application.get__DefaultDocType(string FileName, DocumentTypeEnum Result): bool\nDescription: Method get__DefaultDocType on Application. Returns bool. Parameters: string FileName, DocumentTypeEnum Result.\nAccess Path: Application.get__DefaultDocType\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "Application",
+        "member_name": "get__DefaultDocType",
+        "member_kind": "method",
+        "return_type": "bool",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Application.get__DefaultDocType(string FileName, DocumentTypeEnum Result): bool",
+        "access_chain": "Application.get__DefaultDocType",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -2182,32 +2195,9 @@
       }
     },
     {
-      "chunk_id": "Application::get__DefaultDocType",
-      "chunk_type": "member",
-      "text_for_embedding": "Method get__DefaultDocType on Application. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, DocumentTypeEnum Result.",
-      "metadata": {
-        "type_name": "Application",
-        "member_name": "get__DefaultDocType",
-        "member_kind": "method",
-        "return_type": "bool",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "Application.get__DefaultDocType([MarshalAs(UnmanagedType.BStr), string FileName, DocumentTypeEnum Result): bool",
-        "access_chain": "Application.get__DefaultDocType",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "3"
-      }
-    },
-    {
       "chunk_id": "Application::_IsTranscriptingOn",
       "chunk_type": "member",
-      "text_for_embedding": "Property _IsTranscriptingOn on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._IsTranscriptingOn: bool [get/set]\nDescription: Property _IsTranscriptingOn on Application. Returns bool. Read-write. \nAccess Path: Application._IsTranscriptingOn\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_IsTranscriptingOn",
@@ -2230,7 +2220,7 @@
     {
       "chunk_id": "Application::_CanMigrateCustomSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method _CanMigrateCustomSettings on Application. Returns bool. Parameters: CustomSettingsTypeEnum CustomSettingsType, [MarshalAs(UnmanagedType.BStr), string FromBuildIdentifier.",
+      "text_for_embedding": "METHOD: Application._CanMigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier): bool\nDescription: Method _CanMigrateCustomSettings on Application. Returns bool. Parameters: CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier.\nAccess Path: Application._CanMigrateCustomSettings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_CanMigrateCustomSettings",
@@ -2238,7 +2228,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application._CanMigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, [MarshalAs(UnmanagedType.BStr), string FromBuildIdentifier): bool",
+        "signature": "Application._CanMigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier): bool",
         "access_chain": "Application._CanMigrateCustomSettings",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2247,13 +2237,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Application::_MigrateCustomSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method _MigrateCustomSettings on Application. Returns bool. Parameters: CustomSettingsTypeEnum CustomSettingsType, [MarshalAs(UnmanagedType.BStr), string FromBuildIdentifier.",
+      "text_for_embedding": "METHOD: Application._MigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier): bool\nDescription: Method _MigrateCustomSettings on Application. Returns bool. Parameters: CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier.\nAccess Path: Application._MigrateCustomSettings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_MigrateCustomSettings",
@@ -2261,7 +2251,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application._MigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, [MarshalAs(UnmanagedType.BStr), string FromBuildIdentifier): bool",
+        "signature": "Application._MigrateCustomSettings(CustomSettingsTypeEnum CustomSettingsType, string FromBuildIdentifier): bool",
         "access_chain": "Application._MigrateCustomSettings",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2270,13 +2260,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Application::_CustomDataEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property _CustomDataEvents on Application. Returns CustomDataEvents. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application._CustomDataEvents: CustomDataEvents [get]\nDescription: Property _CustomDataEvents on Application. Returns CustomDataEvents. Read-only. \nAccess Path: Application._CustomDataEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_CustomDataEvents",
@@ -2299,7 +2289,7 @@
     {
       "chunk_id": "Application::_LibraryDocumentModifiable",
       "chunk_type": "member",
-      "text_for_embedding": "Property _LibraryDocumentModifiable on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application._LibraryDocumentModifiable: bool [get/set]\nDescription: Property _LibraryDocumentModifiable on Application. Returns bool. Read-write. \nAccess Path: Application._LibraryDocumentModifiable\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "_LibraryDocumentModifiable",
@@ -2322,7 +2312,7 @@
     {
       "chunk_id": "Application::GetPluginLicenseManager",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPluginLicenseManager on Application. Returns PluginLicenseManager. Parameters: [MarshalAs(UnmanagedType.BStr), string ProductKey, [MarshalAs(UnmanagedType.BStr), string ProductVersion, [MarshalAs(UnmanagedType.Struct), In, object BrandingImagePath.",
+      "text_for_embedding": "METHOD: Application.GetPluginLicenseManager(string ProductKey, string ProductVersion, object BrandingImagePath): PluginLicenseManager\nDescription: Method GetPluginLicenseManager on Application. Returns PluginLicenseManager. Parameters: string ProductKey, string ProductVersion, object BrandingImagePath.\nAccess Path: Application.GetPluginLicenseManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetPluginLicenseManager",
@@ -2330,7 +2320,7 @@
         "return_type": "PluginLicenseManager",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.GetPluginLicenseManager([MarshalAs(UnmanagedType.BStr), string ProductKey, [MarshalAs(UnmanagedType.BStr), string ProductVersion, [MarshalAs(UnmanagedType.Struct), In, object BrandingImagePath): PluginLicenseManager",
+        "signature": "Application.GetPluginLicenseManager(string ProductKey, string ProductVersion, object BrandingImagePath): PluginLicenseManager",
         "access_chain": "Application.GetPluginLicenseManager",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2339,13 +2329,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Application::GetPluginLicenseManager2",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPluginLicenseManager2 on Application. Returns PluginLicenseManager. Parameters: [MarshalAs(UnmanagedType.BStr), string FeatureId, [MarshalAs(UnmanagedType.Struct), In, object Options.",
+      "text_for_embedding": "METHOD: Application.GetPluginLicenseManager2(string FeatureId, object Options): PluginLicenseManager\nDescription: Method GetPluginLicenseManager2 on Application. Returns PluginLicenseManager. Parameters: string FeatureId, object Options.\nAccess Path: Application.GetPluginLicenseManager2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetPluginLicenseManager2",
@@ -2353,7 +2343,7 @@
         "return_type": "PluginLicenseManager",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.GetPluginLicenseManager2([MarshalAs(UnmanagedType.BStr), string FeatureId, [MarshalAs(UnmanagedType.Struct), In, object Options): PluginLicenseManager",
+        "signature": "Application.GetPluginLicenseManager2(string FeatureId, object Options): PluginLicenseManager",
         "access_chain": "Application.GetPluginLicenseManager2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2362,13 +2352,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Application::ActiveDocument",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveDocument on Application. Returns _Document. Read-only.  Gets the active Document.",
+      "text_for_embedding": "PROPERTY: Application.ActiveDocument: _Document [get]\nDescription: Property ActiveDocument on Application. Returns _Document. Read-only.  Gets the active Document.\nAccess Path: Application.ActiveDocument\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveDocument",
@@ -2391,7 +2381,7 @@
     {
       "chunk_id": "Application::ActiveEditDocument",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveEditDocument on Application. Returns _Document. Read-only.  Property that returns the current in-place editing document.",
+      "text_for_embedding": "PROPERTY: Application.ActiveEditDocument: _Document [get]\nDescription: Property ActiveEditDocument on Application. Returns _Document. Read-only.  Property that returns the current in-place editing document.\nAccess Path: Application.ActiveEditDocument\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveEditDocument",
@@ -2414,7 +2404,7 @@
     {
       "chunk_id": "Application::ActiveDocumentType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveDocumentType on Application. Returns DocumentTypeEnum. Read-only.  Gets the type of the active document.",
+      "text_for_embedding": "PROPERTY: Application.ActiveDocumentType: DocumentTypeEnum [get]\nDescription: Property ActiveDocumentType on Application. Returns DocumentTypeEnum. Read-only.  Gets the type of the active document.\nAccess Path: Application.ActiveDocumentType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveDocumentType",
@@ -2437,7 +2427,7 @@
     {
       "chunk_id": "Application::ActiveView",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveView on Application. Returns View. Read-only.  Gets the active view.",
+      "text_for_embedding": "PROPERTY: Application.ActiveView: View [get]\nDescription: Property ActiveView on Application. Returns View. Read-only.  Gets the active view.\nAccess Path: Application.ActiveView\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveView",
@@ -2460,7 +2450,7 @@
     {
       "chunk_id": "Application::Views",
       "chunk_type": "member",
-      "text_for_embedding": "Property Views on Application. Returns ViewsEnumerator. Read-only.  Gets all the open Views in a collection.",
+      "text_for_embedding": "PROPERTY: Application.Views: ViewsEnumerator [get]\nDescription: Property Views on Application. Returns ViewsEnumerator. Read-only.  Gets all the open Views in a collection.\nAccess Path: Application.Views\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Views",
@@ -2483,7 +2473,7 @@
     {
       "chunk_id": "Application::Quit",
       "chunk_type": "member",
-      "text_for_embedding": "Method Quit on Application. Returns void. Parameters: no parameters. Shuts down the application.",
+      "text_for_embedding": "METHOD: Application.Quit(): void\nDescription: Method Quit on Application. Returns void. Parameters: no parameters. Shuts down the application.\nAccess Path: Application.Quit\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Quit",
@@ -2506,7 +2496,7 @@
     {
       "chunk_id": "Application::Caption",
       "chunk_type": "member",
-      "text_for_embedding": "Property Caption on Application. Returns string. Read-write.  Gets/Sets the caption on the Application's frame window.",
+      "text_for_embedding": "PROPERTY: Application.Caption: string [get/set]\nDescription: Property Caption on Application. Returns string. Read-write.  Gets/Sets the caption on the Application's frame window.\nAccess Path: Application.Caption\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Caption",
@@ -2529,7 +2519,7 @@
     {
       "chunk_id": "Application::GetAppFrameExtents",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetAppFrameExtents on Application. Returns void. Parameters: int Top, int Left, int Height, int Width. Obtains the position and size of the application's main frame window.",
+      "text_for_embedding": "METHOD: Application.GetAppFrameExtents(int Top, int Left, int Height, int Width): void\nDescription: Method GetAppFrameExtents on Application. Returns void. Parameters: int Top, int Left, int Height, int Width. Obtains the position and size of the application's main frame window.\nAccess Path: Application.GetAppFrameExtents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetAppFrameExtents",
@@ -2552,7 +2542,7 @@
     {
       "chunk_id": "Application::GetMDIClientAreaExtents",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetMDIClientAreaExtents on Application. Returns void. Parameters: int Top, int Left, int Height, int Width. Obtains the position and size of the Application's MDI client area.",
+      "text_for_embedding": "METHOD: Application.GetMDIClientAreaExtents(int Top, int Left, int Height, int Width): void\nDescription: Method GetMDIClientAreaExtents on Application. Returns void. Parameters: int Top, int Left, int Height, int Width. Obtains the position and size of the Application's MDI client area.\nAccess Path: Application.GetMDIClientAreaExtents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetMDIClientAreaExtents",
@@ -2575,7 +2565,7 @@
     {
       "chunk_id": "Application::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on Application. Returns bool. Read-write.  Gets/Sets the visibility of this application.",
+      "text_for_embedding": "PROPERTY: Application.Visible: bool [get/set]\nDescription: Property Visible on Application. Returns bool. Read-write.  Gets/Sets the visibility of this application.\nAccess Path: Application.Visible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Visible",
@@ -2598,7 +2588,7 @@
     {
       "chunk_id": "Application::IsCIPEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsCIPEnabled on Application. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.IsCIPEnabled: bool [get]\nDescription: Property IsCIPEnabled on Application. Returns bool. Read-only. \nAccess Path: Application.IsCIPEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "IsCIPEnabled",
@@ -2621,7 +2611,7 @@
     {
       "chunk_id": "Application::WriteCIPWaypoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method WriteCIPWaypoint on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string WaypointData.",
+      "text_for_embedding": "METHOD: Application.WriteCIPWaypoint(string WaypointData): void\nDescription: Method WriteCIPWaypoint on Application. Returns void. Parameters: string WaypointData.\nAccess Path: Application.WriteCIPWaypoint\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "WriteCIPWaypoint",
@@ -2629,7 +2619,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.WriteCIPWaypoint([MarshalAs(UnmanagedType.BStr), string WaypointData): void",
+        "signature": "Application.WriteCIPWaypoint(string WaypointData): void",
         "access_chain": "Application.WriteCIPWaypoint",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2638,13 +2628,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::ADPSessionId",
       "chunk_type": "member",
-      "text_for_embedding": "Property ADPSessionId on Application. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.ADPSessionId: string [get]\nDescription: Property ADPSessionId on Application. Returns string. Read-only. \nAccess Path: Application.ADPSessionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ADPSessionId",
@@ -2667,7 +2657,7 @@
     {
       "chunk_id": "Application::ADPDeviceId",
       "chunk_type": "member",
-      "text_for_embedding": "Property ADPDeviceId on Application. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.ADPDeviceId: string [get]\nDescription: Property ADPDeviceId on Application. Returns string. Read-only. \nAccess Path: Application.ADPDeviceId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ADPDeviceId",
@@ -2690,7 +2680,7 @@
     {
       "chunk_id": "Application::MainFrameHWND",
       "chunk_type": "member",
-      "text_for_embedding": "Property MainFrameHWND on Application. Returns int. Read-only.  Gets the Application main window's HWND.",
+      "text_for_embedding": "PROPERTY: Application.MainFrameHWND: int [get]\nDescription: Property MainFrameHWND on Application. Returns int. Read-only.  Gets the Application main window's HWND.\nAccess Path: Application.MainFrameHWND\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "MainFrameHWND",
@@ -2713,7 +2703,7 @@
     {
       "chunk_id": "Application::CommandManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property CommandManager on Application. Returns CommandManager. Read-only.  Property that returns the CommandManager object.",
+      "text_for_embedding": "PROPERTY: Application.CommandManager: CommandManager [get]\nDescription: Property CommandManager on Application. Returns CommandManager. Read-only.  Property that returns the CommandManager object.\nAccess Path: Application.CommandManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "CommandManager",
@@ -2736,7 +2726,7 @@
     {
       "chunk_id": "Application::MRUEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property MRUEnabled on Application. Returns bool. Read-write.  Gets/Sets the property that deals with the application's ability to add files to the MRU list.",
+      "text_for_embedding": "PROPERTY: Application.MRUEnabled: bool [get/set]\nDescription: Property MRUEnabled on Application. Returns bool. Read-write.  Gets/Sets the property that deals with the application's ability to add files to the MRU list.\nAccess Path: Application.MRUEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "MRUEnabled",
@@ -2759,7 +2749,7 @@
     {
       "chunk_id": "Application::MRUDisplay",
       "chunk_type": "member",
-      "text_for_embedding": "Property MRUDisplay on Application. Returns bool. Read-write.  Gets/Sets the property that turns display of the application's MRU list on and off.",
+      "text_for_embedding": "PROPERTY: Application.MRUDisplay: bool [get/set]\nDescription: Property MRUDisplay on Application. Returns bool. Read-write.  Gets/Sets the property that turns display of the application's MRU list on and off.\nAccess Path: Application.MRUDisplay\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "MRUDisplay",
@@ -2782,7 +2772,7 @@
     {
       "chunk_id": "Application::HelpManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property HelpManager on Application. Returns HelpManager. Read-only.  Gets the HelpManager object that provides access to the help-related activity taking place in the system.",
+      "text_for_embedding": "PROPERTY: Application.HelpManager: HelpManager [get]\nDescription: Property HelpManager on Application. Returns HelpManager. Read-only.  Gets the HelpManager object that provides access to the help-related activity taking place in the system.\nAccess Path: Application.HelpManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "HelpManager",
@@ -2805,7 +2795,7 @@
     {
       "chunk_id": "Application::SilentOperation",
       "chunk_type": "member",
-      "text_for_embedding": "Property SilentOperation on Application. Returns bool. Read-write.  Gets/Sets the Boolean flag that controls whether an operation will proceed without prompting (if that gets required...e.g.: error message dismissal). If Inventor is running visible, this property is FALSE by default.",
+      "text_for_embedding": "PROPERTY: Application.SilentOperation: bool [get/set]\nDescription: Property SilentOperation on Application. Returns bool. Read-write.  Gets/Sets the Boolean flag that controls whether an operation will proceed without prompting (if that gets required...e.g.: error message dismissal). If Inventor is running visible, this property is FALSE by default.\nAccess Path: Application.SilentOperation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "SilentOperation",
@@ -2828,7 +2818,7 @@
     {
       "chunk_id": "Application::ActiveEditObject",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveEditObject on Application. Returns object. Read-only.  Gets the object that is currently open for edit within the Autodesk Inventor user interface.",
+      "text_for_embedding": "PROPERTY: Application.ActiveEditObject: object [get]\nDescription: Property ActiveEditObject on Application. Returns object. Read-only.  Gets the object that is currently open for edit within the Autodesk Inventor user interface.\nAccess Path: Application.ActiveEditObject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveEditObject",
@@ -2851,7 +2841,7 @@
     {
       "chunk_id": "Application::StatusBarText",
       "chunk_type": "member",
-      "text_for_embedding": "Property StatusBarText on Application. Returns string. Read-write.  Gets/Sets the Status Bar text in first pane of the Application's Main frame.",
+      "text_for_embedding": "PROPERTY: Application.StatusBarText: string [get/set]\nDescription: Property StatusBarText on Application. Returns string. Read-write.  Gets/Sets the Status Bar text in first pane of the Application's Main frame.\nAccess Path: Application.StatusBarText\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "StatusBarText",
@@ -2874,7 +2864,7 @@
     {
       "chunk_id": "Application::Environments",
       "chunk_type": "member",
-      "text_for_embedding": "Property Environments on Application. Returns Environments. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.Environments: Environments [get]\nDescription: Property Environments on Application. Returns Environments. Read-only. \nAccess Path: Application.Environments\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Environments",
@@ -2897,7 +2887,7 @@
     {
       "chunk_id": "Application::EnvironmentBaseCollection",
       "chunk_type": "member",
-      "text_for_embedding": "Property EnvironmentBaseCollection on Application. Returns EnvironmentBaseCollection. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.EnvironmentBaseCollection: EnvironmentBaseCollection [get]\nDescription: Property EnvironmentBaseCollection on Application. Returns EnvironmentBaseCollection. Read-only. \nAccess Path: Application.EnvironmentBaseCollection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "EnvironmentBaseCollection",
@@ -2920,7 +2910,7 @@
     {
       "chunk_id": "Application::ActiveEnvironment",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveEnvironment on Application. Returns Environment. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.ActiveEnvironment: Environment [get]\nDescription: Property ActiveEnvironment on Application. Returns Environment. Read-only. \nAccess Path: Application.ActiveEnvironment\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveEnvironment",
@@ -2943,7 +2933,7 @@
     {
       "chunk_id": "Application::Top",
       "chunk_type": "member",
-      "text_for_embedding": "Property Top on Application. Returns int. Read-write.  Gets/Sets the distance between the top of the screen and top of the frame window.",
+      "text_for_embedding": "PROPERTY: Application.Top: int [get/set]\nDescription: Property Top on Application. Returns int. Read-write.  Gets/Sets the distance between the top of the screen and top of the frame window.\nAccess Path: Application.Top\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Top",
@@ -2966,7 +2956,7 @@
     {
       "chunk_id": "Application::Left",
       "chunk_type": "member",
-      "text_for_embedding": "Property Left on Application. Returns int. Read-write.  Gets/Sets the distance between the left edge of the screen and left edge of the frame window.",
+      "text_for_embedding": "PROPERTY: Application.Left: int [get/set]\nDescription: Property Left on Application. Returns int. Read-write.  Gets/Sets the distance between the left edge of the screen and left edge of the frame window.\nAccess Path: Application.Left\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Left",
@@ -2989,7 +2979,7 @@
     {
       "chunk_id": "Application::Height",
       "chunk_type": "member",
-      "text_for_embedding": "Property Height on Application. Returns int. Read-write.  Gets/Sets Height edge of the frame window.",
+      "text_for_embedding": "PROPERTY: Application.Height: int [get/set]\nDescription: Property Height on Application. Returns int. Read-write.  Gets/Sets Height edge of the frame window.\nAccess Path: Application.Height\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Height",
@@ -3012,7 +3002,7 @@
     {
       "chunk_id": "Application::Width",
       "chunk_type": "member",
-      "text_for_embedding": "Property Width on Application. Returns int. Read-write.  Gets/Sets the Width the frame window.",
+      "text_for_embedding": "PROPERTY: Application.Width: int [get/set]\nDescription: Property Width on Application. Returns int. Read-write.  Gets/Sets the Width the frame window.\nAccess Path: Application.Width\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Width",
@@ -3035,7 +3025,7 @@
     {
       "chunk_id": "Application::WindowState",
       "chunk_type": "member",
-      "text_for_embedding": "Property WindowState on Application. Returns WindowsSizeEnum. Read-write.  Gets/Sets the frame windows state.",
+      "text_for_embedding": "PROPERTY: Application.WindowState: WindowsSizeEnum [get/set]\nDescription: Property WindowState on Application. Returns WindowsSizeEnum. Read-write.  Gets/Sets the frame windows state.\nAccess Path: Application.WindowState\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "WindowState",
@@ -3058,7 +3048,7 @@
     {
       "chunk_id": "Application::Move",
       "chunk_type": "member",
-      "text_for_embedding": "Method Move on Application. Returns void. Parameters: int Top, int Left, int Height, int Width.",
+      "text_for_embedding": "METHOD: Application.Move(int Top, int Left, int Height, int Width): void\nDescription: Method Move on Application. Returns void. Parameters: int Top, int Left, int Height, int Width.\nAccess Path: Application.Move\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Move",
@@ -3081,7 +3071,7 @@
     {
       "chunk_id": "Application::ScreenUpdating",
       "chunk_type": "member",
-      "text_for_embedding": "Property ScreenUpdating on Application. Returns bool. Read-write.  Gets and sets whether the screen is updated (redrawn) during a series of actions. Turn off screen updating while a series of actions are performed so that the screen is not redrawn after each action. Remember to turn screen updating on to update the screen.",
+      "text_for_embedding": "PROPERTY: Application.ScreenUpdating: bool [get/set]\nDescription: Property ScreenUpdating on Application. Returns bool. Read-write.  Gets and sets whether the screen is updated (redrawn) during a series of actions. Turn off screen updating while a series of actions are performed so that the screen is not redrawn after each action. Remember to turn screen updating on to update the screen.\nAccess Path: Application.ScreenUpdating\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ScreenUpdating",
@@ -3104,7 +3094,7 @@
     {
       "chunk_id": "Application::CreateFileDialog",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateFileDialog on Application. Returns void. Parameters: FileDialog Dialog. Method that creates a new FileDialog object. The FileDialog object is similar to the Microsoft common dialog control and allows you to reuse the Inventor open and save dialogs.",
+      "text_for_embedding": "METHOD: Application.CreateFileDialog(FileDialog Dialog): void\nDescription: Method CreateFileDialog on Application. Returns void. Parameters: FileDialog Dialog. Method that creates a new FileDialog object. The FileDialog object is similar to the Microsoft common dialog control and allows you to reuse the Inventor open and save dialogs.\nAccess Path: Application.CreateFileDialog\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "CreateFileDialog",
@@ -3127,7 +3117,7 @@
     {
       "chunk_id": "Application::UserInterfaceManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property UserInterfaceManager on Application. Returns UserInterfaceManager. Read-only.  Gets the UserInterfaceManager object. The UserInterfaceManager object is the starting point for UI and environment control, providing access to available environments, command bars, browsers, panel bars, toolbars etc.",
+      "text_for_embedding": "PROPERTY: Application.UserInterfaceManager: UserInterfaceManager [get]\nDescription: Property UserInterfaceManager on Application. Returns UserInterfaceManager. Read-only.  Gets the UserInterfaceManager object. The UserInterfaceManager object is the starting point for UI and environment control, providing access to available environments, command bars, browsers, panel bars, toolbars etc.\nAccess Path: Application.UserInterfaceManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "UserInterfaceManager",
@@ -3150,7 +3140,7 @@
     {
       "chunk_id": "Application::ThemeManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property ThemeManager on Application. Returns ThemeManager. Read-only.  Gets the ThemeManager object.",
+      "text_for_embedding": "PROPERTY: Application.ThemeManager: ThemeManager [get]\nDescription: Property ThemeManager on Application. Returns ThemeManager. Read-only.  Gets the ThemeManager object.\nAccess Path: Application.ThemeManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ThemeManager",
@@ -3173,7 +3163,7 @@
     {
       "chunk_id": "Application::get_LicenseManager",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_LicenseManager on Application. Returns LicenseManager. Parameters: [MarshalAs(UnmanagedType.BStr), string __MIDL__Application0000.",
+      "text_for_embedding": "METHOD: Application.get_LicenseManager(string __MIDL__Application0000): LicenseManager\nDescription: Method get_LicenseManager on Application. Returns LicenseManager. Parameters: string __MIDL__Application0000.\nAccess Path: Application.get_LicenseManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "get_LicenseManager",
@@ -3181,7 +3171,7 @@
         "return_type": "LicenseManager",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.get_LicenseManager([MarshalAs(UnmanagedType.BStr), string __MIDL__Application0000): LicenseManager",
+        "signature": "Application.get_LicenseManager(string __MIDL__Application0000): LicenseManager",
         "access_chain": "Application.get_LicenseManager",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -3190,13 +3180,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::CreateProgressBar",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateProgressBar on Application. Returns ProgressBar. Parameters: bool DisplayInStatusBar, int NumberOfSteps, [MarshalAs(UnmanagedType.BStr), string Title, bool AllowCancel, int HWND. Method that creates a new ProgressBar object. The progress bar is not immediately displayed. Calling the UpdateProgress method for the first time causes the bar to display.",
+      "text_for_embedding": "METHOD: Application.CreateProgressBar(bool DisplayInStatusBar, int NumberOfSteps, string Title, bool AllowCancel, int HWND): ProgressBar\nDescription: Method CreateProgressBar on Application. Returns ProgressBar. Parameters: bool DisplayInStatusBar, int NumberOfSteps, string Title, bool AllowCancel, int HWND. Method that creates a new ProgressBar object. The progress bar is not immediately displayed. Calling the UpdateProgress method for the first time causes the bar to display.\nAccess Path: Application.CreateProgressBar\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "CreateProgressBar",
@@ -3204,7 +3194,7 @@
         "return_type": "ProgressBar",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.CreateProgressBar(bool DisplayInStatusBar, int NumberOfSteps, [MarshalAs(UnmanagedType.BStr), string Title, bool AllowCancel, int HWND): ProgressBar",
+        "signature": "Application.CreateProgressBar(bool DisplayInStatusBar, int NumberOfSteps, string Title, bool AllowCancel, int HWND): ProgressBar",
         "access_chain": "Application.CreateProgressBar",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -3213,13 +3203,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "Application::FileUIEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileUIEvents on Application. Returns FileUIEvents. Read-only.  Property that returns the FileUIEvents object. This object supports a set of events that are fired in reaction to certain user interface actions.",
+      "text_for_embedding": "PROPERTY: Application.FileUIEvents: FileUIEvents [get]\nDescription: Property FileUIEvents on Application. Returns FileUIEvents. Read-only.  Property that returns the FileUIEvents object. This object supports a set of events that are fired in reaction to certain user interface actions.\nAccess Path: Application.FileUIEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "FileUIEvents",
@@ -3242,7 +3232,7 @@
     {
       "chunk_id": "Application::CameraEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property CameraEvents on Application. Returns CameraEvents. Read-only.  Gets the object that fires the Camera related events.",
+      "text_for_embedding": "PROPERTY: Application.CameraEvents: CameraEvents [get]\nDescription: Property CameraEvents on Application. Returns CameraEvents. Read-only.  Gets the object that fires the Camera related events.\nAccess Path: Application.CameraEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "CameraEvents",
@@ -3265,7 +3255,7 @@
     {
       "chunk_id": "Application::FlythroughMode3Dx",
       "chunk_type": "member",
-      "text_for_embedding": "Property FlythroughMode3Dx on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application.FlythroughMode3Dx: bool [get/set]\nDescription: Property FlythroughMode3Dx on Application. Returns bool. Read-write. \nAccess Path: Application.FlythroughMode3Dx\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "FlythroughMode3Dx",
@@ -3288,7 +3278,7 @@
     {
       "chunk_id": "Application::CameraRollMode3Dx",
       "chunk_type": "member",
-      "text_for_embedding": "Property CameraRollMode3Dx on Application. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: Application.CameraRollMode3Dx: bool [get/set]\nDescription: Property CameraRollMode3Dx on Application. Returns bool. Read-write. \nAccess Path: Application.CameraRollMode3Dx\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "CameraRollMode3Dx",
@@ -3311,7 +3301,7 @@
     {
       "chunk_id": "Application::OpenDocumentsDisplay",
       "chunk_type": "member",
-      "text_for_embedding": "Property OpenDocumentsDisplay on Application. Returns bool. Read-write.  Gets/Sets the property that turns display of the application's Open Documents list on and off.",
+      "text_for_embedding": "PROPERTY: Application.OpenDocumentsDisplay: bool [get/set]\nDescription: Property OpenDocumentsDisplay on Application. Returns bool. Read-write.  Gets/Sets the property that turns display of the application's Open Documents list on and off.\nAccess Path: Application.OpenDocumentsDisplay\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "OpenDocumentsDisplay",
@@ -3334,7 +3324,7 @@
     {
       "chunk_id": "Application::Login",
       "chunk_type": "member",
-      "text_for_embedding": "Method Login on Application. Returns bool. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: Application.Login(): bool\nDescription: Method Login on Application. Returns bool. Parameters: no parameters.\nAccess Path: Application.Login\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "Login",
@@ -3357,7 +3347,7 @@
     {
       "chunk_id": "Application::SubscriptionStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Property SubscriptionStatus on Application. Returns StatusEnum. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.SubscriptionStatus: StatusEnum [get]\nDescription: Property SubscriptionStatus on Application. Returns StatusEnum. Read-only. \nAccess Path: Application.SubscriptionStatus\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "SubscriptionStatus",
@@ -3380,7 +3370,7 @@
     {
       "chunk_id": "Application::LanguageCode",
       "chunk_type": "member",
-      "text_for_embedding": "Property LanguageCode on Application. Returns string. Read-only.  Read-only property that returns the language code used to describe the current language being used by Inventor. The code is returned in the form of an EITF language code. The following codes can be returned by Inventor: Brazilian Portuguese: pt-BR Czech: cs-CZ English: en-US French: fr-FR German: de-DE Italian: it-IT Japanese: ja-JP Korean: ko-KR Polish: pl-PL Russian: ru-RU Simplified Chinese: zh-CN Spanish: es-ES Traditional Chinese: zh-TW",
+      "text_for_embedding": "PROPERTY: Application.LanguageCode: string [get]\nDescription: Property LanguageCode on Application. Returns string. Read-only.  Read-only property that returns the language code used to describe the current language being used by Inventor. The code is returned in the form of an EITF language code. The following codes can be returned by Inventor: Brazilian Portuguese: pt-BR Czech: cs-CZ English: en-US French: fr-FR German: de-DE Italian: it-IT Japanese: ja-JP Korean: ko-KR Polish: pl-PL Russian: ru-RU Simplified Chinese: zh-CN Spanish: es-ES Traditional Chinese: zh-TW\nAccess Path: Application.LanguageCode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "LanguageCode",
@@ -3403,7 +3393,7 @@
     {
       "chunk_id": "Application::ShowMyHomeWindow",
       "chunk_type": "member",
-      "text_for_embedding": "Method ShowMyHomeWindow on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), In, object ContentTypeOrURL.",
+      "text_for_embedding": "METHOD: Application.ShowMyHomeWindow(object ContentTypeOrURL): void\nDescription: Method ShowMyHomeWindow on Application. Returns void. Parameters: object ContentTypeOrURL.\nAccess Path: Application.ShowMyHomeWindow\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ShowMyHomeWindow",
@@ -3411,7 +3401,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.ShowMyHomeWindow([MarshalAs(UnmanagedType.Struct), In, object ContentTypeOrURL): void",
+        "signature": "Application.ShowMyHomeWindow(object ContentTypeOrURL): void",
         "access_chain": "Application.ShowMyHomeWindow",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -3420,13 +3410,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::TutorialsManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property TutorialsManager on Application. Returns TutorialsManager. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.TutorialsManager: TutorialsManager [get]\nDescription: Property TutorialsManager on Application. Returns TutorialsManager. Read-only. \nAccess Path: Application.TutorialsManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "TutorialsManager",
@@ -3449,7 +3439,7 @@
     {
       "chunk_id": "Application::WebViews",
       "chunk_type": "member",
-      "text_for_embedding": "Property WebViews on Application. Returns WebViews. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.WebViews: WebViews [get]\nDescription: Property WebViews on Application. Returns WebViews. Read-only. \nAccess Path: Application.WebViews\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "WebViews",
@@ -3472,7 +3462,7 @@
     {
       "chunk_id": "Application::ActiveWebView",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveWebView on Application. Returns WebView. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.ActiveWebView: WebView [get]\nDescription: Property ActiveWebView on Application. Returns WebView. Read-only. \nAccess Path: Application.ActiveWebView\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveWebView",
@@ -3495,7 +3485,7 @@
     {
       "chunk_id": "Application::GetSubscriptionEnablerStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSubscriptionEnablerStatus on Application. Returns StatusEnum. Parameters: [MarshalAs(UnmanagedType.BStr), string VersionNumber.",
+      "text_for_embedding": "METHOD: Application.GetSubscriptionEnablerStatus(string VersionNumber): StatusEnum\nDescription: Method GetSubscriptionEnablerStatus on Application. Returns StatusEnum. Parameters: string VersionNumber.\nAccess Path: Application.GetSubscriptionEnablerStatus\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetSubscriptionEnablerStatus",
@@ -3503,7 +3493,7 @@
         "return_type": "StatusEnum",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.GetSubscriptionEnablerStatus([MarshalAs(UnmanagedType.BStr), string VersionNumber): StatusEnum",
+        "signature": "Application.GetSubscriptionEnablerStatus(string VersionNumber): StatusEnum",
         "access_chain": "Application.GetSubscriptionEnablerStatus",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -3512,13 +3502,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::WebBrowserDialogs",
       "chunk_type": "member",
-      "text_for_embedding": "Property WebBrowserDialogs on Application. Returns WebBrowserDialogs. Read-only.  Read-only property that returns the WebBrowserDialogs collection object.",
+      "text_for_embedding": "PROPERTY: Application.WebBrowserDialogs: WebBrowserDialogs [get]\nDescription: Property WebBrowserDialogs on Application. Returns WebBrowserDialogs. Read-only.  Read-only property that returns the WebBrowserDialogs collection object.\nAccess Path: Application.WebBrowserDialogs\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "WebBrowserDialogs",
@@ -3541,7 +3531,7 @@
     {
       "chunk_id": "Application::CreateFactoryTableDialog",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateFactoryTableDialog on Application. Returns FactoryTableDialog. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Creates a Factory Table dialog.",
+      "text_for_embedding": "METHOD: Application.CreateFactoryTableDialog(string FullFileName): FactoryTableDialog\nDescription: Method CreateFactoryTableDialog on Application. Returns FactoryTableDialog. Parameters: string FullFileName. Creates a Factory Table dialog.\nAccess Path: Application.CreateFactoryTableDialog\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "CreateFactoryTableDialog",
@@ -3549,7 +3539,7 @@
         "return_type": "FactoryTableDialog",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.CreateFactoryTableDialog([MarshalAs(UnmanagedType.BStr), string FullFileName): FactoryTableDialog",
+        "signature": "Application.CreateFactoryTableDialog(string FullFileName): FactoryTableDialog",
         "access_chain": "Application.CreateFactoryTableDialog",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -3558,13 +3548,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::IsIn3dPrintMode",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsIn3dPrintMode on Application. Returns bool. Read-only.  Read-only property that indicates whether Application is in 3D print preview mode.",
+      "text_for_embedding": "PROPERTY: Application.IsIn3dPrintMode: bool [get]\nDescription: Property IsIn3dPrintMode on Application. Returns bool. Read-only.  Read-only property that indicates whether Application is in 3D print preview mode.\nAccess Path: Application.IsIn3dPrintMode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "IsIn3dPrintMode",
@@ -3587,7 +3577,7 @@
     {
       "chunk_id": "Application::AllowDataCollectionForAnalyticsPrograms",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllowDataCollectionForAnalyticsPrograms on Application. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: Application.AllowDataCollectionForAnalyticsPrograms: bool [get]\nDescription: Property AllowDataCollectionForAnalyticsPrograms on Application. Returns bool. Read-only. \nAccess Path: Application.AllowDataCollectionForAnalyticsPrograms\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "AllowDataCollectionForAnalyticsPrograms",
@@ -3610,7 +3600,7 @@
     {
       "chunk_id": "Application::AvailableComparisonVersions",
       "chunk_type": "member",
-      "text_for_embedding": "Property AvailableComparisonVersions on Application. Returns string[]. Read-only.  Read-only property that returns an array of strings indicating the versions can be used to compare the commands with selected version.",
+      "text_for_embedding": "PROPERTY: Application.AvailableComparisonVersions: string[] [get]\nDescription: Property AvailableComparisonVersions on Application. Returns string[]. Read-only.  Read-only property that returns an array of strings indicating the versions can be used to compare the commands with selected version.\nAccess Path: Application.AvailableComparisonVersions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "AvailableComparisonVersions",
@@ -3633,7 +3623,7 @@
     {
       "chunk_id": "Application::ComparisonVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Property ComparisonVersion on Application. Returns string. Read-write.  Read-write property that gets and sets the comparison version for commands. When set a comparison version, the commands will show additional info against the version (like whether a command is introduced/updated later than the version). The AvailableComparison.",
+      "text_for_embedding": "PROPERTY: Application.ComparisonVersion: string [get/set]\nDescription: Property ComparisonVersion on Application. Returns string. Read-write.  Read-write property that gets and sets the comparison version for commands. When set a comparison version, the commands will show additional info against the version (like whether a command is introduced/updated later than the version). The AvailableComparison.\nAccess Path: Application.ComparisonVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ComparisonVersion",
@@ -3656,7 +3646,7 @@
     {
       "chunk_id": "Application::RefreshRibbonForComparison",
       "chunk_type": "member",
-      "text_for_embedding": "Method RefreshRibbonForComparison on Application. Returns void. Parameters: no parameters. Method that refreshes the ribbon controls display when the comparison is set.",
+      "text_for_embedding": "METHOD: Application.RefreshRibbonForComparison(): void\nDescription: Method RefreshRibbonForComparison on Application. Returns void. Parameters: no parameters. Method that refreshes the ribbon controls display when the comparison is set.\nAccess Path: Application.RefreshRibbonForComparison\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "RefreshRibbonForComparison",
@@ -3679,7 +3669,7 @@
     {
       "chunk_id": "Application::ActiveViewFrame",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveViewFrame on Application. Returns ViewFrame. Read-only.  Read-only property that returns the active ViewFrame object.",
+      "text_for_embedding": "PROPERTY: Application.ActiveViewFrame: ViewFrame [get]\nDescription: Property ActiveViewFrame on Application. Returns ViewFrame. Read-only.  Read-only property that returns the active ViewFrame object.\nAccess Path: Application.ActiveViewFrame\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ActiveViewFrame",
@@ -3702,7 +3692,7 @@
     {
       "chunk_id": "Application::ViewFrames",
       "chunk_type": "member",
-      "text_for_embedding": "Property ViewFrames on Application. Returns ViewFramesEnumerator. Read-only.  Read-only property that returns the ViewFramesEnumerator collection object.",
+      "text_for_embedding": "PROPERTY: Application.ViewFrames: ViewFramesEnumerator [get]\nDescription: Property ViewFrames on Application. Returns ViewFramesEnumerator. Read-only.  Read-only property that returns the ViewFramesEnumerator collection object.\nAccess Path: Application.ViewFrames\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ViewFrames",
@@ -3725,7 +3715,7 @@
     {
       "chunk_id": "Application::ExportApplicationOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Method ExportApplicationOptions on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that exports the Application Options to an XML file.",
+      "text_for_embedding": "METHOD: Application.ExportApplicationOptions(string FullFileName): void\nDescription: Method ExportApplicationOptions on Application. Returns void. Parameters: string FullFileName. Method that exports the Application Options to an XML file.\nAccess Path: Application.ExportApplicationOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ExportApplicationOptions",
@@ -3733,7 +3723,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.ExportApplicationOptions([MarshalAs(UnmanagedType.BStr), string FullFileName): void",
+        "signature": "Application.ExportApplicationOptions(string FullFileName): void",
         "access_chain": "Application.ExportApplicationOptions",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -3742,13 +3732,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::ImportApplicationOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Method ImportApplicationOptions on Application. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that imports the Application Options from an XML file.",
+      "text_for_embedding": "METHOD: Application.ImportApplicationOptions(string FullFileName): void\nDescription: Method ImportApplicationOptions on Application. Returns void. Parameters: string FullFileName. Method that imports the Application Options from an XML file.\nAccess Path: Application.ImportApplicationOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ImportApplicationOptions",
@@ -3756,7 +3746,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.ImportApplicationOptions([MarshalAs(UnmanagedType.BStr), string FullFileName): void",
+        "signature": "Application.ImportApplicationOptions(string FullFileName): void",
         "access_chain": "Application.ImportApplicationOptions",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -3765,13 +3755,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Application::UseAutoCADRelatedSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method UseAutoCADRelatedSettings on Application. Returns void. Parameters: no parameters. Method that sets the Application Options using AutoCAD related settings.",
+      "text_for_embedding": "METHOD: Application.UseAutoCADRelatedSettings(): void\nDescription: Method UseAutoCADRelatedSettings on Application. Returns void. Parameters: no parameters. Method that sets the Application Options using AutoCAD related settings.\nAccess Path: Application.UseAutoCADRelatedSettings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "UseAutoCADRelatedSettings",
@@ -3794,7 +3784,7 @@
     {
       "chunk_id": "Application::UseInventorSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method UseInventorSettings on Application. Returns void. Parameters: no parameters. Method that sets the Application Options using Inventor Settings.",
+      "text_for_embedding": "METHOD: Application.UseInventorSettings(): void\nDescription: Method UseInventorSettings on Application. Returns void. Parameters: no parameters. Method that sets the Application Options using Inventor Settings.\nAccess Path: Application.UseInventorSettings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "UseInventorSettings",
@@ -3817,7 +3807,7 @@
     {
       "chunk_id": "Application::ClientResourceMaps",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientResourceMaps on Application. Returns ClientResourceMaps. Read-only.  Read-only property that returns ClientResourceMaps object.",
+      "text_for_embedding": "PROPERTY: Application.ClientResourceMaps: ClientResourceMaps [get]\nDescription: Property ClientResourceMaps on Application. Returns ClientResourceMaps. Read-only.  Read-only property that returns ClientResourceMaps object.\nAccess Path: Application.ClientResourceMaps\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "ClientResourceMaps",
@@ -3840,7 +3830,7 @@
     {
       "chunk_id": "Application::GetMaterialXFromAsset",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetMaterialXFromAsset on Application. Returns string. Parameters: [MarshalAs(UnmanagedType.Interface), Asset Asset, [MarshalAs(UnmanagedType.Struct), In, object converterOptions. Method that gets the MaterialX string from an Asset.",
+      "text_for_embedding": "METHOD: Application.GetMaterialXFromAsset(Asset Asset, object converterOptions): string\nDescription: Method GetMaterialXFromAsset on Application. Returns string. Parameters: Asset Asset, object converterOptions. Method that gets the MaterialX string from an Asset.\nAccess Path: Application.GetMaterialXFromAsset\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "GetMaterialXFromAsset",
@@ -3848,7 +3838,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Application.GetMaterialXFromAsset([MarshalAs(UnmanagedType.Interface), Asset Asset, [MarshalAs(UnmanagedType.Struct), In, object converterOptions): string",
+        "signature": "Application.GetMaterialXFromAsset(Asset Asset, object converterOptions): string",
         "access_chain": "Application.GetMaterialXFromAsset",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -3857,13 +3847,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Application::LoggedIn",
       "chunk_type": "member",
-      "text_for_embedding": "Property LoggedIn on Application. Returns bool. Read-only.  Read-only property that returns whether a user has logged in the online services or not.",
+      "text_for_embedding": "PROPERTY: Application.LoggedIn: bool [get]\nDescription: Property LoggedIn on Application. Returns bool. Read-only.  Read-only property that returns whether a user has logged in the online services or not.\nAccess Path: Application.LoggedIn\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "LoggedIn",
@@ -3886,7 +3876,7 @@
     {
       "chunk_id": "Application::LoginUserId",
       "chunk_type": "member",
-      "text_for_embedding": "Property LoginUserId on Application. Returns string. Read-only.  Read-only property that returns the login user Id(this is the same as the A360 oxygen Id). This returns empty string if has not logged in.",
+      "text_for_embedding": "PROPERTY: Application.LoginUserId: string [get]\nDescription: Property LoginUserId on Application. Returns string. Read-only.  Read-only property that returns the login user Id(this is the same as the A360 oxygen Id). This returns empty string if has not logged in.\nAccess Path: Application.LoginUserId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "LoginUserId",
@@ -3909,7 +3899,7 @@
     {
       "chunk_id": "Application::LoginUserName",
       "chunk_type": "member",
-      "text_for_embedding": "Property LoginUserName on Application. Returns string. Read-only.  Read-only property that returns the online services login user name. This returns empty string if has not logged in.",
+      "text_for_embedding": "PROPERTY: Application.LoginUserName: string [get]\nDescription: Property LoginUserName on Application. Returns string. Read-only.  Read-only property that returns the online services login user name. This returns empty string if has not logged in.\nAccess Path: Application.LoginUserName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Application",
         "member_name": "LoginUserName",

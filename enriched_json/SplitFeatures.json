@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SplitFeatures::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SplitFeatures. The Part SplitFeatures object represents a collection of objects. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, CreatePath, SplitPart, SplitFaces, SplitBody, TrimSolid. Collection of SplitFeature (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.",
-      "metadata": {
-        "type_name": "SplitFeatures",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SplitFeatures::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on SplitFeatures. Returns SplitFeature by index.",
+      "text_for_embedding": "PROPERTY: SplitFeatures.Item: SplitFeature [get]\nDescription: Item indexer on SplitFeatures. Returns SplitFeature by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures[index]\nDocument Types: part",
       "metadata": {
         "type_name": "SplitFeatures",
         "member_name": "Item",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "SplitFeatures::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on SplitFeatures. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: SplitFeatures.Count: int [get]\nDescription: Property Count on SplitFeatures. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.Count\nDocument Types: part",
       "metadata": {
         "type_name": "SplitFeatures",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "SplitFeatures::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on SplitFeatures. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: SplitFeatures.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on SplitFeatures. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "SplitFeatures",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "SplitFeatures::CreatePath",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreatePath on SplitFeatures. Returns Path. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity SketchCurve.",
+      "text_for_embedding": "METHOD: SplitFeatures.CreatePath(SketchEntity SketchCurve): Path\nDescription: Method CreatePath on SplitFeatures. Returns Path. Parameters: SketchEntity SketchCurve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.CreatePath\nDocument Types: part",
       "metadata": {
         "type_name": "SplitFeatures",
         "member_name": "CreatePath",
@@ -106,10 +96,33 @@
         "return_type": "Path",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SplitFeatures.CreatePath([MarshalAs(UnmanagedType.Interface), SketchEntity SketchCurve): Path",
+        "signature": "SplitFeatures.CreatePath(SketchEntity SketchCurve): Path",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.CreatePath",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.CreatePath",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "SplitFeatures::SplitPart",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: SplitFeatures.SplitPart(object SplitTool, bool RemovePositiveSide): SplitFeature\nDescription: Method SplitPart on SplitFeatures. Returns SplitFeature. Parameters: object SplitTool, bool RemovePositiveSide.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitPart\nDocument Types: part",
+      "metadata": {
+        "type_name": "SplitFeatures",
+        "member_name": "SplitPart",
+        "member_kind": "method",
+        "return_type": "SplitFeature",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "SplitFeatures.SplitPart(object SplitTool, bool RemovePositiveSide): SplitFeature",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitPart",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitPart",
         "access_chain_assembly": "",
         "doc_types": "part",
         "is_universal": "False",
@@ -119,20 +132,20 @@
       }
     },
     {
-      "chunk_id": "SplitFeatures::SplitPart",
+      "chunk_id": "SplitFeatures::SplitFaces",
       "chunk_type": "member",
-      "text_for_embedding": "Method SplitPart on SplitFeatures. Returns SplitFeature. Parameters: [MarshalAs(UnmanagedType.IDispatch), object SplitTool, bool RemovePositiveSide.",
+      "text_for_embedding": "METHOD: SplitFeatures.SplitFaces(object SplitTool, bool SplitAll, object FacesOrBody): SplitFeature\nDescription: Method SplitFaces on SplitFeatures. Returns SplitFeature. Parameters: object SplitTool, bool SplitAll, object FacesOrBody. Method that creates a new SplitFeature by splitting faces of a part. The new SplitFeature is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitFaces\nDocument Types: part",
       "metadata": {
         "type_name": "SplitFeatures",
-        "member_name": "SplitPart",
+        "member_name": "SplitFaces",
         "member_kind": "method",
         "return_type": "SplitFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SplitFeatures.SplitPart([MarshalAs(UnmanagedType.IDispatch), object SplitTool, bool RemovePositiveSide): SplitFeature",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitPart",
+        "signature": "SplitFeatures.SplitFaces(object SplitTool, bool SplitAll, object FacesOrBody): SplitFeature",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitFaces",
         "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitPart",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitFaces",
         "access_chain_assembly": "",
         "doc_types": "part",
         "is_universal": "False",
@@ -142,32 +155,9 @@
       }
     },
     {
-      "chunk_id": "SplitFeatures::SplitFaces",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SplitFaces on SplitFeatures. Returns SplitFeature. Parameters: [MarshalAs(UnmanagedType.IDispatch), object SplitTool, bool SplitAll, [MarshalAs(UnmanagedType.Struct), In, object FacesOrBody. Method that creates a new SplitFeature by splitting faces of a part. The new SplitFeature is returned.",
-      "metadata": {
-        "type_name": "SplitFeatures",
-        "member_name": "SplitFaces",
-        "member_kind": "method",
-        "return_type": "SplitFeature",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "SplitFeatures.SplitFaces([MarshalAs(UnmanagedType.IDispatch), object SplitTool, bool SplitAll, [MarshalAs(UnmanagedType.Struct), In, object FacesOrBody): SplitFeature",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitFaces",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitFaces",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "6"
-      }
-    },
-    {
       "chunk_id": "SplitFeatures::SplitBody",
       "chunk_type": "member",
-      "text_for_embedding": "Method SplitBody on SplitFeatures. Returns SplitFeature. Parameters: [MarshalAs(UnmanagedType.IDispatch), object SplitTool, [MarshalAs(UnmanagedType.Interface), SurfaceBody Body. Method that creates a new SplitFeature by splitting a body. The original body is consumed by the operation and two new bodies are created. The new SplitFeature is returned.",
+      "text_for_embedding": "METHOD: SplitFeatures.SplitBody(object SplitTool, SurfaceBody Body): SplitFeature\nDescription: Method SplitBody on SplitFeatures. Returns SplitFeature. Parameters: object SplitTool, SurfaceBody Body. Method that creates a new SplitFeature by splitting a body. The original body is consumed by the operation and two new bodies are created. The new SplitFeature is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitBody\nDocument Types: part",
       "metadata": {
         "type_name": "SplitFeatures",
         "member_name": "SplitBody",
@@ -175,7 +165,7 @@
         "return_type": "SplitFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SplitFeatures.SplitBody([MarshalAs(UnmanagedType.IDispatch), object SplitTool, [MarshalAs(UnmanagedType.Interface), SurfaceBody Body): SplitFeature",
+        "signature": "SplitFeatures.SplitBody(object SplitTool, SurfaceBody Body): SplitFeature",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitBody",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.SplitBody",
@@ -184,13 +174,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "SplitFeatures::TrimSolid",
       "chunk_type": "member",
-      "text_for_embedding": "Method TrimSolid on SplitFeatures. Returns SplitFeature. Parameters: [MarshalAs(UnmanagedType.IDispatch), object SplitTool, [MarshalAs(UnmanagedType.Interface), SurfaceBody Body, bool RemovePositiveSide. Method that creates a new SplitFeature by splitting a solid body. The specified portion of the solid is removed. The new SplitFeature is returned.",
+      "text_for_embedding": "METHOD: SplitFeatures.TrimSolid(object SplitTool, SurfaceBody Body, bool RemovePositiveSide): SplitFeature\nDescription: Method TrimSolid on SplitFeatures. Returns SplitFeature. Parameters: object SplitTool, SurfaceBody Body, bool RemovePositiveSide. Method that creates a new SplitFeature by splitting a solid body. The specified portion of the solid is removed. The new SplitFeature is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.TrimSolid\nDocument Types: part",
       "metadata": {
         "type_name": "SplitFeatures",
         "member_name": "TrimSolid",
@@ -198,7 +188,7 @@
         "return_type": "SplitFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SplitFeatures.TrimSolid([MarshalAs(UnmanagedType.IDispatch), object SplitTool, [MarshalAs(UnmanagedType.Interface), SurfaceBody Body, bool RemovePositiveSide): SplitFeature",
+        "signature": "SplitFeatures.TrimSolid(object SplitTool, SurfaceBody Body, bool RemovePositiveSide): SplitFeature",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.TrimSolid",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SplitFeatures->SplitFeatures.TrimSolid",
@@ -207,7 +197,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     }
   ]

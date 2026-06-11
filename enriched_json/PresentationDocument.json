@@ -12,19 +12,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "PresentationDocument::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface PresentationDocument. The PresentationDocument object respesents a presentation document in Inventor. Properties: DocumentType, DisplayName, DisplayNameOverridden, File, FullDocumentName, Open, ReferencedDocumentDescriptors, ReferencedDocuments, ReferencingDocuments, AllReferencedDocuments, FullFileName, Views, ClientViews, Dirty, Compacted, DocumentEvents, _DefaultCommand, DefaultCommand, ReferencedOLEFileDescriptors, ReferencedOpaqueFileDescriptors, FileSaveCounter, SoftwareVersionCreated, SoftwareVersionSaved, ReservedForWrite, ReservedForWriteByMe, ReservedForWriteName, ReservedForWriteLogin, ReservedForWriteVersion, ReservedForWriteTime, IsModifiable, PropertySets, AttributeManager, InternalName, RevisionId, DatabaseRevisionId, SubType, UnitsOfMeasure, RequiresUpdate, ActivatedObject, PrintManager, GraphicsDataSetsCollection, RenderStyles, BrowserPanes, ReferenceKeyManager, SelectSet, SelectionPreferences, VBAProject, DisabledCommandTypes, DocumentSubType, Thumbnail, ... and 32 more. Methods: GetLocationFoundIn, Activate, Close, Save, Save2, SaveAs, SaveAsWithOptions, HasPrivateStorage, HasPrivateStream, GetPrivateStorage, GetPrivateStream, FindWhereUsed, get_ReferencedOLEFileDescriptors2, RevertReservedForWriteByMe, PutInternalNameAndRevisionId, Update, Update2, Rebuild, Rebuild2, SetMissingAddInBehavior, GetMissingAddInBehavior, CreateHighlightSet, Migrate, ReleaseReference, SetThumbnailSaveOption, get__IsTemplateUsed, _XmlOutToFile, LockSaveSet, _VBAProjectChanged, PutInternalName, _PutInternalNameAndFileVersion, _DeleteUnusedEmbeddings, get__MigrateLODToModelState, MakeModelStateMemberModifiable, SaveAs2, get_Publications, get_ActivePublication, get_PresentationEvents, CleanupLegacy, get_StoryboardName. Access path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.",
-      "metadata": {
-        "type_name": "PresentationDocument",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "PresentationDocument::DocumentType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DocumentType on PresentationDocument. Returns DocumentTypeEnum. Read-only.  Gets the constant that indicates the type of this document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DocumentType: DocumentTypeEnum [get]\nDescription: Property DocumentType on PresentationDocument. Returns DocumentTypeEnum. Read-only.  Gets the constant that indicates the type of this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DocumentType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DocumentType",
@@ -47,7 +37,7 @@
     {
       "chunk_id": "PresentationDocument::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on PresentationDocument. Returns string. Read-write.  Gets/Sets the user-displayable name of this Document. Defaults to file-name.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DisplayName: string [get/set]\nDescription: Property DisplayName on PresentationDocument. Returns string. Read-write.  Gets/Sets the user-displayable name of this Document. Defaults to file-name.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DisplayName",
@@ -70,7 +60,7 @@
     {
       "chunk_id": "PresentationDocument::DisplayNameOverridden",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayNameOverridden on PresentationDocument. Returns bool. Read-write.  Read-write property that gets and sets whether the display name of the document has been overridden.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DisplayNameOverridden: bool [get/set]\nDescription: Property DisplayNameOverridden on PresentationDocument. Returns bool. Read-write.  Read-write property that gets and sets whether the display name of the document has been overridden.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DisplayNameOverridden\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DisplayNameOverridden",
@@ -93,7 +83,7 @@
     {
       "chunk_id": "PresentationDocument::File",
       "chunk_type": "member",
-      "text_for_embedding": "Property File on PresentationDocument. Returns File. Read-only.  Property that returns the file (storage) on disk that contains this document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.File: File [get]\nDescription: Property File on PresentationDocument. Returns File. Read-only.  Property that returns the file (storage) on disk that contains this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.File\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "File",
@@ -116,7 +106,7 @@
     {
       "chunk_id": "PresentationDocument::FullDocumentName",
       "chunk_type": "member",
-      "text_for_embedding": "Property FullDocumentName on PresentationDocument. Returns string. Read-only.  Property that returns the fully qualified name of the document. The string is the full file name concatenated with the document name and is a unique identifier for the document. The document name is returned by the Name property on the Document object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.FullDocumentName: string [get]\nDescription: Property FullDocumentName on PresentationDocument. Returns string. Read-only.  Property that returns the fully qualified name of the document. The string is the full file name concatenated with the document name and is a unique identifier for the document. The document name is returned by the Name property on the Document object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.FullDocumentName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "FullDocumentName",
@@ -139,7 +129,7 @@
     {
       "chunk_id": "PresentationDocument::Open",
       "chunk_type": "member",
-      "text_for_embedding": "Property Open on PresentationDocument. Returns bool. Read-only.  Property that returns whether this document is currently open. If False, the document has only been initialized and calling methods or properties on the document could cause it to open.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.Open: bool [get]\nDescription: Property Open on PresentationDocument. Returns bool. Read-only.  Property that returns whether this document is currently open. If False, the document has only been initialized and calling methods or properties on the document could cause it to open.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Open\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Open",
@@ -162,7 +152,7 @@
     {
       "chunk_id": "PresentationDocument::ReferencedDocumentDescriptors",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedDocumentDescriptors on PresentationDocument. Returns DocumentDescriptorsEnumerator. Read-only.  Property that returns an enumeration of descriptors that represent the native document references held by this document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReferencedDocumentDescriptors: DocumentDescriptorsEnumerator [get]\nDescription: Property ReferencedDocumentDescriptors on PresentationDocument. Returns DocumentDescriptorsEnumerator. Read-only.  Property that returns an enumeration of descriptors that represent the native document references held by this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReferencedDocumentDescriptors\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReferencedDocumentDescriptors",
@@ -185,7 +175,7 @@
     {
       "chunk_id": "PresentationDocument::ReferencedDocuments",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedDocuments on PresentationDocument. Returns DocumentsEnumerator. Read-only.  Property that returns all the documents directly referenced by this document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReferencedDocuments: DocumentsEnumerator [get]\nDescription: Property ReferencedDocuments on PresentationDocument. Returns DocumentsEnumerator. Read-only.  Property that returns all the documents directly referenced by this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReferencedDocuments\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReferencedDocuments",
@@ -208,7 +198,7 @@
     {
       "chunk_id": "PresentationDocument::ReferencingDocuments",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencingDocuments on PresentationDocument. Returns DocumentsEnumerator. Read-only.  Property that returns all the documents in memory that reference this document. A referencing document may or may not be fully open (i.e. may just be initialized).",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReferencingDocuments: DocumentsEnumerator [get]\nDescription: Property ReferencingDocuments on PresentationDocument. Returns DocumentsEnumerator. Read-only.  Property that returns all the documents in memory that reference this document. A referencing document may or may not be fully open (i.e. may just be initialized).\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReferencingDocuments\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReferencingDocuments",
@@ -231,7 +221,7 @@
     {
       "chunk_id": "PresentationDocument::AllReferencedDocuments",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllReferencedDocuments on PresentationDocument. Returns DocumentsEnumerator. Read-only.  Property that returns all the document references of this Document along with all of the recursively nested references.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.AllReferencedDocuments: DocumentsEnumerator [get]\nDescription: Property AllReferencedDocuments on PresentationDocument. Returns DocumentsEnumerator. Read-only.  Property that returns all the document references of this Document along with all of the recursively nested references.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.AllReferencedDocuments\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "AllReferencedDocuments",
@@ -254,7 +244,7 @@
     {
       "chunk_id": "PresentationDocument::FullFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property FullFileName on PresentationDocument. Returns string. Read-write.  Gets/Sets the fully qualified file-name of this Document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.FullFileName: string [get/set]\nDescription: Property FullFileName on PresentationDocument. Returns string. Read-write.  Gets/Sets the fully qualified file-name of this Document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.FullFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "FullFileName",
@@ -277,7 +267,7 @@
     {
       "chunk_id": "PresentationDocument::GetLocationFoundIn",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetLocationFoundIn on PresentationDocument. Returns void. Parameters: string LocationName, LocationTypeEnum LocationType. Obtains the name of the location this file was found in.",
+      "text_for_embedding": "METHOD: PresentationDocument.GetLocationFoundIn(string LocationName, LocationTypeEnum LocationType): void\nDescription: Method GetLocationFoundIn on PresentationDocument. Returns void. Parameters: string LocationName, LocationTypeEnum LocationType. Obtains the name of the location this file was found in.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.GetLocationFoundIn\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "GetLocationFoundIn",
@@ -300,7 +290,7 @@
     {
       "chunk_id": "PresentationDocument::Views",
       "chunk_type": "member",
-      "text_for_embedding": "Property Views on PresentationDocument. Returns Views. Read-only.  Gets all the open views of this document in a collection.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.Views: Views [get]\nDescription: Property Views on PresentationDocument. Returns Views. Read-only.  Gets all the open views of this document in a collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Views\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Views",
@@ -323,7 +313,7 @@
     {
       "chunk_id": "PresentationDocument::Activate",
       "chunk_type": "member",
-      "text_for_embedding": "Method Activate on PresentationDocument. Returns void. Parameters: no parameters. Makes this document the active one (receives user-focus).",
+      "text_for_embedding": "METHOD: PresentationDocument.Activate(): void\nDescription: Method Activate on PresentationDocument. Returns void. Parameters: no parameters. Makes this document the active one (receives user-focus).\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Activate\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Activate",
@@ -346,7 +336,7 @@
     {
       "chunk_id": "PresentationDocument::Close",
       "chunk_type": "member",
-      "text_for_embedding": "Method Close on PresentationDocument. Returns void. Parameters: bool SkipSave. Closes this document.",
+      "text_for_embedding": "METHOD: PresentationDocument.Close(bool SkipSave): void\nDescription: Method Close on PresentationDocument. Returns void. Parameters: bool SkipSave. Closes this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Close\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Close",
@@ -369,7 +359,7 @@
     {
       "chunk_id": "PresentationDocument::ClientViews",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientViews on PresentationDocument. Returns ClientViews. Read-only.  Returns document's client views.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ClientViews: ClientViews [get]\nDescription: Property ClientViews on PresentationDocument. Returns ClientViews. Read-only.  Returns document's client views.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ClientViews\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ClientViews",
@@ -392,7 +382,7 @@
     {
       "chunk_id": "PresentationDocument::Dirty",
       "chunk_type": "member",
-      "text_for_embedding": "Property Dirty on PresentationDocument. Returns bool. Read-write.  Gets/Sets a Boolean flag indicating if the Document has been written into, since opened.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.Dirty: bool [get/set]\nDescription: Property Dirty on PresentationDocument. Returns bool. Read-write.  Gets/Sets a Boolean flag indicating if the Document has been written into, since opened.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Dirty\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Dirty",
@@ -415,7 +405,7 @@
     {
       "chunk_id": "PresentationDocument::Compacted",
       "chunk_type": "member",
-      "text_for_embedding": "Property Compacted on PresentationDocument. Returns bool. Read-only.  Gets the Boolean that states whether this file has been processed for compaction since the last save.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.Compacted: bool [get]\nDescription: Property Compacted on PresentationDocument. Returns bool. Read-only.  Gets the Boolean that states whether this file has been processed for compaction since the last save.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Compacted\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Compacted",
@@ -438,7 +428,7 @@
     {
       "chunk_id": "PresentationDocument::Save",
       "chunk_type": "member",
-      "text_for_embedding": "Method Save on PresentationDocument. Returns void. Parameters: no parameters. Saves this document to disk.",
+      "text_for_embedding": "METHOD: PresentationDocument.Save(): void\nDescription: Method Save on PresentationDocument. Returns void. Parameters: no parameters. Saves this document to disk.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Save\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Save",
@@ -461,7 +451,7 @@
     {
       "chunk_id": "PresentationDocument::Save2",
       "chunk_type": "member",
-      "text_for_embedding": "Method Save2 on PresentationDocument. Returns void. Parameters: bool SaveDependents, [MarshalAs(UnmanagedType.Struct), In, object DocumentsToSave. Method that saves the document and the specified dependent documents.",
+      "text_for_embedding": "METHOD: PresentationDocument.Save2(bool SaveDependents, object DocumentsToSave): void\nDescription: Method Save2 on PresentationDocument. Returns void. Parameters: bool SaveDependents, object DocumentsToSave. Method that saves the document and the specified dependent documents.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Save2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Save2",
@@ -469,7 +459,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.Save2(bool SaveDependents, [MarshalAs(UnmanagedType.Struct), In, object DocumentsToSave): void",
+        "signature": "PresentationDocument.Save2(bool SaveDependents, object DocumentsToSave): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.Save2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -478,13 +468,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PresentationDocument::SaveAs",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveAs on PresentationDocument. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, bool SaveCopyAs. Saves this document into a file of the specified name.",
+      "text_for_embedding": "METHOD: PresentationDocument.SaveAs(string FileName, bool SaveCopyAs): void\nDescription: Method SaveAs on PresentationDocument. Returns void. Parameters: string FileName, bool SaveCopyAs. Saves this document into a file of the specified name.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SaveAs\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SaveAs",
@@ -492,7 +482,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.SaveAs([MarshalAs(UnmanagedType.BStr), string FileName, bool SaveCopyAs): void",
+        "signature": "PresentationDocument.SaveAs(string FileName, bool SaveCopyAs): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.SaveAs",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -501,13 +491,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PresentationDocument::SaveAsWithOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveAsWithOptions on PresentationDocument. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, [MarshalAs(UnmanagedType.Interface), NameValueMap Options.",
+      "text_for_embedding": "METHOD: PresentationDocument.SaveAsWithOptions(string FileName, NameValueMap Options): void\nDescription: Method SaveAsWithOptions on PresentationDocument. Returns void. Parameters: string FileName, NameValueMap Options.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SaveAsWithOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SaveAsWithOptions",
@@ -515,7 +505,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.SaveAsWithOptions([MarshalAs(UnmanagedType.BStr), string FileName, [MarshalAs(UnmanagedType.Interface), NameValueMap Options): void",
+        "signature": "PresentationDocument.SaveAsWithOptions(string FileName, NameValueMap Options): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.SaveAsWithOptions",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -524,13 +514,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PresentationDocument::DocumentEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property DocumentEvents on PresentationDocument. Returns DocumentEvents. Read-only.  This object supports a set of events that are specific to the document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DocumentEvents: DocumentEvents [get]\nDescription: Property DocumentEvents on PresentationDocument. Returns DocumentEvents. Read-only.  This object supports a set of events that are specific to the document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DocumentEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DocumentEvents",
@@ -553,7 +543,7 @@
     {
       "chunk_id": "PresentationDocument::HasPrivateStorage",
       "chunk_type": "member",
-      "text_for_embedding": "Method HasPrivateStorage on PresentationDocument. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string StorageName. Obtains a Boolean flag indicating if the specified sub-storage exists within this document.",
+      "text_for_embedding": "METHOD: PresentationDocument.HasPrivateStorage(string StorageName): bool\nDescription: Method HasPrivateStorage on PresentationDocument. Returns bool. Parameters: string StorageName. Obtains a Boolean flag indicating if the specified sub-storage exists within this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.HasPrivateStorage\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "HasPrivateStorage",
@@ -561,7 +551,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.HasPrivateStorage([MarshalAs(UnmanagedType.BStr), string StorageName): bool",
+        "signature": "PresentationDocument.HasPrivateStorage(string StorageName): bool",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.HasPrivateStorage",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -570,13 +560,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "PresentationDocument::HasPrivateStream",
       "chunk_type": "member",
-      "text_for_embedding": "Method HasPrivateStream on PresentationDocument. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string StreamName. Obtains a Boolean flag indicating if the specified stream exists within this document.",
+      "text_for_embedding": "METHOD: PresentationDocument.HasPrivateStream(string StreamName): bool\nDescription: Method HasPrivateStream on PresentationDocument. Returns bool. Parameters: string StreamName. Obtains a Boolean flag indicating if the specified stream exists within this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.HasPrivateStream\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "HasPrivateStream",
@@ -584,7 +574,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.HasPrivateStream([MarshalAs(UnmanagedType.BStr), string StreamName): bool",
+        "signature": "PresentationDocument.HasPrivateStream(string StreamName): bool",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.HasPrivateStream",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -593,13 +583,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "PresentationDocument::GetPrivateStorage",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPrivateStorage on PresentationDocument. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string StorageName, bool CreateIfNecessary. Obtains a private sub-storage within this document with the given name. Can create one, if one does not exist.",
+      "text_for_embedding": "METHOD: PresentationDocument.GetPrivateStorage(string StorageName, bool CreateIfNecessary): object\nDescription: Method GetPrivateStorage on PresentationDocument. Returns object. Parameters: string StorageName, bool CreateIfNecessary. Obtains a private sub-storage within this document with the given name. Can create one, if one does not exist.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.GetPrivateStorage\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "GetPrivateStorage",
@@ -607,7 +597,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.GetPrivateStorage([MarshalAs(UnmanagedType.BStr), string StorageName, bool CreateIfNecessary): object",
+        "signature": "PresentationDocument.GetPrivateStorage(string StorageName, bool CreateIfNecessary): object",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.GetPrivateStorage",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -616,13 +606,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PresentationDocument::GetPrivateStream",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPrivateStream on PresentationDocument. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string StreamName, bool CreateIfNecessary. Obtains a private stream within this document with the given name. Can create one, if one does not exist.",
+      "text_for_embedding": "METHOD: PresentationDocument.GetPrivateStream(string StreamName, bool CreateIfNecessary): object\nDescription: Method GetPrivateStream on PresentationDocument. Returns object. Parameters: string StreamName, bool CreateIfNecessary. Obtains a private stream within this document with the given name. Can create one, if one does not exist.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.GetPrivateStream\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "GetPrivateStream",
@@ -630,7 +620,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.GetPrivateStream([MarshalAs(UnmanagedType.BStr), string StreamName, bool CreateIfNecessary): object",
+        "signature": "PresentationDocument.GetPrivateStream(string StreamName, bool CreateIfNecessary): object",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.GetPrivateStream",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -639,13 +629,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PresentationDocument::_DefaultCommand",
       "chunk_type": "member",
-      "text_for_embedding": "Property _DefaultCommand on PresentationDocument. Returns CommandIDEnum. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument._DefaultCommand: CommandIDEnum [get]\nDescription: Property _DefaultCommand on PresentationDocument. Returns CommandIDEnum. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._DefaultCommand\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_DefaultCommand",
@@ -668,7 +658,7 @@
     {
       "chunk_id": "PresentationDocument::DefaultCommand",
       "chunk_type": "member",
-      "text_for_embedding": "Property DefaultCommand on PresentationDocument. Returns string. Read-only.  Gets the default command for this document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DefaultCommand: string [get]\nDescription: Property DefaultCommand on PresentationDocument. Returns string. Read-only.  Gets the default command for this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DefaultCommand\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DefaultCommand",
@@ -691,7 +681,7 @@
     {
       "chunk_id": "PresentationDocument::FindWhereUsed",
       "chunk_type": "member",
-      "text_for_embedding": "Method FindWhereUsed on PresentationDocument. Returns DocumentsEnumerator. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that obtains the set of documents that reference the given file within this document.",
+      "text_for_embedding": "METHOD: PresentationDocument.FindWhereUsed(string FullFileName): DocumentsEnumerator\nDescription: Method FindWhereUsed on PresentationDocument. Returns DocumentsEnumerator. Parameters: string FullFileName. Method that obtains the set of documents that reference the given file within this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.FindWhereUsed\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "FindWhereUsed",
@@ -699,7 +689,7 @@
         "return_type": "DocumentsEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.FindWhereUsed([MarshalAs(UnmanagedType.BStr), string FullFileName): DocumentsEnumerator",
+        "signature": "PresentationDocument.FindWhereUsed(string FullFileName): DocumentsEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.FindWhereUsed",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -708,13 +698,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "PresentationDocument::ReferencedOLEFileDescriptors",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedOLEFileDescriptors on PresentationDocument. Returns ReferencedOLEFileDescriptors. Read-only.  Property that returns the collection of linked and embedded files in the document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReferencedOLEFileDescriptors: ReferencedOLEFileDescriptors [get]\nDescription: Property ReferencedOLEFileDescriptors on PresentationDocument. Returns ReferencedOLEFileDescriptors. Read-only.  Property that returns the collection of linked and embedded files in the document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReferencedOLEFileDescriptors\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReferencedOLEFileDescriptors",
@@ -737,7 +727,7 @@
     {
       "chunk_id": "PresentationDocument::get_ReferencedOLEFileDescriptors2",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_ReferencedOLEFileDescriptors2 on PresentationDocument. Returns ObjectsEnumerator. Parameters: OLEDocumentTypeEnum ReferenceType.",
+      "text_for_embedding": "METHOD: PresentationDocument.get_ReferencedOLEFileDescriptors2(OLEDocumentTypeEnum ReferenceType): ObjectsEnumerator\nDescription: Method get_ReferencedOLEFileDescriptors2 on PresentationDocument. Returns ObjectsEnumerator. Parameters: OLEDocumentTypeEnum ReferenceType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_ReferencedOLEFileDescriptors2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "get_ReferencedOLEFileDescriptors2",
@@ -760,7 +750,7 @@
     {
       "chunk_id": "PresentationDocument::ReferencedOpaqueFileDescriptors",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedOpaqueFileDescriptors on PresentationDocument. Returns ReferencedOpaqueFileDescriptors. Read-only.  Gets the collection of descriptor objects, presenting (editable) information about opaque references held.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReferencedOpaqueFileDescriptors: ReferencedOpaqueFileDescriptors [get]\nDescription: Property ReferencedOpaqueFileDescriptors on PresentationDocument. Returns ReferencedOpaqueFileDescriptors. Read-only.  Gets the collection of descriptor objects, presenting (editable) information about opaque references held.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReferencedOpaqueFileDescriptors\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReferencedOpaqueFileDescriptors",
@@ -783,7 +773,7 @@
     {
       "chunk_id": "PresentationDocument::FileSaveCounter",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileSaveCounter on PresentationDocument. Returns int. Read-only.  Gets the number that indicates the number of times the file has been saved.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.FileSaveCounter: int [get]\nDescription: Property FileSaveCounter on PresentationDocument. Returns int. Read-only.  Gets the number that indicates the number of times the file has been saved.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.FileSaveCounter\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "FileSaveCounter",
@@ -806,7 +796,7 @@
     {
       "chunk_id": "PresentationDocument::SoftwareVersionCreated",
       "chunk_type": "member",
-      "text_for_embedding": "Property SoftwareVersionCreated on PresentationDocument. Returns SoftwareVersion. Read-only.  Gets the object that encapsulates the version of the software with which this document was first created.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.SoftwareVersionCreated: SoftwareVersion [get]\nDescription: Property SoftwareVersionCreated on PresentationDocument. Returns SoftwareVersion. Read-only.  Gets the object that encapsulates the version of the software with which this document was first created.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SoftwareVersionCreated\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SoftwareVersionCreated",
@@ -829,7 +819,7 @@
     {
       "chunk_id": "PresentationDocument::SoftwareVersionSaved",
       "chunk_type": "member",
-      "text_for_embedding": "Property SoftwareVersionSaved on PresentationDocument. Returns SoftwareVersion. Read-only.  Gets the object that encapsulates the version of the software with which this document was last saved.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.SoftwareVersionSaved: SoftwareVersion [get]\nDescription: Property SoftwareVersionSaved on PresentationDocument. Returns SoftwareVersion. Read-only.  Gets the object that encapsulates the version of the software with which this document was last saved.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SoftwareVersionSaved\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SoftwareVersionSaved",
@@ -852,7 +842,7 @@
     {
       "chunk_id": "PresentationDocument::ReservedForWrite",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReservedForWrite on PresentationDocument. Returns bool. Read-only.  Gets the Boolean flag indicating whether this file has been reserved for write by someone.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReservedForWrite: bool [get]\nDescription: Property ReservedForWrite on PresentationDocument. Returns bool. Read-only.  Gets the Boolean flag indicating whether this file has been reserved for write by someone.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReservedForWrite\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReservedForWrite",
@@ -875,7 +865,7 @@
     {
       "chunk_id": "PresentationDocument::ReservedForWriteByMe",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReservedForWriteByMe on PresentationDocument. Returns bool. Read-write.  Gets/Sets the Boolean flag indicating whether this file has been reserved for write by the caller.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReservedForWriteByMe: bool [get/set]\nDescription: Property ReservedForWriteByMe on PresentationDocument. Returns bool. Read-write.  Gets/Sets the Boolean flag indicating whether this file has been reserved for write by the caller.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReservedForWriteByMe\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReservedForWriteByMe",
@@ -898,7 +888,7 @@
     {
       "chunk_id": "PresentationDocument::ReservedForWriteName",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReservedForWriteName on PresentationDocument. Returns string. Read-only.  Gets the name of the person who currently holds the reservation to write.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReservedForWriteName: string [get]\nDescription: Property ReservedForWriteName on PresentationDocument. Returns string. Read-only.  Gets the name of the person who currently holds the reservation to write.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReservedForWriteName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReservedForWriteName",
@@ -921,7 +911,7 @@
     {
       "chunk_id": "PresentationDocument::ReservedForWriteLogin",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReservedForWriteLogin on PresentationDocument. Returns string. Read-only.  Gets the login of the person who currently holds the reservation to write.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReservedForWriteLogin: string [get]\nDescription: Property ReservedForWriteLogin on PresentationDocument. Returns string. Read-only.  Gets the login of the person who currently holds the reservation to write.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReservedForWriteLogin\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReservedForWriteLogin",
@@ -944,7 +934,7 @@
     {
       "chunk_id": "PresentationDocument::ReservedForWriteVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReservedForWriteVersion on PresentationDocument. Returns int. Read-only.  Gets the version within this file that has been reserved for write.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReservedForWriteVersion: int [get]\nDescription: Property ReservedForWriteVersion on PresentationDocument. Returns int. Read-only.  Gets the version within this file that has been reserved for write.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReservedForWriteVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReservedForWriteVersion",
@@ -967,7 +957,7 @@
     {
       "chunk_id": "PresentationDocument::ReservedForWriteTime",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReservedForWriteTime on PresentationDocument. Returns DateTime. Read-only.  Gets the time at which the reservation was made.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReservedForWriteTime: DateTime [get]\nDescription: Property ReservedForWriteTime on PresentationDocument. Returns DateTime. Read-only.  Gets the time at which the reservation was made.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReservedForWriteTime\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReservedForWriteTime",
@@ -990,7 +980,7 @@
     {
       "chunk_id": "PresentationDocument::RevertReservedForWriteByMe",
       "chunk_type": "member",
-      "text_for_embedding": "Method RevertReservedForWriteByMe on PresentationDocument. Returns void. Parameters: no parameters. Method that reverts the file checked out by the caller.",
+      "text_for_embedding": "METHOD: PresentationDocument.RevertReservedForWriteByMe(): void\nDescription: Method RevertReservedForWriteByMe on PresentationDocument. Returns void. Parameters: no parameters. Method that reverts the file checked out by the caller.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.RevertReservedForWriteByMe\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "RevertReservedForWriteByMe",
@@ -1013,7 +1003,7 @@
     {
       "chunk_id": "PresentationDocument::IsModifiable",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsModifiable on PresentationDocument. Returns bool. Read-only.  Property that returns whether this document can be currently modified. One of the reasons a document may be non-modifiable is if any other document belonging to the file containing this document is currently being edited.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.IsModifiable: bool [get]\nDescription: Property IsModifiable on PresentationDocument. Returns bool. Read-only.  Property that returns whether this document can be currently modified. One of the reasons a document may be non-modifiable is if any other document belonging to the file containing this document is currently being edited.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.IsModifiable\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "IsModifiable",
@@ -1036,7 +1026,7 @@
     {
       "chunk_id": "PresentationDocument::PropertySets",
       "chunk_type": "member",
-      "text_for_embedding": "Property PropertySets on PresentationDocument. Returns PropertySets. Read-only.  Gets the Property Sets object that controls the file's published-format properties.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.PropertySets: PropertySets [get]\nDescription: Property PropertySets on PresentationDocument. Returns PropertySets. Read-only.  Gets the Property Sets object that controls the file's published-format properties.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.PropertySets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "PropertySets",
@@ -1059,7 +1049,7 @@
     {
       "chunk_id": "PresentationDocument::AttributeManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeManager on PresentationDocument. Returns AttributeManager. Read-only.  Returns the AttributeManager object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.AttributeManager: AttributeManager [get]\nDescription: Property AttributeManager on PresentationDocument. Returns AttributeManager. Read-only.  Returns the AttributeManager object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.AttributeManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "AttributeManager",
@@ -1082,7 +1072,7 @@
     {
       "chunk_id": "PresentationDocument::PutInternalNameAndRevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Method PutInternalNameAndRevisionId on PresentationDocument. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string InternalNameToken, [MarshalAs(UnmanagedType.BStr), string RevisionIdToken, string InternalName, string RevisionId. Constructs and sets the Internal Name and Revision Identifier for this Document from strings supplied. This can only be done on a previously un-saved document (New or SaveCopyAs)",
+      "text_for_embedding": "METHOD: PresentationDocument.PutInternalNameAndRevisionId(string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId): void\nDescription: Method PutInternalNameAndRevisionId on PresentationDocument. Returns void. Parameters: string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId. Constructs and sets the Internal Name and Revision Identifier for this Document from strings supplied. This can only be done on a previously un-saved document (New or SaveCopyAs)\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.PutInternalNameAndRevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "PutInternalNameAndRevisionId",
@@ -1090,7 +1080,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.PutInternalNameAndRevisionId([MarshalAs(UnmanagedType.BStr), string InternalNameToken, [MarshalAs(UnmanagedType.BStr), string RevisionIdToken, string InternalName, string RevisionId): void",
+        "signature": "PresentationDocument.PutInternalNameAndRevisionId(string InternalNameToken, string RevisionIdToken, string InternalName, string RevisionId): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.PutInternalNameAndRevisionId",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1099,13 +1089,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "PresentationDocument::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on PresentationDocument. Returns string. Read-only.  Gets the Internal Name (a GUID) for this document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.InternalName: string [get]\nDescription: Property InternalName on PresentationDocument. Returns string. Read-only.  Gets the Internal Name (a GUID) for this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.InternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "InternalName",
@@ -1128,7 +1118,7 @@
     {
       "chunk_id": "PresentationDocument::RevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Property RevisionId on PresentationDocument. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.RevisionId: string [get]\nDescription: Property RevisionId on PresentationDocument. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.RevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "RevisionId",
@@ -1151,7 +1141,7 @@
     {
       "chunk_id": "PresentationDocument::DatabaseRevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Property DatabaseRevisionId on PresentationDocument. Returns string. Read-only.  Gets the GUID that represents the last saved revision of database contained in this document. This revision id tracks modifications to the database (such as reference changes, geometry changes, etc.) but does not track file property changes.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DatabaseRevisionId: string [get]\nDescription: Property DatabaseRevisionId on PresentationDocument. Returns string. Read-only.  Gets the GUID that represents the last saved revision of database contained in this document. This revision id tracks modifications to the database (such as reference changes, geometry changes, etc.) but does not track file property changes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DatabaseRevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DatabaseRevisionId",
@@ -1174,7 +1164,7 @@
     {
       "chunk_id": "PresentationDocument::SubType",
       "chunk_type": "member",
-      "text_for_embedding": "Property SubType on PresentationDocument. Returns string. Read-write.  Gets/Sets the sub-Type (a published GUID. See DocCLSIDs.h) of this Document. Setting a new sub-Type will invoke a validation sequence and may fail if the operation is invalid.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.SubType: string [get/set]\nDescription: Property SubType on PresentationDocument. Returns string. Read-write.  Gets/Sets the sub-Type (a published GUID. See DocCLSIDs.h) of this Document. Setting a new sub-Type will invoke a validation sequence and may fail if the operation is invalid.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SubType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SubType",
@@ -1197,7 +1187,7 @@
     {
       "chunk_id": "PresentationDocument::UnitsOfMeasure",
       "chunk_type": "member",
-      "text_for_embedding": "Property UnitsOfMeasure on PresentationDocument. Returns UnitsOfMeasure. Read-only.  Property that returns the UnitsOfMeasure object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.UnitsOfMeasure: UnitsOfMeasure [get]\nDescription: Property UnitsOfMeasure on PresentationDocument. Returns UnitsOfMeasure. Read-only.  Property that returns the UnitsOfMeasure object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.UnitsOfMeasure\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "UnitsOfMeasure",
@@ -1220,7 +1210,7 @@
     {
       "chunk_id": "PresentationDocument::RequiresUpdate",
       "chunk_type": "member",
-      "text_for_embedding": "Property RequiresUpdate on PresentationDocument. Returns bool. Read-only.  Gets the Boolean indicating if any of the entities within this document's scope is out of date with respect to their driving entities.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.RequiresUpdate: bool [get]\nDescription: Property RequiresUpdate on PresentationDocument. Returns bool. Read-only.  Gets the Boolean indicating if any of the entities within this document's scope is out of date with respect to their driving entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.RequiresUpdate\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "RequiresUpdate",
@@ -1243,7 +1233,7 @@
     {
       "chunk_id": "PresentationDocument::Update",
       "chunk_type": "member",
-      "text_for_embedding": "Method Update on PresentationDocument. Returns void. Parameters: no parameters. Performs compute operations on all of the entities within this Document's scope that may be out of date with respect to their driving entities.",
+      "text_for_embedding": "METHOD: PresentationDocument.Update(): void\nDescription: Method Update on PresentationDocument. Returns void. Parameters: no parameters. Performs compute operations on all of the entities within this Document's scope that may be out of date with respect to their driving entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Update\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Update",
@@ -1266,7 +1256,7 @@
     {
       "chunk_id": "PresentationDocument::Update2",
       "chunk_type": "member",
-      "text_for_embedding": "Method Update2 on PresentationDocument. Returns bool. Parameters: bool AcceptErrorsAndContinue. Method that performs compute operations on all of the entities within this Document's scope that may be out of date with respect to their driving entities.",
+      "text_for_embedding": "METHOD: PresentationDocument.Update2(bool AcceptErrorsAndContinue): bool\nDescription: Method Update2 on PresentationDocument. Returns bool. Parameters: bool AcceptErrorsAndContinue. Method that performs compute operations on all of the entities within this Document's scope that may be out of date with respect to their driving entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Update2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Update2",
@@ -1289,7 +1279,7 @@
     {
       "chunk_id": "PresentationDocument::Rebuild",
       "chunk_type": "member",
-      "text_for_embedding": "Method Rebuild on PresentationDocument. Returns void. Parameters: no parameters. Performs compute operations on all of the entities within this document's scope as if all of the driving entities had been 'dirtied.'",
+      "text_for_embedding": "METHOD: PresentationDocument.Rebuild(): void\nDescription: Method Rebuild on PresentationDocument. Returns void. Parameters: no parameters. Performs compute operations on all of the entities within this document's scope as if all of the driving entities had been 'dirtied.'\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Rebuild\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Rebuild",
@@ -1312,7 +1302,7 @@
     {
       "chunk_id": "PresentationDocument::Rebuild2",
       "chunk_type": "member",
-      "text_for_embedding": "Method Rebuild2 on PresentationDocument. Returns bool. Parameters: bool AcceptErrorsAndContinue. Method that performs compute operations on all of the entities within this Document's scope as if all of the driving entities had been 'dirtied'.",
+      "text_for_embedding": "METHOD: PresentationDocument.Rebuild2(bool AcceptErrorsAndContinue): bool\nDescription: Method Rebuild2 on PresentationDocument. Returns bool. Parameters: bool AcceptErrorsAndContinue. Method that performs compute operations on all of the entities within this Document's scope as if all of the driving entities had been 'dirtied'.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Rebuild2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Rebuild2",
@@ -1335,7 +1325,7 @@
     {
       "chunk_id": "PresentationDocument::ActivatedObject",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActivatedObject on PresentationDocument. Returns object. Read-only.  Gets the object that has been in-place activated for edit within the context of this document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ActivatedObject: object [get]\nDescription: Property ActivatedObject on PresentationDocument. Returns object. Read-only.  Gets the object that has been in-place activated for edit within the context of this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ActivatedObject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ActivatedObject",
@@ -1358,7 +1348,7 @@
     {
       "chunk_id": "PresentationDocument::PrintManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property PrintManager on PresentationDocument. Returns PrintManager. Read-only.  Property that returns the PrintManager, or when called from a DrawingDocument it returns a DrawingPrintManager object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.PrintManager: PrintManager [get]\nDescription: Property PrintManager on PresentationDocument. Returns PrintManager. Read-only.  Property that returns the PrintManager, or when called from a DrawingDocument it returns a DrawingPrintManager object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.PrintManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "PrintManager",
@@ -1381,7 +1371,7 @@
     {
       "chunk_id": "PresentationDocument::GraphicsDataSetsCollection",
       "chunk_type": "member",
-      "text_for_embedding": "Property GraphicsDataSetsCollection on PresentationDocument. Returns GraphicsDataSetsCollection. Read-only.  Property that returns the object for the document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.GraphicsDataSetsCollection: GraphicsDataSetsCollection [get]\nDescription: Property GraphicsDataSetsCollection on PresentationDocument. Returns GraphicsDataSetsCollection. Read-only.  Property that returns the object for the document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.GraphicsDataSetsCollection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "GraphicsDataSetsCollection",
@@ -1404,7 +1394,7 @@
     {
       "chunk_id": "PresentationDocument::RenderStyles",
       "chunk_type": "member",
-      "text_for_embedding": "Property RenderStyles on PresentationDocument. Returns RenderStyles. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.RenderStyles: RenderStyles [get]\nDescription: Property RenderStyles on PresentationDocument. Returns RenderStyles. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.RenderStyles\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "RenderStyles",
@@ -1427,7 +1417,7 @@
     {
       "chunk_id": "PresentationDocument::BrowserPanes",
       "chunk_type": "member",
-      "text_for_embedding": "Property BrowserPanes on PresentationDocument. Returns BrowserPanes. Read-only.  Property that returns the &lt;link Inventor::BrowserPanes, BrowserPanes&gt; collection object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.BrowserPanes: BrowserPanes [get]\nDescription: Property BrowserPanes on PresentationDocument. Returns BrowserPanes. Read-only.  Property that returns the &lt;link Inventor::BrowserPanes, BrowserPanes&gt; collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.BrowserPanes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "BrowserPanes",
@@ -1450,7 +1440,7 @@
     {
       "chunk_id": "PresentationDocument::ReferenceKeyManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferenceKeyManager on PresentationDocument. Returns ReferenceKeyManager. Read-only.  Gets this document's ReferenceKeyManager.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReferenceKeyManager: ReferenceKeyManager [get]\nDescription: Property ReferenceKeyManager on PresentationDocument. Returns ReferenceKeyManager. Read-only.  Gets this document's ReferenceKeyManager.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReferenceKeyManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReferenceKeyManager",
@@ -1473,7 +1463,7 @@
     {
       "chunk_id": "PresentationDocument::SelectSet",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectSet on PresentationDocument. Returns SelectSet. Read-only.  Property that returns the SelectSet object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.SelectSet: SelectSet [get]\nDescription: Property SelectSet on PresentationDocument. Returns SelectSet. Read-only.  Property that returns the SelectSet object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SelectSet\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SelectSet",
@@ -1496,7 +1486,7 @@
     {
       "chunk_id": "PresentationDocument::SelectionPreferences",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectionPreferences on PresentationDocument. Returns SelectionPreferences. Read-only.  Gets the SelectionPreferences.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.SelectionPreferences: SelectionPreferences [get]\nDescription: Property SelectionPreferences on PresentationDocument. Returns SelectionPreferences. Read-only.  Gets the SelectionPreferences.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SelectionPreferences\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SelectionPreferences",
@@ -1519,7 +1509,7 @@
     {
       "chunk_id": "PresentationDocument::VBAProject",
       "chunk_type": "member",
-      "text_for_embedding": "Property VBAProject on PresentationDocument. Returns InventorVBAProject. Read-only.  Property that returns the Autodesk Inventor VBA project for this document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.VBAProject: InventorVBAProject [get]\nDescription: Property VBAProject on PresentationDocument. Returns InventorVBAProject. Read-only.  Property that returns the Autodesk Inventor VBA project for this document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.VBAProject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "VBAProject",
@@ -1542,7 +1532,7 @@
     {
       "chunk_id": "PresentationDocument::DisabledCommandTypes",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisabledCommandTypes on PresentationDocument. Returns CommandTypesEnum. Read-write.  Bit mask indicating the disabled command types.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DisabledCommandTypes: CommandTypesEnum [get/set]\nDescription: Property DisabledCommandTypes on PresentationDocument. Returns CommandTypesEnum. Read-write.  Bit mask indicating the disabled command types.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DisabledCommandTypes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DisabledCommandTypes",
@@ -1565,7 +1555,7 @@
     {
       "chunk_id": "PresentationDocument::DocumentSubType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DocumentSubType on PresentationDocument. Returns DocumentSubType. Read-only.  Property that returns the subtype of the document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DocumentSubType: DocumentSubType [get]\nDescription: Property DocumentSubType on PresentationDocument. Returns DocumentSubType. Read-only.  Property that returns the subtype of the document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DocumentSubType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DocumentSubType",
@@ -1588,7 +1578,7 @@
     {
       "chunk_id": "PresentationDocument::Thumbnail",
       "chunk_type": "member",
-      "text_for_embedding": "Property Thumbnail on PresentationDocument. Returns stdole.IPictureDisp. Read-only.  Property that returns a bitmap picture of the document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.Thumbnail: stdole.IPictureDisp [get]\nDescription: Property Thumbnail on PresentationDocument. Returns stdole.IPictureDisp. Read-only.  Property that returns a bitmap picture of the document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Thumbnail\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Thumbnail",
@@ -1611,7 +1601,7 @@
     {
       "chunk_id": "PresentationDocument::RecentChanges",
       "chunk_type": "member",
-      "text_for_embedding": "Property RecentChanges on PresentationDocument. Returns CommandTypesEnum. Read-only.  Gets a bit-encoded value where the bits indicate the kind of changes made to the document since it became dirty.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.RecentChanges: CommandTypesEnum [get]\nDescription: Property RecentChanges on PresentationDocument. Returns CommandTypesEnum. Read-only.  Gets a bit-encoded value where the bits indicate the kind of changes made to the document since it became dirty.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.RecentChanges\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "RecentChanges",
@@ -1634,7 +1624,7 @@
     {
       "chunk_id": "PresentationDocument::SetMissingAddInBehavior",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetMissingAddInBehavior on PresentationDocument. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId, CommandTypesEnum DisabledCommandTypesEnum, [MarshalAs(UnmanagedType.Struct), In, object DisabledCommands. Method that sets the commands to be disabled when a particular AddIn is absent.",
+      "text_for_embedding": "METHOD: PresentationDocument.SetMissingAddInBehavior(string ClientId, CommandTypesEnum DisabledCommandTypesEnum, object DisabledCommands): void\nDescription: Method SetMissingAddInBehavior on PresentationDocument. Returns void. Parameters: string ClientId, CommandTypesEnum DisabledCommandTypesEnum, object DisabledCommands. Method that sets the commands to be disabled when a particular AddIn is absent.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SetMissingAddInBehavior\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SetMissingAddInBehavior",
@@ -1642,7 +1632,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.SetMissingAddInBehavior([MarshalAs(UnmanagedType.BStr), string ClientId, CommandTypesEnum DisabledCommandTypesEnum, [MarshalAs(UnmanagedType.Struct), In, object DisabledCommands): void",
+        "signature": "PresentationDocument.SetMissingAddInBehavior(string ClientId, CommandTypesEnum DisabledCommandTypesEnum, object DisabledCommands): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.SetMissingAddInBehavior",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1651,13 +1641,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "PresentationDocument::GetMissingAddInBehavior",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetMissingAddInBehavior on PresentationDocument. Returns void. Parameters: string ClientId, CommandTypesEnum DisabledCommandTypesEnum, ObjectCollection DisabledCommands. Method that gets the commands disabled when a particular AddIn is absent.",
+      "text_for_embedding": "METHOD: PresentationDocument.GetMissingAddInBehavior(string ClientId, CommandTypesEnum DisabledCommandTypesEnum, ObjectCollection DisabledCommands): void\nDescription: Method GetMissingAddInBehavior on PresentationDocument. Returns void. Parameters: string ClientId, CommandTypesEnum DisabledCommandTypesEnum, ObjectCollection DisabledCommands. Method that gets the commands disabled when a particular AddIn is absent.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.GetMissingAddInBehavior\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "GetMissingAddInBehavior",
@@ -1680,7 +1670,7 @@
     {
       "chunk_id": "PresentationDocument::CreateHighlightSet",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateHighlightSet on PresentationDocument. Returns HighlightSet. Parameters: no parameters. Method that creates a new highlight set.",
+      "text_for_embedding": "METHOD: PresentationDocument.CreateHighlightSet(): HighlightSet\nDescription: Method CreateHighlightSet on PresentationDocument. Returns HighlightSet. Parameters: no parameters. Method that creates a new highlight set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.CreateHighlightSet\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "CreateHighlightSet",
@@ -1703,7 +1693,7 @@
     {
       "chunk_id": "PresentationDocument::SelectionPriority",
       "chunk_type": "member",
-      "text_for_embedding": "Property SelectionPriority on PresentationDocument. Returns SelectionPriorityEnum. Read-write.  Gets and sets the current selection priority for the document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.SelectionPriority: SelectionPriorityEnum [get/set]\nDescription: Property SelectionPriority on PresentationDocument. Returns SelectionPriorityEnum. Read-write.  Gets and sets the current selection priority for the document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SelectionPriority\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SelectionPriority",
@@ -1726,7 +1716,7 @@
     {
       "chunk_id": "PresentationDocument::DocumentInterests",
       "chunk_type": "member",
-      "text_for_embedding": "Property DocumentInterests on PresentationDocument. Returns DocumentInterests. Read-only.  Property that returns the DocumentInterests collection object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DocumentInterests: DocumentInterests [get]\nDescription: Property DocumentInterests on PresentationDocument. Returns DocumentInterests. Read-only.  Property that returns the DocumentInterests collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DocumentInterests\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DocumentInterests",
@@ -1749,7 +1739,7 @@
     {
       "chunk_id": "PresentationDocument::Migrate",
       "chunk_type": "member",
-      "text_for_embedding": "Method Migrate on PresentationDocument. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: PresentationDocument.Migrate(): void\nDescription: Method Migrate on PresentationDocument. Returns void. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Migrate\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Migrate",
@@ -1772,7 +1762,7 @@
     {
       "chunk_id": "PresentationDocument::NeedsMigrating",
       "chunk_type": "member",
-      "text_for_embedding": "Property NeedsMigrating on PresentationDocument. Returns bool. Read-only.  Property that returns whether the document needs to be migrated to the current release.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.NeedsMigrating: bool [get]\nDescription: Property NeedsMigrating on PresentationDocument. Returns bool. Read-only.  Property that returns whether the document needs to be migrated to the current release.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.NeedsMigrating\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "NeedsMigrating",
@@ -1795,7 +1785,7 @@
     {
       "chunk_id": "PresentationDocument::ReleaseReference",
       "chunk_type": "member",
-      "text_for_embedding": "Method ReleaseReference on PresentationDocument. Returns void. Parameters: no parameters. Method that releases the reference that gets added if a document is opened invisibly through the API. Releasing the reference on a hidden document makes it a candidate for closure the next time Inventor closes all unreferenced documents.",
+      "text_for_embedding": "METHOD: PresentationDocument.ReleaseReference(): void\nDescription: Method ReleaseReference on PresentationDocument. Returns void. Parameters: no parameters. Method that releases the reference that gets added if a document is opened invisibly through the API. Releasing the reference on a hidden document makes it a candidate for closure the next time Inventor closes all unreferenced documents.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReleaseReference\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReleaseReference",
@@ -1818,7 +1808,7 @@
     {
       "chunk_id": "PresentationDocument::ThumbnailSaveOption",
       "chunk_type": "member",
-      "text_for_embedding": "Property ThumbnailSaveOption on PresentationDocument. Returns ThumbnailSaveOptionEnum. Read-only.  Property that returns the current thumbnail (preview picture) save option.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ThumbnailSaveOption: ThumbnailSaveOptionEnum [get]\nDescription: Property ThumbnailSaveOption on PresentationDocument. Returns ThumbnailSaveOptionEnum. Read-only.  Property that returns the current thumbnail (preview picture) save option.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ThumbnailSaveOption\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ThumbnailSaveOption",
@@ -1841,7 +1831,7 @@
     {
       "chunk_id": "PresentationDocument::SetThumbnailSaveOption",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetThumbnailSaveOption on PresentationDocument. Returns void. Parameters: ThumbnailSaveOptionEnum SaveOption, [MarshalAs(UnmanagedType.BStr), string ImageFullFileName. Method that sets the thumbnail (preview picture) save option.",
+      "text_for_embedding": "METHOD: PresentationDocument.SetThumbnailSaveOption(ThumbnailSaveOptionEnum SaveOption, string ImageFullFileName): void\nDescription: Method SetThumbnailSaveOption on PresentationDocument. Returns void. Parameters: ThumbnailSaveOptionEnum SaveOption, string ImageFullFileName. Method that sets the thumbnail (preview picture) save option.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SetThumbnailSaveOption\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SetThumbnailSaveOption",
@@ -1849,7 +1839,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.SetThumbnailSaveOption(ThumbnailSaveOptionEnum SaveOption, [MarshalAs(UnmanagedType.BStr), string ImageFullFileName): void",
+        "signature": "PresentationDocument.SetThumbnailSaveOption(ThumbnailSaveOptionEnum SaveOption, string ImageFullFileName): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.SetThumbnailSaveOption",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1858,13 +1848,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PresentationDocument::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on PresentationDocument. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on PresentationDocument. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.AttributeSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "AttributeSets",
@@ -1887,7 +1877,7 @@
     {
       "chunk_id": "PresentationDocument::_SickNodesCount",
       "chunk_type": "member",
-      "text_for_embedding": "Property _SickNodesCount on PresentationDocument. Returns int. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument._SickNodesCount: int [get]\nDescription: Property _SickNodesCount on PresentationDocument. Returns int. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._SickNodesCount\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_SickNodesCount",
@@ -1910,7 +1900,7 @@
     {
       "chunk_id": "PresentationDocument::_ComatoseNodesCount",
       "chunk_type": "member",
-      "text_for_embedding": "Property _ComatoseNodesCount on PresentationDocument. Returns int. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument._ComatoseNodesCount: int [get]\nDescription: Property _ComatoseNodesCount on PresentationDocument. Returns int. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._ComatoseNodesCount\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_ComatoseNodesCount",
@@ -1933,7 +1923,7 @@
     {
       "chunk_id": "PresentationDocument::_PrimaryDeselGUID",
       "chunk_type": "member",
-      "text_for_embedding": "Property _PrimaryDeselGUID on PresentationDocument. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument._PrimaryDeselGUID: string [get]\nDescription: Property _PrimaryDeselGUID on PresentationDocument. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._PrimaryDeselGUID\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_PrimaryDeselGUID",
@@ -1956,7 +1946,7 @@
     {
       "chunk_id": "PresentationDocument::get__IsTemplateUsed",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__IsTemplateUsed on PresentationDocument. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string TemplateGuid, [MarshalAs(UnmanagedType.BStr), string FileName.",
+      "text_for_embedding": "METHOD: PresentationDocument.get__IsTemplateUsed(string TemplateGuid, string FileName): bool\nDescription: Method get__IsTemplateUsed on PresentationDocument. Returns bool. Parameters: string TemplateGuid, string FileName.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.get__IsTemplateUsed\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "get__IsTemplateUsed",
@@ -1964,7 +1954,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.get__IsTemplateUsed([MarshalAs(UnmanagedType.BStr), string TemplateGuid, [MarshalAs(UnmanagedType.BStr), string FileName): bool",
+        "signature": "PresentationDocument.get__IsTemplateUsed(string TemplateGuid, string FileName): bool",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.get__IsTemplateUsed",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1973,13 +1963,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PresentationDocument::_DocPerformanceMonitor",
       "chunk_type": "member",
-      "text_for_embedding": "Property _DocPerformanceMonitor on PresentationDocument. Returns _DocPerformanceMonitor. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument._DocPerformanceMonitor: _DocPerformanceMonitor [get]\nDescription: Property _DocPerformanceMonitor on PresentationDocument. Returns _DocPerformanceMonitor. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._DocPerformanceMonitor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_DocPerformanceMonitor",
@@ -2002,7 +1992,7 @@
     {
       "chunk_id": "PresentationDocument::_XmlOutToFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method _XmlOutToFile on PresentationDocument. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string schemaXmlString, [MarshalAs(UnmanagedType.BStr), string outXmlFile.",
+      "text_for_embedding": "METHOD: PresentationDocument._XmlOutToFile(string schemaXmlString, string outXmlFile): void\nDescription: Method _XmlOutToFile on PresentationDocument. Returns void. Parameters: string schemaXmlString, string outXmlFile.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._XmlOutToFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_XmlOutToFile",
@@ -2010,7 +2000,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument._XmlOutToFile([MarshalAs(UnmanagedType.BStr), string schemaXmlString, [MarshalAs(UnmanagedType.BStr), string outXmlFile): void",
+        "signature": "PresentationDocument._XmlOutToFile(string schemaXmlString, string outXmlFile): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument._XmlOutToFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2019,13 +2009,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PresentationDocument::OwnershipType",
       "chunk_type": "member",
-      "text_for_embedding": "Property OwnershipType on PresentationDocument. Returns FileOwnershipEnum. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.OwnershipType: FileOwnershipEnum [get]\nDescription: Property OwnershipType on PresentationDocument. Returns FileOwnershipEnum. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.OwnershipType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "OwnershipType",
@@ -2048,7 +2038,7 @@
     {
       "chunk_id": "PresentationDocument::InventorDocument",
       "chunk_type": "member",
-      "text_for_embedding": "Property InventorDocument on PresentationDocument. Returns _Document. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.InventorDocument: _Document [get]\nDescription: Property InventorDocument on PresentationDocument. Returns _Document. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.InventorDocument\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "InventorDocument",
@@ -2071,7 +2061,7 @@
     {
       "chunk_id": "PresentationDocument::LockSaveSet",
       "chunk_type": "member",
-      "text_for_embedding": "Method LockSaveSet on PresentationDocument. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: PresentationDocument.LockSaveSet(): void\nDescription: Method LockSaveSet on PresentationDocument. Returns void. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.LockSaveSet\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "LockSaveSet",
@@ -2094,7 +2084,7 @@
     {
       "chunk_id": "PresentationDocument::_VBAProjectChanged",
       "chunk_type": "member",
-      "text_for_embedding": "Method _VBAProjectChanged on PresentationDocument. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: PresentationDocument._VBAProjectChanged(): void\nDescription: Method _VBAProjectChanged on PresentationDocument. Returns void. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._VBAProjectChanged\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_VBAProjectChanged",
@@ -2117,7 +2107,7 @@
     {
       "chunk_id": "PresentationDocument::ReferencedFiles",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedFiles on PresentationDocument. Returns DocumentsEnumerator. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReferencedFiles: DocumentsEnumerator [get]\nDescription: Property ReferencedFiles on PresentationDocument. Returns DocumentsEnumerator. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReferencedFiles\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReferencedFiles",
@@ -2140,7 +2130,7 @@
     {
       "chunk_id": "PresentationDocument::ReferencedFileDescriptors",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedFileDescriptors on PresentationDocument. Returns ReferencedFileDescriptors. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ReferencedFileDescriptors: ReferencedFileDescriptors [get]\nDescription: Property ReferencedFileDescriptors on PresentationDocument. Returns ReferencedFileDescriptors. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ReferencedFileDescriptors\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ReferencedFileDescriptors",
@@ -2163,7 +2153,7 @@
     {
       "chunk_id": "PresentationDocument::PutInternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Method PutInternalName on PresentationDocument. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, string InternalName.",
+      "text_for_embedding": "METHOD: PresentationDocument.PutInternalName(string Name, string Number, string Custom, string InternalName): void\nDescription: Method PutInternalName on PresentationDocument. Returns void. Parameters: string Name, string Number, string Custom, string InternalName.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.PutInternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "PutInternalName",
@@ -2171,7 +2161,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.PutInternalName([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, string InternalName): void",
+        "signature": "PresentationDocument.PutInternalName(string Name, string Number, string Custom, string InternalName): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.PutInternalName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2180,13 +2170,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "PresentationDocument::_PutInternalNameAndFileVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Method _PutInternalNameAndFileVersion on PresentationDocument. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, [MarshalAs(UnmanagedType.BStr), string Revision, string InternalName, string FileVersion.",
+      "text_for_embedding": "METHOD: PresentationDocument._PutInternalNameAndFileVersion(string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion): void\nDescription: Method _PutInternalNameAndFileVersion on PresentationDocument. Returns void. Parameters: string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._PutInternalNameAndFileVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_PutInternalNameAndFileVersion",
@@ -2194,7 +2184,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument._PutInternalNameAndFileVersion([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Number, [MarshalAs(UnmanagedType.BStr), string Custom, [MarshalAs(UnmanagedType.BStr), string Revision, string InternalName, string FileVersion): void",
+        "signature": "PresentationDocument._PutInternalNameAndFileVersion(string Name, string Number, string Custom, string Revision, string InternalName, string FileVersion): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument._PutInternalNameAndFileVersion",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2203,13 +2193,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "PresentationDocument::HighlightSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property HighlightSets on PresentationDocument. Returns HighlightSets. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.HighlightSets: HighlightSets [get]\nDescription: Property HighlightSets on PresentationDocument. Returns HighlightSets. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.HighlightSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "HighlightSets",
@@ -2232,7 +2222,7 @@
     {
       "chunk_id": "PresentationDocument::_DeleteUnusedEmbeddings",
       "chunk_type": "member",
-      "text_for_embedding": "Method _DeleteUnusedEmbeddings on PresentationDocument. Returns void. Parameters: bool Preview, int NumEmbeddings, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Embeddings.",
+      "text_for_embedding": "METHOD: PresentationDocument._DeleteUnusedEmbeddings(bool Preview, int NumEmbeddings, string Embeddings): void\nDescription: Method _DeleteUnusedEmbeddings on PresentationDocument. Returns void. Parameters: bool Preview, int NumEmbeddings, string Embeddings.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._DeleteUnusedEmbeddings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_DeleteUnusedEmbeddings",
@@ -2240,7 +2230,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument._DeleteUnusedEmbeddings(bool Preview, int NumEmbeddings, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Embeddings): void",
+        "signature": "PresentationDocument._DeleteUnusedEmbeddings(bool Preview, int NumEmbeddings, string Embeddings): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument._DeleteUnusedEmbeddings",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2249,13 +2239,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "PresentationDocument::_InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property _InternalName on PresentationDocument. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument._InternalName: string [get]\nDescription: Property _InternalName on PresentationDocument. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument._InternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "_InternalName",
@@ -2278,7 +2268,7 @@
     {
       "chunk_id": "PresentationDocument::NonTransactingGraphicsDataSetsCollection",
       "chunk_type": "member",
-      "text_for_embedding": "Property NonTransactingGraphicsDataSetsCollection on PresentationDocument. Returns GraphicsDataSetsCollection. Read-only.  Read-only property that returns the non-transacting GraphicsDataSetsCollection object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.NonTransactingGraphicsDataSetsCollection: GraphicsDataSetsCollection [get]\nDescription: Property NonTransactingGraphicsDataSetsCollection on PresentationDocument. Returns GraphicsDataSetsCollection. Read-only.  Read-only property that returns the non-transacting GraphicsDataSetsCollection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.NonTransactingGraphicsDataSetsCollection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "NonTransactingGraphicsDataSetsCollection",
@@ -2301,7 +2291,7 @@
     {
       "chunk_id": "PresentationDocument::NonTransactingClientGraphicsCollection",
       "chunk_type": "member",
-      "text_for_embedding": "Property NonTransactingClientGraphicsCollection on PresentationDocument. Returns ClientGraphicsCollection. Read-only.  Read-only property that returns the non-transacting ClientGraphicsCollection object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.NonTransactingClientGraphicsCollection: ClientGraphicsCollection [get]\nDescription: Property NonTransactingClientGraphicsCollection on PresentationDocument. Returns ClientGraphicsCollection. Read-only.  Read-only property that returns the non-transacting ClientGraphicsCollection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.NonTransactingClientGraphicsCollection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "NonTransactingClientGraphicsCollection",
@@ -2324,7 +2314,7 @@
     {
       "chunk_id": "PresentationDocument::ModelStateName",
       "chunk_type": "member",
-      "text_for_embedding": "Property ModelStateName on PresentationDocument. Returns string. Read-only.  Read-only property that returns the model state that this document represents.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ModelStateName: string [get]\nDescription: Property ModelStateName on PresentationDocument. Returns string. Read-only.  Read-only property that returns the model state that this document represents.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ModelStateName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ModelStateName",
@@ -2347,7 +2337,7 @@
     {
       "chunk_id": "PresentationDocument::get__MigrateLODToModelState",
       "chunk_type": "member",
-      "text_for_embedding": "Method get__MigrateLODToModelState on PresentationDocument. Returns ModelState. Parameters: LevelOfDetailRepresentation lod.",
+      "text_for_embedding": "METHOD: PresentationDocument.get__MigrateLODToModelState(LevelOfDetailRepresentation lod): ModelState\nDescription: Method get__MigrateLODToModelState on PresentationDocument. Returns ModelState. Parameters: LevelOfDetailRepresentation lod.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.get__MigrateLODToModelState\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "get__MigrateLODToModelState",
@@ -2370,7 +2360,7 @@
     {
       "chunk_id": "PresentationDocument::FilePropertySets",
       "chunk_type": "member",
-      "text_for_embedding": "Property FilePropertySets on PresentationDocument. Returns PropertySets. Read-only.  Read-only property that returns the file PropertySets. This is equivalent to the iProperties that got from Shell Extension.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.FilePropertySets: PropertySets [get]\nDescription: Property FilePropertySets on PresentationDocument. Returns PropertySets. Read-only.  Read-only property that returns the file PropertySets. This is equivalent to the iProperties that got from Shell Extension.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.FilePropertySets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "FilePropertySets",
@@ -2393,7 +2383,7 @@
     {
       "chunk_id": "PresentationDocument::ExplicitName",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExplicitName on PresentationDocument. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ExplicitName: string [get]\nDescription: Property ExplicitName on PresentationDocument. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ExplicitName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ExplicitName",
@@ -2416,7 +2406,7 @@
     {
       "chunk_id": "PresentationDocument::MakeModelStateMemberModifiable",
       "chunk_type": "member",
-      "text_for_embedding": "Method MakeModelStateMemberModifiable on PresentationDocument. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: PresentationDocument.MakeModelStateMemberModifiable(): void\nDescription: Method MakeModelStateMemberModifiable on PresentationDocument. Returns void. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.MakeModelStateMemberModifiable\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "MakeModelStateMemberModifiable",
@@ -2439,7 +2429,7 @@
     {
       "chunk_id": "PresentationDocument::SaveAs2",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveAs2 on PresentationDocument. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, bool SaveCopyAs, [MarshalAs(UnmanagedType.Struct), In, object Options. Saves this document into a file of the specified name.",
+      "text_for_embedding": "METHOD: PresentationDocument.SaveAs2(string FullFileName, bool SaveCopyAs, object Options): void\nDescription: Method SaveAs2 on PresentationDocument. Returns void. Parameters: string FullFileName, bool SaveCopyAs, object Options. Saves this document into a file of the specified name.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.SaveAs2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "SaveAs2",
@@ -2447,7 +2437,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.SaveAs2([MarshalAs(UnmanagedType.BStr), string FullFileName, bool SaveCopyAs, [MarshalAs(UnmanagedType.Struct), In, object Options): void",
+        "signature": "PresentationDocument.SaveAs2(string FullFileName, bool SaveCopyAs, object Options): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.SaveAs2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2456,13 +2446,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "PresentationDocument::DisabledCommandList",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisabledCommandList on PresentationDocument. Returns DisabledCommandList. Read-only.  Property that returns the DisabledCommandList object. This object allows the document to disable specific commands. This list contains commands that are disabled in addition to those specified by the DisabledCommandTypes property.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DisabledCommandList: DisabledCommandList [get]\nDescription: Property DisabledCommandList on PresentationDocument. Returns DisabledCommandList. Read-only.  Property that returns the DisabledCommandList object. This object allows the document to disable specific commands. This list contains commands that are disabled in addition to those specified by the DisabledCommandTypes property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DisabledCommandList\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DisabledCommandList",
@@ -2485,7 +2475,7 @@
     {
       "chunk_id": "PresentationDocument::EnvironmentManager",
       "chunk_type": "member",
-      "text_for_embedding": "Property EnvironmentManager on PresentationDocument. Returns EnvironmentManager. Read-only.  <summary />",
+      "text_for_embedding": "PROPERTY: PresentationDocument.EnvironmentManager: EnvironmentManager [get]\nDescription: Property EnvironmentManager on PresentationDocument. Returns EnvironmentManager. Read-only.  <summary />\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.EnvironmentManager\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "EnvironmentManager",
@@ -2508,7 +2498,7 @@
     {
       "chunk_id": "PresentationDocument::PresentationExplodedViews",
       "chunk_type": "member",
-      "text_for_embedding": "Property PresentationExplodedViews on PresentationDocument. Returns PresentationExplodedViews. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.PresentationExplodedViews: PresentationExplodedViews [get]\nDescription: Property PresentationExplodedViews on PresentationDocument. Returns PresentationExplodedViews. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.PresentationExplodedViews\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "PresentationExplodedViews",
@@ -2531,7 +2521,7 @@
     {
       "chunk_id": "PresentationDocument::ActiveExplodedView",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveExplodedView on PresentationDocument. Returns PresentationExplodedView. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ActiveExplodedView: PresentationExplodedView [get]\nDescription: Property ActiveExplodedView on PresentationDocument. Returns PresentationExplodedView. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ActiveExplodedView\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ActiveExplodedView",
@@ -2554,7 +2544,7 @@
     {
       "chunk_id": "PresentationDocument::LightingStyles",
       "chunk_type": "member",
-      "text_for_embedding": "Property LightingStyles on PresentationDocument. Returns LightingStyles. Read-only.  Property that returns the LightingStyles collection object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.LightingStyles: LightingStyles [get]\nDescription: Property LightingStyles on PresentationDocument. Returns LightingStyles. Read-only.  Property that returns the LightingStyles collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.LightingStyles\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "LightingStyles",
@@ -2577,7 +2567,7 @@
     {
       "chunk_id": "PresentationDocument::DisplaySettings",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplaySettings on PresentationDocument. Returns DisplaySettings. Read-only.  Property that returns the DisplaySettings object. The DisplaySettings object provides access to various display appearance related document settings.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.DisplaySettings: DisplaySettings [get]\nDescription: Property DisplaySettings on PresentationDocument. Returns DisplaySettings. Read-only.  Property that returns the DisplaySettings object. The DisplaySettings object provides access to various display appearance related document settings.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.DisplaySettings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "DisplaySettings",
@@ -2600,7 +2590,7 @@
     {
       "chunk_id": "PresentationDocument::ActiveLightingStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveLightingStyle on PresentationDocument. Returns LightingStyle. Read-write.  Gets and sets the lighting style to use for the presentation.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ActiveLightingStyle: LightingStyle [get/set]\nDescription: Property ActiveLightingStyle on PresentationDocument. Returns LightingStyle. Read-write.  Gets and sets the lighting style to use for the presentation.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ActiveLightingStyle\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ActiveLightingStyle",
@@ -2623,7 +2613,7 @@
     {
       "chunk_id": "PresentationDocument::AppearanceAssets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AppearanceAssets on PresentationDocument. Returns AssetsEnumerator. Read-only.  Gets an AssetsEnumerator collection object that contains the appearances associated with the document.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.AppearanceAssets: AssetsEnumerator [get]\nDescription: Property AppearanceAssets on PresentationDocument. Returns AssetsEnumerator. Read-only.  Gets an AssetsEnumerator collection object that contains the appearances associated with the document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.AppearanceAssets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "AppearanceAssets",
@@ -2646,7 +2636,7 @@
     {
       "chunk_id": "PresentationDocument::get_Publications",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_Publications on PresentationDocument. Returns Publications. Parameters: [MarshalAs(UnmanagedType.Struct), object Context.",
+      "text_for_embedding": "METHOD: PresentationDocument.get_Publications(object Context): Publications\nDescription: Method get_Publications on PresentationDocument. Returns Publications. Parameters: object Context.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_Publications\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "get_Publications",
@@ -2654,7 +2644,7 @@
         "return_type": "Publications",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.get_Publications([MarshalAs(UnmanagedType.Struct), object Context): Publications",
+        "signature": "PresentationDocument.get_Publications(object Context): Publications",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_Publications",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2663,13 +2653,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "PresentationDocument::get_ActivePublication",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_ActivePublication on PresentationDocument. Returns Publication. Parameters: [MarshalAs(UnmanagedType.Struct), object Context.",
+      "text_for_embedding": "METHOD: PresentationDocument.get_ActivePublication(object Context): Publication\nDescription: Method get_ActivePublication on PresentationDocument. Returns Publication. Parameters: object Context.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_ActivePublication\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "get_ActivePublication",
@@ -2677,7 +2667,7 @@
         "return_type": "Publication",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.get_ActivePublication([MarshalAs(UnmanagedType.Struct), object Context): Publication",
+        "signature": "PresentationDocument.get_ActivePublication(object Context): Publication",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_ActivePublication",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2686,13 +2676,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "PresentationDocument::IsMultiTopComponentsDisabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsMultiTopComponentsDisabled on PresentationDocument. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: PresentationDocument.IsMultiTopComponentsDisabled: bool [get]\nDescription: Property IsMultiTopComponentsDisabled on PresentationDocument. Returns bool. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.IsMultiTopComponentsDisabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "IsMultiTopComponentsDisabled",
@@ -2715,7 +2705,7 @@
     {
       "chunk_id": "PresentationDocument::get_PresentationEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_PresentationEvents on PresentationDocument. Returns PresentationEvents. Parameters: [MarshalAs(UnmanagedType.Struct), object Context.",
+      "text_for_embedding": "METHOD: PresentationDocument.get_PresentationEvents(object Context): PresentationEvents\nDescription: Method get_PresentationEvents on PresentationDocument. Returns PresentationEvents. Parameters: object Context.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_PresentationEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "get_PresentationEvents",
@@ -2723,7 +2713,7 @@
         "return_type": "PresentationEvents",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.get_PresentationEvents([MarshalAs(UnmanagedType.Struct), object Context): PresentationEvents",
+        "signature": "PresentationDocument.get_PresentationEvents(object Context): PresentationEvents",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_PresentationEvents",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2732,13 +2722,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "PresentationDocument::CleanupLegacy",
       "chunk_type": "member",
-      "text_for_embedding": "Method CleanupLegacy on PresentationDocument. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: PresentationDocument.CleanupLegacy(): void\nDescription: Method CleanupLegacy on PresentationDocument. Returns void. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.CleanupLegacy\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "CleanupLegacy",
@@ -2761,7 +2751,7 @@
     {
       "chunk_id": "PresentationDocument::Scenes",
       "chunk_type": "member",
-      "text_for_embedding": "Property Scenes on PresentationDocument. Returns PresentationScenes. Read-only.  Read-only property that returns the PresentationScenes collection object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.Scenes: PresentationScenes [get]\nDescription: Property Scenes on PresentationDocument. Returns PresentationScenes. Read-only.  Read-only property that returns the PresentationScenes collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.Scenes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "Scenes",
@@ -2784,7 +2774,7 @@
     {
       "chunk_id": "PresentationDocument::ActiveScene",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveScene on PresentationDocument. Returns PresentationScene. Read-only.  Read-only property that returns the active PresentationScene object.",
+      "text_for_embedding": "PROPERTY: PresentationDocument.ActiveScene: PresentationScene [get]\nDescription: Property ActiveScene on PresentationDocument. Returns PresentationScene. Read-only.  Read-only property that returns the active PresentationScene object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.ActiveScene\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "ActiveScene",
@@ -2807,7 +2797,7 @@
     {
       "chunk_id": "PresentationDocument::get_StoryboardName",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_StoryboardName on PresentationDocument. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string publicationInternalName, int StoryboardId.",
+      "text_for_embedding": "METHOD: PresentationDocument.get_StoryboardName(string publicationInternalName, int StoryboardId): string\nDescription: Method get_StoryboardName on PresentationDocument. Returns string. Parameters: string publicationInternalName, int StoryboardId.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_StoryboardName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PresentationDocument",
         "member_name": "get_StoryboardName",
@@ -2815,7 +2805,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PresentationDocument.get_StoryboardName([MarshalAs(UnmanagedType.BStr), string publicationInternalName, int StoryboardId): string",
+        "signature": "PresentationDocument.get_StoryboardName(string publicationInternalName, int StoryboardId): string",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument.get_StoryboardName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -2824,7 +2814,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     }
   ]

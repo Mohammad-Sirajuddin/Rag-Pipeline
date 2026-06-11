@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BorderDefinitions::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BorderDefinitions. The BorderDefinitions collection object provides access to all the existing objects in a drawing document and provides methods to create additional border definitions. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add. Collection of BorderDefinition (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions.",
-      "metadata": {
-        "type_name": "BorderDefinitions",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BorderDefinitions::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on BorderDefinitions. Returns BorderDefinition by index.",
+      "text_for_embedding": "PROPERTY: BorderDefinitions.Item: BorderDefinition [get]\nDescription: Item indexer on BorderDefinitions. Returns BorderDefinition by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "BorderDefinitions",
         "member_name": "Item",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "BorderDefinitions::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on BorderDefinitions. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: BorderDefinitions.Count: int [get]\nDescription: Property Count on BorderDefinitions. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "BorderDefinitions",
         "member_name": "Count",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "BorderDefinitions::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on BorderDefinitions. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: BorderDefinitions.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on BorderDefinitions. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "BorderDefinitions",
         "member_name": "GetEnumerator",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "BorderDefinitions::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on BorderDefinitions. Returns BorderDefinition. Parameters: [MarshalAs(UnmanagedType.BStr), string Name. Method that creates a new border definition. The new BorderDefinition object is returned. This method will fail in the case where a sketch is currently active. You can check for this case using the ActiveEditObject property of the Application object to see if a sketch is active.",
+      "text_for_embedding": "METHOD: BorderDefinitions.Add(string Name): BorderDefinition\nDescription: Method Add on BorderDefinitions. Returns BorderDefinition. Parameters: string Name. Method that creates a new border definition. The new BorderDefinition object is returned. This method will fail in the case where a sketch is currently active. You can check for this case using the ActiveEditObject property of the Application object to see if a sketch is active.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "BorderDefinitions",
         "member_name": "Add",
@@ -104,7 +94,7 @@
         "return_type": "BorderDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BorderDefinitions.Add([MarshalAs(UnmanagedType.BStr), string Name): BorderDefinition",
+        "signature": "BorderDefinitions.Add(string Name): BorderDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > BorderDefinitions->BorderDefinitions.Add",
         "access_chain_part": "",
@@ -113,7 +103,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     }
   ]

@@ -11,19 +11,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "DesignProjectManager::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface DesignProjectManager. The DesignProjectManager object provides access to project files related functionality in Inventor. Properties: DesignProjects, ActiveDesignProject. Methods: IsFileInActiveProject, ResolveFile, AddOptionsButton. Access path: Application > DesignProjectManager->DesignProjectManager.",
-      "metadata": {
-        "type_name": "DesignProjectManager",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "DesignProjectManager::DesignProjects",
       "chunk_type": "member",
-      "text_for_embedding": "Property DesignProjects on DesignProjectManager. Returns DesignProjects. Read-only.  Property that returns the DesignProjects collection object containing all the projects.",
+      "text_for_embedding": "PROPERTY: DesignProjectManager.DesignProjects: DesignProjects [get]\nDescription: Property DesignProjects on DesignProjectManager. Returns DesignProjects. Read-only.  Property that returns the DesignProjects collection object containing all the projects.\nAccess Path: Application > DesignProjectManager->DesignProjectManager.DesignProjects\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DesignProjectManager",
         "member_name": "DesignProjects",
@@ -46,7 +36,7 @@
     {
       "chunk_id": "DesignProjectManager::ActiveDesignProject",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveDesignProject on DesignProjectManager. Returns DesignProject. Read-only.  Property that returns the currently active design project. Use DesignProject.Activate method to activate a project.",
+      "text_for_embedding": "PROPERTY: DesignProjectManager.ActiveDesignProject: DesignProject [get]\nDescription: Property ActiveDesignProject on DesignProjectManager. Returns DesignProject. Read-only.  Property that returns the currently active design project. Use DesignProject.Activate method to activate a project.\nAccess Path: Application > DesignProjectManager->DesignProjectManager.ActiveDesignProject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DesignProjectManager",
         "member_name": "ActiveDesignProject",
@@ -69,7 +59,7 @@
     {
       "chunk_id": "DesignProjectManager::IsFileInActiveProject",
       "chunk_type": "member",
-      "text_for_embedding": "Method IsFileInActiveProject on DesignProjectManager. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, LocationTypeEnum ProjectPathType, string ProjectPathName. Method that returns whether the given file is located within the active project using the resolution rules of the project, and additionally returns the path type (library, workspace, workgroup) and its name.",
+      "text_for_embedding": "METHOD: DesignProjectManager.IsFileInActiveProject(string FileName, LocationTypeEnum ProjectPathType, string ProjectPathName): bool\nDescription: Method IsFileInActiveProject on DesignProjectManager. Returns bool. Parameters: string FileName, LocationTypeEnum ProjectPathType, string ProjectPathName. Method that returns whether the given file is located within the active project using the resolution rules of the project, and additionally returns the path type (library, workspace, workgroup) and its name.\nAccess Path: Application > DesignProjectManager->DesignProjectManager.IsFileInActiveProject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DesignProjectManager",
         "member_name": "IsFileInActiveProject",
@@ -77,7 +67,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DesignProjectManager.IsFileInActiveProject([MarshalAs(UnmanagedType.BStr), string FileName, LocationTypeEnum ProjectPathType, string ProjectPathName): bool",
+        "signature": "DesignProjectManager.IsFileInActiveProject(string FileName, LocationTypeEnum ProjectPathType, string ProjectPathName): bool",
         "access_chain": "Application > DesignProjectManager->DesignProjectManager.IsFileInActiveProject",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -86,13 +76,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "DesignProjectManager::ResolveFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method ResolveFile on DesignProjectManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string SourcePath, [MarshalAs(UnmanagedType.BStr), string DestinationFileName, [MarshalAs(UnmanagedType.Struct), object Options. Method that runs the file resolver from the source path and attempts to find the destination file name, in the active project. The full file name of the resolved file is returned. A null string is returned if no file was resolved to.",
+      "text_for_embedding": "METHOD: DesignProjectManager.ResolveFile(string SourcePath, string DestinationFileName, object Options): string\nDescription: Method ResolveFile on DesignProjectManager. Returns string. Parameters: string SourcePath, string DestinationFileName, object Options. Method that runs the file resolver from the source path and attempts to find the destination file name, in the active project. The full file name of the resolved file is returned. A null string is returned if no file was resolved to.\nAccess Path: Application > DesignProjectManager->DesignProjectManager.ResolveFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DesignProjectManager",
         "member_name": "ResolveFile",
@@ -100,7 +90,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DesignProjectManager.ResolveFile([MarshalAs(UnmanagedType.BStr), string SourcePath, [MarshalAs(UnmanagedType.BStr), string DestinationFileName, [MarshalAs(UnmanagedType.Struct), object Options): string",
+        "signature": "DesignProjectManager.ResolveFile(string SourcePath, string DestinationFileName, object Options): string",
         "access_chain": "Application > DesignProjectManager->DesignProjectManager.ResolveFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -109,13 +99,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "DesignProjectManager::AddOptionsButton",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddOptionsButton on DesignProjectManager. Returns ProjectOptionsButton. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId, [MarshalAs(UnmanagedType.BStr), string DisplayName, [MarshalAs(UnmanagedType.BStr), string ToolTipText, [MarshalAs(UnmanagedType.Struct), In, object StandardIcon. Method that adds an options button to the Projects dialog. The returned button object can be used to receive an OnClick event fired when the user clicks the option button.",
+      "text_for_embedding": "METHOD: DesignProjectManager.AddOptionsButton(string ClientId, string DisplayName, string ToolTipText, object StandardIcon): ProjectOptionsButton\nDescription: Method AddOptionsButton on DesignProjectManager. Returns ProjectOptionsButton. Parameters: string ClientId, string DisplayName, string ToolTipText, object StandardIcon. Method that adds an options button to the Projects dialog. The returned button object can be used to receive an OnClick event fired when the user clicks the option button.\nAccess Path: Application > DesignProjectManager->DesignProjectManager.AddOptionsButton\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DesignProjectManager",
         "member_name": "AddOptionsButton",
@@ -123,7 +113,7 @@
         "return_type": "ProjectOptionsButton",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DesignProjectManager.AddOptionsButton([MarshalAs(UnmanagedType.BStr), string ClientId, [MarshalAs(UnmanagedType.BStr), string DisplayName, [MarshalAs(UnmanagedType.BStr), string ToolTipText, [MarshalAs(UnmanagedType.Struct), In, object StandardIcon): ProjectOptionsButton",
+        "signature": "DesignProjectManager.AddOptionsButton(string ClientId, string DisplayName, string ToolTipText, object StandardIcon): ProjectOptionsButton",
         "access_chain": "Application > DesignProjectManager->DesignProjectManager.AddOptionsButton",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -132,7 +122,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "4"
       }
     }
   ]

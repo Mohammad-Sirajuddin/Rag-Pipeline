@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "CutDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface CutDefinition. The CutDefinition object represents all of the information that defines a cut feature. Properties: CutAcrossBends, Extent, ExtentType, Parent, Profile, CutNormalToFlat. Methods: SetCutAcrossBendsExtent, SetToExtent, SetToNextExtent, SetThroughAllExtent, SetFromToExtent, SetDistanceExtent.",
-      "metadata": {
-        "type_name": "CutDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "CutDefinition::CutAcrossBends",
       "chunk_type": "member",
-      "text_for_embedding": "Property CutAcrossBends on CutDefinition. Returns bool. Read-only.  Property that returns whether this cut feature goes across bends or not.",
+      "text_for_embedding": "PROPERTY: CutDefinition.CutAcrossBends: bool [get]\nDescription: Property CutAcrossBends on CutDefinition. Returns bool. Read-only.  Property that returns whether this cut feature goes across bends or not.\nAccess Path: CutDefinition.CutAcrossBends\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "CutAcrossBends",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "CutDefinition::Extent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Extent on CutDefinition. Returns PartFeatureExtent. Read-only.  Property that returns the PartFeatureExtent object that defines how the extent of the feature is defined.",
+      "text_for_embedding": "PROPERTY: CutDefinition.Extent: PartFeatureExtent [get]\nDescription: Property Extent on CutDefinition. Returns PartFeatureExtent. Read-only.  Property that returns the PartFeatureExtent object that defines how the extent of the feature is defined.\nAccess Path: CutDefinition.Extent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "Extent",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "CutDefinition::ExtentType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExtentType on CutDefinition. Returns PartFeatureExtentEnum. Read-only.  Property that returns an enum value indicating how the extent of the feature is defined.",
+      "text_for_embedding": "PROPERTY: CutDefinition.ExtentType: PartFeatureExtentEnum [get]\nDescription: Property ExtentType on CutDefinition. Returns PartFeatureExtentEnum. Read-only.  Property that returns an enum value indicating how the extent of the feature is defined.\nAccess Path: CutDefinition.ExtentType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "ExtentType",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "CutDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on CutDefinition. Returns CutFeature. Read-only.  Property that returns the parent CutFeature object of this CutDefinition object.",
+      "text_for_embedding": "PROPERTY: CutDefinition.Parent: CutFeature [get]\nDescription: Property Parent on CutDefinition. Returns CutFeature. Read-only.  Property that returns the parent CutFeature object of this CutDefinition object.\nAccess Path: CutDefinition.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "Parent",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "CutDefinition::Profile",
       "chunk_type": "member",
-      "text_for_embedding": "Property Profile on CutDefinition. Returns Profile. Read-write.  Gets the Profile object that defines the shape of the cut.",
+      "text_for_embedding": "PROPERTY: CutDefinition.Profile: Profile [get/set]\nDescription: Property Profile on CutDefinition. Returns Profile. Read-write.  Gets the Profile object that defines the shape of the cut.\nAccess Path: CutDefinition.Profile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "Profile",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "CutDefinition::SetCutAcrossBendsExtent",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetCutAcrossBendsExtent on CutDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object Distance. Method that changes the cut to cut across bends.",
+      "text_for_embedding": "METHOD: CutDefinition.SetCutAcrossBendsExtent(object Distance): void\nDescription: Method SetCutAcrossBendsExtent on CutDefinition. Returns void. Parameters: object Distance. Method that changes the cut to cut across bends.\nAccess Path: CutDefinition.SetCutAcrossBendsExtent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "SetCutAcrossBendsExtent",
@@ -145,8 +135,31 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CutDefinition.SetCutAcrossBendsExtent([MarshalAs(UnmanagedType.Struct), object Distance): void",
+        "signature": "CutDefinition.SetCutAcrossBendsExtent(object Distance): void",
         "access_chain": "CutDefinition.SetCutAcrossBendsExtent",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "CutDefinition::SetToExtent",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: CutDefinition.SetToExtent(object ToFace, bool ExtendToFace): void\nDescription: Method SetToExtent on CutDefinition. Returns void. Parameters: object ToFace, bool ExtendToFace. Method that changes the extent to be a 'to' extent.\nAccess Path: CutDefinition.SetToExtent\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "CutDefinition",
+        "member_name": "SetToExtent",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "CutDefinition.SetToExtent(object ToFace, bool ExtendToFace): void",
+        "access_chain": "CutDefinition.SetToExtent",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -158,32 +171,9 @@
       }
     },
     {
-      "chunk_id": "CutDefinition::SetToExtent",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetToExtent on CutDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object ToFace, bool ExtendToFace. Method that changes the extent to be a 'to' extent.",
-      "metadata": {
-        "type_name": "CutDefinition",
-        "member_name": "SetToExtent",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "CutDefinition.SetToExtent([MarshalAs(UnmanagedType.IDispatch), object ToFace, bool ExtendToFace): void",
-        "access_chain": "CutDefinition.SetToExtent",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "3"
-      }
-    },
-    {
       "chunk_id": "CutDefinition::SetToNextExtent",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetToNextExtent on CutDefinition. Returns void. Parameters: PartFeatureExtentDirectionEnum Direction. Method that changes the extent to be a 'to next' extent.",
+      "text_for_embedding": "METHOD: CutDefinition.SetToNextExtent(PartFeatureExtentDirectionEnum Direction): void\nDescription: Method SetToNextExtent on CutDefinition. Returns void. Parameters: PartFeatureExtentDirectionEnum Direction. Method that changes the extent to be a 'to next' extent.\nAccess Path: CutDefinition.SetToNextExtent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "SetToNextExtent",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "CutDefinition::SetThroughAllExtent",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetThroughAllExtent on CutDefinition. Returns void. Parameters: PartFeatureExtentDirectionEnum Direction. Method that changes the extent to be a 'to next' extent.",
+      "text_for_embedding": "METHOD: CutDefinition.SetThroughAllExtent(PartFeatureExtentDirectionEnum Direction): void\nDescription: Method SetThroughAllExtent on CutDefinition. Returns void. Parameters: PartFeatureExtentDirectionEnum Direction. Method that changes the extent to be a 'to next' extent.\nAccess Path: CutDefinition.SetThroughAllExtent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "SetThroughAllExtent",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "CutDefinition::SetFromToExtent",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetFromToExtent on CutDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object FromFace, bool ExtendFromFace, [MarshalAs(UnmanagedType.IDispatch), object ToFace, bool ExtendToFace. Method that changes the extent to be a 'from to' extent.",
+      "text_for_embedding": "METHOD: CutDefinition.SetFromToExtent(object FromFace, bool ExtendFromFace, object ToFace, bool ExtendToFace): void\nDescription: Method SetFromToExtent on CutDefinition. Returns void. Parameters: object FromFace, bool ExtendFromFace, object ToFace, bool ExtendToFace. Method that changes the extent to be a 'from to' extent.\nAccess Path: CutDefinition.SetFromToExtent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "SetFromToExtent",
@@ -237,7 +227,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CutDefinition.SetFromToExtent([MarshalAs(UnmanagedType.IDispatch), object FromFace, bool ExtendFromFace, [MarshalAs(UnmanagedType.IDispatch), object ToFace, bool ExtendToFace): void",
+        "signature": "CutDefinition.SetFromToExtent(object FromFace, bool ExtendFromFace, object ToFace, bool ExtendToFace): void",
         "access_chain": "CutDefinition.SetFromToExtent",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -246,13 +236,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "CutDefinition::SetDistanceExtent",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetDistanceExtent on CutDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object Distance, PartFeatureExtentDirectionEnum Direction. Method that changes the extent to be a distance extent.",
+      "text_for_embedding": "METHOD: CutDefinition.SetDistanceExtent(object Distance, PartFeatureExtentDirectionEnum Direction): void\nDescription: Method SetDistanceExtent on CutDefinition. Returns void. Parameters: object Distance, PartFeatureExtentDirectionEnum Direction. Method that changes the extent to be a distance extent.\nAccess Path: CutDefinition.SetDistanceExtent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "SetDistanceExtent",
@@ -260,7 +250,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CutDefinition.SetDistanceExtent([MarshalAs(UnmanagedType.Struct), object Distance, PartFeatureExtentDirectionEnum Direction): void",
+        "signature": "CutDefinition.SetDistanceExtent(object Distance, PartFeatureExtentDirectionEnum Direction): void",
         "access_chain": "CutDefinition.SetDistanceExtent",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -269,13 +259,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "CutDefinition::CutNormalToFlat",
       "chunk_type": "member",
-      "text_for_embedding": "Property CutNormalToFlat on CutDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the side faces of this cut feature are perpendicular to the top/bottom faces of the flat.&amp;nbsp;This simulates most manufacturing processes where the cut is made perpendicular to the sheet stock.",
+      "text_for_embedding": "PROPERTY: CutDefinition.CutNormalToFlat: bool [get/set]\nDescription: Property CutNormalToFlat on CutDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the side faces of this cut feature are perpendicular to the top/bottom faces of the flat.&amp;nbsp;This simulates most manufacturing processes where the cut is made perpendicular to the sheet stock.\nAccess Path: CutDefinition.CutNormalToFlat\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CutDefinition",
         "member_name": "CutNormalToFlat",

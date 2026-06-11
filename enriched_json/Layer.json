@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Layer::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Layer. The Layer object represents a layer in a drawing document. Properties: _Parent, Name, InternalName, InUse, StyleLocation, UpToDate, StyleType, Comments, Visible, _Name, _InternalName, _StyleLocation, _InUse, _UpToDate, Color, LineType, LineWeight, ScaleByLineWeight, AutomaticColor, Plot. Methods: Delete, SaveToGlobal, UpdateFromGlobal, ConvertToLocal, Copy, GetReferenceKey, GetCustomLineType, SetCustomLineType, _Copy, _Delete, _ConvertToLocal, _SaveToGlobal, _UpdateFromGlobal. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.",
-      "metadata": {
-        "type_name": "Layer",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Layer::_Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property _Parent on Layer. Returns DrawingStylesManager. Read-only. ",
+      "text_for_embedding": "PROPERTY: Layer._Parent: DrawingStylesManager [get]\nDescription: Property _Parent on Layer. Returns DrawingStylesManager. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_Parent",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "Layer::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on Layer. Returns string. Read-write.  Gets/Sets the name of the Style.",
+      "text_for_embedding": "PROPERTY: Layer.Name: string [get/set]\nDescription: Property Name on Layer. Returns string. Read-write.  Gets/Sets the name of the Style.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Name\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "Name",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "Layer::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on Layer. Returns string. Read-only.  Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique.",
+      "text_for_embedding": "PROPERTY: Layer.InternalName: string [get]\nDescription: Property InternalName on Layer. Returns string. Read-only.  Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.InternalName\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "InternalName",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "Layer::InUse",
       "chunk_type": "member",
-      "text_for_embedding": "Property InUse on Layer. Returns bool. Read-only.  Property that indicates if this style is in use.",
+      "text_for_embedding": "PROPERTY: Layer.InUse: bool [get]\nDescription: Property InUse on Layer. Returns bool. Read-only.  Property that indicates if this style is in use.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.InUse\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "InUse",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "Layer::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on Layer. Returns void. Parameters: no parameters. Method that deletes the Style/Layer/UnfoldMethod.",
+      "text_for_embedding": "METHOD: Layer.Delete(): void\nDescription: Method Delete on Layer. Returns void. Parameters: no parameters. Method that deletes the Style/Layer/UnfoldMethod.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "Delete",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "Layer::StyleLocation",
       "chunk_type": "member",
-      "text_for_embedding": "Property StyleLocation on Layer. Returns StyleLocationEnum. Read-only.  Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited.",
+      "text_for_embedding": "PROPERTY: Layer.StyleLocation: StyleLocationEnum [get]\nDescription: Property StyleLocation on Layer. Returns StyleLocationEnum. Read-only.  Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.StyleLocation\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "StyleLocation",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "Layer::SaveToGlobal",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveToGlobal on Layer. Returns void. Parameters: no parameters. Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated.",
+      "text_for_embedding": "METHOD: Layer.SaveToGlobal(): void\nDescription: Method SaveToGlobal on Layer. Returns void. Parameters: no parameters. Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.SaveToGlobal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "SaveToGlobal",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "Layer::UpdateFromGlobal",
       "chunk_type": "member",
-      "text_for_embedding": "Method UpdateFromGlobal on Layer. Returns void. Parameters: no parameters. Method that updates this style from the global repository.",
+      "text_for_embedding": "METHOD: Layer.UpdateFromGlobal(): void\nDescription: Method UpdateFromGlobal on Layer. Returns void. Parameters: no parameters. Method that updates this style from the global repository.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.UpdateFromGlobal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "UpdateFromGlobal",
@@ -211,7 +201,7 @@
     {
       "chunk_id": "Layer::UpToDate",
       "chunk_type": "member",
-      "text_for_embedding": "Property UpToDate on Layer. Returns bool. Read-only.  Property that gets the up-to-date status of the style against the global repository.",
+      "text_for_embedding": "PROPERTY: Layer.UpToDate: bool [get]\nDescription: Property UpToDate on Layer. Returns bool. Read-only.  Property that gets the up-to-date status of the style against the global repository.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.UpToDate\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "UpToDate",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "Layer::ConvertToLocal",
       "chunk_type": "member",
-      "text_for_embedding": "Method ConvertToLocal on Layer. Returns Style. Parameters: no parameters. Method that creates a local cached copy of a global style and returns the local style.",
+      "text_for_embedding": "METHOD: Layer.ConvertToLocal(): Style\nDescription: Method ConvertToLocal on Layer. Returns Style. Parameters: no parameters. Method that creates a local cached copy of a global style and returns the local style.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.ConvertToLocal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "ConvertToLocal",
@@ -257,7 +247,7 @@
     {
       "chunk_id": "Layer::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on Layer. Returns Style. Parameters: [MarshalAs(UnmanagedType.BStr), string Name. Method that creates a new local Style object. The newly created style is returned.",
+      "text_for_embedding": "METHOD: Layer.Copy(string Name): Style\nDescription: Method Copy on Layer. Returns Style. Parameters: string Name. Method that creates a new local Style object. The newly created style is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Copy\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "Copy",
@@ -265,9 +255,32 @@
         "return_type": "Style",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Layer.Copy([MarshalAs(UnmanagedType.BStr), string Name): Style",
+        "signature": "Layer.Copy(string Name): Style",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Copy",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Copy",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "Layer::GetReferenceKey",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: Layer.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on Layer. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.GetReferenceKey\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "Layer",
+        "member_name": "GetReferenceKey",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Layer.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.GetReferenceKey",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.GetReferenceKey",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -278,32 +291,9 @@
       }
     },
     {
-      "chunk_id": "Layer::GetReferenceKey",
-      "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on Layer. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
-      "metadata": {
-        "type_name": "Layer",
-        "member_name": "GetReferenceKey",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "Layer.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.GetReferenceKey",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.GetReferenceKey",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "5"
-      }
-    },
-    {
       "chunk_id": "Layer::StyleType",
       "chunk_type": "member",
-      "text_for_embedding": "Property StyleType on Layer. Returns StyleTypeEnum. Read-only.  Gets the type of the style.",
+      "text_for_embedding": "PROPERTY: Layer.StyleType: StyleTypeEnum [get]\nDescription: Property StyleType on Layer. Returns StyleTypeEnum. Read-only.  Gets the type of the style.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.StyleType\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "StyleType",
@@ -326,7 +316,7 @@
     {
       "chunk_id": "Layer::Comments",
       "chunk_type": "member",
-      "text_for_embedding": "Property Comments on Layer. Returns string. Read-write.  Gets and sets comments associated with the style.",
+      "text_for_embedding": "PROPERTY: Layer.Comments: string [get/set]\nDescription: Property Comments on Layer. Returns string. Read-write.  Gets and sets comments associated with the style.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Comments\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "Comments",
@@ -349,7 +339,7 @@
     {
       "chunk_id": "Layer::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on Layer. Returns bool. Read-write.  Property that gets and sets whether the layer is turned on or off.",
+      "text_for_embedding": "PROPERTY: Layer.Visible: bool [get/set]\nDescription: Property Visible on Layer. Returns bool. Read-write.  Property that gets and sets whether the layer is turned on or off.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Visible\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "Visible",
@@ -372,7 +362,7 @@
     {
       "chunk_id": "Layer::_Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property _Name on Layer. Returns string. Read-write. ",
+      "text_for_embedding": "PROPERTY: Layer._Name: string [get/set]\nDescription: Property _Name on Layer. Returns string. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._Name\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_Name",
@@ -395,7 +385,7 @@
     {
       "chunk_id": "Layer::_InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property _InternalName on Layer. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: Layer._InternalName: string [get]\nDescription: Property _InternalName on Layer. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._InternalName\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_InternalName",
@@ -418,7 +408,7 @@
     {
       "chunk_id": "Layer::_StyleLocation",
       "chunk_type": "member",
-      "text_for_embedding": "Property _StyleLocation on Layer. Returns StyleLocationEnum. Read-only. ",
+      "text_for_embedding": "PROPERTY: Layer._StyleLocation: StyleLocationEnum [get]\nDescription: Property _StyleLocation on Layer. Returns StyleLocationEnum. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._StyleLocation\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_StyleLocation",
@@ -441,7 +431,7 @@
     {
       "chunk_id": "Layer::_InUse",
       "chunk_type": "member",
-      "text_for_embedding": "Property _InUse on Layer. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: Layer._InUse: bool [get]\nDescription: Property _InUse on Layer. Returns bool. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._InUse\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_InUse",
@@ -464,7 +454,7 @@
     {
       "chunk_id": "Layer::_UpToDate",
       "chunk_type": "member",
-      "text_for_embedding": "Property _UpToDate on Layer. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: Layer._UpToDate: bool [get]\nDescription: Property _UpToDate on Layer. Returns bool. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._UpToDate\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_UpToDate",
@@ -487,7 +477,7 @@
     {
       "chunk_id": "Layer::Color",
       "chunk_type": "member",
-      "text_for_embedding": "Property Color on Layer. Returns Color. Read-write.  Property that gets and sets the color used for the layer.",
+      "text_for_embedding": "PROPERTY: Layer.Color: Color [get/set]\nDescription: Property Color on Layer. Returns Color. Read-write.  Property that gets and sets the color used for the layer.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Color\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "Color",
@@ -510,7 +500,7 @@
     {
       "chunk_id": "Layer::LineType",
       "chunk_type": "member",
-      "text_for_embedding": "Property LineType on Layer. Returns LineTypeEnum. Read-write.  Property that gets and sets the line type override. Setting the property to kDefaultLineType restores the default line type. If the property returns kCustomLineType, the GetCustomLineType method can be used to get further details about the line type.",
+      "text_for_embedding": "PROPERTY: Layer.LineType: LineTypeEnum [get/set]\nDescription: Property LineType on Layer. Returns LineTypeEnum. Read-write.  Property that gets and sets the line type override. Setting the property to kDefaultLineType restores the default line type. If the property returns kCustomLineType, the GetCustomLineType method can be used to get further details about the line type.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.LineType\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "LineType",
@@ -533,7 +523,7 @@
     {
       "chunk_id": "Layer::GetCustomLineType",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetCustomLineType on Layer. Returns void. Parameters: string LineTypeName, string LineTypeDescription. Method that returns information regarding the custom line type in use, or a failure if it is not a kCustomLineType.",
+      "text_for_embedding": "METHOD: Layer.GetCustomLineType(string LineTypeName, string LineTypeDescription): void\nDescription: Method GetCustomLineType on Layer. Returns void. Parameters: string LineTypeName, string LineTypeDescription. Method that returns information regarding the custom line type in use, or a failure if it is not a kCustomLineType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.GetCustomLineType\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "GetCustomLineType",
@@ -556,7 +546,7 @@
     {
       "chunk_id": "Layer::SetCustomLineType",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetCustomLineType on Layer. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string LineTypeName, bool ReplaceExisting. Method that sets a custom line type to the entity from the specified .lin file. The method automatically changes the value of the LineType property to kCustomLineType.",
+      "text_for_embedding": "METHOD: Layer.SetCustomLineType(string FullFileName, string LineTypeName, bool ReplaceExisting): void\nDescription: Method SetCustomLineType on Layer. Returns void. Parameters: string FullFileName, string LineTypeName, bool ReplaceExisting. Method that sets a custom line type to the entity from the specified .lin file. The method automatically changes the value of the LineType property to kCustomLineType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.SetCustomLineType\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "SetCustomLineType",
@@ -564,7 +554,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Layer.SetCustomLineType([MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string LineTypeName, bool ReplaceExisting): void",
+        "signature": "Layer.SetCustomLineType(string FullFileName, string LineTypeName, bool ReplaceExisting): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.SetCustomLineType",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.SetCustomLineType",
         "access_chain_part": "",
@@ -573,13 +563,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Layer::LineWeight",
       "chunk_type": "member",
-      "text_for_embedding": "Property LineWeight on Layer. Returns double. Read-write.  Property that gets and sets the thickness of this primitive/object. If LineDefinitionSpace is set to kScreenSpace, this value is defined in pixels. If LineDefinitionSpace is set to kModelSpace, this value is defined in model units (centimeters).",
+      "text_for_embedding": "PROPERTY: Layer.LineWeight: double [get/set]\nDescription: Property LineWeight on Layer. Returns double. Read-write.  Property that gets and sets the thickness of this primitive/object. If LineDefinitionSpace is set to kScreenSpace, this value is defined in pixels. If LineDefinitionSpace is set to kModelSpace, this value is defined in model units (centimeters).\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.LineWeight\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "LineWeight",
@@ -602,7 +592,7 @@
     {
       "chunk_id": "Layer::ScaleByLineWeight",
       "chunk_type": "member",
-      "text_for_embedding": "Property ScaleByLineWeight on Layer. Returns bool. Read-write.  Property that gets and sets whether to scale the line type based on the line weight value.",
+      "text_for_embedding": "PROPERTY: Layer.ScaleByLineWeight: bool [get/set]\nDescription: Property ScaleByLineWeight on Layer. Returns bool. Read-write.  Property that gets and sets whether to scale the line type based on the line weight value.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.ScaleByLineWeight\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "ScaleByLineWeight",
@@ -625,7 +615,7 @@
     {
       "chunk_id": "Layer::_Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method _Copy on Layer. Returns Layer. Parameters: [MarshalAs(UnmanagedType.BStr), string NewName.",
+      "text_for_embedding": "METHOD: Layer._Copy(string NewName): Layer\nDescription: Method _Copy on Layer. Returns Layer. Parameters: string NewName.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._Copy\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_Copy",
@@ -633,7 +623,7 @@
         "return_type": "Layer",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Layer._Copy([MarshalAs(UnmanagedType.BStr), string NewName): Layer",
+        "signature": "Layer._Copy(string NewName): Layer",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._Copy",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._Copy",
         "access_chain_part": "",
@@ -642,13 +632,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Layer::_Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method _Delete on Layer. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: Layer._Delete(): void\nDescription: Method _Delete on Layer. Returns void. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_Delete",
@@ -671,7 +661,7 @@
     {
       "chunk_id": "Layer::_ConvertToLocal",
       "chunk_type": "member",
-      "text_for_embedding": "Method _ConvertToLocal on Layer. Returns Layer. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: Layer._ConvertToLocal(): Layer\nDescription: Method _ConvertToLocal on Layer. Returns Layer. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._ConvertToLocal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_ConvertToLocal",
@@ -694,7 +684,7 @@
     {
       "chunk_id": "Layer::_SaveToGlobal",
       "chunk_type": "member",
-      "text_for_embedding": "Method _SaveToGlobal on Layer. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: Layer._SaveToGlobal(): void\nDescription: Method _SaveToGlobal on Layer. Returns void. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._SaveToGlobal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_SaveToGlobal",
@@ -717,7 +707,7 @@
     {
       "chunk_id": "Layer::_UpdateFromGlobal",
       "chunk_type": "member",
-      "text_for_embedding": "Method _UpdateFromGlobal on Layer. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: Layer._UpdateFromGlobal(): void\nDescription: Method _UpdateFromGlobal on Layer. Returns void. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer._UpdateFromGlobal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "_UpdateFromGlobal",
@@ -740,7 +730,7 @@
     {
       "chunk_id": "Layer::AutomaticColor",
       "chunk_type": "member",
-      "text_for_embedding": "Property AutomaticColor on Layer. Returns bool. Read-write.  Property that gets and sets whether to use the default color for the layer. This property can only be set to True. Setting the Color property automatically sets this property to False.",
+      "text_for_embedding": "PROPERTY: Layer.AutomaticColor: bool [get/set]\nDescription: Property AutomaticColor on Layer. Returns bool. Read-write.  Property that gets and sets whether to use the default color for the layer. This property can only be set to True. Setting the Color property automatically sets this property to False.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.AutomaticColor\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "AutomaticColor",
@@ -763,7 +753,7 @@
     {
       "chunk_id": "Layer::Plot",
       "chunk_type": "member",
-      "text_for_embedding": "Property Plot on Layer. Returns bool. Read-write.  Property that gets and sets whether this layer is plotted. If set to False, the layer continues to display in the drawing but will neither get printed nor published.",
+      "text_for_embedding": "PROPERTY: Layer.Plot: bool [get/set]\nDescription: Property Plot on Layer. Returns bool. Read-write.  Property that gets and sets whether this layer is plotted. If set to False, the layer continues to display in the drawing but will neither get printed nor published.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > StylesManager->DrawingStylesManager > Layers->LayersEnumerator > [index]->Layer.Plot\nDocument Types: drawing",
       "metadata": {
         "type_name": "Layer",
         "member_name": "Plot",

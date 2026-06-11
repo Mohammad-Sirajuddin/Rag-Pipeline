@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Style::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Style. The Style object is the base class for all the drawing styles and contains methods/properties common to all the styles. Properties: _Parent, Name, InternalName, InUse, StyleLocation, UpToDate, StyleType, Comments. Methods: Delete, SaveToGlobal, UpdateFromGlobal, ConvertToLocal, Copy, GetReferenceKey. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.",
-      "metadata": {
-        "type_name": "Style",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Style::_Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property _Parent on Style. Returns DrawingStylesManager. Read-only. ",
+      "text_for_embedding": "PROPERTY: Style._Parent: DrawingStylesManager [get]\nDescription: Property _Parent on Style. Returns DrawingStylesManager. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style._Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "_Parent",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "Style::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on Style. Returns string. Read-write.  Gets/Sets the name of the Style.",
+      "text_for_embedding": "PROPERTY: Style.Name: string [get/set]\nDescription: Property Name on Style. Returns string. Read-write.  Gets/Sets the name of the Style.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.Name\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "Name",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "Style::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on Style. Returns string. Read-only.  Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique.",
+      "text_for_embedding": "PROPERTY: Style.InternalName: string [get]\nDescription: Property InternalName on Style. Returns string. Read-only.  Property that returns the internal name of the style. The name is the internal English name of the standard style. This name will remain constant and is not affected by locale. This name is never displayed to the user. Note that this name is not guaranteed to be unique.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.InternalName\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "InternalName",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "Style::InUse",
       "chunk_type": "member",
-      "text_for_embedding": "Property InUse on Style. Returns bool. Read-only.  Property that indicates if this style is in use.",
+      "text_for_embedding": "PROPERTY: Style.InUse: bool [get]\nDescription: Property InUse on Style. Returns bool. Read-only.  Property that indicates if this style is in use.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.InUse\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "InUse",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "Style::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on Style. Returns void. Parameters: no parameters. Method that deletes the Style/Layer/UnfoldMethod.",
+      "text_for_embedding": "METHOD: Style.Delete(): void\nDescription: Method Delete on Style. Returns void. Parameters: no parameters. Method that deletes the Style/Layer/UnfoldMethod.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "Delete",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "Style::StyleLocation",
       "chunk_type": "member",
-      "text_for_embedding": "Property StyleLocation on Style. Returns StyleLocationEnum. Read-only.  Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited.",
+      "text_for_embedding": "PROPERTY: Style.StyleLocation: StyleLocationEnum [get]\nDescription: Property StyleLocation on Style. Returns StyleLocationEnum. Read-only.  Property that returns the location of this style, i.e. local to the document, cached locally in the document, exists in the library. Styles that exist in the library cannot be edited.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.StyleLocation\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "StyleLocation",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "Style::SaveToGlobal",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveToGlobal on Style. Returns void. Parameters: no parameters. Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated.",
+      "text_for_embedding": "METHOD: Style.SaveToGlobal(): void\nDescription: Method SaveToGlobal on Style. Returns void. Parameters: no parameters. Method that saves this style to the global repository. If a style with the same name is found in the repository, that style is updated.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.SaveToGlobal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "SaveToGlobal",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "Style::UpdateFromGlobal",
       "chunk_type": "member",
-      "text_for_embedding": "Method UpdateFromGlobal on Style. Returns void. Parameters: no parameters. Method that updates this style from the global repository.",
+      "text_for_embedding": "METHOD: Style.UpdateFromGlobal(): void\nDescription: Method UpdateFromGlobal on Style. Returns void. Parameters: no parameters. Method that updates this style from the global repository.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.UpdateFromGlobal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "UpdateFromGlobal",
@@ -211,7 +201,7 @@
     {
       "chunk_id": "Style::UpToDate",
       "chunk_type": "member",
-      "text_for_embedding": "Property UpToDate on Style. Returns bool. Read-only.  Property that gets the up-to-date status of the style against the global repository.",
+      "text_for_embedding": "PROPERTY: Style.UpToDate: bool [get]\nDescription: Property UpToDate on Style. Returns bool. Read-only.  Property that gets the up-to-date status of the style against the global repository.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.UpToDate\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "UpToDate",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "Style::ConvertToLocal",
       "chunk_type": "member",
-      "text_for_embedding": "Method ConvertToLocal on Style. Returns Style. Parameters: no parameters. Method that creates a local cached copy of a global style and returns the local style.",
+      "text_for_embedding": "METHOD: Style.ConvertToLocal(): Style\nDescription: Method ConvertToLocal on Style. Returns Style. Parameters: no parameters. Method that creates a local cached copy of a global style and returns the local style.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.ConvertToLocal\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "ConvertToLocal",
@@ -257,7 +247,7 @@
     {
       "chunk_id": "Style::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on Style. Returns Style. Parameters: [MarshalAs(UnmanagedType.BStr), string Name. Method that creates a new local Style object. The newly created style is returned.",
+      "text_for_embedding": "METHOD: Style.Copy(string Name): Style\nDescription: Method Copy on Style. Returns Style. Parameters: string Name. Method that creates a new local Style object. The newly created style is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.Copy\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "Copy",
@@ -265,9 +255,32 @@
         "return_type": "Style",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Style.Copy([MarshalAs(UnmanagedType.BStr), string Name): Style",
+        "signature": "Style.Copy(string Name): Style",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.Copy",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.Copy",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "Style::GetReferenceKey",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: Style.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on Style. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.GetReferenceKey\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "Style",
+        "member_name": "GetReferenceKey",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Style.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.GetReferenceKey",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.GetReferenceKey",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -278,32 +291,9 @@
       }
     },
     {
-      "chunk_id": "Style::GetReferenceKey",
-      "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on Style. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
-      "metadata": {
-        "type_name": "Style",
-        "member_name": "GetReferenceKey",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "Style.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.GetReferenceKey",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.GetReferenceKey",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "5"
-      }
-    },
-    {
       "chunk_id": "Style::StyleType",
       "chunk_type": "member",
-      "text_for_embedding": "Property StyleType on Style. Returns StyleTypeEnum. Read-only.  Gets the type of the style.",
+      "text_for_embedding": "PROPERTY: Style.StyleType: StyleTypeEnum [get]\nDescription: Property StyleType on Style. Returns StyleTypeEnum. Read-only.  Gets the type of the style.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.StyleType\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "StyleType",
@@ -326,7 +316,7 @@
     {
       "chunk_id": "Style::Comments",
       "chunk_type": "member",
-      "text_for_embedding": "Property Comments on Style. Returns string. Read-write.  Gets and sets comments associated with the style.",
+      "text_for_embedding": "PROPERTY: Style.Comments: string [get/set]\nDescription: Property Comments on Style. Returns string. Read-write.  Gets and sets comments associated with the style.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > _TextStyles->TextStyles > [index]->TextStyle > ConvertToLocal->Style.Comments\nDocument Types: drawing",
       "metadata": {
         "type_name": "Style",
         "member_name": "Comments",

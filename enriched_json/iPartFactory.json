@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "iPartFactory::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface iPartFactory. The iPartFactory object provides access to the iPart table and provides methods to create additional iPart members ( objects). Properties: CustomFactory, DefaultRow, TableColumns, TableRows, ExcelWorkSheet, MemberCacheDir, MemberEditScope, FactoryOptions, DisplayStyleColumn, FileNameColumn, MaterialColumn. Methods: CreateMember, CreateCustomMember, Delete, Export. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.",
-      "metadata": {
-        "type_name": "iPartFactory",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "iPartFactory::CreateMember",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateMember on iPartFactory. Returns iPartMember. Parameters: [MarshalAs(UnmanagedType.Struct), In, object Row. Method that creates an iPart member using the parameter values in a row. The created iPartMember is returned.",
+      "text_for_embedding": "METHOD: iPartFactory.CreateMember(object Row): iPartMember\nDescription: Method CreateMember on iPartFactory. Returns iPartMember. Parameters: object Row. Method that creates an iPart member using the parameter values in a row. The created iPartMember is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CreateMember\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "CreateMember",
@@ -34,10 +24,33 @@
         "return_type": "iPartMember",
         "chunk_type": "member",
         "type": "method",
-        "signature": "iPartFactory.CreateMember([MarshalAs(UnmanagedType.Struct), In, object Row): iPartMember",
+        "signature": "iPartFactory.CreateMember(object Row): iPartMember",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CreateMember",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CreateMember",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "iPartFactory::CreateCustomMember",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: iPartFactory.CreateCustomMember(string FullFileName, object Row, object CustomInput): iPartMember\nDescription: Method CreateCustomMember on iPartFactory. Returns iPartMember. Parameters: string FullFileName, object Row, object CustomInput. Method that creates an iPart member for a custom factory using the parameter values in a row. The created iPartMember is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CreateCustomMember\nDocument Types: part",
+      "metadata": {
+        "type_name": "iPartFactory",
+        "member_name": "CreateCustomMember",
+        "member_kind": "method",
+        "return_type": "iPartMember",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "iPartFactory.CreateCustomMember(string FullFileName, object Row, object CustomInput): iPartMember",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CreateCustomMember",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CreateCustomMember",
         "access_chain_assembly": "",
         "doc_types": "part",
         "is_universal": "False",
@@ -47,32 +60,9 @@
       }
     },
     {
-      "chunk_id": "iPartFactory::CreateCustomMember",
-      "chunk_type": "member",
-      "text_for_embedding": "Method CreateCustomMember on iPartFactory. Returns iPartMember. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.Struct), In, object Row, [MarshalAs(UnmanagedType.Struct), In, object CustomInput. Method that creates an iPart member for a custom factory using the parameter values in a row. The created iPartMember is returned.",
-      "metadata": {
-        "type_name": "iPartFactory",
-        "member_name": "CreateCustomMember",
-        "member_kind": "method",
-        "return_type": "iPartMember",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "iPartFactory.CreateCustomMember([MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.Struct), In, object Row, [MarshalAs(UnmanagedType.Struct), In, object CustomInput): iPartMember",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CreateCustomMember",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CreateCustomMember",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "8"
-      }
-    },
-    {
       "chunk_id": "iPartFactory::CustomFactory",
       "chunk_type": "member",
-      "text_for_embedding": "Property CustomFactory on iPartFactory. Returns bool. Read-only.  Property that specifies whether this iPartFactory object represents a custom factory or a standard factory. This property is True in the case where it represents a custom factory.",
+      "text_for_embedding": "PROPERTY: iPartFactory.CustomFactory: bool [get]\nDescription: Property CustomFactory on iPartFactory. Returns bool. Read-only.  Property that specifies whether this iPartFactory object represents a custom factory or a standard factory. This property is True in the case where it represents a custom factory.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.CustomFactory\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "CustomFactory",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "iPartFactory::DefaultRow",
       "chunk_type": "member",
-      "text_for_embedding": "Property DefaultRow on iPartFactory. Returns iPartTableRow. Read-write.  Gets and sets the default row for this iPart factory.",
+      "text_for_embedding": "PROPERTY: iPartFactory.DefaultRow: iPartTableRow [get/set]\nDescription: Property DefaultRow on iPartFactory. Returns iPartTableRow. Read-write.  Gets and sets the default row for this iPart factory.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.DefaultRow\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "DefaultRow",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "iPartFactory::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on iPartFactory. Returns void. Parameters: no parameters. Method that converts an iPart factory to a regular part. When an iPart factory is converted to a regular part, all of the iPart members created from the factory become sick.",
+      "text_for_embedding": "METHOD: iPartFactory.Delete(): void\nDescription: Method Delete on iPartFactory. Returns void. Parameters: no parameters. Method that converts an iPart factory to a regular part. When an iPart factory is converted to a regular part, all of the iPart members created from the factory become sick.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.Delete\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "Delete",
@@ -141,7 +131,7 @@
     {
       "chunk_id": "iPartFactory::TableColumns",
       "chunk_type": "member",
-      "text_for_embedding": "Property TableColumns on iPartFactory. Returns iPartTableColumns. Read-only.  Property that returns the iPartTableColumns collection object.",
+      "text_for_embedding": "PROPERTY: iPartFactory.TableColumns: iPartTableColumns [get]\nDescription: Property TableColumns on iPartFactory. Returns iPartTableColumns. Read-only.  Property that returns the iPartTableColumns collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.TableColumns\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "TableColumns",
@@ -164,7 +154,7 @@
     {
       "chunk_id": "iPartFactory::TableRows",
       "chunk_type": "member",
-      "text_for_embedding": "Property TableRows on iPartFactory. Returns iPartTableRows. Read-only.  Property that returns the iPartTableRows collection object.",
+      "text_for_embedding": "PROPERTY: iPartFactory.TableRows: iPartTableRows [get]\nDescription: Property TableRows on iPartFactory. Returns iPartTableRows. Read-only.  Property that returns the iPartTableRows collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.TableRows\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "TableRows",
@@ -187,7 +177,7 @@
     {
       "chunk_id": "iPartFactory::ExcelWorkSheet",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExcelWorkSheet on iPartFactory. Returns object. Read-only.  Property that returns the Excel spreadsheet that represents the iPart table.",
+      "text_for_embedding": "PROPERTY: iPartFactory.ExcelWorkSheet: object [get]\nDescription: Property ExcelWorkSheet on iPartFactory. Returns object. Read-only.  Property that returns the Excel spreadsheet that represents the iPart table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.ExcelWorkSheet\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "ExcelWorkSheet",
@@ -210,7 +200,7 @@
     {
       "chunk_id": "iPartFactory::MemberCacheDir",
       "chunk_type": "member",
-      "text_for_embedding": "Property MemberCacheDir on iPartFactory. Returns string. Read-only.  Property that returns the directory location for the newly created iPart members.",
+      "text_for_embedding": "PROPERTY: iPartFactory.MemberCacheDir: string [get]\nDescription: Property MemberCacheDir on iPartFactory. Returns string. Read-only.  Property that returns the directory location for the newly created iPart members.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.MemberCacheDir\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "MemberCacheDir",
@@ -233,7 +223,7 @@
     {
       "chunk_id": "iPartFactory::MemberEditScope",
       "chunk_type": "member",
-      "text_for_embedding": "Property MemberEditScope on iPartFactory. Returns MemberEditScopeEnum. Read-write.  Gets and sets whether the edits to a member should affect just the active member or all members within the factory.",
+      "text_for_embedding": "PROPERTY: iPartFactory.MemberEditScope: MemberEditScopeEnum [get/set]\nDescription: Property MemberEditScope on iPartFactory. Returns MemberEditScopeEnum. Read-write.  Gets and sets whether the edits to a member should affect just the active member or all members within the factory.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.MemberEditScope\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "MemberEditScope",
@@ -256,7 +246,7 @@
     {
       "chunk_id": "iPartFactory::FactoryOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Property FactoryOptions on iPartFactory. Returns FactoryOptions. Read-only.  Property that gets the options for the factory.",
+      "text_for_embedding": "PROPERTY: iPartFactory.FactoryOptions: FactoryOptions [get]\nDescription: Property FactoryOptions on iPartFactory. Returns FactoryOptions. Read-only.  Property that gets the options for the factory.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.FactoryOptions\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "FactoryOptions",
@@ -279,7 +269,7 @@
     {
       "chunk_id": "iPartFactory::DisplayStyleColumn",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayStyleColumn on iPartFactory. Returns iPartTableColumn. Read-write.  Gets and sets the column to use as the display (render) style&amp;nbsp;column.",
+      "text_for_embedding": "PROPERTY: iPartFactory.DisplayStyleColumn: iPartTableColumn [get/set]\nDescription: Property DisplayStyleColumn on iPartFactory. Returns iPartTableColumn. Read-write.  Gets and sets the column to use as the display (render) style&amp;nbsp;column.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.DisplayStyleColumn\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "DisplayStyleColumn",
@@ -302,7 +292,7 @@
     {
       "chunk_id": "iPartFactory::FileNameColumn",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileNameColumn on iPartFactory. Returns iPartTableColumn. Read-write.  Gets and sets the column to use as the file name column.",
+      "text_for_embedding": "PROPERTY: iPartFactory.FileNameColumn: iPartTableColumn [get/set]\nDescription: Property FileNameColumn on iPartFactory. Returns iPartTableColumn. Read-write.  Gets and sets the column to use as the file name column.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.FileNameColumn\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "FileNameColumn",
@@ -325,7 +315,7 @@
     {
       "chunk_id": "iPartFactory::MaterialColumn",
       "chunk_type": "member",
-      "text_for_embedding": "Property MaterialColumn on iPartFactory. Returns iPartTableColumn. Read-write.  Gets and sets the column to use as the material&amp;nbsp;column.",
+      "text_for_embedding": "PROPERTY: iPartFactory.MaterialColumn: iPartTableColumn [get/set]\nDescription: Property MaterialColumn on iPartFactory. Returns iPartTableColumn. Read-write.  Gets and sets the column to use as the material&amp;nbsp;column.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.MaterialColumn\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "MaterialColumn",
@@ -348,7 +338,7 @@
     {
       "chunk_id": "iPartFactory::Export",
       "chunk_type": "member",
-      "text_for_embedding": "Method Export on iPartFactory. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, FileFormatEnum FileFormat, [MarshalAs(UnmanagedType.Struct), In, object Options. Exports the iPartFactory to an external file.",
+      "text_for_embedding": "METHOD: iPartFactory.Export(string FileName, FileFormatEnum FileFormat, object Options): void\nDescription: Method Export on iPartFactory. Returns void. Parameters: string FileName, FileFormatEnum FileFormat, object Options. Exports the iPartFactory to an external file.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.Export\nDocument Types: part",
       "metadata": {
         "type_name": "iPartFactory",
         "member_name": "Export",
@@ -356,7 +346,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "iPartFactory.Export([MarshalAs(UnmanagedType.BStr), string FileName, FileFormatEnum FileFormat, [MarshalAs(UnmanagedType.Struct), In, object Options): void",
+        "signature": "iPartFactory.Export(string FileName, FileFormatEnum FileFormat, object Options): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.Export",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > CreateFactory->iPartFactory.Export",
@@ -365,7 +355,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     }
   ]

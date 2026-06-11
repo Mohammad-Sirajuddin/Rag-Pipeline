@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "IRxReferencedFileDescriptor::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface IRxReferencedFileDescriptor. Properties: DocumentType, DisplayName, FullFileName, FileSaveCounter, FileVersion, ReferencedDocument. Methods: GetLogicalFileName, _PutLogicalFileName, PutLogicalFileNameUsingFull, GetCustomLogicalFileName, PutCustomLogicalFileName.",
-      "metadata": {
-        "type_name": "IRxReferencedFileDescriptor",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "IRxReferencedFileDescriptor::DocumentType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DocumentType on IRxReferencedFileDescriptor. Returns DocumentTypeEnum. Read-only. ",
+      "text_for_embedding": "PROPERTY: IRxReferencedFileDescriptor.DocumentType: DocumentTypeEnum [get]\nDescription: Property DocumentType on IRxReferencedFileDescriptor. Returns DocumentTypeEnum. Read-only. \nAccess Path: IRxReferencedFileDescriptor.DocumentType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "DocumentType",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "IRxReferencedFileDescriptor::GetLogicalFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetLogicalFileName on IRxReferencedFileDescriptor. Returns void. Parameters: string pbstrRelativeFileName, string pbstrLibraryName.",
+      "text_for_embedding": "METHOD: IRxReferencedFileDescriptor.GetLogicalFileName(string pbstrRelativeFileName, string pbstrLibraryName): void\nDescription: Method GetLogicalFileName on IRxReferencedFileDescriptor. Returns void. Parameters: string pbstrRelativeFileName, string pbstrLibraryName.\nAccess Path: IRxReferencedFileDescriptor.GetLogicalFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "GetLogicalFileName",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "IRxReferencedFileDescriptor::_PutLogicalFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Method _PutLogicalFileName on IRxReferencedFileDescriptor. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string bstrRelativeFileName, [MarshalAs(UnmanagedType.BStr), string bstrLibraryName.",
+      "text_for_embedding": "METHOD: IRxReferencedFileDescriptor._PutLogicalFileName(string bstrRelativeFileName, string bstrLibraryName): void\nDescription: Method _PutLogicalFileName on IRxReferencedFileDescriptor. Returns void. Parameters: string bstrRelativeFileName, string bstrLibraryName.\nAccess Path: IRxReferencedFileDescriptor._PutLogicalFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "_PutLogicalFileName",
@@ -76,31 +66,8 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "IRxReferencedFileDescriptor._PutLogicalFileName([MarshalAs(UnmanagedType.BStr), string bstrRelativeFileName, [MarshalAs(UnmanagedType.BStr), string bstrLibraryName): void",
+        "signature": "IRxReferencedFileDescriptor._PutLogicalFileName(string bstrRelativeFileName, string bstrLibraryName): void",
         "access_chain": "IRxReferencedFileDescriptor._PutLogicalFileName",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "IRxReferencedFileDescriptor::PutLogicalFileNameUsingFull",
-      "chunk_type": "member",
-      "text_for_embedding": "Method PutLogicalFileNameUsingFull on IRxReferencedFileDescriptor. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string bstrFullFileName.",
-      "metadata": {
-        "type_name": "IRxReferencedFileDescriptor",
-        "member_name": "PutLogicalFileNameUsingFull",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "IRxReferencedFileDescriptor.PutLogicalFileNameUsingFull([MarshalAs(UnmanagedType.BStr), string bstrFullFileName): void",
-        "access_chain": "IRxReferencedFileDescriptor.PutLogicalFileNameUsingFull",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -112,9 +79,32 @@
       }
     },
     {
+      "chunk_id": "IRxReferencedFileDescriptor::PutLogicalFileNameUsingFull",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: IRxReferencedFileDescriptor.PutLogicalFileNameUsingFull(string bstrFullFileName): void\nDescription: Method PutLogicalFileNameUsingFull on IRxReferencedFileDescriptor. Returns void. Parameters: string bstrFullFileName.\nAccess Path: IRxReferencedFileDescriptor.PutLogicalFileNameUsingFull\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "IRxReferencedFileDescriptor",
+        "member_name": "PutLogicalFileNameUsingFull",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "IRxReferencedFileDescriptor.PutLogicalFileNameUsingFull(string bstrFullFileName): void",
+        "access_chain": "IRxReferencedFileDescriptor.PutLogicalFileNameUsingFull",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
       "chunk_id": "IRxReferencedFileDescriptor::GetCustomLogicalFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetCustomLogicalFileName on IRxReferencedFileDescriptor. Returns void. Parameters: [In, int pnSize, IntPtr ppCustomLogicalFileName.",
+      "text_for_embedding": "METHOD: IRxReferencedFileDescriptor.GetCustomLogicalFileName(int pnSize, IntPtr ppCustomLogicalFileName): void\nDescription: Method GetCustomLogicalFileName on IRxReferencedFileDescriptor. Returns void. Parameters: int pnSize, IntPtr ppCustomLogicalFileName.\nAccess Path: IRxReferencedFileDescriptor.GetCustomLogicalFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "GetCustomLogicalFileName",
@@ -122,7 +112,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "IRxReferencedFileDescriptor.GetCustomLogicalFileName([In, int pnSize, IntPtr ppCustomLogicalFileName): void",
+        "signature": "IRxReferencedFileDescriptor.GetCustomLogicalFileName(int pnSize, IntPtr ppCustomLogicalFileName): void",
         "access_chain": "IRxReferencedFileDescriptor.GetCustomLogicalFileName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -131,13 +121,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "IRxReferencedFileDescriptor::PutCustomLogicalFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Method PutCustomLogicalFileName on IRxReferencedFileDescriptor. Returns void. Parameters: int nSize, byte pCustomLogicalFileName.",
+      "text_for_embedding": "METHOD: IRxReferencedFileDescriptor.PutCustomLogicalFileName(int nSize, byte pCustomLogicalFileName): void\nDescription: Method PutCustomLogicalFileName on IRxReferencedFileDescriptor. Returns void. Parameters: int nSize, byte pCustomLogicalFileName.\nAccess Path: IRxReferencedFileDescriptor.PutCustomLogicalFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "PutCustomLogicalFileName",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "IRxReferencedFileDescriptor::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on IRxReferencedFileDescriptor. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: IRxReferencedFileDescriptor.DisplayName: string [get]\nDescription: Property DisplayName on IRxReferencedFileDescriptor. Returns string. Read-only. \nAccess Path: IRxReferencedFileDescriptor.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "DisplayName",
@@ -183,7 +173,7 @@
     {
       "chunk_id": "IRxReferencedFileDescriptor::FullFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property FullFileName on IRxReferencedFileDescriptor. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: IRxReferencedFileDescriptor.FullFileName: string [get]\nDescription: Property FullFileName on IRxReferencedFileDescriptor. Returns string. Read-only. \nAccess Path: IRxReferencedFileDescriptor.FullFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "FullFileName",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "IRxReferencedFileDescriptor::FileSaveCounter",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileSaveCounter on IRxReferencedFileDescriptor. Returns int. Read-only. ",
+      "text_for_embedding": "PROPERTY: IRxReferencedFileDescriptor.FileSaveCounter: int [get]\nDescription: Property FileSaveCounter on IRxReferencedFileDescriptor. Returns int. Read-only. \nAccess Path: IRxReferencedFileDescriptor.FileSaveCounter\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "FileSaveCounter",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "IRxReferencedFileDescriptor::FileVersion",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileVersion on IRxReferencedFileDescriptor. Returns object. Read-only. ",
+      "text_for_embedding": "PROPERTY: IRxReferencedFileDescriptor.FileVersion: object [get]\nDescription: Property FileVersion on IRxReferencedFileDescriptor. Returns object. Read-only. \nAccess Path: IRxReferencedFileDescriptor.FileVersion\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "FileVersion",
@@ -252,7 +242,7 @@
     {
       "chunk_id": "IRxReferencedFileDescriptor::ReferencedDocument",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedDocument on IRxReferencedFileDescriptor. Returns IRxFileAndReferences. Read-only. ",
+      "text_for_embedding": "PROPERTY: IRxReferencedFileDescriptor.ReferencedDocument: IRxFileAndReferences [get]\nDescription: Property ReferencedDocument on IRxReferencedFileDescriptor. Returns IRxFileAndReferences. Read-only. \nAccess Path: IRxReferencedFileDescriptor.ReferencedDocument\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IRxReferencedFileDescriptor",
         "member_name": "ReferencedDocument",

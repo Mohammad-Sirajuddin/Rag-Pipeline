@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "LeaderNotes::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface LeaderNotes. The LeaderNotes collection object provides access to all of the leader notes on the sheet. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add. Collection of LeaderNote (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > LeaderNotes->LeaderNotes.",
-      "metadata": {
-        "type_name": "LeaderNotes",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "LeaderNotes::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on LeaderNotes. Returns LeaderNote by index.",
+      "text_for_embedding": "PROPERTY: LeaderNotes.Item: LeaderNote [get]\nDescription: Item indexer on LeaderNotes. Returns LeaderNote by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > LeaderNotes->LeaderNotes[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "LeaderNotes",
         "member_name": "Item",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "LeaderNotes::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on LeaderNotes. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: LeaderNotes.Count: int [get]\nDescription: Property Count on LeaderNotes. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > LeaderNotes->LeaderNotes.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "LeaderNotes",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "LeaderNotes::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on LeaderNotes. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: LeaderNotes.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on LeaderNotes. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > LeaderNotes->LeaderNotes.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "LeaderNotes",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "LeaderNotes::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on LeaderNotes. Returns LeaderNote. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection LeaderPoints, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle. Method that creates a leader note.",
+      "text_for_embedding": "METHOD: LeaderNotes.Add(ObjectCollection LeaderPoints, string FormattedText, object DimensionStyle): LeaderNote\nDescription: Method Add on LeaderNotes. Returns LeaderNote. Parameters: ObjectCollection LeaderPoints, string FormattedText, object DimensionStyle. Method that creates a leader note.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > LeaderNotes->LeaderNotes.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "LeaderNotes",
         "member_name": "Add",
@@ -106,7 +96,7 @@
         "return_type": "LeaderNote",
         "chunk_type": "member",
         "type": "method",
-        "signature": "LeaderNotes.Add([MarshalAs(UnmanagedType.Interface), ObjectCollection LeaderPoints, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle): LeaderNote",
+        "signature": "LeaderNotes.Add(ObjectCollection LeaderPoints, string FormattedText, object DimensionStyle): LeaderNote",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > LeaderNotes->LeaderNotes.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > LeaderNotes->LeaderNotes.Add",
         "access_chain_part": "",
@@ -115,7 +105,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     }
   ]

@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ModelLeaderNotes::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ModelLeaderNotes. The ModelLeaderNotes collection object provides access to all of the leader notes in a part or assembly and provides functionality to create new leader notes. Inherits: IEnumerable. Properties: _Application, Count. Methods: GetEnumerator, Add, CreateDefinition. Collection of ModelLeaderNote (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.",
-      "metadata": {
-        "type_name": "ModelLeaderNotes",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ModelLeaderNotes::_Application",
       "chunk_type": "member",
-      "text_for_embedding": "Property _Application on ModelLeaderNotes. Returns Inventor.Application. Read-only. ",
+      "text_for_embedding": "PROPERTY: ModelLeaderNotes._Application: Inventor.Application [get]\nDescription: Property _Application on ModelLeaderNotes. Returns Inventor.Application. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes._Application\nDocument Types: part",
       "metadata": {
         "type_name": "ModelLeaderNotes",
         "member_name": "_Application",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "ModelLeaderNotes::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on ModelLeaderNotes. Returns ModelLeaderNote by index.",
+      "text_for_embedding": "PROPERTY: ModelLeaderNotes.Item: ModelLeaderNote [get]\nDescription: Item indexer on ModelLeaderNotes. Returns ModelLeaderNote by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes[index]\nDocument Types: part",
       "metadata": {
         "type_name": "ModelLeaderNotes",
         "member_name": "Item",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "ModelLeaderNotes::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on ModelLeaderNotes. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: ModelLeaderNotes.Count: int [get]\nDescription: Property Count on ModelLeaderNotes. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.Count\nDocument Types: part",
       "metadata": {
         "type_name": "ModelLeaderNotes",
         "member_name": "Count",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "ModelLeaderNotes::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on ModelLeaderNotes. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: ModelLeaderNotes.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on ModelLeaderNotes. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "ModelLeaderNotes",
         "member_name": "GetEnumerator",
@@ -121,7 +111,7 @@
     {
       "chunk_id": "ModelLeaderNotes::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on ModelLeaderNotes. Returns ModelLeaderNote. Parameters: [MarshalAs(UnmanagedType.Interface), ModelLeaderNoteDefinition Definition. Method that creates a leader note.",
+      "text_for_embedding": "METHOD: ModelLeaderNotes.Add(ModelLeaderNoteDefinition Definition): ModelLeaderNote\nDescription: Method Add on ModelLeaderNotes. Returns ModelLeaderNote. Parameters: ModelLeaderNoteDefinition Definition. Method that creates a leader note.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.Add\nDocument Types: part",
       "metadata": {
         "type_name": "ModelLeaderNotes",
         "member_name": "Add",
@@ -129,7 +119,7 @@
         "return_type": "ModelLeaderNote",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ModelLeaderNotes.Add([MarshalAs(UnmanagedType.Interface), ModelLeaderNoteDefinition Definition): ModelLeaderNote",
+        "signature": "ModelLeaderNotes.Add(ModelLeaderNoteDefinition Definition): ModelLeaderNote",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.Add",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.Add",
@@ -138,13 +128,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "ModelLeaderNotes::CreateDefinition",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateDefinition on ModelLeaderNotes. Returns ModelLeaderNoteDefinition. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection LeaderPoints, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Interface), AnnotationPlaneDefinition AnnotationPlaneDefinition. Method that creates a leader note definition.&amp;nbsp;This is a not a leader note but an object that encapsulates all of the information that defines a leader note.&amp;nbsp;You use the methods and properties of this object to define the leader note you want to create and then provide it as input to the Add method.",
+      "text_for_embedding": "METHOD: ModelLeaderNotes.CreateDefinition(ObjectCollection LeaderPoints, string FormattedText, AnnotationPlaneDefinition AnnotationPlaneDefinition): ModelLeaderNoteDefinition\nDescription: Method CreateDefinition on ModelLeaderNotes. Returns ModelLeaderNoteDefinition. Parameters: ObjectCollection LeaderPoints, string FormattedText, AnnotationPlaneDefinition AnnotationPlaneDefinition. Method that creates a leader note definition.&amp;nbsp;This is a not a leader note but an object that encapsulates all of the information that defines a leader note.&amp;nbsp;You use the methods and properties of this object to define the leader note you want to create and then provide it as input to the Add method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.CreateDefinition\nDocument Types: part",
       "metadata": {
         "type_name": "ModelLeaderNotes",
         "member_name": "CreateDefinition",
@@ -152,7 +142,7 @@
         "return_type": "ModelLeaderNoteDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ModelLeaderNotes.CreateDefinition([MarshalAs(UnmanagedType.Interface), ObjectCollection LeaderPoints, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Interface), AnnotationPlaneDefinition AnnotationPlaneDefinition): ModelLeaderNoteDefinition",
+        "signature": "ModelLeaderNotes.CreateDefinition(ObjectCollection LeaderPoints, string FormattedText, AnnotationPlaneDefinition AnnotationPlaneDefinition): ModelLeaderNoteDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.CreateDefinition",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelLeaderNotes->ModelLeaderNotes.CreateDefinition",
@@ -161,7 +151,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     }
   ]

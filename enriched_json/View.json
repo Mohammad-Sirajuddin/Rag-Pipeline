@@ -11,19 +11,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "View::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface View. The View object represents a view in a document. Properties: Parent, Document, Camera, Caption, Visible, DisplayMode, HWND, Top, Left, Height, Width, WindowState, GroundShadow, ViewCubeEnabled, SteeringWheelEnabled, NavigationBarEnabled, ShowGroundPlane, ShowGroundReflections, ShowAmbientShadows, ShowGroundShadows, ShowObjectShadows, RayTracing, RayTracingQuality, AreTexturesOn, IsRayTracingPaused, RayTracingProgress, ViewFrame, ViewTab, NoiseReductionEnabled. Methods: Activate, Close, Update, Fit, GetWindowExtents, SaveAsBitmap, _GraphicsCollectionStart, _GraphicsCollectionEndDump, Move, GoHome, ResetFront, SetCurrentAsFront, SetCurrentAsTop, SetCurrentAsHome, SaveAsBitmapWithRayTracing, _GraphicsFrameRate, SaveAsBitmapWithOptions, StartRenderingRateRecord, StopRenderingRateRecord. Access path: Application > ActiveView->View.",
-      "metadata": {
-        "type_name": "View",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "View::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on View. Returns _Document. Read-only.  Property that returns the parent &lt;link Inventor::Document, Document&gt; object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: View.Parent: _Document [get]\nDescription: Property Parent on View. Returns _Document. Read-only.  Property that returns the parent &lt;link Inventor::Document, Document&gt; object from whom this object can logically be reached.\nAccess Path: Application > ActiveView->View.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Parent",
@@ -46,7 +36,7 @@
     {
       "chunk_id": "View::Document",
       "chunk_type": "member",
-      "text_for_embedding": "Property Document on View. Returns _Document. Read-only.  Property that returns the &lt;link Inventor::Document, Document&gt; the view is associated with.",
+      "text_for_embedding": "PROPERTY: View.Document: _Document [get]\nDescription: Property Document on View. Returns _Document. Read-only.  Property that returns the &lt;link Inventor::Document, Document&gt; the view is associated with.\nAccess Path: Application > ActiveView->View.Document\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Document",
@@ -69,7 +59,7 @@
     {
       "chunk_id": "View::Activate",
       "chunk_type": "member",
-      "text_for_embedding": "Method Activate on View. Returns void. Parameters: no parameters. Method that causes this view to become the active view (i.e. receive user-focus).",
+      "text_for_embedding": "METHOD: View.Activate(): void\nDescription: Method Activate on View. Returns void. Parameters: no parameters. Method that causes this view to become the active view (i.e. receive user-focus).\nAccess Path: Application > ActiveView->View.Activate\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Activate",
@@ -92,7 +82,7 @@
     {
       "chunk_id": "View::Close",
       "chunk_type": "member",
-      "text_for_embedding": "Method Close on View. Returns void. Parameters: no parameters. Method that closes the view. If only one view exists for a document and the Close method is called it will also cause the Document to close.",
+      "text_for_embedding": "METHOD: View.Close(): void\nDescription: Method Close on View. Returns void. Parameters: no parameters. Method that closes the view. If only one view exists for a document and the Close method is called it will also cause the Document to close.\nAccess Path: Application > ActiveView->View.Close\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Close",
@@ -115,7 +105,7 @@
     {
       "chunk_id": "View::Update",
       "chunk_type": "member",
-      "text_for_embedding": "Method Update on View. Returns void. Parameters: no parameters. Method that causes the view to update. In some cases, changes made to a model or to the view will not immediately be shown in the view and the Update method must be called to cause the view to refresh.",
+      "text_for_embedding": "METHOD: View.Update(): void\nDescription: Method Update on View. Returns void. Parameters: no parameters. Method that causes the view to update. In some cases, changes made to a model or to the view will not immediately be shown in the view and the Update method must be called to cause the view to refresh.\nAccess Path: Application > ActiveView->View.Update\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Update",
@@ -138,7 +128,7 @@
     {
       "chunk_id": "View::Fit",
       "chunk_type": "member",
-      "text_for_embedding": "Method Fit on View. Returns void. Parameters: bool DoUpdate. Method that fits all of the contents of the document within the view. Can optionally cause the display of the view to be updated.",
+      "text_for_embedding": "METHOD: View.Fit(bool DoUpdate): void\nDescription: Method Fit on View. Returns void. Parameters: bool DoUpdate. Method that fits all of the contents of the document within the view. Can optionally cause the display of the view to be updated.\nAccess Path: Application > ActiveView->View.Fit\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Fit",
@@ -161,7 +151,7 @@
     {
       "chunk_id": "View::Camera",
       "chunk_type": "member",
-      "text_for_embedding": "Property Camera on View. Returns Camera. Read-only.  Property that returns a Camera object which contains the information that defines the current contents of the view.",
+      "text_for_embedding": "PROPERTY: View.Camera: Camera [get]\nDescription: Property Camera on View. Returns Camera. Read-only.  Property that returns a Camera object which contains the information that defines the current contents of the view.\nAccess Path: Application > ActiveView->View.Camera\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Camera",
@@ -184,7 +174,7 @@
     {
       "chunk_id": "View::Caption",
       "chunk_type": "member",
-      "text_for_embedding": "Property Caption on View. Returns string. Read-write.  Gets/Sets the caption on this View's window.",
+      "text_for_embedding": "PROPERTY: View.Caption: string [get/set]\nDescription: Property Caption on View. Returns string. Read-write.  Gets/Sets the caption on this View's window.\nAccess Path: Application > ActiveView->View.Caption\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Caption",
@@ -207,7 +197,7 @@
     {
       "chunk_id": "View::GetWindowExtents",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetWindowExtents on View. Returns void. Parameters: int Top, int Left, int Height, int Width. Method that returns the current size and position of the view's window.",
+      "text_for_embedding": "METHOD: View.GetWindowExtents(int Top, int Left, int Height, int Width): void\nDescription: Method GetWindowExtents on View. Returns void. Parameters: int Top, int Left, int Height, int Width. Method that returns the current size and position of the view's window.\nAccess Path: Application > ActiveView->View.GetWindowExtents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "GetWindowExtents",
@@ -230,7 +220,7 @@
     {
       "chunk_id": "View::SaveAsBitmap",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveAsBitmap on View. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, int Width, int Height. Method that saves the view as a bitmap.",
+      "text_for_embedding": "METHOD: View.SaveAsBitmap(string FullFileName, int Width, int Height): void\nDescription: Method SaveAsBitmap on View. Returns void. Parameters: string FullFileName, int Width, int Height. Method that saves the view as a bitmap.\nAccess Path: Application > ActiveView->View.SaveAsBitmap\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "SaveAsBitmap",
@@ -238,7 +228,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "View.SaveAsBitmap([MarshalAs(UnmanagedType.BStr), string FullFileName, int Width, int Height): void",
+        "signature": "View.SaveAsBitmap(string FullFileName, int Width, int Height): void",
         "access_chain": "Application > ActiveView->View.SaveAsBitmap",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -247,13 +237,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "View::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on View. Returns bool. Read-write.  Gets/Sets the visibility of this View.",
+      "text_for_embedding": "PROPERTY: View.Visible: bool [get/set]\nDescription: Property Visible on View. Returns bool. Read-write.  Gets/Sets the visibility of this View.\nAccess Path: Application > ActiveView->View.Visible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Visible",
@@ -276,7 +266,7 @@
     {
       "chunk_id": "View::DisplayMode",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayMode on View. Returns DisplayModeEnum. Read-write.  Gets/Sets the Display Mode on this View's window.",
+      "text_for_embedding": "PROPERTY: View.DisplayMode: DisplayModeEnum [get/set]\nDescription: Property DisplayMode on View. Returns DisplayModeEnum. Read-write.  Gets/Sets the Display Mode on this View's window.\nAccess Path: Application > ActiveView->View.DisplayMode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "DisplayMode",
@@ -299,7 +289,7 @@
     {
       "chunk_id": "View::HWND",
       "chunk_type": "member",
-      "text_for_embedding": "Property HWND on View. Returns int. Read-only.  Property that returns the hWnd for the window. This provides convenient access to the window's hWnd. Having the hWnd allows you to use various Windows API calls with the window.",
+      "text_for_embedding": "PROPERTY: View.HWND: int [get]\nDescription: Property HWND on View. Returns int. Read-only.  Property that returns the hWnd for the window. This provides convenient access to the window's hWnd. Having the hWnd allows you to use various Windows API calls with the window.\nAccess Path: Application > ActiveView->View.HWND\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "HWND",
@@ -322,7 +312,7 @@
     {
       "chunk_id": "View::_GraphicsCollectionStart",
       "chunk_type": "member",
-      "text_for_embedding": "Method _GraphicsCollectionStart on View. Returns void. Parameters: int maxFrames.",
+      "text_for_embedding": "METHOD: View._GraphicsCollectionStart(int maxFrames): void\nDescription: Method _GraphicsCollectionStart on View. Returns void. Parameters: int maxFrames.\nAccess Path: Application > ActiveView->View._GraphicsCollectionStart\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "_GraphicsCollectionStart",
@@ -345,7 +335,7 @@
     {
       "chunk_id": "View::_GraphicsCollectionEndDump",
       "chunk_type": "member",
-      "text_for_embedding": "Method _GraphicsCollectionEndDump on View. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string action, [MarshalAs(UnmanagedType.BStr), string FilePath.",
+      "text_for_embedding": "METHOD: View._GraphicsCollectionEndDump(string action, string FilePath): void\nDescription: Method _GraphicsCollectionEndDump on View. Returns void. Parameters: string action, string FilePath.\nAccess Path: Application > ActiveView->View._GraphicsCollectionEndDump\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "_GraphicsCollectionEndDump",
@@ -353,7 +343,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "View._GraphicsCollectionEndDump([MarshalAs(UnmanagedType.BStr), string action, [MarshalAs(UnmanagedType.BStr), string FilePath): void",
+        "signature": "View._GraphicsCollectionEndDump(string action, string FilePath): void",
         "access_chain": "Application > ActiveView->View._GraphicsCollectionEndDump",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -362,13 +352,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "View::Top",
       "chunk_type": "member",
-      "text_for_embedding": "Property Top on View. Returns int. Read-write.  Gets/Sets the distance between the top of the view window and top of the frame window.",
+      "text_for_embedding": "PROPERTY: View.Top: int [get/set]\nDescription: Property Top on View. Returns int. Read-write.  Gets/Sets the distance between the top of the view window and top of the frame window.\nAccess Path: Application > ActiveView->View.Top\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Top",
@@ -391,7 +381,7 @@
     {
       "chunk_id": "View::Left",
       "chunk_type": "member",
-      "text_for_embedding": "Property Left on View. Returns int. Read-write.  Gets/Sets the distance between the left edge of the view window and left edge of the frame window.",
+      "text_for_embedding": "PROPERTY: View.Left: int [get/set]\nDescription: Property Left on View. Returns int. Read-write.  Gets/Sets the distance between the left edge of the view window and left edge of the frame window.\nAccess Path: Application > ActiveView->View.Left\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Left",
@@ -414,7 +404,7 @@
     {
       "chunk_id": "View::Height",
       "chunk_type": "member",
-      "text_for_embedding": "Property Height on View. Returns int. Read-write.  Gets/Sets the Height of the view window.",
+      "text_for_embedding": "PROPERTY: View.Height: int [get/set]\nDescription: Property Height on View. Returns int. Read-write.  Gets/Sets the Height of the view window.\nAccess Path: Application > ActiveView->View.Height\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Height",
@@ -437,7 +427,7 @@
     {
       "chunk_id": "View::Width",
       "chunk_type": "member",
-      "text_for_embedding": "Property Width on View. Returns int. Read-write.  Gets/Sets the Width of the view window.",
+      "text_for_embedding": "PROPERTY: View.Width: int [get/set]\nDescription: Property Width on View. Returns int. Read-write.  Gets/Sets the Width of the view window.\nAccess Path: Application > ActiveView->View.Width\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Width",
@@ -460,7 +450,7 @@
     {
       "chunk_id": "View::WindowState",
       "chunk_type": "member",
-      "text_for_embedding": "Property WindowState on View. Returns WindowsSizeEnum. Read-write.  Gets/Sets this windows state.",
+      "text_for_embedding": "PROPERTY: View.WindowState: WindowsSizeEnum [get/set]\nDescription: Property WindowState on View. Returns WindowsSizeEnum. Read-write.  Gets/Sets this windows state.\nAccess Path: Application > ActiveView->View.WindowState\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "WindowState",
@@ -483,7 +473,7 @@
     {
       "chunk_id": "View::GroundShadow",
       "chunk_type": "member",
-      "text_for_embedding": "Property GroundShadow on View. Returns GroundShadowEnum. Read-write. ",
+      "text_for_embedding": "PROPERTY: View.GroundShadow: GroundShadowEnum [get/set]\nDescription: Property GroundShadow on View. Returns GroundShadowEnum. Read-write. \nAccess Path: Application > ActiveView->View.GroundShadow\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "GroundShadow",
@@ -506,7 +496,7 @@
     {
       "chunk_id": "View::Move",
       "chunk_type": "member",
-      "text_for_embedding": "Method Move on View. Returns void. Parameters: int Top, int Left, int Height, int Width.",
+      "text_for_embedding": "METHOD: View.Move(int Top, int Left, int Height, int Width): void\nDescription: Method Move on View. Returns void. Parameters: int Top, int Left, int Height, int Width.\nAccess Path: Application > ActiveView->View.Move\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "Move",
@@ -529,7 +519,7 @@
     {
       "chunk_id": "View::ViewCubeEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property ViewCubeEnabled on View. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: View.ViewCubeEnabled: bool [get/set]\nDescription: Property ViewCubeEnabled on View. Returns bool. Read-write. \nAccess Path: Application > ActiveView->View.ViewCubeEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ViewCubeEnabled",
@@ -552,7 +542,7 @@
     {
       "chunk_id": "View::SteeringWheelEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property SteeringWheelEnabled on View. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: View.SteeringWheelEnabled: bool [get/set]\nDescription: Property SteeringWheelEnabled on View. Returns bool. Read-write. \nAccess Path: Application > ActiveView->View.SteeringWheelEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "SteeringWheelEnabled",
@@ -575,7 +565,7 @@
     {
       "chunk_id": "View::NavigationBarEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property NavigationBarEnabled on View. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: View.NavigationBarEnabled: bool [get/set]\nDescription: Property NavigationBarEnabled on View. Returns bool. Read-write. \nAccess Path: Application > ActiveView->View.NavigationBarEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "NavigationBarEnabled",
@@ -598,7 +588,7 @@
     {
       "chunk_id": "View::ShowGroundPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowGroundPlane on View. Returns bool. Read-write.  Gets and sets whether to display the ground plane.",
+      "text_for_embedding": "PROPERTY: View.ShowGroundPlane: bool [get/set]\nDescription: Property ShowGroundPlane on View. Returns bool. Read-write.  Gets and sets whether to display the ground plane.\nAccess Path: Application > ActiveView->View.ShowGroundPlane\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ShowGroundPlane",
@@ -621,7 +611,7 @@
     {
       "chunk_id": "View::ShowGroundReflections",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowGroundReflections on View. Returns bool. Read-write.  Gets and sets whether to display ground reflections.",
+      "text_for_embedding": "PROPERTY: View.ShowGroundReflections: bool [get/set]\nDescription: Property ShowGroundReflections on View. Returns bool. Read-write.  Gets and sets whether to display ground reflections.\nAccess Path: Application > ActiveView->View.ShowGroundReflections\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ShowGroundReflections",
@@ -644,7 +634,7 @@
     {
       "chunk_id": "View::GoHome",
       "chunk_type": "member",
-      "text_for_embedding": "Method GoHome on View. Returns void. Parameters: no parameters. Method that sets the view to the default view of the model.",
+      "text_for_embedding": "METHOD: View.GoHome(): void\nDescription: Method GoHome on View. Returns void. Parameters: no parameters. Method that sets the view to the default view of the model.\nAccess Path: Application > ActiveView->View.GoHome\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "GoHome",
@@ -667,7 +657,7 @@
     {
       "chunk_id": "View::ResetFront",
       "chunk_type": "member",
-      "text_for_embedding": "Method ResetFront on View. Returns void. Parameters: no parameters. Method that resets the front view to the factory default.",
+      "text_for_embedding": "METHOD: View.ResetFront(): void\nDescription: Method ResetFront on View. Returns void. Parameters: no parameters. Method that resets the front view to the factory default.\nAccess Path: Application > ActiveView->View.ResetFront\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ResetFront",
@@ -690,7 +680,7 @@
     {
       "chunk_id": "View::SetCurrentAsFront",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetCurrentAsFront on View. Returns void. Parameters: no parameters. Method that sets the current view as the front view.",
+      "text_for_embedding": "METHOD: View.SetCurrentAsFront(): void\nDescription: Method SetCurrentAsFront on View. Returns void. Parameters: no parameters. Method that sets the current view as the front view.\nAccess Path: Application > ActiveView->View.SetCurrentAsFront\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "SetCurrentAsFront",
@@ -713,7 +703,7 @@
     {
       "chunk_id": "View::SetCurrentAsTop",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetCurrentAsTop on View. Returns void. Parameters: no parameters. Method that sets the current view as the top view.",
+      "text_for_embedding": "METHOD: View.SetCurrentAsTop(): void\nDescription: Method SetCurrentAsTop on View. Returns void. Parameters: no parameters. Method that sets the current view as the top view.\nAccess Path: Application > ActiveView->View.SetCurrentAsTop\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "SetCurrentAsTop",
@@ -736,7 +726,7 @@
     {
       "chunk_id": "View::SetCurrentAsHome",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetCurrentAsHome on View. Returns void. Parameters: bool FitToView. Method that sets the current view as the home view.",
+      "text_for_embedding": "METHOD: View.SetCurrentAsHome(bool FitToView): void\nDescription: Method SetCurrentAsHome on View. Returns void. Parameters: bool FitToView. Method that sets the current view as the home view.\nAccess Path: Application > ActiveView->View.SetCurrentAsHome\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "SetCurrentAsHome",
@@ -759,7 +749,7 @@
     {
       "chunk_id": "View::ShowAmbientShadows",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowAmbientShadows on View. Returns bool. Read-write.  Gets and sets whether to display ambient shadows.",
+      "text_for_embedding": "PROPERTY: View.ShowAmbientShadows: bool [get/set]\nDescription: Property ShowAmbientShadows on View. Returns bool. Read-write.  Gets and sets whether to display ambient shadows.\nAccess Path: Application > ActiveView->View.ShowAmbientShadows\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ShowAmbientShadows",
@@ -782,7 +772,7 @@
     {
       "chunk_id": "View::ShowGroundShadows",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowGroundShadows on View. Returns bool. Read-write.  Gets and sets whether to display ground shadows.",
+      "text_for_embedding": "PROPERTY: View.ShowGroundShadows: bool [get/set]\nDescription: Property ShowGroundShadows on View. Returns bool. Read-write.  Gets and sets whether to display ground shadows.\nAccess Path: Application > ActiveView->View.ShowGroundShadows\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ShowGroundShadows",
@@ -805,7 +795,7 @@
     {
       "chunk_id": "View::ShowObjectShadows",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowObjectShadows on View. Returns bool. Read-write.  Gets and sets whether to display object shadows.",
+      "text_for_embedding": "PROPERTY: View.ShowObjectShadows: bool [get/set]\nDescription: Property ShowObjectShadows on View. Returns bool. Read-write.  Gets and sets whether to display object shadows.\nAccess Path: Application > ActiveView->View.ShowObjectShadows\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ShowObjectShadows",
@@ -828,7 +818,7 @@
     {
       "chunk_id": "View::RayTracing",
       "chunk_type": "member",
-      "text_for_embedding": "Property RayTracing on View. Returns bool. Read-write.  Gets and sets whether to enable ray tracing for the view.",
+      "text_for_embedding": "PROPERTY: View.RayTracing: bool [get/set]\nDescription: Property RayTracing on View. Returns bool. Read-write.  Gets and sets whether to enable ray tracing for the view.\nAccess Path: Application > ActiveView->View.RayTracing\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "RayTracing",
@@ -851,7 +841,7 @@
     {
       "chunk_id": "View::RayTracingQuality",
       "chunk_type": "member",
-      "text_for_embedding": "Property RayTracingQuality on View. Returns RayTracingQualityEnum. Read-write.  Gets and sets the quality used when ray tracing is enabled.",
+      "text_for_embedding": "PROPERTY: View.RayTracingQuality: RayTracingQualityEnum [get/set]\nDescription: Property RayTracingQuality on View. Returns RayTracingQualityEnum. Read-write.  Gets and sets the quality used when ray tracing is enabled.\nAccess Path: Application > ActiveView->View.RayTracingQuality\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "RayTracingQuality",
@@ -874,7 +864,7 @@
     {
       "chunk_id": "View::AreTexturesOn",
       "chunk_type": "member",
-      "text_for_embedding": "Property AreTexturesOn on View. Returns bool. Read-write.  Gets and sets whether to turn textures on.",
+      "text_for_embedding": "PROPERTY: View.AreTexturesOn: bool [get/set]\nDescription: Property AreTexturesOn on View. Returns bool. Read-write.  Gets and sets whether to turn textures on.\nAccess Path: Application > ActiveView->View.AreTexturesOn\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "AreTexturesOn",
@@ -897,7 +887,7 @@
     {
       "chunk_id": "View::SaveAsBitmapWithRayTracing",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveAsBitmapWithRayTracing on View. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that saves the view with ray tracing on as a bitmap in one of the following types: bmp, jpg, png, tiff, and gif.",
+      "text_for_embedding": "METHOD: View.SaveAsBitmapWithRayTracing(string FullFileName): void\nDescription: Method SaveAsBitmapWithRayTracing on View. Returns void. Parameters: string FullFileName. Method that saves the view with ray tracing on as a bitmap in one of the following types: bmp, jpg, png, tiff, and gif.\nAccess Path: Application > ActiveView->View.SaveAsBitmapWithRayTracing\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "SaveAsBitmapWithRayTracing",
@@ -905,7 +895,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "View.SaveAsBitmapWithRayTracing([MarshalAs(UnmanagedType.BStr), string FullFileName): void",
+        "signature": "View.SaveAsBitmapWithRayTracing(string FullFileName): void",
         "access_chain": "Application > ActiveView->View.SaveAsBitmapWithRayTracing",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -914,13 +904,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "View::IsRayTracingPaused",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsRayTracingPaused on View. Returns bool. Read-write.  Gets and sets whether the current ray tracing process is paused. If this property returns true then set it to false will continue the current ray tracing.",
+      "text_for_embedding": "PROPERTY: View.IsRayTracingPaused: bool [get/set]\nDescription: Property IsRayTracingPaused on View. Returns bool. Read-write.  Gets and sets whether the current ray tracing process is paused. If this property returns true then set it to false will continue the current ray tracing.\nAccess Path: Application > ActiveView->View.IsRayTracingPaused\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "IsRayTracingPaused",
@@ -943,7 +933,7 @@
     {
       "chunk_id": "View::RayTracingProgress",
       "chunk_type": "member",
-      "text_for_embedding": "Property RayTracingProgress on View. Returns double. Read-only.  Gets the progress in percentage of the ray tracing process.",
+      "text_for_embedding": "PROPERTY: View.RayTracingProgress: double [get]\nDescription: Property RayTracingProgress on View. Returns double. Read-only.  Gets the progress in percentage of the ray tracing process.\nAccess Path: Application > ActiveView->View.RayTracingProgress\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "RayTracingProgress",
@@ -966,7 +956,7 @@
     {
       "chunk_id": "View::_GraphicsFrameRate",
       "chunk_type": "member",
-      "text_for_embedding": "Method _GraphicsFrameRate on View. Returns void. Parameters: int iteration, int frames, int frameRateType, [MarshalAs(UnmanagedType.BStr), string FilePath.",
+      "text_for_embedding": "METHOD: View._GraphicsFrameRate(int iteration, int frames, int frameRateType, string FilePath): void\nDescription: Method _GraphicsFrameRate on View. Returns void. Parameters: int iteration, int frames, int frameRateType, string FilePath.\nAccess Path: Application > ActiveView->View._GraphicsFrameRate\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "_GraphicsFrameRate",
@@ -974,7 +964,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "View._GraphicsFrameRate(int iteration, int frames, int frameRateType, [MarshalAs(UnmanagedType.BStr), string FilePath): void",
+        "signature": "View._GraphicsFrameRate(int iteration, int frames, int frameRateType, string FilePath): void",
         "access_chain": "Application > ActiveView->View._GraphicsFrameRate",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -983,13 +973,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "View::SaveAsBitmapWithOptions",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveAsBitmapWithOptions on View. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, int Width, int Height, [MarshalAs(UnmanagedType.Interface), NameValueMap Options. Method that saves the view as a bitmap with more options. The width and height arguments define the aspect ratio and the number of pixels in the output image. The Options argument allow you to define more effects for the bitmap.",
+      "text_for_embedding": "METHOD: View.SaveAsBitmapWithOptions(string FullFileName, int Width, int Height, NameValueMap Options): void\nDescription: Method SaveAsBitmapWithOptions on View. Returns void. Parameters: string FullFileName, int Width, int Height, NameValueMap Options. Method that saves the view as a bitmap with more options. The width and height arguments define the aspect ratio and the number of pixels in the output image. The Options argument allow you to define more effects for the bitmap.\nAccess Path: Application > ActiveView->View.SaveAsBitmapWithOptions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "SaveAsBitmapWithOptions",
@@ -997,7 +987,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "View.SaveAsBitmapWithOptions([MarshalAs(UnmanagedType.BStr), string FullFileName, int Width, int Height, [MarshalAs(UnmanagedType.Interface), NameValueMap Options): void",
+        "signature": "View.SaveAsBitmapWithOptions(string FullFileName, int Width, int Height, NameValueMap Options): void",
         "access_chain": "Application > ActiveView->View.SaveAsBitmapWithOptions",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1006,13 +996,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "View::ViewFrame",
       "chunk_type": "member",
-      "text_for_embedding": "Property ViewFrame on View. Returns ViewFrame. Read-only.  Read-only property that returns the ViewFrame this view is located in.",
+      "text_for_embedding": "PROPERTY: View.ViewFrame: ViewFrame [get]\nDescription: Property ViewFrame on View. Returns ViewFrame. Read-only.  Read-only property that returns the ViewFrame this view is located in.\nAccess Path: Application > ActiveView->View.ViewFrame\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ViewFrame",
@@ -1035,7 +1025,7 @@
     {
       "chunk_id": "View::ViewTab",
       "chunk_type": "member",
-      "text_for_embedding": "Property ViewTab on View. Returns ViewTab. Read-only.  Read-only property that returns the ViewTab of this view.",
+      "text_for_embedding": "PROPERTY: View.ViewTab: ViewTab [get]\nDescription: Property ViewTab on View. Returns ViewTab. Read-only.  Read-only property that returns the ViewTab of this view.\nAccess Path: Application > ActiveView->View.ViewTab\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "ViewTab",
@@ -1058,7 +1048,7 @@
     {
       "chunk_id": "View::StartRenderingRateRecord",
       "chunk_type": "member",
-      "text_for_embedding": "Method StartRenderingRateRecord on View. Returns void. Parameters: no parameters. Method that starts a rendering rate record for the graphics window.",
+      "text_for_embedding": "METHOD: View.StartRenderingRateRecord(): void\nDescription: Method StartRenderingRateRecord on View. Returns void. Parameters: no parameters. Method that starts a rendering rate record for the graphics window.\nAccess Path: Application > ActiveView->View.StartRenderingRateRecord\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "StartRenderingRateRecord",
@@ -1081,7 +1071,7 @@
     {
       "chunk_id": "View::StopRenderingRateRecord",
       "chunk_type": "member",
-      "text_for_embedding": "Method StopRenderingRateRecord on View. Returns void. Parameters: int frames, double ElapsedTime. Method that stops the rendering rate record for the graphics window and gets the results.",
+      "text_for_embedding": "METHOD: View.StopRenderingRateRecord(int frames, double ElapsedTime): void\nDescription: Method StopRenderingRateRecord on View. Returns void. Parameters: int frames, double ElapsedTime. Method that stops the rendering rate record for the graphics window and gets the results.\nAccess Path: Application > ActiveView->View.StopRenderingRateRecord\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "StopRenderingRateRecord",
@@ -1104,7 +1094,7 @@
     {
       "chunk_id": "View::NoiseReductionEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property NoiseReductionEnabled on View. Returns bool. Read-write.  Read-write property that gets and sets whether the noise reduction is enabled or not when ray tracing is enabled.",
+      "text_for_embedding": "PROPERTY: View.NoiseReductionEnabled: bool [get/set]\nDescription: Property NoiseReductionEnabled on View. Returns bool. Read-write.  Read-write property that gets and sets whether the noise reduction is enabled or not when ray tracing is enabled.\nAccess Path: Application > ActiveView->View.NoiseReductionEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "View",
         "member_name": "NoiseReductionEnabled",

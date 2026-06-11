@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ComponentGraphics::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ComponentGraphics. ComponentGraphics Object. Properties: Parent, RangeBox, Anchored, Id, Body, BurnThrough, Color, DepthPriority, DisplaySilhouettes, DisplayedEdges, DisplayedFaces, LineType, LineScale, LineDefinitionSpace, LineWeight. Methods: Delete, GetViewSpaceAnchor, SetViewSpaceAnchor, RemoveViewSpaceAnchor, GetTransformBehavior, SetTransformBehavior, GetCustomLineType, SetCustomLineType. Access path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.",
-      "metadata": {
-        "type_name": "ComponentGraphics",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ComponentGraphics::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ComponentGraphics. Returns GraphicsNode. Read-only.  Property that returns the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.Parent: GraphicsNode [get]\nDescription: Property Parent on ComponentGraphics. Returns GraphicsNode. Read-only.  Property that returns the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "ComponentGraphics::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on ComponentGraphics. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.RangeBox: Box [get]\nDescription: Property RangeBox on ComponentGraphics. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.RangeBox\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "RangeBox",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "ComponentGraphics::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on ComponentGraphics. Returns void. Parameters: no parameters. Method that deletes the graphics primitive.",
+      "text_for_embedding": "METHOD: ComponentGraphics.Delete(): void\nDescription: Method Delete on ComponentGraphics. Returns void. Parameters: no parameters. Method that deletes the graphics primitive.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "Delete",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "ComponentGraphics::GetViewSpaceAnchor",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetViewSpaceAnchor on ComponentGraphics. Returns void. Parameters: Point Origin, Point2d Anchor, ViewLayoutEnum AnchorRelativeTo. Method that gets the anchor information of the graphics object. This method returns an error if the 'Anchored' property returns False.",
+      "text_for_embedding": "METHOD: ComponentGraphics.GetViewSpaceAnchor(Point Origin, Point2d Anchor, ViewLayoutEnum AnchorRelativeTo): void\nDescription: Method GetViewSpaceAnchor on ComponentGraphics. Returns void. Parameters: Point Origin, Point2d Anchor, ViewLayoutEnum AnchorRelativeTo. Method that gets the anchor information of the graphics object. This method returns an error if the 'Anchored' property returns False.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.GetViewSpaceAnchor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "GetViewSpaceAnchor",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "ComponentGraphics::SetViewSpaceAnchor",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetViewSpaceAnchor on ComponentGraphics. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Point Origin, [MarshalAs(UnmanagedType.Interface), Point2d Anchor, ViewLayoutEnum AnchorRelativeTo. Method that anchors the graphics object at the specified point in view space. The Anchored property is set to True.",
+      "text_for_embedding": "METHOD: ComponentGraphics.SetViewSpaceAnchor(Point Origin, Point2d Anchor, ViewLayoutEnum AnchorRelativeTo): void\nDescription: Method SetViewSpaceAnchor on ComponentGraphics. Returns void. Parameters: Point Origin, Point2d Anchor, ViewLayoutEnum AnchorRelativeTo. Method that anchors the graphics object at the specified point in view space. The Anchored property is set to True.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.SetViewSpaceAnchor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "SetViewSpaceAnchor",
@@ -128,7 +118,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentGraphics.SetViewSpaceAnchor([MarshalAs(UnmanagedType.Interface), Point Origin, [MarshalAs(UnmanagedType.Interface), Point2d Anchor, ViewLayoutEnum AnchorRelativeTo): void",
+        "signature": "ComponentGraphics.SetViewSpaceAnchor(Point Origin, Point2d Anchor, ViewLayoutEnum AnchorRelativeTo): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.SetViewSpaceAnchor",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -137,13 +127,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ComponentGraphics::Anchored",
       "chunk_type": "member",
-      "text_for_embedding": "Property Anchored on ComponentGraphics. Returns bool. Read-only.  Property that indicates whether this graphics primitive is anchored in view space. This property can only be set to False. The Anchored property is automatically set to True by the SetViewSpaceAnchor method.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.Anchored: bool [get]\nDescription: Property Anchored on ComponentGraphics. Returns bool. Read-only.  Property that indicates whether this graphics primitive is anchored in view space. This property can only be set to False. The Anchored property is automatically set to True by the SetViewSpaceAnchor method.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.Anchored\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "Anchored",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "ComponentGraphics::RemoveViewSpaceAnchor",
       "chunk_type": "member",
-      "text_for_embedding": "Method RemoveViewSpaceAnchor on ComponentGraphics. Returns void. Parameters: no parameters. The RemoveViewSpaceAnchor method removes the view space anchor from the object, and sets the Anchored property to false.",
+      "text_for_embedding": "METHOD: ComponentGraphics.RemoveViewSpaceAnchor(): void\nDescription: Method RemoveViewSpaceAnchor on ComponentGraphics. Returns void. Parameters: no parameters. The RemoveViewSpaceAnchor method removes the view space anchor from the object, and sets the Anchored property to false.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.RemoveViewSpaceAnchor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "RemoveViewSpaceAnchor",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "ComponentGraphics::Id",
       "chunk_type": "member",
-      "text_for_embedding": "Property Id on ComponentGraphics. Returns int. Read-only.  Read-only property that returns the Id of the object.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.Id: int [get]\nDescription: Property Id on ComponentGraphics. Returns int. Read-only.  Read-only property that returns the Id of the object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.Id\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "Id",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "ComponentGraphics::Body",
       "chunk_type": "member",
-      "text_for_embedding": "Property Body on ComponentGraphics. Returns SurfaceBody. Read-only.  Read-only property that returns the SurfaceBody object associated with the SurfaceGraphics.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.Body: SurfaceBody [get]\nDescription: Property Body on ComponentGraphics. Returns SurfaceBody. Read-only.  Read-only property that returns the SurfaceBody object associated with the SurfaceGraphics.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.Body\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "Body",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "ComponentGraphics::BurnThrough",
       "chunk_type": "member",
-      "text_for_embedding": "Property BurnThrough on ComponentGraphics. Returns bool. Read-write.  Read-write property that specifies whether or not graphics are always visible even if they are blocked by other objects.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.BurnThrough: bool [get/set]\nDescription: Property BurnThrough on ComponentGraphics. Returns bool. Read-write.  Read-write property that specifies whether or not graphics are always visible even if they are blocked by other objects.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.BurnThrough\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "BurnThrough",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "ComponentGraphics::Color",
       "chunk_type": "member",
-      "text_for_embedding": "Property Color on ComponentGraphics. Returns Color. Read-write.  Read-write property that gets and sets the color associated with the primitive.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.Color: Color [get/set]\nDescription: Property Color on ComponentGraphics. Returns Color. Read-write.  Read-write property that gets and sets the color associated with the primitive.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.Color\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "Color",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "ComponentGraphics::DepthPriority",
       "chunk_type": "member",
-      "text_for_embedding": "Property DepthPriority on ComponentGraphics. Returns int. Read-write.  Read-write property that allows you to specify a display priority to the graphics.&amp;nbsp;This is used in the cases where entities are coincident.&amp;nbsp;The entities with the higher priority will render on top of lower priority entities.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.DepthPriority: int [get/set]\nDescription: Property DepthPriority on ComponentGraphics. Returns int. Read-write.  Read-write property that allows you to specify a display priority to the graphics.&amp;nbsp;This is used in the cases where entities are coincident.&amp;nbsp;The entities with the higher priority will render on top of lower priority entities.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.DepthPriority\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "DepthPriority",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "ComponentGraphics::DisplaySilhouettes",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplaySilhouettes on ComponentGraphics. Returns bool. Read-write.  Read-write property that specifies whether or not to display the silhouette edges of bodies.&amp;nbsp;The property defaults to True when the ComponentGraphics object is created.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.DisplaySilhouettes: bool [get/set]\nDescription: Property DisplaySilhouettes on ComponentGraphics. Returns bool. Read-write.  Read-write property that specifies whether or not to display the silhouette edges of bodies.&amp;nbsp;The property defaults to True when the ComponentGraphics object is created.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.DisplaySilhouettes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "DisplaySilhouettes",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "ComponentGraphics::DisplayedEdges",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayedEdges on ComponentGraphics. Returns SurfaceGraphicsEdgeList. Read-only.  Read-only property that returns a SurfaceGraphicsEdgeList object. This list provides access to all edges that are currently displayed.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.DisplayedEdges: SurfaceGraphicsEdgeList [get]\nDescription: Property DisplayedEdges on ComponentGraphics. Returns SurfaceGraphicsEdgeList. Read-only.  Read-only property that returns a SurfaceGraphicsEdgeList object. This list provides access to all edges that are currently displayed.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.DisplayedEdges\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "DisplayedEdges",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "ComponentGraphics::DisplayedFaces",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayedFaces on ComponentGraphics. Returns SurfaceGraphicsFaceList. Read-only.  Read-only property that returns a SurfaceGraphicsFaceList object. This list provides access to all faces that are currently displayed.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.DisplayedFaces: SurfaceGraphicsFaceList [get]\nDescription: Property DisplayedFaces on ComponentGraphics. Returns SurfaceGraphicsFaceList. Read-only.  Read-only property that returns a SurfaceGraphicsFaceList object. This list provides access to all faces that are currently displayed.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.DisplayedFaces\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "DisplayedFaces",
@@ -373,7 +363,7 @@
     {
       "chunk_id": "ComponentGraphics::LineType",
       "chunk_type": "member",
-      "text_for_embedding": "Property LineType on ComponentGraphics. Returns LineTypeEnum. Read-write.  Read-write property that gets and sets the line type associated with the primitive.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.LineType: LineTypeEnum [get/set]\nDescription: Property LineType on ComponentGraphics. Returns LineTypeEnum. Read-write.  Read-write property that gets and sets the line type associated with the primitive.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.LineType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "LineType",
@@ -396,7 +386,7 @@
     {
       "chunk_id": "ComponentGraphics::LineScale",
       "chunk_type": "member",
-      "text_for_embedding": "Property LineScale on ComponentGraphics. Returns double. Read-write.  Read-write property that gets and sets the line scale applied to this primitive.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.LineScale: double [get/set]\nDescription: Property LineScale on ComponentGraphics. Returns double. Read-write.  Read-write property that gets and sets the line scale applied to this primitive.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.LineScale\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "LineScale",
@@ -419,7 +409,7 @@
     {
       "chunk_id": "ComponentGraphics::LineDefinitionSpace",
       "chunk_type": "member",
-      "text_for_embedding": "Property LineDefinitionSpace on ComponentGraphics. Returns LineDefinitionSpaceEnum. Read-write.  Read-write property that gets and sets the line definition space for this primitive. This affects how the line weight and line scale are applied to the primitive. This defaults to kScreenSpace.",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.LineDefinitionSpace: LineDefinitionSpaceEnum [get/set]\nDescription: Property LineDefinitionSpace on ComponentGraphics. Returns LineDefinitionSpaceEnum. Read-write.  Read-write property that gets and sets the line definition space for this primitive. This affects how the line weight and line scale are applied to the primitive. This defaults to kScreenSpace.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.LineDefinitionSpace\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "LineDefinitionSpace",
@@ -442,7 +432,7 @@
     {
       "chunk_id": "ComponentGraphics::LineWeight",
       "chunk_type": "member",
-      "text_for_embedding": "Property LineWeight on ComponentGraphics. Returns double. Read-write.  Read-write property that gets and sets the thickness of this primitive. If LineDefinitionSpace is set to kScreenSpace, this value is defined in pixels. If LineDefinitionSpace is set to kModelSpace, this value is defined in model units (centimeters).",
+      "text_for_embedding": "PROPERTY: ComponentGraphics.LineWeight: double [get/set]\nDescription: Property LineWeight on ComponentGraphics. Returns double. Read-write.  Read-write property that gets and sets the thickness of this primitive. If LineDefinitionSpace is set to kScreenSpace, this value is defined in pixels. If LineDefinitionSpace is set to kModelSpace, this value is defined in model units (centimeters).\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.LineWeight\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "LineWeight",
@@ -465,7 +455,7 @@
     {
       "chunk_id": "ComponentGraphics::GetTransformBehavior",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetTransformBehavior on ComponentGraphics. Returns void. Parameters: Point TextAnchor, DisplayTransformBehaviorEnum BehaviorType, double PixelScale. Method that gets the current transform behavior of the graphic object. Graphic objects have two special transform behaviors: front facing and pixel scaling. A front facing object does not rotate as the view is rotated but maintains the same orientation on the screen. It is positioned at a specified location within model and its position on the screen will change as the view is zoomed in and out and scrolled, but its orientation will not change. A graphic object that has pixel scaling behavior maintains the same size relative to the screen. As the user zooms in and out the graphic objects visible size on the screen will remain the same. By default an object has no transform behavior, which means its size, position, and orientation are relative to model space. Text always has front facing behavior regardless of the behavior type returned through this method.",
+      "text_for_embedding": "METHOD: ComponentGraphics.GetTransformBehavior(Point TextAnchor, DisplayTransformBehaviorEnum BehaviorType, double PixelScale): void\nDescription: Method GetTransformBehavior on ComponentGraphics. Returns void. Parameters: Point TextAnchor, DisplayTransformBehaviorEnum BehaviorType, double PixelScale. Method that gets the current transform behavior of the graphic object. Graphic objects have two special transform behaviors: front facing and pixel scaling. A front facing object does not rotate as the view is rotated but maintains the same orientation on the screen. It is positioned at a specified location within model and its position on the screen will change as the view is zoomed in and out and scrolled, but its orientation will not change. A graphic object that has pixel scaling behavior maintains the same size relative to the screen. As the user zooms in and out the graphic objects visible size on the screen will remain the same. By default an object has no transform behavior, which means its size, position, and orientation are relative to model space. Text always has front facing behavior regardless of the behavior type returned through this method.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.GetTransformBehavior\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "GetTransformBehavior",
@@ -488,7 +478,7 @@
     {
       "chunk_id": "ComponentGraphics::SetTransformBehavior",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetTransformBehavior on ComponentGraphics. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Point Anchor, DisplayTransformBehaviorEnum BehaviorType, double PixelScale. Method that sets the transform behavior of the graphic object. Graphic objects have two special transform behaviors: front facing and pixel scaling. A front facing object does not rotate as the view is rotated but maintains the same orientation on the screen. It is positioned at a specified location within model and its position on the screen will change as the view is zoomed in and out and scrolled, but its orientation will not change. A graphic object that has pixel scaling behavior maintains the same size relative to the screen. As the user zooms in and out the graphic objects visible size on the screen will remain the same. Any graphic object can have no transform behavior which means it’s size, position, and orientation are relative to model space, front facing behavior, pixel scaling behavior, or front facing and pixel scaling behavior. By default an object has not transform behavior, with the exception of text. Text always has front facing behavior regardless of the behavior type set through this method.",
+      "text_for_embedding": "METHOD: ComponentGraphics.SetTransformBehavior(Point Anchor, DisplayTransformBehaviorEnum BehaviorType, double PixelScale): void\nDescription: Method SetTransformBehavior on ComponentGraphics. Returns void. Parameters: Point Anchor, DisplayTransformBehaviorEnum BehaviorType, double PixelScale. Method that sets the transform behavior of the graphic object. Graphic objects have two special transform behaviors: front facing and pixel scaling. A front facing object does not rotate as the view is rotated but maintains the same orientation on the screen. It is positioned at a specified location within model and its position on the screen will change as the view is zoomed in and out and scrolled, but its orientation will not change. A graphic object that has pixel scaling behavior maintains the same size relative to the screen. As the user zooms in and out the graphic objects visible size on the screen will remain the same. Any graphic object can have no transform behavior which means it’s size, position, and orientation are relative to model space, front facing behavior, pixel scaling behavior, or front facing and pixel scaling behavior. By default an object has not transform behavior, with the exception of text. Text always has front facing behavior regardless of the behavior type set through this method.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.SetTransformBehavior\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "SetTransformBehavior",
@@ -496,7 +486,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentGraphics.SetTransformBehavior([MarshalAs(UnmanagedType.Interface), Point Anchor, DisplayTransformBehaviorEnum BehaviorType, double PixelScale): void",
+        "signature": "ComponentGraphics.SetTransformBehavior(Point Anchor, DisplayTransformBehaviorEnum BehaviorType, double PixelScale): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.SetTransformBehavior",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -505,13 +495,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ComponentGraphics::GetCustomLineType",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetCustomLineType on ComponentGraphics. Returns void. Parameters: string LineTypeName, string LineTypeDescription. Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType.",
+      "text_for_embedding": "METHOD: ComponentGraphics.GetCustomLineType(string LineTypeName, string LineTypeDescription): void\nDescription: Method GetCustomLineType on ComponentGraphics. Returns void. Parameters: string LineTypeName, string LineTypeDescription. Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.GetCustomLineType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "GetCustomLineType",
@@ -534,7 +524,7 @@
     {
       "chunk_id": "ComponentGraphics::SetCustomLineType",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetCustomLineType on ComponentGraphics. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string LineTypeName, bool ReplaceExisting. Method that sets a custom line type to the curve from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType.",
+      "text_for_embedding": "METHOD: ComponentGraphics.SetCustomLineType(string FullFileName, string LineTypeName, bool ReplaceExisting): void\nDescription: Method SetCustomLineType on ComponentGraphics. Returns void. Parameters: string FullFileName, string LineTypeName, bool ReplaceExisting. Method that sets a custom line type to the curve from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.SetCustomLineType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentGraphics",
         "member_name": "SetCustomLineType",
@@ -542,7 +532,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentGraphics.SetCustomLineType([MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string LineTypeName, bool ReplaceExisting): void",
+        "signature": "ComponentGraphics.SetCustomLineType(string FullFileName, string LineTypeName, bool ReplaceExisting): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics > [index]->GraphicsNode > AddComponentGraphics->ComponentGraphics.SetCustomLineType",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -551,7 +541,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     }
   ]

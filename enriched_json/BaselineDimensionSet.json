@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BaselineDimensionSet::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BaselineDimensionSet. The BaselineDimensionSet object represents a baseline dimension set placed on a sheet. Properties: Parent, AttributeSets, DimensionType, Layer, Members, Origin, Precision, Style. Methods: GetReferenceKey, AddMember, ArrangeText, Delete, DetachMember. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.",
-      "metadata": {
-        "type_name": "BaselineDimensionSet",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BaselineDimensionSet::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on BaselineDimensionSet. Returns Sheet. Read-only.  Property that returns the parent sheet of the object.",
+      "text_for_embedding": "PROPERTY: BaselineDimensionSet.Parent: Sheet [get]\nDescription: Property Parent on BaselineDimensionSet. Returns Sheet. Read-only.  Property that returns the parent sheet of the object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "BaselineDimensionSet::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on BaselineDimensionSet. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: BaselineDimensionSet.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on BaselineDimensionSet. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.AttributeSets\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "AttributeSets",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "BaselineDimensionSet::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on BaselineDimensionSet. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: BaselineDimensionSet.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on BaselineDimensionSet. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.GetReferenceKey\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "GetReferenceKey",
@@ -82,32 +72,9 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BaselineDimensionSet.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "BaselineDimensionSet.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.GetReferenceKey",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.GetReferenceKey",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "5"
-      }
-    },
-    {
-      "chunk_id": "BaselineDimensionSet::AddMember",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddMember on BaselineDimensionSet. Returns LinearGeneralDimension. Parameters: [MarshalAs(UnmanagedType.IDispatch), object DimensionOrGeometry. Method that adds a member to the baseline set and returns a LinearGeneralDimension object. If an existing LinearGeneralDimension is input into the method, the same object is returned.",
-      "metadata": {
-        "type_name": "BaselineDimensionSet",
-        "member_name": "AddMember",
-        "member_kind": "method",
-        "return_type": "LinearGeneralDimension",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "BaselineDimensionSet.AddMember([MarshalAs(UnmanagedType.IDispatch), object DimensionOrGeometry): LinearGeneralDimension",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.AddMember",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.AddMember",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -118,9 +85,32 @@
       }
     },
     {
+      "chunk_id": "BaselineDimensionSet::AddMember",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: BaselineDimensionSet.AddMember(object DimensionOrGeometry): LinearGeneralDimension\nDescription: Method AddMember on BaselineDimensionSet. Returns LinearGeneralDimension. Parameters: object DimensionOrGeometry. Method that adds a member to the baseline set and returns a LinearGeneralDimension object. If an existing LinearGeneralDimension is input into the method, the same object is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.AddMember\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "BaselineDimensionSet",
+        "member_name": "AddMember",
+        "member_kind": "method",
+        "return_type": "LinearGeneralDimension",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "BaselineDimensionSet.AddMember(object DimensionOrGeometry): LinearGeneralDimension",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.AddMember",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.AddMember",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
       "chunk_id": "BaselineDimensionSet::ArrangeText",
       "chunk_type": "member",
-      "text_for_embedding": "Method ArrangeText on BaselineDimensionSet. Returns void. Parameters: no parameters. Method that automatically arranges the text of all members.",
+      "text_for_embedding": "METHOD: BaselineDimensionSet.ArrangeText(): void\nDescription: Method ArrangeText on BaselineDimensionSet. Returns void. Parameters: no parameters. Method that automatically arranges the text of all members.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.ArrangeText\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "ArrangeText",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "BaselineDimensionSet::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on BaselineDimensionSet. Returns void. Parameters: no parameters. Method that deletes the BaselineDimensionSet.",
+      "text_for_embedding": "METHOD: BaselineDimensionSet.Delete(): void\nDescription: Method Delete on BaselineDimensionSet. Returns void. Parameters: no parameters. Method that deletes the BaselineDimensionSet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "Delete",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "BaselineDimensionSet::DetachMember",
       "chunk_type": "member",
-      "text_for_embedding": "Method DetachMember on BaselineDimensionSet. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), LinearGeneralDimension Member. Method that detaches the member from the set. The member is not deleted, it is merely converted into a vanilla linear general dimension.",
+      "text_for_embedding": "METHOD: BaselineDimensionSet.DetachMember(LinearGeneralDimension Member): void\nDescription: Method DetachMember on BaselineDimensionSet. Returns void. Parameters: LinearGeneralDimension Member. Method that detaches the member from the set. The member is not deleted, it is merely converted into a vanilla linear general dimension.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.DetachMember\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "DetachMember",
@@ -174,7 +164,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BaselineDimensionSet.DetachMember([MarshalAs(UnmanagedType.Interface), LinearGeneralDimension Member): void",
+        "signature": "BaselineDimensionSet.DetachMember(LinearGeneralDimension Member): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.DetachMember",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.DetachMember",
         "access_chain_part": "",
@@ -183,13 +173,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "BaselineDimensionSet::DimensionType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DimensionType on BaselineDimensionSet. Returns DimensionTypeEnum. Read-only.  Property that returns the dimension type of the baseline set. Possible values are kAlignedDimensionType, kHorizontalDimensionType and kVerticalDimensionType.",
+      "text_for_embedding": "PROPERTY: BaselineDimensionSet.DimensionType: DimensionTypeEnum [get]\nDescription: Property DimensionType on BaselineDimensionSet. Returns DimensionTypeEnum. Read-only.  Property that returns the dimension type of the baseline set. Possible values are kAlignedDimensionType, kHorizontalDimensionType and kVerticalDimensionType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.DimensionType\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "DimensionType",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "BaselineDimensionSet::Layer",
       "chunk_type": "member",
-      "text_for_embedding": "Property Layer on BaselineDimensionSet. Returns Layer. Read-write.  Gets and sets the layer for the dimension set.",
+      "text_for_embedding": "PROPERTY: BaselineDimensionSet.Layer: Layer [get/set]\nDescription: Property Layer on BaselineDimensionSet. Returns Layer. Read-write.  Gets and sets the layer for the dimension set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.Layer\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "Layer",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "BaselineDimensionSet::Members",
       "chunk_type": "member",
-      "text_for_embedding": "Property Members on BaselineDimensionSet. Returns GeneralDimensionsEnumerator. Read-only.  Property that returns all the member LinearGeneralDimension objects.",
+      "text_for_embedding": "PROPERTY: BaselineDimensionSet.Members: GeneralDimensionsEnumerator [get]\nDescription: Property Members on BaselineDimensionSet. Returns GeneralDimensionsEnumerator. Read-only.  Property that returns all the member LinearGeneralDimension objects.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.Members\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "Members",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "BaselineDimensionSet::Origin",
       "chunk_type": "member",
-      "text_for_embedding": "Property Origin on BaselineDimensionSet. Returns GeometryIntent. Read-write.  Gets and sets the origin for the baseline dimension set.",
+      "text_for_embedding": "PROPERTY: BaselineDimensionSet.Origin: GeometryIntent [get/set]\nDescription: Property Origin on BaselineDimensionSet. Returns GeometryIntent. Read-write.  Gets and sets the origin for the baseline dimension set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.Origin\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "Origin",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "BaselineDimensionSet::Precision",
       "chunk_type": "member",
-      "text_for_embedding": "Property Precision on BaselineDimensionSet. Returns int. Read-write.  Gets and sets the number of decimal places displayed for all the members in this set.",
+      "text_for_embedding": "PROPERTY: BaselineDimensionSet.Precision: int [get/set]\nDescription: Property Precision on BaselineDimensionSet. Returns int. Read-write.  Gets and sets the number of decimal places displayed for all the members in this set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.Precision\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "Precision",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "BaselineDimensionSet::Style",
       "chunk_type": "member",
-      "text_for_embedding": "Property Style on BaselineDimensionSet. Returns DimensionStyle. Read-write.  Gets and sets the dimension style used for this dimension set.",
+      "text_for_embedding": "PROPERTY: BaselineDimensionSet.Style: DimensionStyle [get/set]\nDescription: Property Style on BaselineDimensionSet. Returns DimensionStyle. Read-write.  Gets and sets the dimension style used for this dimension set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > BaselineDimensionSets->BaselineDimensionSets > [index]->BaselineDimensionSet.Style\nDocument Types: drawing",
       "metadata": {
         "type_name": "BaselineDimensionSet",
         "member_name": "Style",

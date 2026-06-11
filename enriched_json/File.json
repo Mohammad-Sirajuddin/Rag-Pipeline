@@ -6,25 +6,16 @@
   "castable_to": [],
   "element_type": null,
   "access_chain": [
-    "ApprenticeServer",
-    "Open->ApprenticeServerDocument",
-    "File->File"
+    "Application",
+    "FileManager->FileManager",
+    "Files->FilesEnumerator",
+    "[index]->File"
   ],
   "chunks": [
     {
-      "chunk_id": "File::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface File. The File object represents an Inventor file on disk. Properties: AvailableDocuments, FullFileName, ReferencedFileDescriptors, ReferencedFiles, ReferencingFiles, AllReferencedFiles, InternalName, FileSaveCounter, OwnershipType, RevisionId, DatabaseRevisionId, HasLoadedDocuments, HasReferencingFiles, SoftwareVersionCreated, SoftwareVersionSaved. Access path: ApprenticeServer > Open->ApprenticeServerDocument > File->File.",
-      "metadata": {
-        "type_name": "File",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "File::AvailableDocuments",
       "chunk_type": "member",
-      "text_for_embedding": "Property AvailableDocuments on File. Returns object. Read-only.  Property that returns an enumeration of all the documents within this file that are currently available (i.e. have been initialized). The returned documents may or may not be open. The property returns a DocumentsEnumerator object in Inventor and a ApprenticeServerDocuments in Apprentice.",
+      "text_for_embedding": "PROPERTY: File.AvailableDocuments: object [get]\nDescription: Property AvailableDocuments on File. Returns object. Read-only.  Property that returns an enumeration of all the documents within this file that are currently available (i.e. have been initialized). The returned documents may or may not be open. The property returns a DocumentsEnumerator object in Inventor and a ApprenticeServerDocuments in Apprentice.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.AvailableDocuments\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "AvailableDocuments",
@@ -33,7 +24,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.AvailableDocuments: object [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.AvailableDocuments",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.AvailableDocuments",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -47,7 +38,7 @@
     {
       "chunk_id": "File::FullFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property FullFileName on File. Returns string. Read-write.  Gets and sets the fully qualified name of this file. This property can only be set if this file has never been saved.",
+      "text_for_embedding": "PROPERTY: File.FullFileName: string [get/set]\nDescription: Property FullFileName on File. Returns string. Read-write.  Gets and sets the fully qualified name of this file. This property can only be set if this file has never been saved.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.FullFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "FullFileName",
@@ -56,7 +47,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.FullFileName: string [get/set]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.FullFileName",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.FullFileName",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -70,7 +61,7 @@
     {
       "chunk_id": "File::ReferencedFileDescriptors",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedFileDescriptors on File. Returns FileDescriptorsEnumerator. Read-only.  Property that returns an enumeration of descriptors that represent the direct file references held by this file.",
+      "text_for_embedding": "PROPERTY: File.ReferencedFileDescriptors: FileDescriptorsEnumerator [get]\nDescription: Property ReferencedFileDescriptors on File. Returns FileDescriptorsEnumerator. Read-only.  Property that returns an enumeration of descriptors that represent the direct file references held by this file.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.ReferencedFileDescriptors\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "ReferencedFileDescriptors",
@@ -79,7 +70,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.ReferencedFileDescriptors: FileDescriptorsEnumerator [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.ReferencedFileDescriptors",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.ReferencedFileDescriptors",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -93,7 +84,7 @@
     {
       "chunk_id": "File::ReferencedFiles",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedFiles on File. Returns FilesEnumerator. Read-only.  Property that returns all the files directly referenced by this file.",
+      "text_for_embedding": "PROPERTY: File.ReferencedFiles: FilesEnumerator [get]\nDescription: Property ReferencedFiles on File. Returns FilesEnumerator. Read-only.  Property that returns all the files directly referenced by this file.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.ReferencedFiles\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "ReferencedFiles",
@@ -102,7 +93,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.ReferencedFiles: FilesEnumerator [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.ReferencedFiles",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.ReferencedFiles",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -116,7 +107,7 @@
     {
       "chunk_id": "File::ReferencingFiles",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencingFiles on File. Returns FilesEnumerator. Read-only.  Property that returns all the files in memory that reference this file.",
+      "text_for_embedding": "PROPERTY: File.ReferencingFiles: FilesEnumerator [get]\nDescription: Property ReferencingFiles on File. Returns FilesEnumerator. Read-only.  Property that returns all the files in memory that reference this file.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.ReferencingFiles\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "ReferencingFiles",
@@ -125,7 +116,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.ReferencingFiles: FilesEnumerator [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.ReferencingFiles",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.ReferencingFiles",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -139,7 +130,7 @@
     {
       "chunk_id": "File::AllReferencedFiles",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllReferencedFiles on File. Returns FilesEnumerator. Read-only.  Property that returns all the file references of this File along with all of the recursively nested references.",
+      "text_for_embedding": "PROPERTY: File.AllReferencedFiles: FilesEnumerator [get]\nDescription: Property AllReferencedFiles on File. Returns FilesEnumerator. Read-only.  Property that returns all the file references of this File along with all of the recursively nested references.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.AllReferencedFiles\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "AllReferencedFiles",
@@ -148,7 +139,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.AllReferencedFiles: FilesEnumerator [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.AllReferencedFiles",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.AllReferencedFiles",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -162,7 +153,7 @@
     {
       "chunk_id": "File::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on File. Returns string. Read-only.  Property that gets the Internal Name (a GUID) for this File.",
+      "text_for_embedding": "PROPERTY: File.InternalName: string [get]\nDescription: Property InternalName on File. Returns string. Read-only.  Property that gets the Internal Name (a GUID) for this File.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.InternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "InternalName",
@@ -171,7 +162,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.InternalName: string [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.InternalName",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.InternalName",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -185,7 +176,7 @@
     {
       "chunk_id": "File::FileSaveCounter",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileSaveCounter on File. Returns int. Read-only.  Returns the number that is indicative of the number of times the file has been saved.",
+      "text_for_embedding": "PROPERTY: File.FileSaveCounter: int [get]\nDescription: Property FileSaveCounter on File. Returns int. Read-only.  Returns the number that is indicative of the number of times the file has been saved.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.FileSaveCounter\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "FileSaveCounter",
@@ -194,7 +185,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.FileSaveCounter: int [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.FileSaveCounter",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.FileSaveCounter",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -208,7 +199,7 @@
     {
       "chunk_id": "File::OwnershipType",
       "chunk_type": "member",
-      "text_for_embedding": "Property OwnershipType on File. Returns FileOwnershipEnum. Read-only. ",
+      "text_for_embedding": "PROPERTY: File.OwnershipType: FileOwnershipEnum [get]\nDescription: Property OwnershipType on File. Returns FileOwnershipEnum. Read-only. \nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.OwnershipType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "OwnershipType",
@@ -217,7 +208,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.OwnershipType: FileOwnershipEnum [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.OwnershipType",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.OwnershipType",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -231,7 +222,7 @@
     {
       "chunk_id": "File::RevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Property RevisionId on File. Returns string. Read-only.  Gets the GUID that represents the last saved revision of this file. Works as a stamp of the contents of this file.",
+      "text_for_embedding": "PROPERTY: File.RevisionId: string [get]\nDescription: Property RevisionId on File. Returns string. Read-only.  Gets the GUID that represents the last saved revision of this file. Works as a stamp of the contents of this file.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.RevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "RevisionId",
@@ -240,7 +231,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.RevisionId: string [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.RevisionId",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.RevisionId",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -254,7 +245,7 @@
     {
       "chunk_id": "File::DatabaseRevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Property DatabaseRevisionId on File. Returns string. Read-only.  Gets the GUID that represents the last saved revision of database contained in this file. This revision id tracks modifications to the database (such as reference changes, geometry changes, etc.) but does not track file property changes.",
+      "text_for_embedding": "PROPERTY: File.DatabaseRevisionId: string [get]\nDescription: Property DatabaseRevisionId on File. Returns string. Read-only.  Gets the GUID that represents the last saved revision of database contained in this file. This revision id tracks modifications to the database (such as reference changes, geometry changes, etc.) but does not track file property changes.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.DatabaseRevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "DatabaseRevisionId",
@@ -263,7 +254,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.DatabaseRevisionId: string [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.DatabaseRevisionId",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.DatabaseRevisionId",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -277,7 +268,7 @@
     {
       "chunk_id": "File::HasLoadedDocuments",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasLoadedDocuments on File. Returns bool. Read-only.  Read-only property that returns whether any documents within this file is loaded or not.",
+      "text_for_embedding": "PROPERTY: File.HasLoadedDocuments: bool [get]\nDescription: Property HasLoadedDocuments on File. Returns bool. Read-only.  Read-only property that returns whether any documents within this file is loaded or not.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.HasLoadedDocuments\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "HasLoadedDocuments",
@@ -286,7 +277,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.HasLoadedDocuments: bool [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.HasLoadedDocuments",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.HasLoadedDocuments",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -300,7 +291,7 @@
     {
       "chunk_id": "File::HasReferencingFiles",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasReferencingFiles on File. Returns bool. Read-only.  Read-only property that returns whether this file is referenced by any other files in memory or not.",
+      "text_for_embedding": "PROPERTY: File.HasReferencingFiles: bool [get]\nDescription: Property HasReferencingFiles on File. Returns bool. Read-only.  Read-only property that returns whether this file is referenced by any other files in memory or not.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.HasReferencingFiles\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "HasReferencingFiles",
@@ -309,7 +300,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.HasReferencingFiles: bool [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.HasReferencingFiles",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.HasReferencingFiles",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -323,7 +314,7 @@
     {
       "chunk_id": "File::SoftwareVersionCreated",
       "chunk_type": "member",
-      "text_for_embedding": "Property SoftwareVersionCreated on File. Returns SoftwareVersion. Read-only.  Read-only property that returns object that encapsulates version of the software with which this file was created.",
+      "text_for_embedding": "PROPERTY: File.SoftwareVersionCreated: SoftwareVersion [get]\nDescription: Property SoftwareVersionCreated on File. Returns SoftwareVersion. Read-only.  Read-only property that returns object that encapsulates version of the software with which this file was created.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.SoftwareVersionCreated\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "SoftwareVersionCreated",
@@ -332,7 +323,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.SoftwareVersionCreated: SoftwareVersion [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.SoftwareVersionCreated",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.SoftwareVersionCreated",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -346,7 +337,7 @@
     {
       "chunk_id": "File::SoftwareVersionSaved",
       "chunk_type": "member",
-      "text_for_embedding": "Property SoftwareVersionSaved on File. Returns SoftwareVersion. Read-only.  Read-only property that returns object that encapsulates version of the software with which this file was last saved.",
+      "text_for_embedding": "PROPERTY: File.SoftwareVersionSaved: SoftwareVersion [get]\nDescription: Property SoftwareVersionSaved on File. Returns SoftwareVersion. Read-only.  Read-only property that returns object that encapsulates version of the software with which this file was last saved.\nAccess Path: Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.SoftwareVersionSaved\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "File",
         "member_name": "SoftwareVersionSaved",
@@ -355,7 +346,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "File.SoftwareVersionSaved: SoftwareVersion [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > File->File.SoftwareVersionSaved",
+        "access_chain": "Application > FileManager->FileManager > Files->FilesEnumerator > [index]->File.SoftwareVersionSaved",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",

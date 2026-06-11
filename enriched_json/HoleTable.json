@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "HoleTable::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface HoleTable. A hole table contains information for some or all holes in a drawing view. A hole tag is associated with each hole and a corresponding row in the table. If an existing hole is changed, the hole table is updated when the drawing updates. Properties: Parent, AttributeSets, Title, HeadingPlacement, Position, HoleTableColumns, HoleTableRows, Layer, HoleTableType, ParentView, Style, TitleTextStyle, ColumnHeaderTextStyle, DataTextStyle, PreserveTagging, GroupHoleTypes, ArrangeByPosition, RowMergeType, ReformatOnCustomHoleMatch, SequentialNumbering, DeleteTagsOnRollup, SecondaryTagModifierOnRollup, IncludeHoleFeatures, IncludeCircularCuts, IncludeCentermarks, IncludeRecoveredPunchCenters, IncludeDrilledHoleFeatures, IncludeCounterBoreHoleFeatures, IncludeCounterSinkHoleFeatures, IncludeThreadedHoleFeatures, RangeBox, ShowTitle. Methods: GetReferenceKey, Delete, ShowTags, MatchCustomHoles, Export. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.",
-      "metadata": {
-        "type_name": "HoleTable",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "HoleTable::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on HoleTable. Returns Sheet. Read-only.  Property that returns the parent object of this HoleTable.",
+      "text_for_embedding": "PROPERTY: HoleTable.Parent: Sheet [get]\nDescription: Property Parent on HoleTable. Returns Sheet. Read-only.  Property that returns the parent object of this HoleTable.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "Parent",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "HoleTable::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on HoleTable. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: HoleTable.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on HoleTable. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.AttributeSets\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "AttributeSets",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "HoleTable::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on HoleTable. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: HoleTable.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on HoleTable. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.GetReferenceKey\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "GetReferenceKey",
@@ -81,7 +71,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "HoleTable.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "HoleTable.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.GetReferenceKey",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.GetReferenceKey",
         "access_chain_part": "",
@@ -90,13 +80,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "HoleTable::Title",
       "chunk_type": "member",
-      "text_for_embedding": "Property Title on HoleTable. Returns string. Read-write.  Gets/Sets the title of the HoleTable.",
+      "text_for_embedding": "PROPERTY: HoleTable.Title: string [get/set]\nDescription: Property Title on HoleTable. Returns string. Read-write.  Gets/Sets the title of the HoleTable.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Title\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "Title",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "HoleTable::HeadingPlacement",
       "chunk_type": "member",
-      "text_for_embedding": "Property HeadingPlacement on HoleTable. Returns HeadingPlacementEnum. Read-write.  Gets/Sets the placement position of the HoleTable heading.",
+      "text_for_embedding": "PROPERTY: HoleTable.HeadingPlacement: HeadingPlacementEnum [get/set]\nDescription: Property HeadingPlacement on HoleTable. Returns HeadingPlacementEnum. Read-write.  Gets/Sets the placement position of the HoleTable heading.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.HeadingPlacement\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "HeadingPlacement",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "HoleTable::Position",
       "chunk_type": "member",
-      "text_for_embedding": "Property Position on HoleTable. Returns Point2d. Read-write.  Gets/Sets the position of the HoleTable on the sheet.",
+      "text_for_embedding": "PROPERTY: HoleTable.Position: Point2d [get/set]\nDescription: Property Position on HoleTable. Returns Point2d. Read-write.  Gets/Sets the position of the HoleTable on the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Position\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "Position",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "HoleTable::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on HoleTable. Returns void. Parameters: no parameters. Method that deletes the HoleTable.",
+      "text_for_embedding": "METHOD: HoleTable.Delete(): void\nDescription: Method Delete on HoleTable. Returns void. Parameters: no parameters. Method that deletes the HoleTable.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "Delete",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "HoleTable::HoleTableColumns",
       "chunk_type": "member",
-      "text_for_embedding": "Property HoleTableColumns on HoleTable. Returns HoleTableColumns. Read-only.  Property that returns the HoleTableColumns collection object.",
+      "text_for_embedding": "PROPERTY: HoleTable.HoleTableColumns: HoleTableColumns [get]\nDescription: Property HoleTableColumns on HoleTable. Returns HoleTableColumns. Read-only.  Property that returns the HoleTableColumns collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.HoleTableColumns\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "HoleTableColumns",
@@ -211,7 +201,7 @@
     {
       "chunk_id": "HoleTable::HoleTableRows",
       "chunk_type": "member",
-      "text_for_embedding": "Property HoleTableRows on HoleTable. Returns HoleTableRows. Read-only.  Property that returns the HoleTableRows collection object.",
+      "text_for_embedding": "PROPERTY: HoleTable.HoleTableRows: HoleTableRows [get]\nDescription: Property HoleTableRows on HoleTable. Returns HoleTableRows. Read-only.  Property that returns the HoleTableRows collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.HoleTableRows\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "HoleTableRows",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "HoleTable::Layer",
       "chunk_type": "member",
-      "text_for_embedding": "Property Layer on HoleTable. Returns Layer. Read-write.  Gets and sets the layer used by the HoleTable.",
+      "text_for_embedding": "PROPERTY: HoleTable.Layer: Layer [get/set]\nDescription: Property Layer on HoleTable. Returns Layer. Read-write.  Gets and sets the layer used by the HoleTable.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Layer\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "Layer",
@@ -257,7 +247,7 @@
     {
       "chunk_id": "HoleTable::ShowTags",
       "chunk_type": "member",
-      "text_for_embedding": "Method ShowTags on HoleTable. Returns void. Parameters: bool Value. Property that indicates whether to show or hide all the hole tags associated with this table.",
+      "text_for_embedding": "METHOD: HoleTable.ShowTags(bool Value): void\nDescription: Method ShowTags on HoleTable. Returns void. Parameters: bool Value. Property that indicates whether to show or hide all the hole tags associated with this table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.ShowTags\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "ShowTags",
@@ -280,7 +270,7 @@
     {
       "chunk_id": "HoleTable::HoleTableType",
       "chunk_type": "member",
-      "text_for_embedding": "Property HoleTableType on HoleTable. Returns HoleTableTypeEnum. Read-only.  Property that returns the type of the hole table.",
+      "text_for_embedding": "PROPERTY: HoleTable.HoleTableType: HoleTableTypeEnum [get]\nDescription: Property HoleTableType on HoleTable. Returns HoleTableTypeEnum. Read-only.  Property that returns the type of the hole table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.HoleTableType\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "HoleTableType",
@@ -303,7 +293,7 @@
     {
       "chunk_id": "HoleTable::ParentView",
       "chunk_type": "member",
-      "text_for_embedding": "Property ParentView on HoleTable. Returns DrawingView. Read-only.  Property that returns the drawing view that this table is associated with.",
+      "text_for_embedding": "PROPERTY: HoleTable.ParentView: DrawingView [get]\nDescription: Property ParentView on HoleTable. Returns DrawingView. Read-only.  Property that returns the drawing view that this table is associated with.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.ParentView\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "ParentView",
@@ -326,7 +316,7 @@
     {
       "chunk_id": "HoleTable::Style",
       "chunk_type": "member",
-      "text_for_embedding": "Property Style on HoleTable. Returns HoleTableStyle. Read-write.  Gets/Sets the associated HoleTableStyle object.",
+      "text_for_embedding": "PROPERTY: HoleTable.Style: HoleTableStyle [get/set]\nDescription: Property Style on HoleTable. Returns HoleTableStyle. Read-write.  Gets/Sets the associated HoleTableStyle object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Style\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "Style",
@@ -349,7 +339,7 @@
     {
       "chunk_id": "HoleTable::TitleTextStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Property TitleTextStyle on HoleTable. Returns TextStyle. Read-write.  Gets/Sets the text style used for the title of the table.",
+      "text_for_embedding": "PROPERTY: HoleTable.TitleTextStyle: TextStyle [get/set]\nDescription: Property TitleTextStyle on HoleTable. Returns TextStyle. Read-write.  Gets/Sets the text style used for the title of the table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.TitleTextStyle\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "TitleTextStyle",
@@ -372,7 +362,7 @@
     {
       "chunk_id": "HoleTable::ColumnHeaderTextStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Property ColumnHeaderTextStyle on HoleTable. Returns TextStyle. Read-write.  Gets/Sets the text style used for the column titles (headers).",
+      "text_for_embedding": "PROPERTY: HoleTable.ColumnHeaderTextStyle: TextStyle [get/set]\nDescription: Property ColumnHeaderTextStyle on HoleTable. Returns TextStyle. Read-write.  Gets/Sets the text style used for the column titles (headers).\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.ColumnHeaderTextStyle\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "ColumnHeaderTextStyle",
@@ -395,7 +385,7 @@
     {
       "chunk_id": "HoleTable::DataTextStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Property DataTextStyle on HoleTable. Returns TextStyle. Read-write.  Gets/Sets the text style used for the contents of the table.",
+      "text_for_embedding": "PROPERTY: HoleTable.DataTextStyle: TextStyle [get/set]\nDescription: Property DataTextStyle on HoleTable. Returns TextStyle. Read-write.  Gets/Sets the text style used for the contents of the table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.DataTextStyle\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "DataTextStyle",
@@ -418,7 +408,7 @@
     {
       "chunk_id": "HoleTable::PreserveTagging",
       "chunk_type": "member",
-      "text_for_embedding": "Property PreserveTagging on HoleTable. Returns bool. Read-write.  Gets/Sets whether to preserve the hole tags assigned when the table is created.",
+      "text_for_embedding": "PROPERTY: HoleTable.PreserveTagging: bool [get/set]\nDescription: Property PreserveTagging on HoleTable. Returns bool. Read-write.  Gets/Sets whether to preserve the hole tags assigned when the table is created.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.PreserveTagging\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "PreserveTagging",
@@ -441,7 +431,7 @@
     {
       "chunk_id": "HoleTable::GroupHoleTypes",
       "chunk_type": "member",
-      "text_for_embedding": "Property GroupHoleTypes on HoleTable. Returns bool. Read-write.  Gets/Sets whether to group and tag holes by type.",
+      "text_for_embedding": "PROPERTY: HoleTable.GroupHoleTypes: bool [get/set]\nDescription: Property GroupHoleTypes on HoleTable. Returns bool. Read-write.  Gets/Sets whether to group and tag holes by type.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.GroupHoleTypes\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "GroupHoleTypes",
@@ -464,7 +454,7 @@
     {
       "chunk_id": "HoleTable::ArrangeByPosition",
       "chunk_type": "member",
-      "text_for_embedding": "Property ArrangeByPosition on HoleTable. Returns bool. Read-write.  Gets/Sets whether to tags holes relative to their position on the selected view or by their relative size.",
+      "text_for_embedding": "PROPERTY: HoleTable.ArrangeByPosition: bool [get/set]\nDescription: Property ArrangeByPosition on HoleTable. Returns bool. Read-write.  Gets/Sets whether to tags holes relative to their position on the selected view or by their relative size.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.ArrangeByPosition\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "ArrangeByPosition",
@@ -487,7 +477,7 @@
     {
       "chunk_id": "HoleTable::RowMergeType",
       "chunk_type": "member",
-      "text_for_embedding": "Property RowMergeType on HoleTable. Returns RowMergeTypeEnum. Read-write.  Gets/Sets the row merge option for the hole table.",
+      "text_for_embedding": "PROPERTY: HoleTable.RowMergeType: RowMergeTypeEnum [get/set]\nDescription: Property RowMergeType on HoleTable. Returns RowMergeTypeEnum. Read-write.  Gets/Sets the row merge option for the hole table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.RowMergeType\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "RowMergeType",
@@ -510,7 +500,7 @@
     {
       "chunk_id": "HoleTable::ReformatOnCustomHoleMatch",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReformatOnCustomHoleMatch on HoleTable. Returns bool. Read-write.  Gets/Sets whether to re-index the hole tags and resort contents when a Match Custom Hole operation is done.",
+      "text_for_embedding": "PROPERTY: HoleTable.ReformatOnCustomHoleMatch: bool [get/set]\nDescription: Property ReformatOnCustomHoleMatch on HoleTable. Returns bool. Read-write.  Gets/Sets whether to re-index the hole tags and resort contents when a Match Custom Hole operation is done.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.ReformatOnCustomHoleMatch\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "ReformatOnCustomHoleMatch",
@@ -533,7 +523,7 @@
     {
       "chunk_id": "HoleTable::SequentialNumbering",
       "chunk_type": "member",
-      "text_for_embedding": "Property SequentialNumbering on HoleTable. Returns bool. Read-write.  Gets/Sets whether to replace the alphanumeric hole tags with sequential numbering of the holes in the hole table.",
+      "text_for_embedding": "PROPERTY: HoleTable.SequentialNumbering: bool [get/set]\nDescription: Property SequentialNumbering on HoleTable. Returns bool. Read-write.  Gets/Sets whether to replace the alphanumeric hole tags with sequential numbering of the holes in the hole table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.SequentialNumbering\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "SequentialNumbering",
@@ -556,7 +546,7 @@
     {
       "chunk_id": "HoleTable::DeleteTagsOnRollup",
       "chunk_type": "member",
-      "text_for_embedding": "Property DeleteTagsOnRollup on HoleTable. Returns bool. Read-write.  Gets/Sets whether to delete tags except for the first in a series of hole tags when the row merge type is kRollupRowMerge.",
+      "text_for_embedding": "PROPERTY: HoleTable.DeleteTagsOnRollup: bool [get/set]\nDescription: Property DeleteTagsOnRollup on HoleTable. Returns bool. Read-write.  Gets/Sets whether to delete tags except for the first in a series of hole tags when the row merge type is kRollupRowMerge.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.DeleteTagsOnRollup\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "DeleteTagsOnRollup",
@@ -579,7 +569,7 @@
     {
       "chunk_id": "HoleTable::SecondaryTagModifierOnRollup",
       "chunk_type": "member",
-      "text_for_embedding": "Property SecondaryTagModifierOnRollup on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include a secondary numeric tag when the row merge type is kRollupRowMerge.",
+      "text_for_embedding": "PROPERTY: HoleTable.SecondaryTagModifierOnRollup: bool [get/set]\nDescription: Property SecondaryTagModifierOnRollup on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include a secondary numeric tag when the row merge type is kRollupRowMerge.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.SecondaryTagModifierOnRollup\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "SecondaryTagModifierOnRollup",
@@ -602,7 +592,7 @@
     {
       "chunk_id": "HoleTable::IncludeHoleFeatures",
       "chunk_type": "member",
-      "text_for_embedding": "Property IncludeHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include hole features.",
+      "text_for_embedding": "PROPERTY: HoleTable.IncludeHoleFeatures: bool [get/set]\nDescription: Property IncludeHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include hole features.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.IncludeHoleFeatures\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "IncludeHoleFeatures",
@@ -625,7 +615,7 @@
     {
       "chunk_id": "HoleTable::IncludeCircularCuts",
       "chunk_type": "member",
-      "text_for_embedding": "Property IncludeCircularCuts on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include extruded cuts.",
+      "text_for_embedding": "PROPERTY: HoleTable.IncludeCircularCuts: bool [get/set]\nDescription: Property IncludeCircularCuts on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include extruded cuts.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.IncludeCircularCuts\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "IncludeCircularCuts",
@@ -648,7 +638,7 @@
     {
       "chunk_id": "HoleTable::IncludeCentermarks",
       "chunk_type": "member",
-      "text_for_embedding": "Property IncludeCentermarks on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include center marks.",
+      "text_for_embedding": "PROPERTY: HoleTable.IncludeCentermarks: bool [get/set]\nDescription: Property IncludeCentermarks on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include center marks.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.IncludeCentermarks\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "IncludeCentermarks",
@@ -671,7 +661,7 @@
     {
       "chunk_id": "HoleTable::IncludeRecoveredPunchCenters",
       "chunk_type": "member",
-      "text_for_embedding": "Property IncludeRecoveredPunchCenters on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include recovered punch center marks.",
+      "text_for_embedding": "PROPERTY: HoleTable.IncludeRecoveredPunchCenters: bool [get/set]\nDescription: Property IncludeRecoveredPunchCenters on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include recovered punch center marks.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.IncludeRecoveredPunchCenters\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "IncludeRecoveredPunchCenters",
@@ -694,7 +684,7 @@
     {
       "chunk_id": "HoleTable::IncludeDrilledHoleFeatures",
       "chunk_type": "member",
-      "text_for_embedding": "Property IncludeDrilledHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include drilled hole features.",
+      "text_for_embedding": "PROPERTY: HoleTable.IncludeDrilledHoleFeatures: bool [get/set]\nDescription: Property IncludeDrilledHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include drilled hole features.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.IncludeDrilledHoleFeatures\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "IncludeDrilledHoleFeatures",
@@ -717,7 +707,7 @@
     {
       "chunk_id": "HoleTable::IncludeCounterBoreHoleFeatures",
       "chunk_type": "member",
-      "text_for_embedding": "Property IncludeCounterBoreHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include counterbored hole features.",
+      "text_for_embedding": "PROPERTY: HoleTable.IncludeCounterBoreHoleFeatures: bool [get/set]\nDescription: Property IncludeCounterBoreHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include counterbored hole features.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.IncludeCounterBoreHoleFeatures\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "IncludeCounterBoreHoleFeatures",
@@ -740,7 +730,7 @@
     {
       "chunk_id": "HoleTable::IncludeCounterSinkHoleFeatures",
       "chunk_type": "member",
-      "text_for_embedding": "Property IncludeCounterSinkHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include countersunk hole features.",
+      "text_for_embedding": "PROPERTY: HoleTable.IncludeCounterSinkHoleFeatures: bool [get/set]\nDescription: Property IncludeCounterSinkHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include countersunk hole features.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.IncludeCounterSinkHoleFeatures\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "IncludeCounterSinkHoleFeatures",
@@ -763,7 +753,7 @@
     {
       "chunk_id": "HoleTable::IncludeThreadedHoleFeatures",
       "chunk_type": "member",
-      "text_for_embedding": "Property IncludeThreadedHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include threaded hole features.",
+      "text_for_embedding": "PROPERTY: HoleTable.IncludeThreadedHoleFeatures: bool [get/set]\nDescription: Property IncludeThreadedHoleFeatures on HoleTable. Returns bool. Read-write.  Gets/Sets whether to include threaded hole features.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.IncludeThreadedHoleFeatures\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "IncludeThreadedHoleFeatures",
@@ -786,7 +776,7 @@
     {
       "chunk_id": "HoleTable::MatchCustomHoles",
       "chunk_type": "member",
-      "text_for_embedding": "Method MatchCustomHoles on HoleTable. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection HoleTags. Method that specifies two or more custom holes (designated with center marks) to be the same.",
+      "text_for_embedding": "METHOD: HoleTable.MatchCustomHoles(ObjectCollection HoleTags): void\nDescription: Method MatchCustomHoles on HoleTable. Returns void. Parameters: ObjectCollection HoleTags. Method that specifies two or more custom holes (designated with center marks) to be the same.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.MatchCustomHoles\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "MatchCustomHoles",
@@ -794,7 +784,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "HoleTable.MatchCustomHoles([MarshalAs(UnmanagedType.Interface), ObjectCollection HoleTags): void",
+        "signature": "HoleTable.MatchCustomHoles(ObjectCollection HoleTags): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.MatchCustomHoles",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.MatchCustomHoles",
         "access_chain_part": "",
@@ -803,13 +793,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "HoleTable::Export",
       "chunk_type": "member",
-      "text_for_embedding": "Method Export on HoleTable. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, FileFormatEnum FileFormat, [MarshalAs(UnmanagedType.Struct), In, object Options. Method that saves the custom table to an external file.",
+      "text_for_embedding": "METHOD: HoleTable.Export(string FileName, FileFormatEnum FileFormat, object Options): void\nDescription: Method Export on HoleTable. Returns void. Parameters: string FileName, FileFormatEnum FileFormat, object Options. Method that saves the custom table to an external file.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Export\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "Export",
@@ -817,7 +807,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "HoleTable.Export([MarshalAs(UnmanagedType.BStr), string FileName, FileFormatEnum FileFormat, [MarshalAs(UnmanagedType.Struct), In, object Options): void",
+        "signature": "HoleTable.Export(string FileName, FileFormatEnum FileFormat, object Options): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Export",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.Export",
         "access_chain_part": "",
@@ -826,13 +816,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "HoleTable::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on HoleTable. Returns Box2d. Read-only.  Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: HoleTable.RangeBox: Box2d [get]\nDescription: Property RangeBox on HoleTable. Returns Box2d. Read-only.  Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.RangeBox\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "RangeBox",
@@ -855,7 +845,7 @@
     {
       "chunk_id": "HoleTable::ShowTitle",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowTitle on HoleTable. Returns bool. Read-write.  Gets and sets whether to show the title of the hole table.",
+      "text_for_embedding": "PROPERTY: HoleTable.ShowTitle: bool [get/set]\nDescription: Property ShowTitle on HoleTable. Returns bool. Read-write.  Gets and sets whether to show the title of the hole table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables > [index]->HoleTable.ShowTitle\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTable",
         "member_name": "ShowTitle",

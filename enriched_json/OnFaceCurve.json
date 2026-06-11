@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "OnFaceCurve::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface OnFaceCurve. OnFaceCurve Object. Properties: AttributeSets, Closed, Constraints3D, ConstraintStatus, Faces, FitPointCount, StartSketchPoint, EndSketchPoint, Name, Parent, RangeBox, SketchEntities. Methods: BreakLink, Edit, Delete, FitPoint, GetReferenceKey. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.",
-      "metadata": {
-        "type_name": "OnFaceCurve",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "OnFaceCurve::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on OnFaceCurve. Returns AttributeSets. Read-only.  Gets the Attribute Sets collection on this object.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on OnFaceCurve. Returns AttributeSets. Read-only.  Gets the Attribute Sets collection on this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.AttributeSets\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "AttributeSets",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "OnFaceCurve::Closed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Closed on OnFaceCurve. Returns bool. Read-write.  Read-write property that gets and sets whether the curve is closed. Set this to True may result to generate new splines in the curve to make the curve to be closed. Defining a curve to be closed will cause it to close and be periodic if possible at the closure.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.Closed: bool [get/set]\nDescription: Property Closed on OnFaceCurve. Returns bool. Read-write.  Read-write property that gets and sets whether the curve is closed. Set this to True may result to generate new splines in the curve to make the curve to be closed. Defining a curve to be closed will cause it to close and be periodic if possible at the closure.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Closed\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "Closed",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "OnFaceCurve::Constraints3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property Constraints3D on OnFaceCurve. Returns SketchConstraints3DEnumerator. Read-only.  Read-only property that returns a collection of sketch constraints that are tied directly to this entity. This collection consists of geometric and bend constraints.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.Constraints3D: SketchConstraints3DEnumerator [get]\nDescription: Property Constraints3D on OnFaceCurve. Returns SketchConstraints3DEnumerator. Read-only.  Read-only property that returns a collection of sketch constraints that are tied directly to this entity. This collection consists of geometric and bend constraints.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Constraints3D\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "Constraints3D",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "OnFaceCurve::ConstraintStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConstraintStatus on OnFaceCurve. Returns ConstraintStatusEnum. Read-only.  Read-only property that returns an enum indicating the constraint status of the sketch entity, signifying whether it is fully constrained, over constrained, or under constrained.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.ConstraintStatus: ConstraintStatusEnum [get]\nDescription: Property ConstraintStatus on OnFaceCurve. Returns ConstraintStatusEnum. Read-only.  Read-only property that returns an enum indicating the constraint status of the sketch entity, signifying whether it is fully constrained, over constrained, or under constrained.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.ConstraintStatus\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "ConstraintStatus",
@@ -121,7 +111,7 @@
     {
       "chunk_id": "OnFaceCurve::BreakLink",
       "chunk_type": "member",
-      "text_for_embedding": "Method BreakLink on OnFaceCurve. Returns void. Parameters: no parameters. Method that breaks the link between the intersection curve and the model.",
+      "text_for_embedding": "METHOD: OnFaceCurve.BreakLink(): void\nDescription: Method BreakLink on OnFaceCurve. Returns void. Parameters: no parameters. Method that breaks the link between the intersection curve and the model.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.BreakLink\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "BreakLink",
@@ -144,7 +134,7 @@
     {
       "chunk_id": "OnFaceCurve::Edit",
       "chunk_type": "member",
-      "text_for_embedding": "Method Edit on OnFaceCurve. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), NameValueMap Faces, [MarshalAs(UnmanagedType.Interface), NameValueMap FitPoints. Method that edit the on face curve object.",
+      "text_for_embedding": "METHOD: OnFaceCurve.Edit(NameValueMap Faces, NameValueMap FitPoints): void\nDescription: Method Edit on OnFaceCurve. Returns void. Parameters: NameValueMap Faces, NameValueMap FitPoints. Method that edit the on face curve object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Edit\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "Edit",
@@ -152,7 +142,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "OnFaceCurve.Edit([MarshalAs(UnmanagedType.Interface), NameValueMap Faces, [MarshalAs(UnmanagedType.Interface), NameValueMap FitPoints): void",
+        "signature": "OnFaceCurve.Edit(NameValueMap Faces, NameValueMap FitPoints): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Edit",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Edit",
@@ -161,13 +151,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "OnFaceCurve::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on OnFaceCurve. Returns void. Parameters: no parameters. Method that deletes the intersection curve.",
+      "text_for_embedding": "METHOD: OnFaceCurve.Delete(): void\nDescription: Method Delete on OnFaceCurve. Returns void. Parameters: no parameters. Method that deletes the intersection curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Delete\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "Delete",
@@ -190,7 +180,7 @@
     {
       "chunk_id": "OnFaceCurve::Faces",
       "chunk_type": "member",
-      "text_for_embedding": "Property Faces on OnFaceCurve. Returns NameValueMap. Read-only.  Read-only property that returns the NameValueMap object that contains the faces in sequence that the sketch splines on.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.Faces: NameValueMap [get]\nDescription: Property Faces on OnFaceCurve. Returns NameValueMap. Read-only.  Read-only property that returns the NameValueMap object that contains the faces in sequence that the sketch splines on.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Faces\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "Faces",
@@ -213,7 +203,7 @@
     {
       "chunk_id": "OnFaceCurve::FitPointCount",
       "chunk_type": "member",
-      "text_for_embedding": "Property FitPointCount on OnFaceCurve. Returns int. Read-only.  Read-only property that returns the number of fit points for the curve.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.FitPointCount: int [get]\nDescription: Property FitPointCount on OnFaceCurve. Returns int. Read-only.  Read-only property that returns the number of fit points for the curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.FitPointCount\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "FitPointCount",
@@ -236,7 +226,7 @@
     {
       "chunk_id": "OnFaceCurve::FitPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method FitPoint on OnFaceCurve. Returns SketchPoint3D. Parameters: int Index. Read-only property that returns the fit point at the specified index. The indices correspond to the fit points in order from the start to the end of the splines in the curve. An Index of 1 returns the first SketchPoint3D. The FitPointCount property returns the.",
+      "text_for_embedding": "METHOD: OnFaceCurve.FitPoint(int Index): SketchPoint3D\nDescription: Method FitPoint on OnFaceCurve. Returns SketchPoint3D. Parameters: int Index. Read-only property that returns the fit point at the specified index. The indices correspond to the fit points in order from the start to the end of the splines in the curve. An Index of 1 returns the first SketchPoint3D. The FitPointCount property returns the.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.FitPoint\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "FitPoint",
@@ -259,7 +249,7 @@
     {
       "chunk_id": "OnFaceCurve::StartSketchPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property StartSketchPoint on OnFaceCurve. Returns SketchPoint3D. Read-only.  Read-only property that returns the SketchPoint3D that defines the position of the start of the curve.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.StartSketchPoint: SketchPoint3D [get]\nDescription: Property StartSketchPoint on OnFaceCurve. Returns SketchPoint3D. Read-only.  Read-only property that returns the SketchPoint3D that defines the position of the start of the curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.StartSketchPoint\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "StartSketchPoint",
@@ -282,7 +272,7 @@
     {
       "chunk_id": "OnFaceCurve::EndSketchPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property EndSketchPoint on OnFaceCurve. Returns SketchPoint3D. Read-only.  Read-only property that returns the SketchPoint3D that defines the position of the end of the curve.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.EndSketchPoint: SketchPoint3D [get]\nDescription: Property EndSketchPoint on OnFaceCurve. Returns SketchPoint3D. Read-only.  Read-only property that returns the SketchPoint3D that defines the position of the end of the curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.EndSketchPoint\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "EndSketchPoint",
@@ -305,7 +295,7 @@
     {
       "chunk_id": "OnFaceCurve::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on OnFaceCurve. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object.",
+      "text_for_embedding": "METHOD: OnFaceCurve.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on OnFaceCurve. Returns void. Parameters: byte ReferenceKey, int KeyContext. Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.GetReferenceKey\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "GetReferenceKey",
@@ -313,7 +303,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "OnFaceCurve.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "OnFaceCurve.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.GetReferenceKey",
@@ -322,13 +312,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "OnFaceCurve::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on OnFaceCurve. Returns string. Read-write.  Read-write properrty that gets and sets name of the OnFaceCurve. When setting this property, the name must be unique with respect to all other OnFaceCurve objects in the document. If the name is not unique an error will occur.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.Name: string [get/set]\nDescription: Property Name on OnFaceCurve. Returns string. Read-write.  Read-write properrty that gets and sets name of the OnFaceCurve. When setting this property, the name must be unique with respect to all other OnFaceCurve objects in the document. If the name is not unique an error will occur.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Name\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "Name",
@@ -351,7 +341,7 @@
     {
       "chunk_id": "OnFaceCurve::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on OnFaceCurve. Returns Sketch3D. Read-only.  Gets the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.Parent: Sketch3D [get]\nDescription: Property Parent on OnFaceCurve. Returns Sketch3D. Read-only.  Gets the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "Parent",
@@ -374,7 +364,7 @@
     {
       "chunk_id": "OnFaceCurve::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on OnFaceCurve. Returns Box. Read-only.  Read-only property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.RangeBox: Box [get]\nDescription: Property RangeBox on OnFaceCurve. Returns Box. Read-only.  Read-only property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.RangeBox\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "RangeBox",
@@ -397,7 +387,7 @@
     {
       "chunk_id": "OnFaceCurve::SketchEntities",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEntities on OnFaceCurve. Returns SketchEntities3DEnumerator. Read-only.  Read-only property that returns a collection of sketch entities that belong to the on face curve.",
+      "text_for_embedding": "PROPERTY: OnFaceCurve.SketchEntities: SketchEntities3DEnumerator [get]\nDescription: Property SketchEntities on OnFaceCurve. Returns SketchEntities3DEnumerator. Read-only.  Read-only property that returns a collection of sketch entities that belong to the on face curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > OnFaceCurves->OnFaceCurves > [index]->OnFaceCurve.SketchEntities\nDocument Types: part",
       "metadata": {
         "type_name": "OnFaceCurve",
         "member_name": "SketchEntities",

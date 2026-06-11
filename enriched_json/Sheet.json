@@ -13,19 +13,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Sheet::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Sheet. The Sheet object represents a sheet in a drawing document. See here for an overview on drawing views. Properties: Name, InternalName, Revision, DrawingViews, DataIO, Size, Orientation, Height, Width, Status, Sketches, PartsLists, Balloons, ExcludeFromCount, ExcludeFromPrinting, TitleBlock, Border, CustomTables, RevisionTables, HoleTables, DrawingNotes, SketchedSymbols, AutoCADBlocks, ClientViews, ClientGraphicsCollection, GraphicsDataSetsCollection, IsModelSpaceSheet, FeatureControlFrames, SurfaceTextureSymbols, AttributeSets, DrawingDimensions, Centermarks, Centerlines, TextPropertySource, WeldingSymbols, RevisionClouds, EdgeSymbols, _DisplayName. Methods: Activate, AddTitleBlock, AddBorder, AddDefaultBorder, CopyTo, Delete, GetReferenceKey, CreateGeometryIntent, FindUsingPoint, Update, ChangeLayer, _SelectByONK. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.",
-      "metadata": {
-        "type_name": "Sheet",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Sheet::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on Sheet. Returns string. Read-write.  Gets or sets the user-friendly name of the Sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.Name: string [get/set]\nDescription: Property Name on Sheet. Returns string. Read-write.  Gets or sets the user-friendly name of the Sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Name\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Name",
@@ -48,7 +38,7 @@
     {
       "chunk_id": "Sheet::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on Sheet. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: Sheet.InternalName: string [get]\nDescription: Property InternalName on Sheet. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.InternalName\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "InternalName",
@@ -71,7 +61,7 @@
     {
       "chunk_id": "Sheet::Revision",
       "chunk_type": "member",
-      "text_for_embedding": "Property Revision on Sheet. Returns string. Read-write.  Gets or sets the revision number of the sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.Revision: string [get/set]\nDescription: Property Revision on Sheet. Returns string. Read-write.  Gets or sets the revision number of the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Revision\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Revision",
@@ -94,7 +84,7 @@
     {
       "chunk_id": "Sheet::DrawingViews",
       "chunk_type": "member",
-      "text_for_embedding": "Property DrawingViews on Sheet. Returns DrawingViews. Read-only.  Property that returns the collection object. This provides access to the existing drawing views on the sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.DrawingViews: DrawingViews [get]\nDescription: Property DrawingViews on Sheet. Returns DrawingViews. Read-only.  Property that returns the collection object. This provides access to the existing drawing views on the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.DrawingViews\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "DrawingViews",
@@ -117,7 +107,7 @@
     {
       "chunk_id": "Sheet::DataIO",
       "chunk_type": "member",
-      "text_for_embedding": "Property DataIO on Sheet. Returns DataIO. Read-only.  Property that returns a DataIO object. The DataIO object can be used to write out the sheet data in various formats. The Sheet currently only supports",
+      "text_for_embedding": "PROPERTY: Sheet.DataIO: DataIO [get]\nDescription: Property DataIO on Sheet. Returns DataIO. Read-only.  Property that returns a DataIO object. The DataIO object can be used to write out the sheet data in various formats. The Sheet currently only supports\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.DataIO\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "DataIO",
@@ -140,7 +130,7 @@
     {
       "chunk_id": "Sheet::Size",
       "chunk_type": "member",
-      "text_for_embedding": "Property Size on Sheet. Returns DrawingSheetSizeEnum. Read-write.  Gets or sets the size of the Sheet as value in an enumeration of standard sheet sizes.",
+      "text_for_embedding": "PROPERTY: Sheet.Size: DrawingSheetSizeEnum [get/set]\nDescription: Property Size on Sheet. Returns DrawingSheetSizeEnum. Read-write.  Gets or sets the size of the Sheet as value in an enumeration of standard sheet sizes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Size\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Size",
@@ -163,7 +153,7 @@
     {
       "chunk_id": "Sheet::Orientation",
       "chunk_type": "member",
-      "text_for_embedding": "Property Orientation on Sheet. Returns PageOrientationTypeEnum. Read-write.  Gets or sets the orientation of the sheet as it is viewed or printed.",
+      "text_for_embedding": "PROPERTY: Sheet.Orientation: PageOrientationTypeEnum [get/set]\nDescription: Property Orientation on Sheet. Returns PageOrientationTypeEnum. Read-write.  Gets or sets the orientation of the sheet as it is viewed or printed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Orientation\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Orientation",
@@ -186,7 +176,7 @@
     {
       "chunk_id": "Sheet::Height",
       "chunk_type": "member",
-      "text_for_embedding": "Property Height on Sheet. Returns double. Read-write.  Gets or sets the height of the sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.Height: double [get/set]\nDescription: Property Height on Sheet. Returns double. Read-write.  Gets or sets the height of the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Height\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Height",
@@ -209,7 +199,7 @@
     {
       "chunk_id": "Sheet::Width",
       "chunk_type": "member",
-      "text_for_embedding": "Property Width on Sheet. Returns double. Read-write.  Gets or sets the width of the sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.Width: double [get/set]\nDescription: Property Width on Sheet. Returns double. Read-write.  Gets or sets the width of the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Width\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Width",
@@ -232,7 +222,7 @@
     {
       "chunk_id": "Sheet::Status",
       "chunk_type": "member",
-      "text_for_embedding": "Property Status on Sheet. Returns DrawingSheetStatusBits. Read-only.  Property that returns the current status of the sheet and its contents. If the value is equal to kUpToDateDrawingSheet then the drawing sheet is up to date. Any other value means some portion of the sheet is out of date. The returned value can contain status information about several things about the sheet. You can use bitwise operators to determine the status for a particular item. For example the following can be used to see if the precise display for views on sheet are up to date. If (oSheet.Status And kProcessingPreciseDisplayDrawingSheet) = kProcessingPreciseDisplayDrawingSheet Then MsgBox \"Processing precise display.\" End If This is useful when an operation requires the sheet to be up to date. For example, when plotting the sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.Status: DrawingSheetStatusBits [get]\nDescription: Property Status on Sheet. Returns DrawingSheetStatusBits. Read-only.  Property that returns the current status of the sheet and its contents. If the value is equal to kUpToDateDrawingSheet then the drawing sheet is up to date. Any other value means some portion of the sheet is out of date. The returned value can contain status information about several things about the sheet. You can use bitwise operators to determine the status for a particular item. For example the following can be used to see if the precise display for views on sheet are up to date. If (oSheet.Status And kProcessingPreciseDisplayDrawingSheet) = kProcessingPreciseDisplayDrawingSheet Then MsgBox \"Processing precise display.\" End If This is useful when an operation requires the sheet to be up to date. For example, when plotting the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Status\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Status",
@@ -255,7 +245,7 @@
     {
       "chunk_id": "Sheet::Sketches",
       "chunk_type": "member",
-      "text_for_embedding": "Property Sketches on Sheet. Returns DrawingSketches. Read-only.  Property that returns the DrawingSketches collection object for the sheet. This object provides access to all of the sketches that have been created on the sheet and provides functionality to create new sketches.",
+      "text_for_embedding": "PROPERTY: Sheet.Sketches: DrawingSketches [get]\nDescription: Property Sketches on Sheet. Returns DrawingSketches. Read-only.  Property that returns the DrawingSketches collection object for the sheet. This object provides access to all of the sketches that have been created on the sheet and provides functionality to create new sketches.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Sketches\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Sketches",
@@ -278,7 +268,7 @@
     {
       "chunk_id": "Sheet::PartsLists",
       "chunk_type": "member",
-      "text_for_embedding": "Property PartsLists on Sheet. Returns PartsLists. Read-only.  Property that returns the PartsLists collection object associated with this sheet. This provides access to the existing parts lists on the sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.PartsLists: PartsLists [get]\nDescription: Property PartsLists on Sheet. Returns PartsLists. Read-only.  Property that returns the PartsLists collection object associated with this sheet. This provides access to the existing parts lists on the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.PartsLists\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "PartsLists",
@@ -301,7 +291,7 @@
     {
       "chunk_id": "Sheet::Balloons",
       "chunk_type": "member",
-      "text_for_embedding": "Property Balloons on Sheet. Returns Balloons. Read-only.  Property that returns the collection of on this sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.Balloons: Balloons [get]\nDescription: Property Balloons on Sheet. Returns Balloons. Read-only.  Property that returns the collection of on this sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Balloons\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Balloons",
@@ -324,7 +314,7 @@
     {
       "chunk_id": "Sheet::Activate",
       "chunk_type": "member",
-      "text_for_embedding": "Method Activate on Sheet. Returns void. Parameters: no parameters. Method that causes this sheet to become the active sheet.",
+      "text_for_embedding": "METHOD: Sheet.Activate(): void\nDescription: Method Activate on Sheet. Returns void. Parameters: no parameters. Method that causes this sheet to become the active sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Activate\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Activate",
@@ -347,7 +337,7 @@
     {
       "chunk_id": "Sheet::ExcludeFromCount",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExcludeFromCount on Sheet. Returns bool. Read-write.  Gets or sets whether to exclude the sheet in the count of sheets in the drawing.",
+      "text_for_embedding": "PROPERTY: Sheet.ExcludeFromCount: bool [get/set]\nDescription: Property ExcludeFromCount on Sheet. Returns bool. Read-write.  Gets or sets whether to exclude the sheet in the count of sheets in the drawing.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.ExcludeFromCount\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "ExcludeFromCount",
@@ -370,7 +360,7 @@
     {
       "chunk_id": "Sheet::ExcludeFromPrinting",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExcludeFromPrinting on Sheet. Returns bool. Read-write.  Gets or sets whether to exclude the sheet when printing the drawing.",
+      "text_for_embedding": "PROPERTY: Sheet.ExcludeFromPrinting: bool [get/set]\nDescription: Property ExcludeFromPrinting on Sheet. Returns bool. Read-write.  Gets or sets whether to exclude the sheet when printing the drawing.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.ExcludeFromPrinting\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "ExcludeFromPrinting",
@@ -393,7 +383,7 @@
     {
       "chunk_id": "Sheet::TitleBlock",
       "chunk_type": "member",
-      "text_for_embedding": "Property TitleBlock on Sheet. Returns TitleBlock. Read-only.  Property that returns the TitleBlock object associated with the sheet. This property will return Nothing in the case where the sheet doesn't have a title block.",
+      "text_for_embedding": "PROPERTY: Sheet.TitleBlock: TitleBlock [get]\nDescription: Property TitleBlock on Sheet. Returns TitleBlock. Read-only.  Property that returns the TitleBlock object associated with the sheet. This property will return Nothing in the case where the sheet doesn't have a title block.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.TitleBlock\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "TitleBlock",
@@ -416,7 +406,7 @@
     {
       "chunk_id": "Sheet::AddTitleBlock",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddTitleBlock on Sheet. Returns TitleBlock. Parameters: [MarshalAs(UnmanagedType.Struct), object TitleBlockDefinition, [MarshalAs(UnmanagedType.Struct), In, object TitleBlockLocation, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings. Method that adds the specified title block definition to the sheet. Since a sheet can only have one title block at a time, calling this method will remove the existing title block.",
+      "text_for_embedding": "METHOD: Sheet.AddTitleBlock(object TitleBlockDefinition, object TitleBlockLocation, object PromptStrings): TitleBlock\nDescription: Method AddTitleBlock on Sheet. Returns TitleBlock. Parameters: object TitleBlockDefinition, object TitleBlockLocation, object PromptStrings. Method that adds the specified title block definition to the sheet. Since a sheet can only have one title block at a time, calling this method will remove the existing title block.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddTitleBlock\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "AddTitleBlock",
@@ -424,7 +414,7 @@
         "return_type": "TitleBlock",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet.AddTitleBlock([MarshalAs(UnmanagedType.Struct), object TitleBlockDefinition, [MarshalAs(UnmanagedType.Struct), In, object TitleBlockLocation, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings): TitleBlock",
+        "signature": "Sheet.AddTitleBlock(object TitleBlockDefinition, object TitleBlockLocation, object PromptStrings): TitleBlock",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddTitleBlock",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddTitleBlock",
         "access_chain_part": "",
@@ -433,13 +423,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Sheet::Border",
       "chunk_type": "member",
-      "text_for_embedding": "Property Border on Sheet. Returns Border. Read-only.  Property that returns the Border or DefaultBorder object associated with the sheet. This property will return Nothing in the case where the sheet doesn't have a border.",
+      "text_for_embedding": "PROPERTY: Sheet.Border: Border [get]\nDescription: Property Border on Sheet. Returns Border. Read-only.  Property that returns the Border or DefaultBorder object associated with the sheet. This property will return Nothing in the case where the sheet doesn't have a border.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Border\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Border",
@@ -462,7 +452,7 @@
     {
       "chunk_id": "Sheet::CustomTables",
       "chunk_type": "member",
-      "text_for_embedding": "Property CustomTables on Sheet. Returns CustomTables. Read-only.  Property that returns the CustomTables collection object for this sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.CustomTables: CustomTables [get]\nDescription: Property CustomTables on Sheet. Returns CustomTables. Read-only.  Property that returns the CustomTables collection object for this sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.CustomTables\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "CustomTables",
@@ -485,7 +475,7 @@
     {
       "chunk_id": "Sheet::RevisionTables",
       "chunk_type": "member",
-      "text_for_embedding": "Property RevisionTables on Sheet. Returns RevisionTables. Read-only.  Property that returns the RevisionTables collection object.",
+      "text_for_embedding": "PROPERTY: Sheet.RevisionTables: RevisionTables [get]\nDescription: Property RevisionTables on Sheet. Returns RevisionTables. Read-only.  Property that returns the RevisionTables collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.RevisionTables\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "RevisionTables",
@@ -508,7 +498,7 @@
     {
       "chunk_id": "Sheet::HoleTables",
       "chunk_type": "member",
-      "text_for_embedding": "Property HoleTables on Sheet. Returns HoleTables. Read-only.  Property that returns the HoleTables collection object.",
+      "text_for_embedding": "PROPERTY: Sheet.HoleTables: HoleTables [get]\nDescription: Property HoleTables on Sheet. Returns HoleTables. Read-only.  Property that returns the HoleTables collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.HoleTables\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "HoleTables",
@@ -531,7 +521,7 @@
     {
       "chunk_id": "Sheet::DrawingNotes",
       "chunk_type": "member",
-      "text_for_embedding": "Property DrawingNotes on Sheet. Returns DrawingNotes. Read-only.  Property that returns the DrawingNotes collection object consisting of all drawing notes.",
+      "text_for_embedding": "PROPERTY: Sheet.DrawingNotes: DrawingNotes [get]\nDescription: Property DrawingNotes on Sheet. Returns DrawingNotes. Read-only.  Property that returns the DrawingNotes collection object consisting of all drawing notes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.DrawingNotes\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "DrawingNotes",
@@ -554,7 +544,7 @@
     {
       "chunk_id": "Sheet::AddBorder",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddBorder on Sheet. Returns Border. Parameters: [MarshalAs(UnmanagedType.Struct), object BorderDefinition, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings. Method that adds the specified border definition to the sheet. This method will fail in the case where a border instance already exists on the sheet. In this case, use the Delete method of the Border object to remove the existing one first.",
+      "text_for_embedding": "METHOD: Sheet.AddBorder(object BorderDefinition, object PromptStrings): Border\nDescription: Method AddBorder on Sheet. Returns Border. Parameters: object BorderDefinition, object PromptStrings. Method that adds the specified border definition to the sheet. This method will fail in the case where a border instance already exists on the sheet. In this case, use the Delete method of the Border object to remove the existing one first.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddBorder\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "AddBorder",
@@ -562,7 +552,7 @@
         "return_type": "Border",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet.AddBorder([MarshalAs(UnmanagedType.Struct), object BorderDefinition, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings): Border",
+        "signature": "Sheet.AddBorder(object BorderDefinition, object PromptStrings): Border",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddBorder",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddBorder",
         "access_chain_part": "",
@@ -571,13 +561,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Sheet::AddDefaultBorder",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddDefaultBorder on Sheet. Returns DefaultBorder. Parameters: [MarshalAs(UnmanagedType.Struct), In, object HorizontalZoneCount, [MarshalAs(UnmanagedType.Struct), In, object HorizontalZoneLabelMode, [MarshalAs(UnmanagedType.Struct), In, object VerticalZoneCount, [MarshalAs(UnmanagedType.Struct), In, object VerticalZoneLabelMode, [MarshalAs(UnmanagedType.Struct), In, object LabelFromBottomRight, [MarshalAs(UnmanagedType.Struct), In, object DelimitByLines, [MarshalAs(UnmanagedType.Struct), In, object Centermarks, [MarshalAs(UnmanagedType.Struct), In, object TopMargin, [MarshalAs(UnmanagedType.Struct), In, object BottomMargin, [MarshalAs(UnmanagedType.Struct), In, object LeftMargin, [MarshalAs(UnmanagedType.Struct), In, object RightMargin, [MarshalAs(UnmanagedType.Struct), In, object TextStyle, [MarshalAs(UnmanagedType.Struct), In, object TextLayer, [MarshalAs(UnmanagedType.Struct), In, object LineLayer. Method that adds an instance of the default border to the sheet. This method is the equivalent of inserting the 'Default Border' border. A border created using the default border is created 'on the fly' by Autodesk Inventor using the supplied input. It is not based on an existing border definition.",
+      "text_for_embedding": "METHOD: Sheet.AddDefaultBorder(object HorizontalZoneCount, object HorizontalZoneLabelMode, object VerticalZoneCount, object VerticalZoneLabelMode, object LabelFromBottomRight, object DelimitByLines, object Centermarks, object TopMargin, object BottomMargin, object LeftMargin, object RightMargin, object TextStyle, object TextLayer, object LineLayer): DefaultBorder\nDescription: Method AddDefaultBorder on Sheet. Returns DefaultBorder. Parameters: object HorizontalZoneCount, object HorizontalZoneLabelMode, object VerticalZoneCount, object VerticalZoneLabelMode, object LabelFromBottomRight, object DelimitByLines, object Centermarks, object TopMargin, object BottomMargin, object LeftMargin, object RightMargin, object TextStyle, object TextLayer, object LineLayer. Method that adds an instance of the default border to the sheet. This method is the equivalent of inserting the 'Default Border' border. A border created using the default border is created 'on the fly' by Autodesk Inventor using the supplied input. It is not based on an existing border definition.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddDefaultBorder\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "AddDefaultBorder",
@@ -585,7 +575,7 @@
         "return_type": "DefaultBorder",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet.AddDefaultBorder([MarshalAs(UnmanagedType.Struct), In, object HorizontalZoneCount, [MarshalAs(UnmanagedType.Struct), In, object HorizontalZoneLabelMode, [MarshalAs(UnmanagedType.Struct), In, object VerticalZoneCount, [MarshalAs(UnmanagedType.Struct), In, object VerticalZoneLabelMode, [MarshalAs(UnmanagedType.Struct), In, object LabelFromBottomRight, [MarshalAs(UnmanagedType.Struct), In, object DelimitByLines, [MarshalAs(UnmanagedType.Struct), In, object Centermarks, [MarshalAs(UnmanagedType.Struct), In, object TopMargin, [MarshalAs(UnmanagedType.Struct), In, object BottomMargin, [MarshalAs(UnmanagedType.Struct), In, object LeftMargin, [MarshalAs(UnmanagedType.Struct), In, object RightMargin, [MarshalAs(UnmanagedType.Struct), In, object TextStyle, [MarshalAs(UnmanagedType.Struct), In, object TextLayer, [MarshalAs(UnmanagedType.Struct), In, object LineLayer): DefaultBorder",
+        "signature": "Sheet.AddDefaultBorder(object HorizontalZoneCount, object HorizontalZoneLabelMode, object VerticalZoneCount, object VerticalZoneLabelMode, object LabelFromBottomRight, object DelimitByLines, object Centermarks, object TopMargin, object BottomMargin, object LeftMargin, object RightMargin, object TextStyle, object TextLayer, object LineLayer): DefaultBorder",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddDefaultBorder",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AddDefaultBorder",
         "access_chain_part": "",
@@ -594,13 +584,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "42"
+        "param_count": "14"
       }
     },
     {
       "chunk_id": "Sheet::SketchedSymbols",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchedSymbols on Sheet. Returns SketchedSymbols. Read-only.  Property that returns the SketchedSymbols collection object. This object provides access to all sketched symbols on a sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.SketchedSymbols: SketchedSymbols [get]\nDescription: Property SketchedSymbols on Sheet. Returns SketchedSymbols. Read-only.  Property that returns the SketchedSymbols collection object. This object provides access to all sketched symbols on a sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.SketchedSymbols\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "SketchedSymbols",
@@ -623,7 +613,7 @@
     {
       "chunk_id": "Sheet::AutoCADBlocks",
       "chunk_type": "member",
-      "text_for_embedding": "Property AutoCADBlocks on Sheet. Returns AutoCADBlocks. Read-only.  Property that returns the AutoCADBlocks collection object. This object provides access to all instances of AutoCAD blocks on a sheet. This property returns Nothing for sheets on an Inventor IDW document.",
+      "text_for_embedding": "PROPERTY: Sheet.AutoCADBlocks: AutoCADBlocks [get]\nDescription: Property AutoCADBlocks on Sheet. Returns AutoCADBlocks. Read-only.  Property that returns the AutoCADBlocks collection object. This object provides access to all instances of AutoCAD blocks on a sheet. This property returns Nothing for sheets on an Inventor IDW document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AutoCADBlocks\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "AutoCADBlocks",
@@ -646,7 +636,7 @@
     {
       "chunk_id": "Sheet::ClientViews",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientViews on Sheet. Returns ClientViews. Read-only.  Property that returns the collection for the drawing sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.ClientViews: ClientViews [get]\nDescription: Property ClientViews on Sheet. Returns ClientViews. Read-only.  Property that returns the collection for the drawing sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.ClientViews\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "ClientViews",
@@ -669,7 +659,7 @@
     {
       "chunk_id": "Sheet::CopyTo",
       "chunk_type": "member",
-      "text_for_embedding": "Method CopyTo on Sheet. Returns Sheet. Parameters: [MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument.",
+      "text_for_embedding": "METHOD: Sheet.CopyTo(_DrawingDocument TargetDocument): Sheet\nDescription: Method CopyTo on Sheet. Returns Sheet. Parameters: _DrawingDocument TargetDocument.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.CopyTo\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "CopyTo",
@@ -677,7 +667,7 @@
         "return_type": "Sheet",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet.CopyTo([MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument): Sheet",
+        "signature": "Sheet.CopyTo(_DrawingDocument TargetDocument): Sheet",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.CopyTo",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.CopyTo",
         "access_chain_part": "",
@@ -686,13 +676,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Sheet::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on Sheet. Returns void. Parameters: bool RetainDependentViews. Method that deletes this sheet.",
+      "text_for_embedding": "METHOD: Sheet.Delete(bool RetainDependentViews): void\nDescription: Method Delete on Sheet. Returns void. Parameters: bool RetainDependentViews. Method that deletes this sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Delete",
@@ -715,7 +705,7 @@
     {
       "chunk_id": "Sheet::ClientGraphicsCollection",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientGraphicsCollection on Sheet. Returns ClientGraphicsCollection. Read-only.  Gets the ClientGraphicsCollection object.",
+      "text_for_embedding": "PROPERTY: Sheet.ClientGraphicsCollection: ClientGraphicsCollection [get]\nDescription: Property ClientGraphicsCollection on Sheet. Returns ClientGraphicsCollection. Read-only.  Gets the ClientGraphicsCollection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.ClientGraphicsCollection\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "ClientGraphicsCollection",
@@ -738,7 +728,7 @@
     {
       "chunk_id": "Sheet::GraphicsDataSetsCollection",
       "chunk_type": "member",
-      "text_for_embedding": "Property GraphicsDataSetsCollection on Sheet. Returns GraphicsDataSetsCollection. Read-only.  Gets the GraphicsDataSetsCollection object.",
+      "text_for_embedding": "PROPERTY: Sheet.GraphicsDataSetsCollection: GraphicsDataSetsCollection [get]\nDescription: Property GraphicsDataSetsCollection on Sheet. Returns GraphicsDataSetsCollection. Read-only.  Gets the GraphicsDataSetsCollection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.GraphicsDataSetsCollection\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "GraphicsDataSetsCollection",
@@ -761,7 +751,7 @@
     {
       "chunk_id": "Sheet::IsModelSpaceSheet",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsModelSpaceSheet on Sheet. Returns bool. Read-only.  Property that returns whether this is a model space sheet created automatically when opening (rather than importing) AutoCAD dwg files.",
+      "text_for_embedding": "PROPERTY: Sheet.IsModelSpaceSheet: bool [get]\nDescription: Property IsModelSpaceSheet on Sheet. Returns bool. Read-only.  Property that returns whether this is a model space sheet created automatically when opening (rather than importing) AutoCAD dwg files.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.IsModelSpaceSheet\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "IsModelSpaceSheet",
@@ -784,7 +774,7 @@
     {
       "chunk_id": "Sheet::FeatureControlFrames",
       "chunk_type": "member",
-      "text_for_embedding": "Property FeatureControlFrames on Sheet. Returns FeatureControlFrames. Read-only.  Property that returns the FeatureControlFrames collection object.",
+      "text_for_embedding": "PROPERTY: Sheet.FeatureControlFrames: FeatureControlFrames [get]\nDescription: Property FeatureControlFrames on Sheet. Returns FeatureControlFrames. Read-only.  Property that returns the FeatureControlFrames collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.FeatureControlFrames\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "FeatureControlFrames",
@@ -807,7 +797,7 @@
     {
       "chunk_id": "Sheet::SurfaceTextureSymbols",
       "chunk_type": "member",
-      "text_for_embedding": "Property SurfaceTextureSymbols on Sheet. Returns SurfaceTextureSymbols. Read-only.  Property that returns the SurfaceTextureSymbols collection object.",
+      "text_for_embedding": "PROPERTY: Sheet.SurfaceTextureSymbols: SurfaceTextureSymbols [get]\nDescription: Property SurfaceTextureSymbols on Sheet. Returns SurfaceTextureSymbols. Read-only.  Property that returns the SurfaceTextureSymbols collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.SurfaceTextureSymbols\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "SurfaceTextureSymbols",
@@ -830,7 +820,7 @@
     {
       "chunk_id": "Sheet::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on Sheet. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: Sheet.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on Sheet. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.AttributeSets\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "AttributeSets",
@@ -853,7 +843,7 @@
     {
       "chunk_id": "Sheet::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on Sheet. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: Sheet.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on Sheet. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.GetReferenceKey\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "GetReferenceKey",
@@ -861,7 +851,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "Sheet.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.GetReferenceKey",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.GetReferenceKey",
         "access_chain_part": "",
@@ -870,13 +860,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Sheet::DrawingDimensions",
       "chunk_type": "member",
-      "text_for_embedding": "Property DrawingDimensions on Sheet. Returns DrawingDimensions. Read-only.  Property that returns the DrawingDimensions collection object. This object provides access to all of the dimensions on the sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.DrawingDimensions: DrawingDimensions [get]\nDescription: Property DrawingDimensions on Sheet. Returns DrawingDimensions. Read-only.  Property that returns the DrawingDimensions collection object. This object provides access to all of the dimensions on the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.DrawingDimensions\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "DrawingDimensions",
@@ -899,7 +889,7 @@
     {
       "chunk_id": "Sheet::CreateGeometryIntent",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateGeometryIntent on Sheet. Returns GeometryIntent. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Geometry, [MarshalAs(UnmanagedType.Struct), In, object Intent. Method that creates a GeometryIntent object for use in various annotation and view creations.",
+      "text_for_embedding": "METHOD: Sheet.CreateGeometryIntent(object Geometry, object Intent): GeometryIntent\nDescription: Method CreateGeometryIntent on Sheet. Returns GeometryIntent. Parameters: object Geometry, object Intent. Method that creates a GeometryIntent object for use in various annotation and view creations.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.CreateGeometryIntent\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "CreateGeometryIntent",
@@ -907,7 +897,7 @@
         "return_type": "GeometryIntent",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet.CreateGeometryIntent([MarshalAs(UnmanagedType.IDispatch), object Geometry, [MarshalAs(UnmanagedType.Struct), In, object Intent): GeometryIntent",
+        "signature": "Sheet.CreateGeometryIntent(object Geometry, object Intent): GeometryIntent",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.CreateGeometryIntent",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.CreateGeometryIntent",
         "access_chain_part": "",
@@ -916,13 +906,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Sheet::Centermarks",
       "chunk_type": "member",
-      "text_for_embedding": "Property Centermarks on Sheet. Returns Centermarks. Read-only.  Property that returns the Centermarks collection object.",
+      "text_for_embedding": "PROPERTY: Sheet.Centermarks: Centermarks [get]\nDescription: Property Centermarks on Sheet. Returns Centermarks. Read-only.  Property that returns the Centermarks collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Centermarks\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Centermarks",
@@ -945,7 +935,7 @@
     {
       "chunk_id": "Sheet::Centerlines",
       "chunk_type": "member",
-      "text_for_embedding": "Property Centerlines on Sheet. Returns Centerlines. Read-only.  Property that returns the Centerlines collection object.",
+      "text_for_embedding": "PROPERTY: Sheet.Centerlines: Centerlines [get]\nDescription: Property Centerlines on Sheet. Returns Centerlines. Read-only.  Property that returns the Centerlines collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Centerlines\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Centerlines",
@@ -968,7 +958,7 @@
     {
       "chunk_id": "Sheet::FindUsingPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method FindUsingPoint on Sheet. Returns ObjectsEnumerator. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d PointOnSheet, [MarshalAs(UnmanagedType.Struct), In, object ProximityTolerance. Method that finds drawing curve segments, entities on a sheet sketch, centerlines and centermarks that the given point lies on.",
+      "text_for_embedding": "METHOD: Sheet.FindUsingPoint(Point2d PointOnSheet, object ProximityTolerance): ObjectsEnumerator\nDescription: Method FindUsingPoint on Sheet. Returns ObjectsEnumerator. Parameters: Point2d PointOnSheet, object ProximityTolerance. Method that finds drawing curve segments, entities on a sheet sketch, centerlines and centermarks that the given point lies on.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.FindUsingPoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "FindUsingPoint",
@@ -976,7 +966,7 @@
         "return_type": "ObjectsEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet.FindUsingPoint([MarshalAs(UnmanagedType.Interface), Point2d PointOnSheet, [MarshalAs(UnmanagedType.Struct), In, object ProximityTolerance): ObjectsEnumerator",
+        "signature": "Sheet.FindUsingPoint(Point2d PointOnSheet, object ProximityTolerance): ObjectsEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.FindUsingPoint",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.FindUsingPoint",
         "access_chain_part": "",
@@ -985,13 +975,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Sheet::Update",
       "chunk_type": "member",
-      "text_for_embedding": "Method Update on Sheet. Returns void. Parameters: no parameters. Method that updates the sheet.",
+      "text_for_embedding": "METHOD: Sheet.Update(): void\nDescription: Method Update on Sheet. Returns void. Parameters: no parameters. Method that updates the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.Update\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "Update",
@@ -1014,7 +1004,7 @@
     {
       "chunk_id": "Sheet::ChangeLayer",
       "chunk_type": "member",
-      "text_for_embedding": "Method ChangeLayer on Sheet. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Objects, [MarshalAs(UnmanagedType.Interface), Layer Layer. Method that changes the associated layer for all the input objects.",
+      "text_for_embedding": "METHOD: Sheet.ChangeLayer(ObjectCollection Objects, Layer Layer): void\nDescription: Method ChangeLayer on Sheet. Returns void. Parameters: ObjectCollection Objects, Layer Layer. Method that changes the associated layer for all the input objects.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.ChangeLayer\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "ChangeLayer",
@@ -1022,7 +1012,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet.ChangeLayer([MarshalAs(UnmanagedType.Interface), ObjectCollection Objects, [MarshalAs(UnmanagedType.Interface), Layer Layer): void",
+        "signature": "Sheet.ChangeLayer(ObjectCollection Objects, Layer Layer): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.ChangeLayer",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.ChangeLayer",
         "access_chain_part": "",
@@ -1031,13 +1021,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Sheet::TextPropertySource",
       "chunk_type": "member",
-      "text_for_embedding": "Property TextPropertySource on Sheet. Returns string. Read-write.  Read-write property that gets and sets the text property source model. This is the name of a drawing view.",
+      "text_for_embedding": "PROPERTY: Sheet.TextPropertySource: string [get/set]\nDescription: Property TextPropertySource on Sheet. Returns string. Read-write.  Read-write property that gets and sets the text property source model. This is the name of a drawing view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.TextPropertySource\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "TextPropertySource",
@@ -1060,7 +1050,7 @@
     {
       "chunk_id": "Sheet::WeldingSymbols",
       "chunk_type": "member",
-      "text_for_embedding": "Property WeldingSymbols on Sheet. Returns DrawingWeldingSymbols. Read-only.  Get the DrawingWeldingSymbols collection object.",
+      "text_for_embedding": "PROPERTY: Sheet.WeldingSymbols: DrawingWeldingSymbols [get]\nDescription: Property WeldingSymbols on Sheet. Returns DrawingWeldingSymbols. Read-only.  Get the DrawingWeldingSymbols collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.WeldingSymbols\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "WeldingSymbols",
@@ -1083,7 +1073,7 @@
     {
       "chunk_id": "Sheet::RevisionClouds",
       "chunk_type": "member",
-      "text_for_embedding": "Property RevisionClouds on Sheet. Returns RevisionClouds. Read-only.  Get the RevisionClouds collection object.",
+      "text_for_embedding": "PROPERTY: Sheet.RevisionClouds: RevisionClouds [get]\nDescription: Property RevisionClouds on Sheet. Returns RevisionClouds. Read-only.  Get the RevisionClouds collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.RevisionClouds\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "RevisionClouds",
@@ -1106,7 +1096,7 @@
     {
       "chunk_id": "Sheet::EdgeSymbols",
       "chunk_type": "member",
-      "text_for_embedding": "Property EdgeSymbols on Sheet. Returns EdgeSymbols. Read-only.  Read-only property that returns the collection of edge symbols on this sheet.",
+      "text_for_embedding": "PROPERTY: Sheet.EdgeSymbols: EdgeSymbols [get]\nDescription: Property EdgeSymbols on Sheet. Returns EdgeSymbols. Read-only.  Read-only property that returns the collection of edge symbols on this sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet.EdgeSymbols\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "EdgeSymbols",
@@ -1129,7 +1119,7 @@
     {
       "chunk_id": "Sheet::_SelectByONK",
       "chunk_type": "member",
-      "text_for_embedding": "Method _SelectByONK on Sheet. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string ObjectNameKey.",
+      "text_for_embedding": "METHOD: Sheet._SelectByONK(string ObjectNameKey): void\nDescription: Method _SelectByONK on Sheet. Returns void. Parameters: string ObjectNameKey.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet._SelectByONK\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "_SelectByONK",
@@ -1137,7 +1127,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheet._SelectByONK([MarshalAs(UnmanagedType.BStr), string ObjectNameKey): void",
+        "signature": "Sheet._SelectByONK(string ObjectNameKey): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet._SelectByONK",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet._SelectByONK",
         "access_chain_part": "",
@@ -1146,13 +1136,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Sheet::_DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property _DisplayName on Sheet. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: Sheet._DisplayName: string [get]\nDescription: Property _DisplayName on Sheet. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet._DisplayName\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheet",
         "member_name": "_DisplayName",

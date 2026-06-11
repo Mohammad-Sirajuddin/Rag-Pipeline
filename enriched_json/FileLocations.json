@@ -11,19 +11,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "FileLocations::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface FileLocations. Please Note =========================================================== While this object is still accessible, it is now hidden by default. Please use the Design Project APIs instead (see sample code below). Object that provides access to the current, active Project being used by Autodesk Inventor. A Project is an organization of 'file locations.' Properties: Workspace, _WorkspaceActive, _LocalsActive, _WorkgroupsActive, FileLocationsFilesDir, FileLocationsFile, _CurrentSettingsDirty, _Dirty, ContentCenterPath, TemplatesPath, DesignDataPath, PresetsPath. Methods: _Locals, _RemoveLocal, _AddLocal, Workgroups, RemoveWorkgroup, AddWorkgroup, Libraries, RemoveLibrary, AddLibrary, _GetLibraryVault, _SetLibraryVault, _ApplyCurrentSettings, _Save, _SaveAs, FindInLocations, FindLogicalInLocations, ProjectFiles, GetVaultData, SetVaultData. Access path: Application > FileLocations->FileLocations.",
-      "metadata": {
-        "type_name": "FileLocations",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "FileLocations::Workspace",
       "chunk_type": "member",
-      "text_for_embedding": "Property Workspace on FileLocations. Returns string. Read-write.  Gets/Sets the Workspace directory for the Project.",
+      "text_for_embedding": "PROPERTY: FileLocations.Workspace: string [get/set]\nDescription: Property Workspace on FileLocations. Returns string. Read-write.  Gets/Sets the Workspace directory for the Project.\nAccess Path: Application > FileLocations->FileLocations.Workspace\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "Workspace",
@@ -46,7 +36,7 @@
     {
       "chunk_id": "FileLocations::_WorkspaceActive",
       "chunk_type": "member",
-      "text_for_embedding": "Property _WorkspaceActive on FileLocations. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileLocations._WorkspaceActive: bool [get/set]\nDescription: Property _WorkspaceActive on FileLocations. Returns bool. Read-write. \nAccess Path: Application > FileLocations->FileLocations._WorkspaceActive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_WorkspaceActive",
@@ -69,7 +59,7 @@
     {
       "chunk_id": "FileLocations::_Locals",
       "chunk_type": "member",
-      "text_for_embedding": "Method _Locals on FileLocations. Returns void. Parameters: int NumLocals, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Names, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Paths.",
+      "text_for_embedding": "METHOD: FileLocations._Locals(int NumLocals, string Names, string Paths): void\nDescription: Method _Locals on FileLocations. Returns void. Parameters: int NumLocals, string Names, string Paths.\nAccess Path: Application > FileLocations->FileLocations._Locals\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_Locals",
@@ -77,7 +67,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations._Locals(int NumLocals, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Names, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Paths): void",
+        "signature": "FileLocations._Locals(int NumLocals, string Names, string Paths): void",
         "access_chain": "Application > FileLocations->FileLocations._Locals",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -86,13 +76,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "FileLocations::_RemoveLocal",
       "chunk_type": "member",
-      "text_for_embedding": "Method _RemoveLocal on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name.",
+      "text_for_embedding": "METHOD: FileLocations._RemoveLocal(string Name): void\nDescription: Method _RemoveLocal on FileLocations. Returns void. Parameters: string Name.\nAccess Path: Application > FileLocations->FileLocations._RemoveLocal\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_RemoveLocal",
@@ -100,7 +90,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations._RemoveLocal([MarshalAs(UnmanagedType.BStr), string Name): void",
+        "signature": "FileLocations._RemoveLocal(string Name): void",
         "access_chain": "Application > FileLocations->FileLocations._RemoveLocal",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -109,13 +99,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileLocations::_AddLocal",
       "chunk_type": "member",
-      "text_for_embedding": "Method _AddLocal on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Path, int Index.",
+      "text_for_embedding": "METHOD: FileLocations._AddLocal(string Name, string Path, int Index): void\nDescription: Method _AddLocal on FileLocations. Returns void. Parameters: string Name, string Path, int Index.\nAccess Path: Application > FileLocations->FileLocations._AddLocal\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_AddLocal",
@@ -123,7 +113,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations._AddLocal([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Path, int Index): void",
+        "signature": "FileLocations._AddLocal(string Name, string Path, int Index): void",
         "access_chain": "Application > FileLocations->FileLocations._AddLocal",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -132,13 +122,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "FileLocations::_LocalsActive",
       "chunk_type": "member",
-      "text_for_embedding": "Property _LocalsActive on FileLocations. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileLocations._LocalsActive: bool [get/set]\nDescription: Property _LocalsActive on FileLocations. Returns bool. Read-write. \nAccess Path: Application > FileLocations->FileLocations._LocalsActive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_LocalsActive",
@@ -161,7 +151,7 @@
     {
       "chunk_id": "FileLocations::Workgroups",
       "chunk_type": "member",
-      "text_for_embedding": "Method Workgroups on FileLocations. Returns void. Parameters: int NumWorkGroups, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Names, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Paths. Obtains the list of all workgroup paths along with their logical names.",
+      "text_for_embedding": "METHOD: FileLocations.Workgroups(int NumWorkGroups, string Names, string Paths): void\nDescription: Method Workgroups on FileLocations. Returns void. Parameters: int NumWorkGroups, string Names, string Paths. Obtains the list of all workgroup paths along with their logical names.\nAccess Path: Application > FileLocations->FileLocations.Workgroups\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "Workgroups",
@@ -169,7 +159,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.Workgroups(int NumWorkGroups, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Names, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Paths): void",
+        "signature": "FileLocations.Workgroups(int NumWorkGroups, string Names, string Paths): void",
         "access_chain": "Application > FileLocations->FileLocations.Workgroups",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -178,13 +168,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "FileLocations::RemoveWorkgroup",
       "chunk_type": "member",
-      "text_for_embedding": "Method RemoveWorkgroup on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name. Method that removes a given Workgroup path, given its name.",
+      "text_for_embedding": "METHOD: FileLocations.RemoveWorkgroup(string Name): void\nDescription: Method RemoveWorkgroup on FileLocations. Returns void. Parameters: string Name. Method that removes a given Workgroup path, given its name.\nAccess Path: Application > FileLocations->FileLocations.RemoveWorkgroup\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "RemoveWorkgroup",
@@ -192,7 +182,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.RemoveWorkgroup([MarshalAs(UnmanagedType.BStr), string Name): void",
+        "signature": "FileLocations.RemoveWorkgroup(string Name): void",
         "access_chain": "Application > FileLocations->FileLocations.RemoveWorkgroup",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -201,13 +191,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileLocations::AddWorkgroup",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddWorkgroup on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Path, int Index. Adds a given Workgroup path with its name at a specific position in the list.",
+      "text_for_embedding": "METHOD: FileLocations.AddWorkgroup(string Name, string Path, int Index): void\nDescription: Method AddWorkgroup on FileLocations. Returns void. Parameters: string Name, string Path, int Index. Adds a given Workgroup path with its name at a specific position in the list.\nAccess Path: Application > FileLocations->FileLocations.AddWorkgroup\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "AddWorkgroup",
@@ -215,7 +205,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.AddWorkgroup([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Path, int Index): void",
+        "signature": "FileLocations.AddWorkgroup(string Name, string Path, int Index): void",
         "access_chain": "Application > FileLocations->FileLocations.AddWorkgroup",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -224,13 +214,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "FileLocations::_WorkgroupsActive",
       "chunk_type": "member",
-      "text_for_embedding": "Property _WorkgroupsActive on FileLocations. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileLocations._WorkgroupsActive: bool [get/set]\nDescription: Property _WorkgroupsActive on FileLocations. Returns bool. Read-write. \nAccess Path: Application > FileLocations->FileLocations._WorkgroupsActive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_WorkgroupsActive",
@@ -253,7 +243,7 @@
     {
       "chunk_id": "FileLocations::Libraries",
       "chunk_type": "member",
-      "text_for_embedding": "Method Libraries on FileLocations. Returns void. Parameters: int NumLibraries, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Names, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Paths. Obtains the list of all Library paths along with their logical names.",
+      "text_for_embedding": "METHOD: FileLocations.Libraries(int NumLibraries, string Names, string Paths): void\nDescription: Method Libraries on FileLocations. Returns void. Parameters: int NumLibraries, string Names, string Paths. Obtains the list of all Library paths along with their logical names.\nAccess Path: Application > FileLocations->FileLocations.Libraries\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "Libraries",
@@ -261,7 +251,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.Libraries(int NumLibraries, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Names, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Paths): void",
+        "signature": "FileLocations.Libraries(int NumLibraries, string Names, string Paths): void",
         "access_chain": "Application > FileLocations->FileLocations.Libraries",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -270,13 +260,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "FileLocations::RemoveLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Method RemoveLibrary on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name. Method that removes a given Library path, given its name.",
+      "text_for_embedding": "METHOD: FileLocations.RemoveLibrary(string Name): void\nDescription: Method RemoveLibrary on FileLocations. Returns void. Parameters: string Name. Method that removes a given Library path, given its name.\nAccess Path: Application > FileLocations->FileLocations.RemoveLibrary\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "RemoveLibrary",
@@ -284,7 +274,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.RemoveLibrary([MarshalAs(UnmanagedType.BStr), string Name): void",
+        "signature": "FileLocations.RemoveLibrary(string Name): void",
         "access_chain": "Application > FileLocations->FileLocations.RemoveLibrary",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -293,13 +283,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileLocations::AddLibrary",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddLibrary on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Path. Adds a given library path with its name at a specific position in the list.",
+      "text_for_embedding": "METHOD: FileLocations.AddLibrary(string Name, string Path): void\nDescription: Method AddLibrary on FileLocations. Returns void. Parameters: string Name, string Path. Adds a given library path with its name at a specific position in the list.\nAccess Path: Application > FileLocations->FileLocations.AddLibrary\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "AddLibrary",
@@ -307,7 +297,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.AddLibrary([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Path): void",
+        "signature": "FileLocations.AddLibrary(string Name, string Path): void",
         "access_chain": "Application > FileLocations->FileLocations.AddLibrary",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -316,13 +306,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "FileLocations::_GetLibraryVault",
       "chunk_type": "member",
-      "text_for_embedding": "Method _GetLibraryVault on FileLocations. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string LibraryName.",
+      "text_for_embedding": "METHOD: FileLocations._GetLibraryVault(string LibraryName): string\nDescription: Method _GetLibraryVault on FileLocations. Returns string. Parameters: string LibraryName.\nAccess Path: Application > FileLocations->FileLocations._GetLibraryVault\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_GetLibraryVault",
@@ -330,8 +320,31 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations._GetLibraryVault([MarshalAs(UnmanagedType.BStr), string LibraryName): string",
+        "signature": "FileLocations._GetLibraryVault(string LibraryName): string",
         "access_chain": "Application > FileLocations->FileLocations._GetLibraryVault",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "FileLocations::_SetLibraryVault",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: FileLocations._SetLibraryVault(string LibraryName, string VaultPath): void\nDescription: Method _SetLibraryVault on FileLocations. Returns void. Parameters: string LibraryName, string VaultPath.\nAccess Path: Application > FileLocations->FileLocations._SetLibraryVault\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "FileLocations",
+        "member_name": "_SetLibraryVault",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "FileLocations._SetLibraryVault(string LibraryName, string VaultPath): void",
+        "access_chain": "Application > FileLocations->FileLocations._SetLibraryVault",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -343,32 +356,9 @@
       }
     },
     {
-      "chunk_id": "FileLocations::_SetLibraryVault",
-      "chunk_type": "member",
-      "text_for_embedding": "Method _SetLibraryVault on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string LibraryName, [MarshalAs(UnmanagedType.BStr), string VaultPath.",
-      "metadata": {
-        "type_name": "FileLocations",
-        "member_name": "_SetLibraryVault",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "FileLocations._SetLibraryVault([MarshalAs(UnmanagedType.BStr), string LibraryName, [MarshalAs(UnmanagedType.BStr), string VaultPath): void",
-        "access_chain": "Application > FileLocations->FileLocations._SetLibraryVault",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
       "chunk_id": "FileLocations::FileLocationsFilesDir",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileLocationsFilesDir on FileLocations. Returns string. Read-write.  Gets/Sets the directory in which to look for the Project Files that can be used in Inventor sessions.",
+      "text_for_embedding": "PROPERTY: FileLocations.FileLocationsFilesDir: string [get/set]\nDescription: Property FileLocationsFilesDir on FileLocations. Returns string. Read-write.  Gets/Sets the directory in which to look for the Project Files that can be used in Inventor sessions.\nAccess Path: Application > FileLocations->FileLocations.FileLocationsFilesDir\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "FileLocationsFilesDir",
@@ -391,7 +381,7 @@
     {
       "chunk_id": "FileLocations::FileLocationsFile",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileLocationsFile on FileLocations. Returns string. Read-write.  Gets/Sets the currently active Project File.",
+      "text_for_embedding": "PROPERTY: FileLocations.FileLocationsFile: string [get/set]\nDescription: Property FileLocationsFile on FileLocations. Returns string. Read-write.  Gets/Sets the currently active Project File.\nAccess Path: Application > FileLocations->FileLocations.FileLocationsFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "FileLocationsFile",
@@ -414,7 +404,7 @@
     {
       "chunk_id": "FileLocations::_CurrentSettingsDirty",
       "chunk_type": "member",
-      "text_for_embedding": "Property _CurrentSettingsDirty on FileLocations. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: FileLocations._CurrentSettingsDirty: bool [get]\nDescription: Property _CurrentSettingsDirty on FileLocations. Returns bool. Read-only. \nAccess Path: Application > FileLocations->FileLocations._CurrentSettingsDirty\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_CurrentSettingsDirty",
@@ -437,7 +427,7 @@
     {
       "chunk_id": "FileLocations::_ApplyCurrentSettings",
       "chunk_type": "member",
-      "text_for_embedding": "Method _ApplyCurrentSettings on FileLocations. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: FileLocations._ApplyCurrentSettings(): void\nDescription: Method _ApplyCurrentSettings on FileLocations. Returns void. Parameters: no parameters.\nAccess Path: Application > FileLocations->FileLocations._ApplyCurrentSettings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_ApplyCurrentSettings",
@@ -460,7 +450,7 @@
     {
       "chunk_id": "FileLocations::_Dirty",
       "chunk_type": "member",
-      "text_for_embedding": "Property _Dirty on FileLocations. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: FileLocations._Dirty: bool [get]\nDescription: Property _Dirty on FileLocations. Returns bool. Read-only. \nAccess Path: Application > FileLocations->FileLocations._Dirty\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_Dirty",
@@ -483,7 +473,7 @@
     {
       "chunk_id": "FileLocations::_Save",
       "chunk_type": "member",
-      "text_for_embedding": "Method _Save on FileLocations. Returns void. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: FileLocations._Save(): void\nDescription: Method _Save on FileLocations. Returns void. Parameters: no parameters.\nAccess Path: Application > FileLocations->FileLocations._Save\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_Save",
@@ -506,7 +496,7 @@
     {
       "chunk_id": "FileLocations::_SaveAs",
       "chunk_type": "member",
-      "text_for_embedding": "Method _SaveAs on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string LocationsFile.",
+      "text_for_embedding": "METHOD: FileLocations._SaveAs(string LocationsFile): void\nDescription: Method _SaveAs on FileLocations. Returns void. Parameters: string LocationsFile.\nAccess Path: Application > FileLocations->FileLocations._SaveAs\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "_SaveAs",
@@ -514,7 +504,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations._SaveAs([MarshalAs(UnmanagedType.BStr), string LocationsFile): void",
+        "signature": "FileLocations._SaveAs(string LocationsFile): void",
         "access_chain": "Application > FileLocations->FileLocations._SaveAs",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -523,13 +513,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileLocations::FindInLocations",
       "chunk_type": "member",
-      "text_for_embedding": "Method FindInLocations on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, string RepositoryName, LocationTypeEnum Type. Finds the file location in which a given fully qualified filename will be found using the current resolution rules.",
+      "text_for_embedding": "METHOD: FileLocations.FindInLocations(string FullFileName, string RepositoryName, LocationTypeEnum Type): void\nDescription: Method FindInLocations on FileLocations. Returns void. Parameters: string FullFileName, string RepositoryName, LocationTypeEnum Type. Finds the file location in which a given fully qualified filename will be found using the current resolution rules.\nAccess Path: Application > FileLocations->FileLocations.FindInLocations\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "FindInLocations",
@@ -537,8 +527,31 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.FindInLocations([MarshalAs(UnmanagedType.BStr), string FullFileName, string RepositoryName, LocationTypeEnum Type): void",
+        "signature": "FileLocations.FindInLocations(string FullFileName, string RepositoryName, LocationTypeEnum Type): void",
         "access_chain": "Application > FileLocations->FileLocations.FindInLocations",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "FileLocations::FindLogicalInLocations",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: FileLocations.FindLogicalInLocations(string RelativeFileName, string LibraryName, string RepositoryName, LocationTypeEnum Type): void\nDescription: Method FindLogicalInLocations on FileLocations. Returns void. Parameters: string RelativeFileName, string LibraryName, string RepositoryName, LocationTypeEnum Type. Finds the file location in which a given logical filename will be found using the current resolution rules.\nAccess Path: Application > FileLocations->FileLocations.FindLogicalInLocations\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "FileLocations",
+        "member_name": "FindLogicalInLocations",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "FileLocations.FindLogicalInLocations(string RelativeFileName, string LibraryName, string RepositoryName, LocationTypeEnum Type): void",
+        "access_chain": "Application > FileLocations->FileLocations.FindLogicalInLocations",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -550,32 +563,9 @@
       }
     },
     {
-      "chunk_id": "FileLocations::FindLogicalInLocations",
-      "chunk_type": "member",
-      "text_for_embedding": "Method FindLogicalInLocations on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string RelativeFileName, [MarshalAs(UnmanagedType.BStr), string LibraryName, string RepositoryName, LocationTypeEnum Type. Finds the file location in which a given logical filename will be found using the current resolution rules.",
-      "metadata": {
-        "type_name": "FileLocations",
-        "member_name": "FindLogicalInLocations",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "FileLocations.FindLogicalInLocations([MarshalAs(UnmanagedType.BStr), string RelativeFileName, [MarshalAs(UnmanagedType.BStr), string LibraryName, string RepositoryName, LocationTypeEnum Type): void",
-        "access_chain": "Application > FileLocations->FileLocations.FindLogicalInLocations",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "6"
-      }
-    },
-    {
       "chunk_id": "FileLocations::ProjectFiles",
       "chunk_type": "member",
-      "text_for_embedding": "Method ProjectFiles on FileLocations. Returns void. Parameters: int NumProjectFiles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string ProjectFileNamePaths. Method that obtains the list of all the project files available to Autodesk Inventor.",
+      "text_for_embedding": "METHOD: FileLocations.ProjectFiles(int NumProjectFiles, string ProjectFileNamePaths): void\nDescription: Method ProjectFiles on FileLocations. Returns void. Parameters: int NumProjectFiles, string ProjectFileNamePaths. Method that obtains the list of all the project files available to Autodesk Inventor.\nAccess Path: Application > FileLocations->FileLocations.ProjectFiles\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "ProjectFiles",
@@ -583,7 +573,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.ProjectFiles(int NumProjectFiles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string ProjectFileNamePaths): void",
+        "signature": "FileLocations.ProjectFiles(int NumProjectFiles, string ProjectFileNamePaths): void",
         "access_chain": "Application > FileLocations->FileLocations.ProjectFiles",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -592,13 +582,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "FileLocations::GetVaultData",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetVaultData on FileLocations. Returns void. Parameters: string VaultServer, string VaultName, string VaultProject, string StreamlineWatchFolder.",
+      "text_for_embedding": "METHOD: FileLocations.GetVaultData(string VaultServer, string VaultName, string VaultProject, string StreamlineWatchFolder): void\nDescription: Method GetVaultData on FileLocations. Returns void. Parameters: string VaultServer, string VaultName, string VaultProject, string StreamlineWatchFolder.\nAccess Path: Application > FileLocations->FileLocations.GetVaultData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "GetVaultData",
@@ -621,7 +611,7 @@
     {
       "chunk_id": "FileLocations::SetVaultData",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetVaultData on FileLocations. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string VaultServer, [MarshalAs(UnmanagedType.BStr), string VaultName, [MarshalAs(UnmanagedType.BStr), string VaultProject, [MarshalAs(UnmanagedType.BStr), string StreamlineWatchFolder.",
+      "text_for_embedding": "METHOD: FileLocations.SetVaultData(string VaultServer, string VaultName, string VaultProject, string StreamlineWatchFolder): void\nDescription: Method SetVaultData on FileLocations. Returns void. Parameters: string VaultServer, string VaultName, string VaultProject, string StreamlineWatchFolder.\nAccess Path: Application > FileLocations->FileLocations.SetVaultData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "SetVaultData",
@@ -629,7 +619,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileLocations.SetVaultData([MarshalAs(UnmanagedType.BStr), string VaultServer, [MarshalAs(UnmanagedType.BStr), string VaultName, [MarshalAs(UnmanagedType.BStr), string VaultProject, [MarshalAs(UnmanagedType.BStr), string StreamlineWatchFolder): void",
+        "signature": "FileLocations.SetVaultData(string VaultServer, string VaultName, string VaultProject, string StreamlineWatchFolder): void",
         "access_chain": "Application > FileLocations->FileLocations.SetVaultData",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -638,13 +628,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "FileLocations::ContentCenterPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContentCenterPath on FileLocations. Returns string. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileLocations.ContentCenterPath: string [get/set]\nDescription: Property ContentCenterPath on FileLocations. Returns string. Read-write. \nAccess Path: Application > FileLocations->FileLocations.ContentCenterPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "ContentCenterPath",
@@ -667,7 +657,7 @@
     {
       "chunk_id": "FileLocations::TemplatesPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property TemplatesPath on FileLocations. Returns string. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileLocations.TemplatesPath: string [get/set]\nDescription: Property TemplatesPath on FileLocations. Returns string. Read-write. \nAccess Path: Application > FileLocations->FileLocations.TemplatesPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "TemplatesPath",
@@ -690,7 +680,7 @@
     {
       "chunk_id": "FileLocations::DesignDataPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property DesignDataPath on FileLocations. Returns string. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileLocations.DesignDataPath: string [get/set]\nDescription: Property DesignDataPath on FileLocations. Returns string. Read-write. \nAccess Path: Application > FileLocations->FileLocations.DesignDataPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "DesignDataPath",
@@ -713,7 +703,7 @@
     {
       "chunk_id": "FileLocations::PresetsPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property PresetsPath on FileLocations. Returns string. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileLocations.PresetsPath: string [get/set]\nDescription: Property PresetsPath on FileLocations. Returns string. Read-write. \nAccess Path: Application > FileLocations->FileLocations.PresetsPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileLocations",
         "member_name": "PresetsPath",

@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Sheets::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Sheets. The Sheets collection object provides access to all the existing objects in a drawing document and provides methods to create additional sheets. See here for an overview on drawing views. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, _Add, Add, AddUsingSheetFormat. Collection of Sheet (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.",
-      "metadata": {
-        "type_name": "Sheets",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Sheets::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on Sheets. Returns Sheet by index.",
+      "text_for_embedding": "PROPERTY: Sheets.Item: Sheet [get]\nDescription: Item indexer on Sheets. Returns Sheet by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheets",
         "member_name": "Item",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "Sheets::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on Sheets. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: Sheets.Count: int [get]\nDescription: Property Count on Sheets. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheets",
         "member_name": "Count",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "Sheets::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on Sheets. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: Sheets.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on Sheets. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheets",
         "member_name": "GetEnumerator",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "Sheets::_Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method _Add on Sheets. Returns Sheet. Parameters: [MarshalAs(UnmanagedType.Interface), Sheet SheetToCopy.",
+      "text_for_embedding": "METHOD: Sheets._Add(Sheet SheetToCopy): Sheet\nDescription: Method _Add on Sheets. Returns Sheet. Parameters: Sheet SheetToCopy.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets._Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheets",
         "member_name": "_Add",
@@ -104,7 +94,7 @@
         "return_type": "Sheet",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheets._Add([MarshalAs(UnmanagedType.Interface), Sheet SheetToCopy): Sheet",
+        "signature": "Sheets._Add(Sheet SheetToCopy): Sheet",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets._Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets._Add",
         "access_chain_part": "",
@@ -113,13 +103,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Sheets::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on Sheets. Returns Sheet. Parameters: DrawingSheetSizeEnum Size, PageOrientationTypeEnum Orientation, [MarshalAs(UnmanagedType.BStr), string SheetName, [MarshalAs(UnmanagedType.Struct), In, object Width, [MarshalAs(UnmanagedType.Struct), In, object Height. Method that creates a new Sheet.",
+      "text_for_embedding": "METHOD: Sheets.Add(DrawingSheetSizeEnum Size, PageOrientationTypeEnum Orientation, string SheetName, object Width, object Height): Sheet\nDescription: Method Add on Sheets. Returns Sheet. Parameters: DrawingSheetSizeEnum Size, PageOrientationTypeEnum Orientation, string SheetName, object Width, object Height. Method that creates a new Sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheets",
         "member_name": "Add",
@@ -127,7 +117,7 @@
         "return_type": "Sheet",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheets.Add(DrawingSheetSizeEnum Size, PageOrientationTypeEnum Orientation, [MarshalAs(UnmanagedType.BStr), string SheetName, [MarshalAs(UnmanagedType.Struct), In, object Width, [MarshalAs(UnmanagedType.Struct), In, object Height): Sheet",
+        "signature": "Sheets.Add(DrawingSheetSizeEnum Size, PageOrientationTypeEnum Orientation, string SheetName, object Width, object Height): Sheet",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.Add",
         "access_chain_part": "",
@@ -136,13 +126,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "Sheets::AddUsingSheetFormat",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddUsingSheetFormat on Sheets. Returns Sheet. Parameters: [MarshalAs(UnmanagedType.Interface), SheetFormat SheetFormat, [MarshalAs(UnmanagedType.Struct), In, object Model, [MarshalAs(UnmanagedType.BStr), string SheetName, [MarshalAs(UnmanagedType.Struct), In, object AdditionalOptions, [MarshalAs(UnmanagedType.Struct), In, object TitleBlockPromptStrings, [MarshalAs(UnmanagedType.Struct), In, object BorderPromptStrings. Method that creates a new Sheet based on the input format. The newly created Sheet is returned.",
+      "text_for_embedding": "METHOD: Sheets.AddUsingSheetFormat(SheetFormat SheetFormat, object Model, string SheetName, object AdditionalOptions, object TitleBlockPromptStrings, object BorderPromptStrings): Sheet\nDescription: Method AddUsingSheetFormat on Sheets. Returns Sheet. Parameters: SheetFormat SheetFormat, object Model, string SheetName, object AdditionalOptions, object TitleBlockPromptStrings, object BorderPromptStrings. Method that creates a new Sheet based on the input format. The newly created Sheet is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.AddUsingSheetFormat\nDocument Types: drawing",
       "metadata": {
         "type_name": "Sheets",
         "member_name": "AddUsingSheetFormat",
@@ -150,7 +140,7 @@
         "return_type": "Sheet",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sheets.AddUsingSheetFormat([MarshalAs(UnmanagedType.Interface), SheetFormat SheetFormat, [MarshalAs(UnmanagedType.Struct), In, object Model, [MarshalAs(UnmanagedType.BStr), string SheetName, [MarshalAs(UnmanagedType.Struct), In, object AdditionalOptions, [MarshalAs(UnmanagedType.Struct), In, object TitleBlockPromptStrings, [MarshalAs(UnmanagedType.Struct), In, object BorderPromptStrings): Sheet",
+        "signature": "Sheets.AddUsingSheetFormat(SheetFormat SheetFormat, object Model, string SheetName, object AdditionalOptions, object TitleBlockPromptStrings, object BorderPromptStrings): Sheet",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.AddUsingSheetFormat",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Sheets->Sheets.AddUsingSheetFormat",
         "access_chain_part": "",
@@ -159,7 +149,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "16"
+        "param_count": "6"
       }
     }
   ]

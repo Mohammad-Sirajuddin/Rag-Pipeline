@@ -13,19 +13,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "DataIO::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface DataIO. Generic object that handles input and output of formatted data. IDataObject-style functionality that's IDispatch-compatible and simplified. Methods: WriteDataToFile, WriteDataToStream, ReadDataFromFile, ReadDataFromStream, GetOutputFormats, GetInputFormats. Access path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.",
-      "metadata": {
-        "type_name": "DataIO",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "DataIO::WriteDataToFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method WriteDataToFile on DataIO. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Format, [MarshalAs(UnmanagedType.BStr), string FileName. Writes out the contents of the supporting object in the specified format onto a file.",
+      "text_for_embedding": "METHOD: DataIO.WriteDataToFile(string Format, string FileName): void\nDescription: Method WriteDataToFile on DataIO. Returns void. Parameters: string Format, string FileName. Writes out the contents of the supporting object in the specified format onto a file.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.WriteDataToFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DataIO",
         "member_name": "WriteDataToFile",
@@ -33,7 +23,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DataIO.WriteDataToFile([MarshalAs(UnmanagedType.BStr), string Format, [MarshalAs(UnmanagedType.BStr), string FileName): void",
+        "signature": "DataIO.WriteDataToFile(string Format, string FileName): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.WriteDataToFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -42,13 +32,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "DataIO::WriteDataToStream",
       "chunk_type": "member",
-      "text_for_embedding": "Method WriteDataToStream on DataIO. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Format, [MarshalAs(UnmanagedType.IUnknown), In, object Stream. Writes out the contents of the supporting object in the specified format onto a Stream (IStream). If once-dereferenced Stream pointer is NULL, then a Stream is allocated and must be 'Release-d()' by caller.",
+      "text_for_embedding": "METHOD: DataIO.WriteDataToStream(string Format, object Stream): void\nDescription: Method WriteDataToStream on DataIO. Returns void. Parameters: string Format, object Stream. Writes out the contents of the supporting object in the specified format onto a Stream (IStream). If once-dereferenced Stream pointer is NULL, then a Stream is allocated and must be 'Release-d()' by caller.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.WriteDataToStream\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DataIO",
         "member_name": "WriteDataToStream",
@@ -56,7 +46,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DataIO.WriteDataToStream([MarshalAs(UnmanagedType.BStr), string Format, [MarshalAs(UnmanagedType.IUnknown), In, object Stream): void",
+        "signature": "DataIO.WriteDataToStream(string Format, object Stream): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.WriteDataToStream",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -65,13 +55,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "DataIO::ReadDataFromFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method ReadDataFromFile on DataIO. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Format, [MarshalAs(UnmanagedType.BStr), string FileName. Reads in the specifically formatted contents of a file into the supporting object.",
+      "text_for_embedding": "METHOD: DataIO.ReadDataFromFile(string Format, string FileName): void\nDescription: Method ReadDataFromFile on DataIO. Returns void. Parameters: string Format, string FileName. Reads in the specifically formatted contents of a file into the supporting object.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.ReadDataFromFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DataIO",
         "member_name": "ReadDataFromFile",
@@ -79,7 +69,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DataIO.ReadDataFromFile([MarshalAs(UnmanagedType.BStr), string Format, [MarshalAs(UnmanagedType.BStr), string FileName): void",
+        "signature": "DataIO.ReadDataFromFile(string Format, string FileName): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.ReadDataFromFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -88,13 +78,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "DataIO::ReadDataFromStream",
       "chunk_type": "member",
-      "text_for_embedding": "Method ReadDataFromStream on DataIO. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Format, [MarshalAs(UnmanagedType.IUnknown), object Stream. Reads in the specifically formatted contents of a Stream (IStream) into the supporting object.",
+      "text_for_embedding": "METHOD: DataIO.ReadDataFromStream(string Format, object Stream): void\nDescription: Method ReadDataFromStream on DataIO. Returns void. Parameters: string Format, object Stream. Reads in the specifically formatted contents of a Stream (IStream) into the supporting object.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.ReadDataFromStream\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DataIO",
         "member_name": "ReadDataFromStream",
@@ -102,7 +92,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DataIO.ReadDataFromStream([MarshalAs(UnmanagedType.BStr), string Format, [MarshalAs(UnmanagedType.IUnknown), object Stream): void",
+        "signature": "DataIO.ReadDataFromStream(string Format, object Stream): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.ReadDataFromStream",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -111,13 +101,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "DataIO::GetOutputFormats",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetOutputFormats on DataIO. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Formats, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, StorageTypeEnum StorageTypes. Obtains all the formats that can be output, paired with the storage-mediums into which they can possibly be presented.",
+      "text_for_embedding": "METHOD: DataIO.GetOutputFormats(string Formats, StorageTypeEnum StorageTypes): void\nDescription: Method GetOutputFormats on DataIO. Returns void. Parameters: string Formats, StorageTypeEnum StorageTypes. Obtains all the formats that can be output, paired with the storage-mediums into which they can possibly be presented.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.GetOutputFormats\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DataIO",
         "member_name": "GetOutputFormats",
@@ -125,7 +115,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DataIO.GetOutputFormats([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Formats, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, StorageTypeEnum StorageTypes): void",
+        "signature": "DataIO.GetOutputFormats(string Formats, StorageTypeEnum StorageTypes): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.GetOutputFormats",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -134,13 +124,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "DataIO::GetInputFormats",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetInputFormats on DataIO. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Formats, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, StorageTypeEnum StorageTypes. Obtains all the formats that can be accepted, paired with the storage-mediums on which they can possibly be received.",
+      "text_for_embedding": "METHOD: DataIO.GetInputFormats(string Formats, StorageTypeEnum StorageTypes): void\nDescription: Method GetInputFormats on DataIO. Returns void. Parameters: string Formats, StorageTypeEnum StorageTypes. Obtains all the formats that can be accepted, paired with the storage-mediums on which they can possibly be received.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.GetInputFormats\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "DataIO",
         "member_name": "GetInputFormats",
@@ -148,7 +138,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DataIO.GetInputFormats([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, string Formats, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, StorageTypeEnum StorageTypes): void",
+        "signature": "DataIO.GetInputFormats(string Formats, StorageTypeEnum StorageTypes): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > DataIO->DataIO.GetInputFormats",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -157,7 +147,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "2"
       }
     }
   ]

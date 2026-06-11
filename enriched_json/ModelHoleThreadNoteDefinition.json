@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ModelHoleThreadNoteDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ModelHoleThreadNoteDefinition. The ModelHoleThreadNoteDefinition provides access to all of the information that defines a hole or thread note. Properties: _Application, Parent, Intent, FormattedHoleThreadNote, IsHoleNote, IsTapDrill, UseCustomThreadDesignation, UseDefaultFormat, AnnotationPlane, AnnotationPlaneDefinition, ArrowheadType, Text, TextPosition, LandingPosition, UseParameterTolerance, UseModelUnits. Methods: Copy, GetHolePropertyTolerance, GetHolePropertyTolerancePrecision, SetHolePropertyTolerancePrecision, IsValidAnnotationPlane, GetHolePropertyToleranceStatus, SetHolePropertyToleranceStatus. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.",
-      "metadata": {
-        "type_name": "ModelHoleThreadNoteDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ModelHoleThreadNoteDefinition::_Application",
       "chunk_type": "member",
-      "text_for_embedding": "Property _Application on ModelHoleThreadNoteDefinition. Returns Inventor.Application. Read-only. ",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition._Application: Inventor.Application [get]\nDescription: Property _Application on ModelHoleThreadNoteDefinition. Returns Inventor.Application. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition._Application\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "_Application",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ModelHoleThreadNoteDefinition. Returns ModelAnnotation. Read-only.  Read-only property that returns the parent model annotation that the definition is associated with.&amp;nbsp;This property will return Nothing in the case where the definition is not associated with any annotation.&amp;nbsp;This is the case when it’s been created using one of the create definition methods and when it’s been copied from another definition object.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.Parent: ModelAnnotation [get]\nDescription: Property Parent on ModelHoleThreadNoteDefinition. Returns ModelAnnotation. Read-only.  Read-only property that returns the parent model annotation that the definition is associated with.&amp;nbsp;This property will return Nothing in the case where the definition is not associated with any annotation.&amp;nbsp;This is the case when it’s been created using one of the create definition methods and when it’s been copied from another definition object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "Parent",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::Intent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Intent on ModelHoleThreadNoteDefinition. Returns GeometryIntent. Read-write.  Read-write property that gets and sets the geometry associated with the hole or thread note.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.Intent: GeometryIntent [get/set]\nDescription: Property Intent on ModelHoleThreadNoteDefinition. Returns GeometryIntent. Read-write.  Read-write property that gets and sets the geometry associated with the hole or thread note.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.Intent\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "Intent",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::FormattedHoleThreadNote",
       "chunk_type": "member",
-      "text_for_embedding": "Property FormattedHoleThreadNote on ModelHoleThreadNoteDefinition. Returns string. Read-write.  Read-write property that gets and sets the fully formatted string that defines the contents of the hole or thread text. The formatting is specified using XML tags within the string. By default, all text in the string will be displayed using the defaults specified in the dimension style. You can use the XML tags to override the default style and apply style overrides for all or portions of the text. The formatting overrides are defined using tags. There is an opening tag and closing tag for each formatting override you define. The text between the opening and closing tags is affected by the override.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.FormattedHoleThreadNote: string [get/set]\nDescription: Property FormattedHoleThreadNote on ModelHoleThreadNoteDefinition. Returns string. Read-write.  Read-write property that gets and sets the fully formatted string that defines the contents of the hole or thread text. The formatting is specified using XML tags within the string. By default, all text in the string will be displayed using the defaults specified in the dimension style. You can use the XML tags to override the default style and apply style overrides for all or portions of the text. The formatting overrides are defined using tags. There is an opening tag and closing tag for each formatting override you define. The text between the opening and closing tags is affected by the override.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.FormattedHoleThreadNote\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "FormattedHoleThreadNote",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::IsHoleNote",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsHoleNote on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Read-write property that indicates if this note is for a hole or thread feature. Returns True if it is for a hole note. This is true even in the case where the hole is tapped and has threads. Returns False in the case where the note is for a thread feature. Th.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.IsHoleNote: bool [get/set]\nDescription: Property IsHoleNote on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Read-write property that indicates if this note is for a hole or thread feature. Returns True if it is for a hole note. This is true even in the case where the hole is tapped and has threads. Returns False in the case where the note is for a thread feature. Th.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.IsHoleNote\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "IsHoleNote",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::IsTapDrill",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsTapDrill on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to set the hole note as tap drill type. This property only applies to tapped hole features. In other cases the value of this property should be ignored and setting it will fail.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.IsTapDrill: bool [get/set]\nDescription: Property IsTapDrill on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to set the hole note as tap drill type. This property only applies to tapped hole features. In other cases the value of this property should be ignored and setting it will fail.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.IsTapDrill\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "IsTapDrill",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::UseCustomThreadDesignation",
       "chunk_type": "member",
-      "text_for_embedding": "Property UseCustomThreadDesignation on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Gets and sets whether to use the custom thread designation, as defined in the Thread.xls spreadsheet for thread notes.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.UseCustomThreadDesignation: bool [get/set]\nDescription: Property UseCustomThreadDesignation on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Gets and sets whether to use the custom thread designation, as defined in the Thread.xls spreadsheet for thread notes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.UseCustomThreadDesignation\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "UseCustomThreadDesignation",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::UseDefaultFormat",
       "chunk_type": "member",
-      "text_for_embedding": "Property UseDefaultFormat on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Gets and sets whether to use the default format for hole notes.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.UseDefaultFormat: bool [get/set]\nDescription: Property UseDefaultFormat on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Gets and sets whether to use the default format for hole notes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.UseDefaultFormat\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "UseDefaultFormat",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::AnnotationPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Property AnnotationPlane on ModelHoleThreadNoteDefinition. Returns AnnotationPlane. Read-write.  Read-write property that gets and sets the annotation plane for the hole or thread note. Will return nothing in case where the ModelHoleThreadNodeDefinition object is transient and not associated with a hole or thread note.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.AnnotationPlane: AnnotationPlane [get/set]\nDescription: Property AnnotationPlane on ModelHoleThreadNoteDefinition. Returns AnnotationPlane. Read-write.  Read-write property that gets and sets the annotation plane for the hole or thread note. Will return nothing in case where the ModelHoleThreadNodeDefinition object is transient and not associated with a hole or thread note.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.AnnotationPlane\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "AnnotationPlane",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::AnnotationPlaneDefinition",
       "chunk_type": "member",
-      "text_for_embedding": "Property AnnotationPlaneDefinition on ModelHoleThreadNoteDefinition. Returns AnnotationPlaneDefinition. Read-write.  Read-write property that gets and sets the annotation plane definition for the hole or thread note.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.AnnotationPlaneDefinition: AnnotationPlaneDefinition [get/set]\nDescription: Property AnnotationPlaneDefinition on ModelHoleThreadNoteDefinition. Returns AnnotationPlaneDefinition. Read-write.  Read-write property that gets and sets the annotation plane definition for the hole or thread note.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.AnnotationPlaneDefinition\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "AnnotationPlaneDefinition",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::ArrowheadType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ArrowheadType on ModelHoleThreadNoteDefinition. Returns ArrowheadTypeEnum. Read-write.  Read-write property that gets and sets the type of the arrowhead. This is a style override.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.ArrowheadType: ArrowheadTypeEnum [get/set]\nDescription: Property ArrowheadType on ModelHoleThreadNoteDefinition. Returns ArrowheadTypeEnum. Read-write.  Read-write property that gets and sets the type of the arrowhead. This is a style override.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.ArrowheadType\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "ArrowheadType",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on ModelHoleThreadNoteDefinition. Returns ModelHoleThreadNoteDefinition. Parameters: no parameters. Method that creates a copy of this ModelHoleThreadNoteDefinition object. The new ModelHoleThreadNoteDefinition object is independent of any note. It can be edited and used as input to edit an existing note or to create a new note.",
+      "text_for_embedding": "METHOD: ModelHoleThreadNoteDefinition.Copy(): ModelHoleThreadNoteDefinition\nDescription: Method Copy on ModelHoleThreadNoteDefinition. Returns ModelHoleThreadNoteDefinition. Parameters: no parameters. Method that creates a copy of this ModelHoleThreadNoteDefinition object. The new ModelHoleThreadNoteDefinition object is independent of any note. It can be edited and used as input to edit an existing note or to create a new note.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.Copy\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "Copy",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::Text",
       "chunk_type": "member",
-      "text_for_embedding": "Property Text on ModelHoleThreadNoteDefinition. Returns ModelAnnotationText. Read-only.  Read-only property that gets the text of the dimension.&amp;nbsp;Properties on the returned ModelAnnotationText object can be edited to change the displayed text.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.Text: ModelAnnotationText [get]\nDescription: Property Text on ModelHoleThreadNoteDefinition. Returns ModelAnnotationText. Read-only.  Read-only property that gets the text of the dimension.&amp;nbsp;Properties on the returned ModelAnnotationText object can be edited to change the displayed text.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.Text\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "Text",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::TextPosition",
       "chunk_type": "member",
-      "text_for_embedding": "Property TextPosition on ModelHoleThreadNoteDefinition. Returns Point. Read-write.  Read-write property that controls the position of the hole or thread note text.&amp;nbsp;When being set, the input point will be projected onto the orientation plane.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.TextPosition: Point [get/set]\nDescription: Property TextPosition on ModelHoleThreadNoteDefinition. Returns Point. Read-write.  Read-write property that controls the position of the hole or thread note text.&amp;nbsp;When being set, the input point will be projected onto the orientation plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.TextPosition\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "TextPosition",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::LandingPosition",
       "chunk_type": "member",
-      "text_for_embedding": "Property LandingPosition on ModelHoleThreadNoteDefinition. Returns Point. Read-write.  Read-write property that gets and sets the landing position of the dimension. The point is projected onto the orientation plane.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.LandingPosition: Point [get/set]\nDescription: Property LandingPosition on ModelHoleThreadNoteDefinition. Returns Point. Read-write.  Read-write property that gets and sets the landing position of the dimension. The point is projected onto the orientation plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.LandingPosition\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "LandingPosition",
@@ -373,7 +363,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::GetHolePropertyTolerance",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetHolePropertyTolerance on ModelHoleThreadNoteDefinition. Returns Tolerance. Parameters: HolePropertyEnum HolePropEnum. Method that gets the tolerance for the specified hole property.",
+      "text_for_embedding": "METHOD: ModelHoleThreadNoteDefinition.GetHolePropertyTolerance(HolePropertyEnum HolePropEnum): Tolerance\nDescription: Method GetHolePropertyTolerance on ModelHoleThreadNoteDefinition. Returns Tolerance. Parameters: HolePropertyEnum HolePropEnum. Method that gets the tolerance for the specified hole property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.GetHolePropertyTolerance\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "GetHolePropertyTolerance",
@@ -396,7 +386,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::GetHolePropertyTolerancePrecision",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetHolePropertyTolerancePrecision on ModelHoleThreadNoteDefinition. Returns int. Parameters: HolePropertyEnum HolePropEnum. Method that gets the tolerance precision for the specified hole property.",
+      "text_for_embedding": "METHOD: ModelHoleThreadNoteDefinition.GetHolePropertyTolerancePrecision(HolePropertyEnum HolePropEnum): int\nDescription: Method GetHolePropertyTolerancePrecision on ModelHoleThreadNoteDefinition. Returns int. Parameters: HolePropertyEnum HolePropEnum. Method that gets the tolerance precision for the specified hole property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.GetHolePropertyTolerancePrecision\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "GetHolePropertyTolerancePrecision",
@@ -419,7 +409,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::SetHolePropertyTolerancePrecision",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetHolePropertyTolerancePrecision on ModelHoleThreadNoteDefinition. Returns void. Parameters: HolePropertyEnum HolePropEnum, int Value. Method that sets the tolerance precision for the specified hole property.",
+      "text_for_embedding": "METHOD: ModelHoleThreadNoteDefinition.SetHolePropertyTolerancePrecision(HolePropertyEnum HolePropEnum, int Value): void\nDescription: Method SetHolePropertyTolerancePrecision on ModelHoleThreadNoteDefinition. Returns void. Parameters: HolePropertyEnum HolePropEnum, int Value. Method that sets the tolerance precision for the specified hole property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.SetHolePropertyTolerancePrecision\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "SetHolePropertyTolerancePrecision",
@@ -442,7 +432,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::UseParameterTolerance",
       "chunk_type": "member",
-      "text_for_embedding": "Property UseParameterTolerance on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to use the format and tolerance information from parameters for hole note. This is only valid for notes to hole features and not notes to thread features. This can easily be determined by checking the value of IsHoleNote property. In other cases the value of this property should be ignored and setting it will fail.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.UseParameterTolerance: bool [get/set]\nDescription: Property UseParameterTolerance on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to use the format and tolerance information from parameters for hole note. This is only valid for notes to hole features and not notes to thread features. This can easily be determined by checking the value of IsHoleNote property. In other cases the value of this property should be ignored and setting it will fail.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.UseParameterTolerance\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "UseParameterTolerance",
@@ -465,7 +455,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::IsValidAnnotationPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method IsValidAnnotationPlane on ModelHoleThreadNoteDefinition. Returns bool. Parameters: [MarshalAs(UnmanagedType.IDispatch), object pPlane. Method that returns the wheather a planer object is valid to be used as an annotation plane for this hole or thread note.",
+      "text_for_embedding": "METHOD: ModelHoleThreadNoteDefinition.IsValidAnnotationPlane(object pPlane): bool\nDescription: Method IsValidAnnotationPlane on ModelHoleThreadNoteDefinition. Returns bool. Parameters: object pPlane. Method that returns the wheather a planer object is valid to be used as an annotation plane for this hole or thread note.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.IsValidAnnotationPlane\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "IsValidAnnotationPlane",
@@ -473,7 +463,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ModelHoleThreadNoteDefinition.IsValidAnnotationPlane([MarshalAs(UnmanagedType.IDispatch), object pPlane): bool",
+        "signature": "ModelHoleThreadNoteDefinition.IsValidAnnotationPlane(object pPlane): bool",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.IsValidAnnotationPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.IsValidAnnotationPlane",
@@ -482,13 +472,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::UseModelUnits",
       "chunk_type": "member",
-      "text_for_embedding": "Property UseModelUnits on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to use the model measurement units for hole note. This is only valid for notes to hole features and not notes to thread features. This can easily be determined by checking the value of IsHoleNote property. In other cases the value of this property should be ignored and setting it will fail.",
+      "text_for_embedding": "PROPERTY: ModelHoleThreadNoteDefinition.UseModelUnits: bool [get/set]\nDescription: Property UseModelUnits on ModelHoleThreadNoteDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to use the model measurement units for hole note. This is only valid for notes to hole features and not notes to thread features. This can easily be determined by checking the value of IsHoleNote property. In other cases the value of this property should be ignored and setting it will fail.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.UseModelUnits\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "UseModelUnits",
@@ -511,7 +501,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::GetHolePropertyToleranceStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetHolePropertyToleranceStatus on ModelHoleThreadNoteDefinition. Returns bool. Parameters: HolePropertyEnum HolePropEnum. Method that returns whether the tolerance for the specified hole property is enabled or not. This returns True if the hole property tolerance is enabled.",
+      "text_for_embedding": "METHOD: ModelHoleThreadNoteDefinition.GetHolePropertyToleranceStatus(HolePropertyEnum HolePropEnum): bool\nDescription: Method GetHolePropertyToleranceStatus on ModelHoleThreadNoteDefinition. Returns bool. Parameters: HolePropertyEnum HolePropEnum. Method that returns whether the tolerance for the specified hole property is enabled or not. This returns True if the hole property tolerance is enabled.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.GetHolePropertyToleranceStatus\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "GetHolePropertyToleranceStatus",
@@ -534,7 +524,7 @@
     {
       "chunk_id": "ModelHoleThreadNoteDefinition::SetHolePropertyToleranceStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetHolePropertyToleranceStatus on ModelHoleThreadNoteDefinition. Returns void. Parameters: HolePropertyEnum HolePropEnum, bool Value. Method that enables/disables the tolerance for the specified hole property.",
+      "text_for_embedding": "METHOD: ModelHoleThreadNoteDefinition.SetHolePropertyToleranceStatus(HolePropertyEnum HolePropEnum, bool Value): void\nDescription: Method SetHolePropertyToleranceStatus on ModelHoleThreadNoteDefinition. Returns void. Parameters: HolePropertyEnum HolePropEnum, bool Value. Method that enables/disables the tolerance for the specified hole property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ModelAnnotations->ModelAnnotations > ModelHoleThreadNotes->ModelHoleThreadNotes > CreateDefinition->ModelHoleThreadNoteDefinition.SetHolePropertyToleranceStatus\nDocument Types: part",
       "metadata": {
         "type_name": "ModelHoleThreadNoteDefinition",
         "member_name": "SetHolePropertyToleranceStatus",

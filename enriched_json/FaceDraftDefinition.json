@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "FaceDraftDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface FaceDraftDefinition. The FaceDraftDefinition object represents the definition for a FaceDraftFeature. Properties: AbsoluteDraftAngle, AutomaticBlending, CutMaterial, DefinitionType, DraftAngle, DraftAngleConstraintType, DraftAngleTwo, FixedEdges, InputFaces, Parent, PullDirection, PullDirectionReversed. Methods: Copy, SetFixedEdge, SetFixedPlane, SetPartingTool. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.",
-      "metadata": {
-        "type_name": "FaceDraftDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "FaceDraftDefinition::AbsoluteDraftAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Property AbsoluteDraftAngle on FaceDraftDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the draft angle of the face draft is absolute against the pull direction.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.AbsoluteDraftAngle: bool [get/set]\nDescription: Property AbsoluteDraftAngle on FaceDraftDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the draft angle of the face draft is absolute against the pull direction.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.AbsoluteDraftAngle\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "AbsoluteDraftAngle",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "FaceDraftDefinition::AutomaticBlending",
       "chunk_type": "member",
-      "text_for_embedding": "Property AutomaticBlending on FaceDraftDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether include the blended features in the face draft feature.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.AutomaticBlending: bool [get/set]\nDescription: Property AutomaticBlending on FaceDraftDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether include the blended features in the face draft feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.AutomaticBlending\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "AutomaticBlending",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "FaceDraftDefinition::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on FaceDraftDefinition. Returns FaceDraftDefinition. Parameters: no parameters. Method that creates a copy of this FaceDraftDefinition object.&amp;nbsp;The new FaceDraftDefinition object is independent of any feature.&amp;nbsp;It can be edited and used as input to edit an existing feature or to create a new face draft feature.",
+      "text_for_embedding": "METHOD: FaceDraftDefinition.Copy(): FaceDraftDefinition\nDescription: Method Copy on FaceDraftDefinition. Returns FaceDraftDefinition. Parameters: no parameters. Method that creates a copy of this FaceDraftDefinition object.&amp;nbsp;The new FaceDraftDefinition object is independent of any feature.&amp;nbsp;It can be edited and used as input to edit an existing feature or to create a new face draft feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.Copy\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "Copy",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "FaceDraftDefinition::CutMaterial",
       "chunk_type": "member",
-      "text_for_embedding": "Property CutMaterial on FaceDraftDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to cut material or not when create a draft face feature using parting tool. This is applicable only when the DefinitionType is&amp;nbsp;kPartingToolFaceDraftDefinitionType.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.CutMaterial: bool [get/set]\nDescription: Property CutMaterial on FaceDraftDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to cut material or not when create a draft face feature using parting tool. This is applicable only when the DefinitionType is&amp;nbsp;kPartingToolFaceDraftDefinitionType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.CutMaterial\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "CutMaterial",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "FaceDraftDefinition::DefinitionType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DefinitionType on FaceDraftDefinition. Returns FaceDraftDefinitionTypeEnum. Read-only.  Read-only property that returns the FaceDraftDefinitionTypeEnum indicating which face draft type the definition is.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.DefinitionType: FaceDraftDefinitionTypeEnum [get]\nDescription: Property DefinitionType on FaceDraftDefinition. Returns FaceDraftDefinitionTypeEnum. Read-only.  Read-only property that returns the FaceDraftDefinitionTypeEnum indicating which face draft type the definition is.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.DefinitionType\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "DefinitionType",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "FaceDraftDefinition::DraftAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Property DraftAngle on FaceDraftDefinition. Returns object. Read-write.  Read-write property that gets and sets the draft angle of the face draft. For parting line face draft, this DraftAngle will be the minimum draft angle value for the two sides face draft.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.DraftAngle: object [get/set]\nDescription: Property DraftAngle on FaceDraftDefinition. Returns object. Read-write.  Read-write property that gets and sets the draft angle of the face draft. For parting line face draft, this DraftAngle will be the minimum draft angle value for the two sides face draft.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.DraftAngle\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "DraftAngle",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "FaceDraftDefinition::DraftAngleConstraintType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DraftAngleConstraintType on FaceDraftDefinition. Returns DraftAngleConstraintTypeEnum. Read-write.  Read-write property that gets and sets the draft angle constraint type for the face draft.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.DraftAngleConstraintType: DraftAngleConstraintTypeEnum [get/set]\nDescription: Property DraftAngleConstraintType on FaceDraftDefinition. Returns DraftAngleConstraintTypeEnum. Read-write.  Read-write property that gets and sets the draft angle constraint type for the face draft.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.DraftAngleConstraintType\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "DraftAngleConstraintType",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "FaceDraftDefinition::DraftAngleTwo",
       "chunk_type": "member",
-      "text_for_embedding": "Property DraftAngleTwo on FaceDraftDefinition. Returns object. Read-write.  Read-write property that gets and sets the draft angle two of the face draft. This property is applicable only when the DraftAngleConstraintType is set to kAsymmetricDraftAngles.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.DraftAngleTwo: object [get/set]\nDescription: Property DraftAngleTwo on FaceDraftDefinition. Returns object. Read-write.  Read-write property that gets and sets the draft angle two of the face draft. This property is applicable only when the DraftAngleConstraintType is set to kAsymmetricDraftAngles.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.DraftAngleTwo\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "DraftAngleTwo",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "FaceDraftDefinition::FixedEdges",
       "chunk_type": "member",
-      "text_for_embedding": "Property FixedEdges on FaceDraftDefinition. Returns EdgeCollection. Read-write.  Read-write property that gets and sets the fixed edges on the input faces.&amp;nbsp;This property is applicable when the DefinitionType is kFixedEdgeFaceDraftDefinitionType or kPartingToolFaceDraftDefinitionType and the CutMaterial is False.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.FixedEdges: EdgeCollection [get/set]\nDescription: Property FixedEdges on FaceDraftDefinition. Returns EdgeCollection. Read-write.  Read-write property that gets and sets the fixed edges on the input faces.&amp;nbsp;This property is applicable when the DefinitionType is kFixedEdgeFaceDraftDefinitionType or kPartingToolFaceDraftDefinitionType and the CutMaterial is False.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.FixedEdges\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "FixedEdges",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "FaceDraftDefinition::InputFaces",
       "chunk_type": "member",
-      "text_for_embedding": "Property InputFaces on FaceDraftDefinition. Returns FaceCollection. Read-write.  Read-write property that specifies the faces used to create the feature.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.InputFaces: FaceCollection [get/set]\nDescription: Property InputFaces on FaceDraftDefinition. Returns FaceCollection. Read-write.  Read-write property that specifies the faces used to create the feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.InputFaces\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "InputFaces",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "FaceDraftDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on FaceDraftDefinition. Returns FaceDraftFeature. Read-only.  Gets the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.Parent: FaceDraftFeature [get]\nDescription: Property Parent on FaceDraftDefinition. Returns FaceDraftFeature. Read-only.  Gets the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "Parent",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "FaceDraftDefinition::PullDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Property PullDirection on FaceDraftDefinition. Returns object. Read-only.  Read-only property that specifies the object used to determine the pull direction.&amp;nbsp;For a fixed edge face draft this could be a planar Face, an Edge, a WorkPlane or a WorkAxis.&amp;nbsp;For a fixed plane face draft this could either be a planar Face or a WorkPlane.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.PullDirection: object [get]\nDescription: Property PullDirection on FaceDraftDefinition. Returns object. Read-only.  Read-only property that specifies the object used to determine the pull direction.&amp;nbsp;For a fixed edge face draft this could be a planar Face, an Edge, a WorkPlane or a WorkAxis.&amp;nbsp;For a fixed plane face draft this could either be a planar Face or a WorkPlane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.PullDirection\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "PullDirection",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "FaceDraftDefinition::PullDirectionReversed",
       "chunk_type": "member",
-      "text_for_embedding": "Property PullDirectionReversed on FaceDraftDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether reverse the pull direction.",
+      "text_for_embedding": "PROPERTY: FaceDraftDefinition.PullDirectionReversed: bool [get/set]\nDescription: Property PullDirectionReversed on FaceDraftDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether reverse the pull direction.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.PullDirectionReversed\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "PullDirectionReversed",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "FaceDraftDefinition::SetFixedEdge",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetFixedEdge on FaceDraftDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), FaceCollection InputFaces, [MarshalAs(UnmanagedType.Interface), EdgeCollection FixedEdges, [MarshalAs(UnmanagedType.IDispatch), object PullDirection, [MarshalAs(UnmanagedType.Struct), object DraftAngle, bool PullDirectionReversed, bool AbsoluteDraftAngle. Method that set the face draft definition to be kFixedEdgeFaceDraftDefinitionType with input values.",
+      "text_for_embedding": "METHOD: FaceDraftDefinition.SetFixedEdge(FaceCollection InputFaces, EdgeCollection FixedEdges, object PullDirection, object DraftAngle, bool PullDirectionReversed, bool AbsoluteDraftAngle): void\nDescription: Method SetFixedEdge on FaceDraftDefinition. Returns void. Parameters: FaceCollection InputFaces, EdgeCollection FixedEdges, object PullDirection, object DraftAngle, bool PullDirectionReversed, bool AbsoluteDraftAngle. Method that set the face draft definition to be kFixedEdgeFaceDraftDefinitionType with input values.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetFixedEdge\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "SetFixedEdge",
@@ -335,7 +325,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FaceDraftDefinition.SetFixedEdge([MarshalAs(UnmanagedType.Interface), FaceCollection InputFaces, [MarshalAs(UnmanagedType.Interface), EdgeCollection FixedEdges, [MarshalAs(UnmanagedType.IDispatch), object PullDirection, [MarshalAs(UnmanagedType.Struct), object DraftAngle, bool PullDirectionReversed, bool AbsoluteDraftAngle): void",
+        "signature": "FaceDraftDefinition.SetFixedEdge(FaceCollection InputFaces, EdgeCollection FixedEdges, object PullDirection, object DraftAngle, bool PullDirectionReversed, bool AbsoluteDraftAngle): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetFixedEdge",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetFixedEdge",
@@ -344,13 +334,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "FaceDraftDefinition::SetFixedPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetFixedPlane on FaceDraftDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), FaceCollection InputFaces, [MarshalAs(UnmanagedType.IDispatch), object FixedPlane, [MarshalAs(UnmanagedType.Struct), object DraftAngle, DraftAngleConstraintTypeEnum DraftAngleConstraintType, [MarshalAs(UnmanagedType.Struct), In, object DraftAngleTwo, bool AbsoluteDraftAngle. Method that set the face draft definition to be kFixedPlaneFaceDraftDefinitionType with input values.",
+      "text_for_embedding": "METHOD: FaceDraftDefinition.SetFixedPlane(FaceCollection InputFaces, object FixedPlane, object DraftAngle, DraftAngleConstraintTypeEnum DraftAngleConstraintType, object DraftAngleTwo, bool AbsoluteDraftAngle): void\nDescription: Method SetFixedPlane on FaceDraftDefinition. Returns void. Parameters: FaceCollection InputFaces, object FixedPlane, object DraftAngle, DraftAngleConstraintTypeEnum DraftAngleConstraintType, object DraftAngleTwo, bool AbsoluteDraftAngle. Method that set the face draft definition to be kFixedPlaneFaceDraftDefinitionType with input values.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetFixedPlane\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "SetFixedPlane",
@@ -358,7 +348,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FaceDraftDefinition.SetFixedPlane([MarshalAs(UnmanagedType.Interface), FaceCollection InputFaces, [MarshalAs(UnmanagedType.IDispatch), object FixedPlane, [MarshalAs(UnmanagedType.Struct), object DraftAngle, DraftAngleConstraintTypeEnum DraftAngleConstraintType, [MarshalAs(UnmanagedType.Struct), In, object DraftAngleTwo, bool AbsoluteDraftAngle): void",
+        "signature": "FaceDraftDefinition.SetFixedPlane(FaceCollection InputFaces, object FixedPlane, object DraftAngle, DraftAngleConstraintTypeEnum DraftAngleConstraintType, object DraftAngleTwo, bool AbsoluteDraftAngle): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetFixedPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetFixedPlane",
@@ -367,13 +357,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "11"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "FaceDraftDefinition::SetPartingTool",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetPartingTool on FaceDraftDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), FaceCollection InputFaces, [MarshalAs(UnmanagedType.IDispatch), object PartingTool, [MarshalAs(UnmanagedType.IDispatch), object PullDirection, [MarshalAs(UnmanagedType.Struct), object DraftAngle, bool CutMaterial, [MarshalAs(UnmanagedType.Struct), In, object FixedEdges, DraftAngleConstraintTypeEnum DraftAngleConstraintType, [MarshalAs(UnmanagedType.Struct), In, object DraftAngleTwo, bool PullDirectionReversed, bool AbsoluteDraftAngle. Method that set the face draft definition to be kPartingToolFaceDraftDefinitionType with input values.",
+      "text_for_embedding": "METHOD: FaceDraftDefinition.SetPartingTool(FaceCollection InputFaces, object PartingTool, object PullDirection, object DraftAngle, bool CutMaterial, object FixedEdges, DraftAngleConstraintTypeEnum DraftAngleConstraintType, object DraftAngleTwo, bool PullDirectionReversed, bool AbsoluteDraftAngle): void\nDescription: Method SetPartingTool on FaceDraftDefinition. Returns void. Parameters: FaceCollection InputFaces, object PartingTool, object PullDirection, object DraftAngle, bool CutMaterial, object FixedEdges, DraftAngleConstraintTypeEnum DraftAngleConstraintType, object DraftAngleTwo, bool PullDirectionReversed, bool AbsoluteDraftAngle. Method that set the face draft definition to be kPartingToolFaceDraftDefinitionType with input values.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetPartingTool\nDocument Types: part",
       "metadata": {
         "type_name": "FaceDraftDefinition",
         "member_name": "SetPartingTool",
@@ -381,7 +371,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FaceDraftDefinition.SetPartingTool([MarshalAs(UnmanagedType.Interface), FaceCollection InputFaces, [MarshalAs(UnmanagedType.IDispatch), object PartingTool, [MarshalAs(UnmanagedType.IDispatch), object PullDirection, [MarshalAs(UnmanagedType.Struct), object DraftAngle, bool CutMaterial, [MarshalAs(UnmanagedType.Struct), In, object FixedEdges, DraftAngleConstraintTypeEnum DraftAngleConstraintType, [MarshalAs(UnmanagedType.Struct), In, object DraftAngleTwo, bool PullDirectionReversed, bool AbsoluteDraftAngle): void",
+        "signature": "FaceDraftDefinition.SetPartingTool(FaceCollection InputFaces, object PartingTool, object PullDirection, object DraftAngle, bool CutMaterial, object FixedEdges, DraftAngleConstraintTypeEnum DraftAngleConstraintType, object DraftAngleTwo, bool PullDirectionReversed, bool AbsoluteDraftAngle): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetPartingTool",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > FaceDraftFeatures->FaceDraftFeatures > CreateFaceDraftDefinition->FaceDraftDefinition.SetPartingTool",
@@ -390,7 +380,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "18"
+        "param_count": "10"
       }
     }
   ]

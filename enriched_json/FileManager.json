@@ -11,19 +11,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "FileManager::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface FileManager. The FileManager object provides access to file-related utility functions. Properties: FileManagerEvents, Files, FileSystemObject. Methods: DeleteFile, CopyFile, MoveFile, GetTemplateFile, GetIdentifierFromFileName, GetFileNameFromIdentifier, GetFullDocumentName, GetLevelOfDetailName, GetFullFileName, GetDesignViewRepresentations, GetPositionalRepresentations, GetLevelOfDetailRepresentations, GetLastActiveLevelOfDetailRepresentation, IsFileNameValid, GetDWGDocumentReferences, IsInventorDWG, RefreshAllDocuments, GetLastActiveDesignViewRepresentation, SoftwareVersionSaved, GetAutoCADBlockDefinitions, GetExpressGraphicsStatus, ReferencedDocumentCount, WillOpenExpressDefault, CanCADFileBeAssociativelyImported, IsInventorComponent, IsFutureCADFile, GetCADFileStructure, IsEmbeddedDocumentPath, GetEmbeddedDocumentShortName, GetSHXFontList, GetModelStates, GetModelStateName, GetLastActiveModelState. Access path: Application > FileManager->FileManager.",
-      "metadata": {
-        "type_name": "FileManager",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "FileManager::DeleteFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method DeleteFile on FileManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, FileManagementEnum FileManagementOption. Method that deletes the specified file.",
+      "text_for_embedding": "METHOD: FileManager.DeleteFile(string FullFileName, FileManagementEnum FileManagementOption): void\nDescription: Method DeleteFile on FileManager. Returns void. Parameters: string FullFileName, FileManagementEnum FileManagementOption. Method that deletes the specified file.\nAccess Path: Application > FileManager->FileManager.DeleteFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "DeleteFile",
@@ -31,8 +21,31 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.DeleteFile([MarshalAs(UnmanagedType.BStr), string FullFileName, FileManagementEnum FileManagementOption): void",
+        "signature": "FileManager.DeleteFile(string FullFileName, FileManagementEnum FileManagementOption): void",
         "access_chain": "Application > FileManager->FileManager.DeleteFile",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "FileManager::CopyFile",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: FileManager.CopyFile(string SourceFullFileName, string DestinationFullFileName, FileManagementEnum FileManagementOption): void\nDescription: Method CopyFile on FileManager. Returns void. Parameters: string SourceFullFileName, string DestinationFullFileName, FileManagementEnum FileManagementOption. Method that copies the specified Autodesk Inventor file (.ipt, .idw, .ipt etc.) from one location to another.\nAccess Path: Application > FileManager->FileManager.CopyFile\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "FileManager",
+        "member_name": "CopyFile",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "FileManager.CopyFile(string SourceFullFileName, string DestinationFullFileName, FileManagementEnum FileManagementOption): void",
+        "access_chain": "Application > FileManager->FileManager.CopyFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -44,32 +57,9 @@
       }
     },
     {
-      "chunk_id": "FileManager::CopyFile",
-      "chunk_type": "member",
-      "text_for_embedding": "Method CopyFile on FileManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string SourceFullFileName, [MarshalAs(UnmanagedType.BStr), string DestinationFullFileName, FileManagementEnum FileManagementOption. Method that copies the specified Autodesk Inventor file (.ipt, .idw, .ipt etc.) from one location to another.",
-      "metadata": {
-        "type_name": "FileManager",
-        "member_name": "CopyFile",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "FileManager.CopyFile([MarshalAs(UnmanagedType.BStr), string SourceFullFileName, [MarshalAs(UnmanagedType.BStr), string DestinationFullFileName, FileManagementEnum FileManagementOption): void",
-        "access_chain": "Application > FileManager->FileManager.CopyFile",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "5"
-      }
-    },
-    {
       "chunk_id": "FileManager::MoveFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method MoveFile on FileManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string SourceFullFileName, [MarshalAs(UnmanagedType.BStr), string DestinationFullFileName, FileManagementEnum FileManagementOption. Method that moves the specified file from one location to another.",
+      "text_for_embedding": "METHOD: FileManager.MoveFile(string SourceFullFileName, string DestinationFullFileName, FileManagementEnum FileManagementOption): void\nDescription: Method MoveFile on FileManager. Returns void. Parameters: string SourceFullFileName, string DestinationFullFileName, FileManagementEnum FileManagementOption. Method that moves the specified file from one location to another.\nAccess Path: Application > FileManager->FileManager.MoveFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "MoveFile",
@@ -77,7 +67,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.MoveFile([MarshalAs(UnmanagedType.BStr), string SourceFullFileName, [MarshalAs(UnmanagedType.BStr), string DestinationFullFileName, FileManagementEnum FileManagementOption): void",
+        "signature": "FileManager.MoveFile(string SourceFullFileName, string DestinationFullFileName, FileManagementEnum FileManagementOption): void",
         "access_chain": "Application > FileManager->FileManager.MoveFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -86,13 +76,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "FileManager::GetTemplateFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetTemplateFile on FileManager. Returns string. Parameters: DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, [MarshalAs(UnmanagedType.Struct), In, object DocumentSubType. Method that specifies the template to use when creating a file.",
+      "text_for_embedding": "METHOD: FileManager.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType): string\nDescription: Method GetTemplateFile on FileManager. Returns string. Parameters: DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType. Method that specifies the template to use when creating a file.\nAccess Path: Application > FileManager->FileManager.GetTemplateFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetTemplateFile",
@@ -100,7 +90,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, [MarshalAs(UnmanagedType.Struct), In, object DocumentSubType): string",
+        "signature": "FileManager.GetTemplateFile(DocumentTypeEnum DocumentType, SystemOfMeasureEnum SystemOfMeasure, DraftingStandardEnum DraftingStandard, object DocumentSubType): string",
         "access_chain": "Application > FileManager->FileManager.GetTemplateFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -109,13 +99,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "FileManager::GetIdentifierFromFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetIdentifierFromFileName on FileManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte Identifier, [MarshalAs(UnmanagedType.BStr), string AbsolutePath. Creates and returns a unique, persistent identifier for the specified file.",
+      "text_for_embedding": "METHOD: FileManager.GetIdentifierFromFileName(string FullFileName, byte Identifier, string AbsolutePath): void\nDescription: Method GetIdentifierFromFileName on FileManager. Returns void. Parameters: string FullFileName, byte Identifier, string AbsolutePath. Creates and returns a unique, persistent identifier for the specified file.\nAccess Path: Application > FileManager->FileManager.GetIdentifierFromFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetIdentifierFromFileName",
@@ -123,7 +113,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetIdentifierFromFileName([MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte Identifier, [MarshalAs(UnmanagedType.BStr), string AbsolutePath): void",
+        "signature": "FileManager.GetIdentifierFromFileName(string FullFileName, byte Identifier, string AbsolutePath): void",
         "access_chain": "Application > FileManager->FileManager.GetIdentifierFromFileName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -132,13 +122,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "FileManager::GetFileNameFromIdentifier",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetFileNameFromIdentifier on FileManager. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte Identifier, string FullFileName, [MarshalAs(UnmanagedType.BStr), string AbsolutePath. Property that returns the fully qualified name of a file using its unique identifier. The identifier must have been obtained from the GetIdentifierFromFileName method.",
+      "text_for_embedding": "METHOD: FileManager.GetFileNameFromIdentifier(byte Identifier, string FullFileName, string AbsolutePath): void\nDescription: Method GetFileNameFromIdentifier on FileManager. Returns void. Parameters: byte Identifier, string FullFileName, string AbsolutePath. Property that returns the fully qualified name of a file using its unique identifier. The identifier must have been obtained from the GetIdentifierFromFileName method.\nAccess Path: Application > FileManager->FileManager.GetFileNameFromIdentifier\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetFileNameFromIdentifier",
@@ -146,7 +136,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetFileNameFromIdentifier([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte Identifier, string FullFileName, [MarshalAs(UnmanagedType.BStr), string AbsolutePath): void",
+        "signature": "FileManager.GetFileNameFromIdentifier(byte Identifier, string FullFileName, string AbsolutePath): void",
         "access_chain": "Application > FileManager->FileManager.GetFileNameFromIdentifier",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -155,13 +145,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "FileManager::FileManagerEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileManagerEvents on FileManager. Returns FileManagerEvents. Read-only.  Property that gets the object that fires the File Manager related events.",
+      "text_for_embedding": "PROPERTY: FileManager.FileManagerEvents: FileManagerEvents [get]\nDescription: Property FileManagerEvents on FileManager. Returns FileManagerEvents. Read-only.  Property that gets the object that fires the File Manager related events.\nAccess Path: Application > FileManager->FileManager.FileManagerEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "FileManagerEvents",
@@ -184,7 +174,7 @@
     {
       "chunk_id": "FileManager::Files",
       "chunk_type": "member",
-      "text_for_embedding": "Property Files on FileManager. Returns FilesEnumerator. Read-only.  Property that returns the FilesEnumerator object",
+      "text_for_embedding": "PROPERTY: FileManager.Files: FilesEnumerator [get]\nDescription: Property Files on FileManager. Returns FilesEnumerator. Read-only.  Property that returns the FilesEnumerator object\nAccess Path: Application > FileManager->FileManager.Files\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "Files",
@@ -207,7 +197,7 @@
     {
       "chunk_id": "FileManager::GetFullDocumentName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetFullDocumentName on FileManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string ModelStateName. Returns the full document name which is a unique identifier for an open Document. The returned string is the full file name concatenated with the model state name for a part or assembly document.",
+      "text_for_embedding": "METHOD: FileManager.GetFullDocumentName(string FullFileName, string ModelStateName): string\nDescription: Method GetFullDocumentName on FileManager. Returns string. Parameters: string FullFileName, string ModelStateName. Returns the full document name which is a unique identifier for an open Document. The returned string is the full file name concatenated with the model state name for a part or assembly document.\nAccess Path: Application > FileManager->FileManager.GetFullDocumentName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetFullDocumentName",
@@ -215,7 +205,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetFullDocumentName([MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string ModelStateName): string",
+        "signature": "FileManager.GetFullDocumentName(string FullFileName, string ModelStateName): string",
         "access_chain": "Application > FileManager->FileManager.GetFullDocumentName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -224,13 +214,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "FileManager::GetLevelOfDetailName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetLevelOfDetailName on FileManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string FullDocumentName.",
+      "text_for_embedding": "METHOD: FileManager.GetLevelOfDetailName(string FullDocumentName): string\nDescription: Method GetLevelOfDetailName on FileManager. Returns string. Parameters: string FullDocumentName.\nAccess Path: Application > FileManager->FileManager.GetLevelOfDetailName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetLevelOfDetailName",
@@ -238,7 +228,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetLevelOfDetailName([MarshalAs(UnmanagedType.BStr), string FullDocumentName): string",
+        "signature": "FileManager.GetLevelOfDetailName(string FullDocumentName): string",
         "access_chain": "Application > FileManager->FileManager.GetLevelOfDetailName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -247,13 +237,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetFullFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetFullFileName on FileManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string FullDocumentName. Returns the full file name given its full document name.",
+      "text_for_embedding": "METHOD: FileManager.GetFullFileName(string FullDocumentName): string\nDescription: Method GetFullFileName on FileManager. Returns string. Parameters: string FullDocumentName. Returns the full file name given its full document name.\nAccess Path: Application > FileManager->FileManager.GetFullFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetFullFileName",
@@ -261,7 +251,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetFullFileName([MarshalAs(UnmanagedType.BStr), string FullDocumentName): string",
+        "signature": "FileManager.GetFullFileName(string FullDocumentName): string",
         "access_chain": "Application > FileManager->FileManager.GetFullFileName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -270,13 +260,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetDesignViewRepresentations",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetDesignViewRepresentations on FileManager. Returns string[]. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns the names of all the design view representations contained within the input file (either *.iam, *.ipt or *.idv).",
+      "text_for_embedding": "METHOD: FileManager.GetDesignViewRepresentations(string FullFileName): string[]\nDescription: Method GetDesignViewRepresentations on FileManager. Returns string[]. Parameters: string FullFileName. Method that returns the names of all the design view representations contained within the input file (either *.iam, *.ipt or *.idv).\nAccess Path: Application > FileManager->FileManager.GetDesignViewRepresentations\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetDesignViewRepresentations",
@@ -284,7 +274,7 @@
         "return_type": "string[]",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetDesignViewRepresentations([MarshalAs(UnmanagedType.BStr), string FullFileName): string[]",
+        "signature": "FileManager.GetDesignViewRepresentations(string FullFileName): string[]",
         "access_chain": "Application > FileManager->FileManager.GetDesignViewRepresentations",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -293,13 +283,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetPositionalRepresentations",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPositionalRepresentations on FileManager. Returns string[]. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns the names of all the positional representations contained within the input assembly file.",
+      "text_for_embedding": "METHOD: FileManager.GetPositionalRepresentations(string FullFileName): string[]\nDescription: Method GetPositionalRepresentations on FileManager. Returns string[]. Parameters: string FullFileName. Method that returns the names of all the positional representations contained within the input assembly file.\nAccess Path: Application > FileManager->FileManager.GetPositionalRepresentations\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetPositionalRepresentations",
@@ -307,7 +297,7 @@
         "return_type": "string[]",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetPositionalRepresentations([MarshalAs(UnmanagedType.BStr), string FullFileName): string[]",
+        "signature": "FileManager.GetPositionalRepresentations(string FullFileName): string[]",
         "access_chain": "Application > FileManager->FileManager.GetPositionalRepresentations",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -316,13 +306,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetLevelOfDetailRepresentations",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetLevelOfDetailRepresentations on FileManager. Returns string[]. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName.",
+      "text_for_embedding": "METHOD: FileManager.GetLevelOfDetailRepresentations(string FullFileName): string[]\nDescription: Method GetLevelOfDetailRepresentations on FileManager. Returns string[]. Parameters: string FullFileName.\nAccess Path: Application > FileManager->FileManager.GetLevelOfDetailRepresentations\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetLevelOfDetailRepresentations",
@@ -330,7 +320,7 @@
         "return_type": "string[]",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetLevelOfDetailRepresentations([MarshalAs(UnmanagedType.BStr), string FullFileName): string[]",
+        "signature": "FileManager.GetLevelOfDetailRepresentations(string FullFileName): string[]",
         "access_chain": "Application > FileManager->FileManager.GetLevelOfDetailRepresentations",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -339,13 +329,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetLastActiveLevelOfDetailRepresentation",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetLastActiveLevelOfDetailRepresentation on FileManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName.",
+      "text_for_embedding": "METHOD: FileManager.GetLastActiveLevelOfDetailRepresentation(string FullFileName): string\nDescription: Method GetLastActiveLevelOfDetailRepresentation on FileManager. Returns string. Parameters: string FullFileName.\nAccess Path: Application > FileManager->FileManager.GetLastActiveLevelOfDetailRepresentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetLastActiveLevelOfDetailRepresentation",
@@ -353,7 +343,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetLastActiveLevelOfDetailRepresentation([MarshalAs(UnmanagedType.BStr), string FullFileName): string",
+        "signature": "FileManager.GetLastActiveLevelOfDetailRepresentation(string FullFileName): string",
         "access_chain": "Application > FileManager->FileManager.GetLastActiveLevelOfDetailRepresentation",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -362,13 +352,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::IsFileNameValid",
       "chunk_type": "member",
-      "text_for_embedding": "Method IsFileNameValid on FileManager. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, string ValidFileName. Validate the input filename and replace illegal filename characters with something more appropriate.",
+      "text_for_embedding": "METHOD: FileManager.IsFileNameValid(string FileName, string ValidFileName): bool\nDescription: Method IsFileNameValid on FileManager. Returns bool. Parameters: string FileName, string ValidFileName. Validate the input filename and replace illegal filename characters with something more appropriate.\nAccess Path: Application > FileManager->FileManager.IsFileNameValid\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "IsFileNameValid",
@@ -376,7 +366,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.IsFileNameValid([MarshalAs(UnmanagedType.BStr), string FileName, string ValidFileName): bool",
+        "signature": "FileManager.IsFileNameValid(string FileName, string ValidFileName): bool",
         "access_chain": "Application > FileManager->FileManager.IsFileNameValid",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -385,13 +375,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "FileManager::GetDWGDocumentReferences",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetDWGDocumentReferences on FileManager. Returns string[]. Parameters: [MarshalAs(UnmanagedType.Struct), object DocumentOrFileName. Gets the set of direct file references from a DWG file.",
+      "text_for_embedding": "METHOD: FileManager.GetDWGDocumentReferences(object DocumentOrFileName): string[]\nDescription: Method GetDWGDocumentReferences on FileManager. Returns string[]. Parameters: object DocumentOrFileName. Gets the set of direct file references from a DWG file.\nAccess Path: Application > FileManager->FileManager.GetDWGDocumentReferences\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetDWGDocumentReferences",
@@ -399,7 +389,7 @@
         "return_type": "string[]",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetDWGDocumentReferences([MarshalAs(UnmanagedType.Struct), object DocumentOrFileName): string[]",
+        "signature": "FileManager.GetDWGDocumentReferences(object DocumentOrFileName): string[]",
         "access_chain": "Application > FileManager->FileManager.GetDWGDocumentReferences",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -408,13 +398,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::IsInventorDWG",
       "chunk_type": "member",
-      "text_for_embedding": "Method IsInventorDWG on FileManager. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns whether the input file is an Inventor DWG file.",
+      "text_for_embedding": "METHOD: FileManager.IsInventorDWG(string FullFileName): bool\nDescription: Method IsInventorDWG on FileManager. Returns bool. Parameters: string FullFileName. Method that returns whether the input file is an Inventor DWG file.\nAccess Path: Application > FileManager->FileManager.IsInventorDWG\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "IsInventorDWG",
@@ -422,7 +412,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.IsInventorDWG([MarshalAs(UnmanagedType.BStr), string FullFileName): bool",
+        "signature": "FileManager.IsInventorDWG(string FullFileName): bool",
         "access_chain": "Application > FileManager->FileManager.IsInventorDWG",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -431,13 +421,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::FileSystemObject",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileSystemObject on FileManager. Returns object. Read-only.  Gets the Scripting.FileSystemObject in Inventor process.",
+      "text_for_embedding": "PROPERTY: FileManager.FileSystemObject: object [get]\nDescription: Property FileSystemObject on FileManager. Returns object. Read-only.  Gets the Scripting.FileSystemObject in Inventor process.\nAccess Path: Application > FileManager->FileManager.FileSystemObject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "FileSystemObject",
@@ -460,7 +450,7 @@
     {
       "chunk_id": "FileManager::RefreshAllDocuments",
       "chunk_type": "member",
-      "text_for_embedding": "Method RefreshAllDocuments on FileManager. Returns void. Parameters: no parameters. Refreshes all documents in memory to the latest version on disk.",
+      "text_for_embedding": "METHOD: FileManager.RefreshAllDocuments(): void\nDescription: Method RefreshAllDocuments on FileManager. Returns void. Parameters: no parameters. Refreshes all documents in memory to the latest version on disk.\nAccess Path: Application > FileManager->FileManager.RefreshAllDocuments\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "RefreshAllDocuments",
@@ -483,7 +473,7 @@
     {
       "chunk_id": "FileManager::GetLastActiveDesignViewRepresentation",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetLastActiveDesignViewRepresentation on FileManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns the name of the design view representation that was active when the file was last saved.",
+      "text_for_embedding": "METHOD: FileManager.GetLastActiveDesignViewRepresentation(string FullFileName): string\nDescription: Method GetLastActiveDesignViewRepresentation on FileManager. Returns string. Parameters: string FullFileName. Method that returns the name of the design view representation that was active when the file was last saved.\nAccess Path: Application > FileManager->FileManager.GetLastActiveDesignViewRepresentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetLastActiveDesignViewRepresentation",
@@ -491,7 +481,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetLastActiveDesignViewRepresentation([MarshalAs(UnmanagedType.BStr), string FullFileName): string",
+        "signature": "FileManager.GetLastActiveDesignViewRepresentation(string FullFileName): string",
         "access_chain": "Application > FileManager->FileManager.GetLastActiveDesignViewRepresentation",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -500,13 +490,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::SoftwareVersionSaved",
       "chunk_type": "member",
-      "text_for_embedding": "Method SoftwareVersionSaved on FileManager. Returns SoftwareVersion. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Returns the object that encapsulates the version of the software with which this file was last saved.",
+      "text_for_embedding": "METHOD: FileManager.SoftwareVersionSaved(string FullFileName): SoftwareVersion\nDescription: Method SoftwareVersionSaved on FileManager. Returns SoftwareVersion. Parameters: string FullFileName. Returns the object that encapsulates the version of the software with which this file was last saved.\nAccess Path: Application > FileManager->FileManager.SoftwareVersionSaved\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "SoftwareVersionSaved",
@@ -514,7 +504,7 @@
         "return_type": "SoftwareVersion",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.SoftwareVersionSaved([MarshalAs(UnmanagedType.BStr), string FullFileName): SoftwareVersion",
+        "signature": "FileManager.SoftwareVersionSaved(string FullFileName): SoftwareVersion",
         "access_chain": "Application > FileManager->FileManager.SoftwareVersionSaved",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -523,13 +513,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetAutoCADBlockDefinitions",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetAutoCADBlockDefinitions on FileManager. Returns string[]. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns the names of all the AutoCAD block definitions contained within the input DWG file. The input file can be an AutoCAD DWG or an Inventor DWG.",
+      "text_for_embedding": "METHOD: FileManager.GetAutoCADBlockDefinitions(string FullFileName): string[]\nDescription: Method GetAutoCADBlockDefinitions on FileManager. Returns string[]. Parameters: string FullFileName. Method that returns the names of all the AutoCAD block definitions contained within the input DWG file. The input file can be an AutoCAD DWG or an Inventor DWG.\nAccess Path: Application > FileManager->FileManager.GetAutoCADBlockDefinitions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetAutoCADBlockDefinitions",
@@ -537,7 +527,7 @@
         "return_type": "string[]",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetAutoCADBlockDefinitions([MarshalAs(UnmanagedType.BStr), string FullFileName): string[]",
+        "signature": "FileManager.GetAutoCADBlockDefinitions(string FullFileName): string[]",
         "access_chain": "Application > FileManager->FileManager.GetAutoCADBlockDefinitions",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -546,13 +536,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetExpressGraphicsStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetExpressGraphicsStatus on FileManager. Returns CachedGraphicsStatusEnum. Parameters: [MarshalAs(UnmanagedType.BStr), string AssemblyFullFilename. Returns a value indicating the current state of the express graphics in the specified assembly.",
+      "text_for_embedding": "METHOD: FileManager.GetExpressGraphicsStatus(string AssemblyFullFilename): CachedGraphicsStatusEnum\nDescription: Method GetExpressGraphicsStatus on FileManager. Returns CachedGraphicsStatusEnum. Parameters: string AssemblyFullFilename. Returns a value indicating the current state of the express graphics in the specified assembly.\nAccess Path: Application > FileManager->FileManager.GetExpressGraphicsStatus\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetExpressGraphicsStatus",
@@ -560,7 +550,7 @@
         "return_type": "CachedGraphicsStatusEnum",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetExpressGraphicsStatus([MarshalAs(UnmanagedType.BStr), string AssemblyFullFilename): CachedGraphicsStatusEnum",
+        "signature": "FileManager.GetExpressGraphicsStatus(string AssemblyFullFilename): CachedGraphicsStatusEnum",
         "access_chain": "Application > FileManager->FileManager.GetExpressGraphicsStatus",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -569,13 +559,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::ReferencedDocumentCount",
       "chunk_type": "member",
-      "text_for_embedding": "Method ReferencedDocumentCount on FileManager. Returns int. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Returns the number of uniquely referenced documents the input document had at the time it was last saved. This is the number that is used in determining whether or not an assembly will open in Express mode or Full mode.",
+      "text_for_embedding": "METHOD: FileManager.ReferencedDocumentCount(string FullFileName): int\nDescription: Method ReferencedDocumentCount on FileManager. Returns int. Parameters: string FullFileName. Returns the number of uniquely referenced documents the input document had at the time it was last saved. This is the number that is used in determining whether or not an assembly will open in Express mode or Full mode.\nAccess Path: Application > FileManager->FileManager.ReferencedDocumentCount\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "ReferencedDocumentCount",
@@ -583,7 +573,7 @@
         "return_type": "int",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.ReferencedDocumentCount([MarshalAs(UnmanagedType.BStr), string FullFileName): int",
+        "signature": "FileManager.ReferencedDocumentCount(string FullFileName): int",
         "access_chain": "Application > FileManager->FileManager.ReferencedDocumentCount",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -592,13 +582,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::WillOpenExpressDefault",
       "chunk_type": "member",
-      "text_for_embedding": "Method WillOpenExpressDefault on FileManager. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Returns whether the input assembly will open in Express mode by default.",
+      "text_for_embedding": "METHOD: FileManager.WillOpenExpressDefault(string FullFileName): bool\nDescription: Method WillOpenExpressDefault on FileManager. Returns bool. Parameters: string FullFileName. Returns whether the input assembly will open in Express mode by default.\nAccess Path: Application > FileManager->FileManager.WillOpenExpressDefault\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "WillOpenExpressDefault",
@@ -606,7 +596,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.WillOpenExpressDefault([MarshalAs(UnmanagedType.BStr), string FullFileName): bool",
+        "signature": "FileManager.WillOpenExpressDefault(string FullFileName): bool",
         "access_chain": "Application > FileManager->FileManager.WillOpenExpressDefault",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -615,13 +605,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::CanCADFileBeAssociativelyImported",
       "chunk_type": "member",
-      "text_for_embedding": "Method CanCADFileBeAssociativelyImported on FileManager. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that checks whether a foreign CAD file can be associatively imported into Inventor document or not.",
+      "text_for_embedding": "METHOD: FileManager.CanCADFileBeAssociativelyImported(string FullFileName): bool\nDescription: Method CanCADFileBeAssociativelyImported on FileManager. Returns bool. Parameters: string FullFileName. Method that checks whether a foreign CAD file can be associatively imported into Inventor document or not.\nAccess Path: Application > FileManager->FileManager.CanCADFileBeAssociativelyImported\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "CanCADFileBeAssociativelyImported",
@@ -629,7 +619,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.CanCADFileBeAssociativelyImported([MarshalAs(UnmanagedType.BStr), string FullFileName): bool",
+        "signature": "FileManager.CanCADFileBeAssociativelyImported(string FullFileName): bool",
         "access_chain": "Application > FileManager->FileManager.CanCADFileBeAssociativelyImported",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -638,13 +628,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::IsInventorComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Method IsInventorComponent on FileManager. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Returns whether the input file is an Inventor Component (part or assembly).",
+      "text_for_embedding": "METHOD: FileManager.IsInventorComponent(string FullFileName): bool\nDescription: Method IsInventorComponent on FileManager. Returns bool. Parameters: string FullFileName. Returns whether the input file is an Inventor Component (part or assembly).\nAccess Path: Application > FileManager->FileManager.IsInventorComponent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "IsInventorComponent",
@@ -652,7 +642,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.IsInventorComponent([MarshalAs(UnmanagedType.BStr), string FullFileName): bool",
+        "signature": "FileManager.IsInventorComponent(string FullFileName): bool",
         "access_chain": "Application > FileManager->FileManager.IsInventorComponent",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -661,13 +651,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::IsFutureCADFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method IsFutureCADFile on FileManager. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns whether the input CAD file is a future CAD file. If an invalid CAD filename is provided an error would occur.",
+      "text_for_embedding": "METHOD: FileManager.IsFutureCADFile(string FullFileName): bool\nDescription: Method IsFutureCADFile on FileManager. Returns bool. Parameters: string FullFileName. Method that returns whether the input CAD file is a future CAD file. If an invalid CAD filename is provided an error would occur.\nAccess Path: Application > FileManager->FileManager.IsFutureCADFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "IsFutureCADFile",
@@ -675,7 +665,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.IsFutureCADFile([MarshalAs(UnmanagedType.BStr), string FullFileName): bool",
+        "signature": "FileManager.IsFutureCADFile(string FullFileName): bool",
         "access_chain": "Application > FileManager->FileManager.IsFutureCADFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -684,13 +674,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetCADFileStructure",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetCADFileStructure on FileManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string ResultXML.",
+      "text_for_embedding": "METHOD: FileManager.GetCADFileStructure(string FullFileName, string ResultXML): void\nDescription: Method GetCADFileStructure on FileManager. Returns void. Parameters: string FullFileName, string ResultXML.\nAccess Path: Application > FileManager->FileManager.GetCADFileStructure\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetCADFileStructure",
@@ -698,7 +688,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetCADFileStructure([MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string ResultXML): void",
+        "signature": "FileManager.GetCADFileStructure(string FullFileName, string ResultXML): void",
         "access_chain": "Application > FileManager->FileManager.GetCADFileStructure",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -707,13 +697,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "FileManager::IsEmbeddedDocumentPath",
       "chunk_type": "member",
-      "text_for_embedding": "Method IsEmbeddedDocumentPath on FileManager. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns whether the input string indicates an embedded document path.",
+      "text_for_embedding": "METHOD: FileManager.IsEmbeddedDocumentPath(string FullFileName): bool\nDescription: Method IsEmbeddedDocumentPath on FileManager. Returns bool. Parameters: string FullFileName. Method that returns whether the input string indicates an embedded document path.\nAccess Path: Application > FileManager->FileManager.IsEmbeddedDocumentPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "IsEmbeddedDocumentPath",
@@ -721,7 +711,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.IsEmbeddedDocumentPath([MarshalAs(UnmanagedType.BStr), string FullFileName): bool",
+        "signature": "FileManager.IsEmbeddedDocumentPath(string FullFileName): bool",
         "access_chain": "Application > FileManager->FileManager.IsEmbeddedDocumentPath",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -730,13 +720,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetEmbeddedDocumentShortName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEmbeddedDocumentShortName on FileManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns the short filename of an embedded document path.",
+      "text_for_embedding": "METHOD: FileManager.GetEmbeddedDocumentShortName(string FullFileName): string\nDescription: Method GetEmbeddedDocumentShortName on FileManager. Returns string. Parameters: string FullFileName. Method that returns the short filename of an embedded document path.\nAccess Path: Application > FileManager->FileManager.GetEmbeddedDocumentShortName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetEmbeddedDocumentShortName",
@@ -744,7 +734,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetEmbeddedDocumentShortName([MarshalAs(UnmanagedType.BStr), string FullFileName): string",
+        "signature": "FileManager.GetEmbeddedDocumentShortName(string FullFileName): string",
         "access_chain": "Application > FileManager->FileManager.GetEmbeddedDocumentShortName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -753,13 +743,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetSHXFontList",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSHXFontList on FileManager. Returns string[]. Parameters: [MarshalAs(UnmanagedType.Struct), In, object BigFont. Method that gets the array of strings containing the SHX font name list.",
+      "text_for_embedding": "METHOD: FileManager.GetSHXFontList(object BigFont): string[]\nDescription: Method GetSHXFontList on FileManager. Returns string[]. Parameters: object BigFont. Method that gets the array of strings containing the SHX font name list.\nAccess Path: Application > FileManager->FileManager.GetSHXFontList\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetSHXFontList",
@@ -767,7 +757,7 @@
         "return_type": "string[]",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetSHXFontList([MarshalAs(UnmanagedType.Struct), In, object BigFont): string[]",
+        "signature": "FileManager.GetSHXFontList(object BigFont): string[]",
         "access_chain": "Application > FileManager->FileManager.GetSHXFontList",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -776,13 +766,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetModelStates",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetModelStates on FileManager. Returns string[]. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns the names of all the model states contained within the input file.",
+      "text_for_embedding": "METHOD: FileManager.GetModelStates(string FullFileName): string[]\nDescription: Method GetModelStates on FileManager. Returns string[]. Parameters: string FullFileName. Method that returns the names of all the model states contained within the input file.\nAccess Path: Application > FileManager->FileManager.GetModelStates\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetModelStates",
@@ -790,7 +780,7 @@
         "return_type": "string[]",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetModelStates([MarshalAs(UnmanagedType.BStr), string FullFileName): string[]",
+        "signature": "FileManager.GetModelStates(string FullFileName): string[]",
         "access_chain": "Application > FileManager->FileManager.GetModelStates",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -799,13 +789,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetModelStateName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetModelStateName on FileManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string FullDocumentName. Method that returns the name of the model state given its full document name.",
+      "text_for_embedding": "METHOD: FileManager.GetModelStateName(string FullDocumentName): string\nDescription: Method GetModelStateName on FileManager. Returns string. Parameters: string FullDocumentName. Method that returns the name of the model state given its full document name.\nAccess Path: Application > FileManager->FileManager.GetModelStateName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetModelStateName",
@@ -813,7 +803,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetModelStateName([MarshalAs(UnmanagedType.BStr), string FullDocumentName): string",
+        "signature": "FileManager.GetModelStateName(string FullDocumentName): string",
         "access_chain": "Application > FileManager->FileManager.GetModelStateName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -822,13 +812,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "FileManager::GetLastActiveModelState",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetLastActiveModelState on FileManager. Returns string. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that returns the name of the model state that was active when the file was last saved.",
+      "text_for_embedding": "METHOD: FileManager.GetLastActiveModelState(string FullFileName): string\nDescription: Method GetLastActiveModelState on FileManager. Returns string. Parameters: string FullFileName. Method that returns the name of the model state that was active when the file was last saved.\nAccess Path: Application > FileManager->FileManager.GetLastActiveModelState\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileManager",
         "member_name": "GetLastActiveModelState",
@@ -836,7 +826,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileManager.GetLastActiveModelState([MarshalAs(UnmanagedType.BStr), string FullFileName): string",
+        "signature": "FileManager.GetLastActiveModelState(string FullFileName): string",
         "access_chain": "Application > FileManager->FileManager.GetLastActiveModelState",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -845,7 +835,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     }
   ]

@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BrowserNode::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BrowserNode. The BrowserNode object represents a node in the browser. Properties: BrowserNodeDefinition, BrowserNodes, Expanded, Selected, Visible, FullPath, OverrideNativeGraying, NativeObject, BrowserFolders. Methods: AddChild, EnsureVisible, DoPreSelect, DoSelect, Delete, AllReferencedNodes, InsertChild. Access path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.",
-      "metadata": {
-        "type_name": "BrowserNode",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BrowserNode::BrowserNodeDefinition",
       "chunk_type": "member",
-      "text_for_embedding": "Property BrowserNodeDefinition on BrowserNode. Returns BrowserNodeDefinition. Read-only.  Property that returns a object which defines the various inputs that were used to create the browser node.",
+      "text_for_embedding": "PROPERTY: BrowserNode.BrowserNodeDefinition: BrowserNodeDefinition [get]\nDescription: Property BrowserNodeDefinition on BrowserNode. Returns BrowserNodeDefinition. Read-only.  Property that returns a object which defines the various inputs that were used to create the browser node.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.BrowserNodeDefinition\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "BrowserNodeDefinition",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "BrowserNode::BrowserNodes",
       "chunk_type": "member",
-      "text_for_embedding": "Property BrowserNodes on BrowserNode. Returns BrowserNodesEnumerator. Read-only.  Property that returns a collection of the top level BrowserNode objects contained under this node.",
+      "text_for_embedding": "PROPERTY: BrowserNode.BrowserNodes: BrowserNodesEnumerator [get]\nDescription: Property BrowserNodes on BrowserNode. Returns BrowserNodesEnumerator. Read-only.  Property that returns a collection of the top level BrowserNode objects contained under this node.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.BrowserNodes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "BrowserNodes",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "BrowserNode::AddChild",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddChild on BrowserNode. Returns BrowserNode. Parameters: [MarshalAs(UnmanagedType.Interface), BrowserNodeDefinition Definition. Method that creates a new as a nested child of this one. The new BrowserNode is returned.",
+      "text_for_embedding": "METHOD: BrowserNode.AddChild(BrowserNodeDefinition Definition): BrowserNode\nDescription: Method AddChild on BrowserNode. Returns BrowserNode. Parameters: BrowserNodeDefinition Definition. Method that creates a new as a nested child of this one. The new BrowserNode is returned.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.AddChild\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "AddChild",
@@ -82,7 +72,7 @@
         "return_type": "BrowserNode",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BrowserNode.AddChild([MarshalAs(UnmanagedType.Interface), BrowserNodeDefinition Definition): BrowserNode",
+        "signature": "BrowserNode.AddChild(BrowserNodeDefinition Definition): BrowserNode",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.AddChild",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -91,13 +81,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "BrowserNode::EnsureVisible",
       "chunk_type": "member",
-      "text_for_embedding": "Method EnsureVisible on BrowserNode. Returns void. Parameters: no parameters. Method that ensures the BrowserNode object is visible.",
+      "text_for_embedding": "METHOD: BrowserNode.EnsureVisible(): void\nDescription: Method EnsureVisible on BrowserNode. Returns void. Parameters: no parameters. Method that ensures the BrowserNode object is visible.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.EnsureVisible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "EnsureVisible",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "BrowserNode::Expanded",
       "chunk_type": "member",
-      "text_for_embedding": "Property Expanded on BrowserNode. Returns bool. Read-write.  Specifies the BrowserNode object is expanded.",
+      "text_for_embedding": "PROPERTY: BrowserNode.Expanded: bool [get/set]\nDescription: Property Expanded on BrowserNode. Returns bool. Read-write.  Specifies the BrowserNode object is expanded.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.Expanded\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "Expanded",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "BrowserNode::DoPreSelect",
       "chunk_type": "member",
-      "text_for_embedding": "Method DoPreSelect on BrowserNode. Returns void. Parameters: no parameters. This method will simulate a mouse hover on the browser node.",
+      "text_for_embedding": "METHOD: BrowserNode.DoPreSelect(): void\nDescription: Method DoPreSelect on BrowserNode. Returns void. Parameters: no parameters. This method will simulate a mouse hover on the browser node.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.DoPreSelect\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "DoPreSelect",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "BrowserNode::DoSelect",
       "chunk_type": "member",
-      "text_for_embedding": "Method DoSelect on BrowserNode. Returns void. Parameters: no parameters. This method will simulate a mouse click on the browser node.",
+      "text_for_embedding": "METHOD: BrowserNode.DoSelect(): void\nDescription: Method DoSelect on BrowserNode. Returns void. Parameters: no parameters. This method will simulate a mouse click on the browser node.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.DoSelect\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "DoSelect",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "BrowserNode::Selected",
       "chunk_type": "member",
-      "text_for_embedding": "Property Selected on BrowserNode. Returns bool. Read-only.  Property that returns whether the object is selected or not.",
+      "text_for_embedding": "PROPERTY: BrowserNode.Selected: bool [get]\nDescription: Property Selected on BrowserNode. Returns bool. Read-only.  Property that returns whether the object is selected or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.Selected\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "Selected",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "BrowserNode::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on BrowserNode. Returns bool. Read-write.  Gets and sets whether the browser node is visible or not.",
+      "text_for_embedding": "PROPERTY: BrowserNode.Visible: bool [get/set]\nDescription: Property Visible on BrowserNode. Returns bool. Read-write.  Gets and sets whether the browser node is visible or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.Visible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "Visible",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "BrowserNode::FullPath",
       "chunk_type": "member",
-      "text_for_embedding": "Property FullPath on BrowserNode. Returns string. Read-only.  Gets the fully qualified label of the BrowserNode.",
+      "text_for_embedding": "PROPERTY: BrowserNode.FullPath: string [get]\nDescription: Property FullPath on BrowserNode. Returns string. Read-only.  Gets the fully qualified label of the BrowserNode.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.FullPath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "FullPath",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "BrowserNode::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on BrowserNode. Returns void. Parameters: no parameters. Method that deletes the browser node. All of its child browser nodes are deleted as well. None of the corresponding browser node definitions nor the client node resources are deleted, however. This method will fail for built-in browser nodes.",
+      "text_for_embedding": "METHOD: BrowserNode.Delete(): void\nDescription: Method Delete on BrowserNode. Returns void. Parameters: no parameters. Method that deletes the browser node. All of its child browser nodes are deleted as well. None of the corresponding browser node definitions nor the client node resources are deleted, however. This method will fail for built-in browser nodes.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "Delete",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "BrowserNode::AllReferencedNodes",
       "chunk_type": "member",
-      "text_for_embedding": "Method AllReferencedNodes on BrowserNode. Returns BrowserNodesEnumerator. Parameters: [MarshalAs(UnmanagedType.Interface), BrowserNodeDefinition Definition. Method that returns all browser nodes referencing the specified BrowserNodeDefinition below this BrowserNode. For instance, in the case of a shared sketch, two browser nodes reference the same definition.",
+      "text_for_embedding": "METHOD: BrowserNode.AllReferencedNodes(BrowserNodeDefinition Definition): BrowserNodesEnumerator\nDescription: Method AllReferencedNodes on BrowserNode. Returns BrowserNodesEnumerator. Parameters: BrowserNodeDefinition Definition. Method that returns all browser nodes referencing the specified BrowserNodeDefinition below this BrowserNode. For instance, in the case of a shared sketch, two browser nodes reference the same definition.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.AllReferencedNodes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "AllReferencedNodes",
@@ -289,7 +279,7 @@
         "return_type": "BrowserNodesEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BrowserNode.AllReferencedNodes([MarshalAs(UnmanagedType.Interface), BrowserNodeDefinition Definition): BrowserNodesEnumerator",
+        "signature": "BrowserNode.AllReferencedNodes(BrowserNodeDefinition Definition): BrowserNodesEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.AllReferencedNodes",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -298,13 +288,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "BrowserNode::OverrideNativeGraying",
       "chunk_type": "member",
-      "text_for_embedding": "Property OverrideNativeGraying on BrowserNode. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: BrowserNode.OverrideNativeGraying: bool [get/set]\nDescription: Property OverrideNativeGraying on BrowserNode. Returns bool. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.OverrideNativeGraying\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "OverrideNativeGraying",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "BrowserNode::NativeObject",
       "chunk_type": "member",
-      "text_for_embedding": "Property NativeObject on BrowserNode. Returns object. Read-only.  Gets the object in the context of the definition instead of the containing assembly.",
+      "text_for_embedding": "PROPERTY: BrowserNode.NativeObject: object [get]\nDescription: Property NativeObject on BrowserNode. Returns object. Read-only.  Gets the object in the context of the definition instead of the containing assembly.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.NativeObject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "NativeObject",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "BrowserNode::BrowserFolders",
       "chunk_type": "member",
-      "text_for_embedding": "Property BrowserFolders on BrowserNode. Returns BrowserFoldersEnumerator. Read-only.  Property that returns a collection of all browser folders contained directly under this node in the browser.",
+      "text_for_embedding": "PROPERTY: BrowserNode.BrowserFolders: BrowserFoldersEnumerator [get]\nDescription: Property BrowserFolders on BrowserNode. Returns BrowserFoldersEnumerator. Read-only.  Property that returns a collection of all browser folders contained directly under this node in the browser.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.BrowserFolders\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "BrowserFolders",
@@ -373,7 +363,7 @@
     {
       "chunk_id": "BrowserNode::InsertChild",
       "chunk_type": "member",
-      "text_for_embedding": "Method InsertChild on BrowserNode. Returns BrowserNode. Parameters: [MarshalAs(UnmanagedType.Interface), BrowserNodeDefinition Definition, [MarshalAs(UnmanagedType.Interface), BrowserNode TargetNode, bool InsertBefore. Method that creates a new BrowserNode at the specified location. The new BrowserNode is returned.",
+      "text_for_embedding": "METHOD: BrowserNode.InsertChild(BrowserNodeDefinition Definition, BrowserNode TargetNode, bool InsertBefore): BrowserNode\nDescription: Method InsertChild on BrowserNode. Returns BrowserNode. Parameters: BrowserNodeDefinition Definition, BrowserNode TargetNode, bool InsertBefore. Method that creates a new BrowserNode at the specified location. The new BrowserNode is returned.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.InsertChild\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BrowserNode",
         "member_name": "InsertChild",
@@ -381,7 +371,7 @@
         "return_type": "BrowserNode",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BrowserNode.InsertChild([MarshalAs(UnmanagedType.Interface), BrowserNodeDefinition Definition, [MarshalAs(UnmanagedType.Interface), BrowserNode TargetNode, bool InsertBefore): BrowserNode",
+        "signature": "BrowserNode.InsertChild(BrowserNodeDefinition Definition, BrowserNode TargetNode, bool InsertBefore): BrowserNode",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > [index]->BrowserPane > (inherits)->BrowserPaneObject > TopNode->BrowserNode.InsertChild",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -390,7 +380,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     }
   ]

@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "DrawingCurve::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface DrawingCurve. The DrawingCurve object represents a curve within a drawing view that resulted from a model (including sketch entities). Properties: Parent, ModelGeometry, CurveType, Evaluator2D, Evaluator3D, StartPoint, EndPoint, CenterPoint, MidPoint, Segments, OverrideColor, Color, LineWeight, LineType, ProjectedCurveType, EdgeType. Methods: GetCustomLineType, SetCustomLineType. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.",
-      "metadata": {
-        "type_name": "DrawingCurve",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "DrawingCurve::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on DrawingCurve. Returns DrawingView. Read-only.  Property that returns the parent drawing view of the curve.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.Parent: DrawingView [get]\nDescription: Property Parent on DrawingCurve. Returns DrawingView. Read-only.  Property that returns the parent drawing view of the curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "DrawingCurve::ModelGeometry",
       "chunk_type": "member",
-      "text_for_embedding": "Property ModelGeometry on DrawingCurve. Returns object. Read-only.  Property that returns the corresponding geometry from the model. This property returns Nothing in the case the model is not available.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.ModelGeometry: object [get]\nDescription: Property ModelGeometry on DrawingCurve. Returns object. Read-only.  Property that returns the corresponding geometry from the model. This property returns Nothing in the case the model is not available.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.ModelGeometry\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "ModelGeometry",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "DrawingCurve::CurveType",
       "chunk_type": "member",
-      "text_for_embedding": "Property CurveType on DrawingCurve. Returns CurveTypeEnum. Read-only.  Property that returns the type of the underlying curve geometry that this curve is defined by.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.CurveType: CurveTypeEnum [get]\nDescription: Property CurveType on DrawingCurve. Returns CurveTypeEnum. Read-only.  Property that returns the type of the underlying curve geometry that this curve is defined by.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.CurveType\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "CurveType",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "DrawingCurve::Evaluator2D",
       "chunk_type": "member",
-      "text_for_embedding": "Property Evaluator2D on DrawingCurve. Returns Curve2dEvaluator. Read-only.  Property that returns the Curve2dEvaluator object for this curve in sheet space.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.Evaluator2D: Curve2dEvaluator [get]\nDescription: Property Evaluator2D on DrawingCurve. Returns Curve2dEvaluator. Read-only.  Property that returns the Curve2dEvaluator object for this curve in sheet space.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.Evaluator2D\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "Evaluator2D",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "DrawingCurve::Evaluator3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property Evaluator3D on DrawingCurve. Returns CurveEvaluator. Read-only.  Property that returns the CurveEvaluator object for this curve in 3d model view space.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.Evaluator3D: CurveEvaluator [get]\nDescription: Property Evaluator3D on DrawingCurve. Returns CurveEvaluator. Read-only.  Property that returns the CurveEvaluator object for this curve in 3d model view space.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.Evaluator3D\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "Evaluator3D",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "DrawingCurve::StartPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property StartPoint on DrawingCurve. Returns Point2d. Read-only.  Property that returns the start point of the curve in sheet space. This property returns Nothing for circular curves.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.StartPoint: Point2d [get]\nDescription: Property StartPoint on DrawingCurve. Returns Point2d. Read-only.  Property that returns the start point of the curve in sheet space. This property returns Nothing for circular curves.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.StartPoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "StartPoint",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "DrawingCurve::EndPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property EndPoint on DrawingCurve. Returns Point2d. Read-only.  Property that returns the end point of the curve in sheet space. This property returns Nothing for circular curves.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.EndPoint: Point2d [get]\nDescription: Property EndPoint on DrawingCurve. Returns Point2d. Read-only.  Property that returns the end point of the curve in sheet space. This property returns Nothing for circular curves.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.EndPoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "EndPoint",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "DrawingCurve::CenterPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property CenterPoint on DrawingCurve. Returns Point2d. Read-only.  Property that returns the center point of the curve in sheet space. This property returns the center for arcs and circles and Nothing if the curve does not have a center.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.CenterPoint: Point2d [get]\nDescription: Property CenterPoint on DrawingCurve. Returns Point2d. Read-only.  Property that returns the center point of the curve in sheet space. This property returns the center for arcs and circles and Nothing if the curve does not have a center.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.CenterPoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "CenterPoint",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "DrawingCurve::MidPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property MidPoint on DrawingCurve. Returns Point2d. Read-only.  Property that returns the mid point of the curve in sheet space. This property returns the mid point for linear curves and arcs.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.MidPoint: Point2d [get]\nDescription: Property MidPoint on DrawingCurve. Returns Point2d. Read-only.  Property that returns the mid point of the curve in sheet space. This property returns the mid point for linear curves and arcs.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.MidPoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "MidPoint",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "DrawingCurve::Segments",
       "chunk_type": "member",
-      "text_for_embedding": "Property Segments on DrawingCurve. Returns DrawingCurveSegments. Read-only.  Property that returns the collection of the selectable segments representing this curve.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.Segments: DrawingCurveSegments [get]\nDescription: Property Segments on DrawingCurve. Returns DrawingCurveSegments. Read-only.  Property that returns the collection of the selectable segments representing this curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.Segments\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "Segments",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "DrawingCurve::OverrideColor",
       "chunk_type": "member",
-      "text_for_embedding": "Property OverrideColor on DrawingCurve. Returns Color. Read-write. ",
+      "text_for_embedding": "PROPERTY: DrawingCurve.OverrideColor: Color [get/set]\nDescription: Property OverrideColor on DrawingCurve. Returns Color. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.OverrideColor\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "OverrideColor",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "DrawingCurve::Color",
       "chunk_type": "member",
-      "text_for_embedding": "Property Color on DrawingCurve. Returns Color. Read-write.  Gets and sets the color for the curve.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.Color: Color [get/set]\nDescription: Property Color on DrawingCurve. Returns Color. Read-write.  Gets and sets the color for the curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.Color\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "Color",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "DrawingCurve::LineWeight",
       "chunk_type": "member",
-      "text_for_embedding": "Property LineWeight on DrawingCurve. Returns double. Read-write.  Gets and sets the line weight override for the curve.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.LineWeight: double [get/set]\nDescription: Property LineWeight on DrawingCurve. Returns double. Read-write.  Gets and sets the line weight override for the curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.LineWeight\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "LineWeight",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "DrawingCurve::LineType",
       "chunk_type": "member",
-      "text_for_embedding": "Property LineType on DrawingCurve. Returns LineTypeEnum. Read-write.  Gets and sets the line type override for the curve.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.LineType: LineTypeEnum [get/set]\nDescription: Property LineType on DrawingCurve. Returns LineTypeEnum. Read-write.  Gets and sets the line type override for the curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.LineType\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "LineType",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "DrawingCurve::GetCustomLineType",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetCustomLineType on DrawingCurve. Returns void. Parameters: string LineTypeName, string LineTypeDescription. Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType.",
+      "text_for_embedding": "METHOD: DrawingCurve.GetCustomLineType(string LineTypeName, string LineTypeDescription): void\nDescription: Method GetCustomLineType on DrawingCurve. Returns void. Parameters: string LineTypeName, string LineTypeDescription. Method that returns information regarding the custom line type in use. The method returns a failure if the return value of the LineType property is not kCustomLineType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.GetCustomLineType\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "GetCustomLineType",
@@ -373,7 +363,7 @@
     {
       "chunk_id": "DrawingCurve::SetCustomLineType",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetCustomLineType on DrawingCurve. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string LineTypeName, bool ReplaceExisting. Method that sets a custom line type to the curve from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType.",
+      "text_for_embedding": "METHOD: DrawingCurve.SetCustomLineType(string FullFileName, string LineTypeName, bool ReplaceExisting): void\nDescription: Method SetCustomLineType on DrawingCurve. Returns void. Parameters: string FullFileName, string LineTypeName, bool ReplaceExisting. Method that sets a custom line type to the curve from the specified .lin file. The method automatically changes the value of LineType property to kCustomLineType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.SetCustomLineType\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "SetCustomLineType",
@@ -381,7 +371,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DrawingCurve.SetCustomLineType([MarshalAs(UnmanagedType.BStr), string FullFileName, [MarshalAs(UnmanagedType.BStr), string LineTypeName, bool ReplaceExisting): void",
+        "signature": "DrawingCurve.SetCustomLineType(string FullFileName, string LineTypeName, bool ReplaceExisting): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.SetCustomLineType",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.SetCustomLineType",
         "access_chain_part": "",
@@ -390,13 +380,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "DrawingCurve::ProjectedCurveType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProjectedCurveType on DrawingCurve. Returns Curve2dTypeEnum. Read-only.  Property that returns the curve type of the drawing curve projected onto the sheet. For instance, if a circular drawing curve shows up as a linear curve on the sheet, this property returns kLineSegmentCurve2d.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.ProjectedCurveType: Curve2dTypeEnum [get]\nDescription: Property ProjectedCurveType on DrawingCurve. Returns Curve2dTypeEnum. Read-only.  Property that returns the curve type of the drawing curve projected onto the sheet. For instance, if a circular drawing curve shows up as a linear curve on the sheet, this property returns kLineSegmentCurve2d.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.ProjectedCurveType\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "ProjectedCurveType",
@@ -419,7 +409,7 @@
     {
       "chunk_id": "DrawingCurve::EdgeType",
       "chunk_type": "member",
-      "text_for_embedding": "Property EdgeType on DrawingCurve. Returns DrawingEdgeTypeEnum. Read-only.  Property that returns the edge type of this curve. Possible return values are kThreadEdge, kBendUpEdge, kBendDownEdge, kBendExtentEdge, kPunchDownEdge, kPunchUpEdge, kTangentEdge, kContourRollEdge, and kUnknownEdge.",
+      "text_for_embedding": "PROPERTY: DrawingCurve.EdgeType: DrawingEdgeTypeEnum [get]\nDescription: Property EdgeType on DrawingCurve. Returns DrawingEdgeTypeEnum. Read-only.  Property that returns the edge type of this curve. Possible return values are kThreadEdge, kBendUpEdge, kBendDownEdge, kBendExtentEdge, kPunchDownEdge, kPunchUpEdge, kTangentEdge, kContourRollEdge, and kUnknownEdge.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews > [index]->DrawingView > AuxiliaryOrientationEdge->DrawingCurve.EdgeType\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingCurve",
         "member_name": "EdgeType",

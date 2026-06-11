@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "TextBoxes::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface TextBoxes. The TextBoxes collection object provides access to all the existing objects in a drawing document and supports methods to create new TextBox objects. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddByRectangle, AddFitted. Collection of TextBox (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.",
-      "metadata": {
-        "type_name": "TextBoxes",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "TextBoxes::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on TextBoxes. Returns TextBox by index.",
+      "text_for_embedding": "PROPERTY: TextBoxes.Item: TextBox [get]\nDescription: Item indexer on TextBoxes. Returns TextBox by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "TextBoxes",
         "member_name": "Item",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "TextBoxes::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on TextBoxes. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: TextBoxes.Count: int [get]\nDescription: Property Count on TextBoxes. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "TextBoxes",
         "member_name": "Count",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "TextBoxes::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on TextBoxes. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: TextBoxes.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on TextBoxes. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "TextBoxes",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "TextBoxes::AddByRectangle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByRectangle on TextBoxes. Returns TextBox. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d CornerOne, [MarshalAs(UnmanagedType.Interface), Point2d CornerTwo, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object TextStyle. Method that creates a text box whose size is defined by the \\input points that define opposing diagonals of the text box.",
+      "text_for_embedding": "METHOD: TextBoxes.AddByRectangle(Point2d CornerOne, Point2d CornerTwo, string FormattedText, object TextStyle): TextBox\nDescription: Method AddByRectangle on TextBoxes. Returns TextBox. Parameters: Point2d CornerOne, Point2d CornerTwo, string FormattedText, object TextStyle. Method that creates a text box whose size is defined by the \\input points that define opposing diagonals of the text box.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.AddByRectangle\nDocument Types: drawing",
       "metadata": {
         "type_name": "TextBoxes",
         "member_name": "AddByRectangle",
@@ -107,7 +97,7 @@
         "return_type": "TextBox",
         "chunk_type": "member",
         "type": "method",
-        "signature": "TextBoxes.AddByRectangle([MarshalAs(UnmanagedType.Interface), Point2d CornerOne, [MarshalAs(UnmanagedType.Interface), Point2d CornerTwo, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object TextStyle): TextBox",
+        "signature": "TextBoxes.AddByRectangle(Point2d CornerOne, Point2d CornerTwo, string FormattedText, object TextStyle): TextBox",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.AddByRectangle",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.AddByRectangle",
         "access_chain_part": "",
@@ -116,13 +106,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "TextBoxes::AddFitted",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddFitted on TextBoxes. Returns TextBox. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d Position, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object TextStyle. Method that creates a text box positioned at the specified point. The size of the resulting text box is just large enough to contain the input text.",
+      "text_for_embedding": "METHOD: TextBoxes.AddFitted(Point2d Position, string FormattedText, object TextStyle): TextBox\nDescription: Method AddFitted on TextBoxes. Returns TextBox. Parameters: Point2d Position, string FormattedText, object TextStyle. Method that creates a text box positioned at the specified point. The size of the resulting text box is just large enough to contain the input text.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.AddFitted\nDocument Types: drawing",
       "metadata": {
         "type_name": "TextBoxes",
         "member_name": "AddFitted",
@@ -130,7 +120,7 @@
         "return_type": "TextBox",
         "chunk_type": "member",
         "type": "method",
-        "signature": "TextBoxes.AddFitted([MarshalAs(UnmanagedType.Interface), Point2d Position, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object TextStyle): TextBox",
+        "signature": "TextBoxes.AddFitted(Point2d Position, string FormattedText, object TextStyle): TextBox",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.AddFitted",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > TextBoxes->TextBoxes.AddFitted",
         "access_chain_part": "",
@@ -139,7 +129,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     }
   ]

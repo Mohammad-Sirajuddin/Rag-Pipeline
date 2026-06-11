@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "DerivedAssemblyOccurrence::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface DerivedAssemblyOccurrence. The DerivedAssemblyOccurrence object defines the behavior of an occurrence within a derived assembly. Properties: ReferencedOccurrence, SubOccurrences, IsAssembly, InclusionOption, Name, FailedBooleanOperation. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedAssemblyComponents->DerivedAssemblyComponents > CreateDefinition->DerivedAssemblyDefinition > Occurrences->DerivedAssemblyOccurrences > [index]->DerivedAssemblyOccurrence.",
-      "metadata": {
-        "type_name": "DerivedAssemblyOccurrence",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "DerivedAssemblyOccurrence::ReferencedOccurrence",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedOccurrence on DerivedAssemblyOccurrence. Returns ComponentOccurrence. Read-only.  Property that returns the in the assembly document. This can be used to perform additional queries to help to determine whether to include this occurrence or not.",
+      "text_for_embedding": "PROPERTY: DerivedAssemblyOccurrence.ReferencedOccurrence: ComponentOccurrence [get]\nDescription: Property ReferencedOccurrence on DerivedAssemblyOccurrence. Returns ComponentOccurrence. Read-only.  Property that returns the in the assembly document. This can be used to perform additional queries to help to determine whether to include this occurrence or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedAssemblyComponents->DerivedAssemblyComponents > CreateDefinition->DerivedAssemblyDefinition > Occurrences->DerivedAssemblyOccurrences > [index]->DerivedAssemblyOccurrence.ReferencedOccurrence\nDocument Types: part",
       "metadata": {
         "type_name": "DerivedAssemblyOccurrence",
         "member_name": "ReferencedOccurrence",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "DerivedAssemblyOccurrence::SubOccurrences",
       "chunk_type": "member",
-      "text_for_embedding": "Property SubOccurrences on DerivedAssemblyOccurrence. Returns DerivedAssemblyOccurrences. Read-only.  Property that returns the in the top-level of the assembly this DerivedAssemblyOccurrence object represents. This property is only valid in the case where the IsAssembly property is True.",
+      "text_for_embedding": "PROPERTY: DerivedAssemblyOccurrence.SubOccurrences: DerivedAssemblyOccurrences [get]\nDescription: Property SubOccurrences on DerivedAssemblyOccurrence. Returns DerivedAssemblyOccurrences. Read-only.  Property that returns the in the top-level of the assembly this DerivedAssemblyOccurrence object represents. This property is only valid in the case where the IsAssembly property is True.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedAssemblyComponents->DerivedAssemblyComponents > CreateDefinition->DerivedAssemblyDefinition > Occurrences->DerivedAssemblyOccurrences > [index]->DerivedAssemblyOccurrence.SubOccurrences\nDocument Types: part",
       "metadata": {
         "type_name": "DerivedAssemblyOccurrence",
         "member_name": "SubOccurrences",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "DerivedAssemblyOccurrence::IsAssembly",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsAssembly on DerivedAssemblyOccurrence. Returns bool. Read-only.  Property that specifies whether this DerivedAssemblyOccurrence object represents a subassembly or a leaf part. This property is True in the case where it represents a subassembly. When it is a subassembly, the SubOccurrences property can be used to access the occurrences within this subassembly.",
+      "text_for_embedding": "PROPERTY: DerivedAssemblyOccurrence.IsAssembly: bool [get]\nDescription: Property IsAssembly on DerivedAssemblyOccurrence. Returns bool. Read-only.  Property that specifies whether this DerivedAssemblyOccurrence object represents a subassembly or a leaf part. This property is True in the case where it represents a subassembly. When it is a subassembly, the SubOccurrences property can be used to access the occurrences within this subassembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedAssemblyComponents->DerivedAssemblyComponents > CreateDefinition->DerivedAssemblyDefinition > Occurrences->DerivedAssemblyOccurrences > [index]->DerivedAssemblyOccurrence.IsAssembly\nDocument Types: part",
       "metadata": {
         "type_name": "DerivedAssemblyOccurrence",
         "member_name": "IsAssembly",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "DerivedAssemblyOccurrence::InclusionOption",
       "chunk_type": "member",
-      "text_for_embedding": "Property InclusionOption on DerivedAssemblyOccurrence. Returns DerivedComponentOptionEnum. Read-write.  Property that defines if this occurrence is included and if it is how it is used in the derived assembly. Valid values for this property are kDerivedIncludeAll, kDerivedSubtractAll, kDerivedExcludeAll, kDerivedBoundingBox, kDerivedIntersect and kDerivedIndividualDefined.",
+      "text_for_embedding": "PROPERTY: DerivedAssemblyOccurrence.InclusionOption: DerivedComponentOptionEnum [get/set]\nDescription: Property InclusionOption on DerivedAssemblyOccurrence. Returns DerivedComponentOptionEnum. Read-write.  Property that defines if this occurrence is included and if it is how it is used in the derived assembly. Valid values for this property are kDerivedIncludeAll, kDerivedSubtractAll, kDerivedExcludeAll, kDerivedBoundingBox, kDerivedIntersect and kDerivedIndividualDefined.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedAssemblyComponents->DerivedAssemblyComponents > CreateDefinition->DerivedAssemblyDefinition > Occurrences->DerivedAssemblyOccurrences > [index]->DerivedAssemblyOccurrence.InclusionOption\nDocument Types: part",
       "metadata": {
         "type_name": "DerivedAssemblyOccurrence",
         "member_name": "InclusionOption",
@@ -122,7 +112,7 @@
     {
       "chunk_id": "DerivedAssemblyOccurrence::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on DerivedAssemblyOccurrence. Returns string. Read-only.  Property that returns the name of the derived occurrence.",
+      "text_for_embedding": "PROPERTY: DerivedAssemblyOccurrence.Name: string [get]\nDescription: Property Name on DerivedAssemblyOccurrence. Returns string. Read-only.  Property that returns the name of the derived occurrence.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedAssemblyComponents->DerivedAssemblyComponents > CreateDefinition->DerivedAssemblyDefinition > Occurrences->DerivedAssemblyOccurrences > [index]->DerivedAssemblyOccurrence.Name\nDocument Types: part",
       "metadata": {
         "type_name": "DerivedAssemblyOccurrence",
         "member_name": "Name",
@@ -145,7 +135,7 @@
     {
       "chunk_id": "DerivedAssemblyOccurrence::FailedBooleanOperation",
       "chunk_type": "member",
-      "text_for_embedding": "Property FailedBooleanOperation on DerivedAssemblyOccurrence. Returns bool. Read-only.  Read-only property that returns whether this occurrence failed the Boolean operation resulting in creation of separate, independent bodies. This occurs only if the IndependentSolidsOnFailedBoolean property on DerivedAssemblyDefinition is set to true.",
+      "text_for_embedding": "PROPERTY: DerivedAssemblyOccurrence.FailedBooleanOperation: bool [get]\nDescription: Property FailedBooleanOperation on DerivedAssemblyOccurrence. Returns bool. Read-only.  Read-only property that returns whether this occurrence failed the Boolean operation resulting in creation of separate, independent bodies. This occurs only if the IndependentSolidsOnFailedBoolean property on DerivedAssemblyDefinition is set to true.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > ReferenceComponents->ReferenceComponents > DerivedAssemblyComponents->DerivedAssemblyComponents > CreateDefinition->DerivedAssemblyDefinition > Occurrences->DerivedAssemblyOccurrences > [index]->DerivedAssemblyOccurrence.FailedBooleanOperation\nDocument Types: part",
       "metadata": {
         "type_name": "DerivedAssemblyOccurrence",
         "member_name": "FailedBooleanOperation",

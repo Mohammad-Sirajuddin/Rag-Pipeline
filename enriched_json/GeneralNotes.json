@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "GeneralNotes::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface GeneralNotes. GeneralNotes collection object provides access to all of the general notes on the sheet. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddByRectangle, AddFitted. Collection of GeneralNote (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.",
-      "metadata": {
-        "type_name": "GeneralNotes",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "GeneralNotes::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on GeneralNotes. Returns GeneralNote by index.",
+      "text_for_embedding": "PROPERTY: GeneralNotes.Item: GeneralNote [get]\nDescription: Item indexer on GeneralNotes. Returns GeneralNote by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralNotes",
         "member_name": "Item",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "GeneralNotes::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on GeneralNotes. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: GeneralNotes.Count: int [get]\nDescription: Property Count on GeneralNotes. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralNotes",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "GeneralNotes::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on GeneralNotes. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: GeneralNotes.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on GeneralNotes. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralNotes",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "GeneralNotes::AddByRectangle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByRectangle on GeneralNotes. Returns GeneralNote. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d CornerOne, [MarshalAs(UnmanagedType.Interface), Point2d CornerTwo, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object TextStyle. Method that creates a general note whose size is defined by the input points that define opposing diagonals of the note.",
+      "text_for_embedding": "METHOD: GeneralNotes.AddByRectangle(Point2d CornerOne, Point2d CornerTwo, string FormattedText, object TextStyle): GeneralNote\nDescription: Method AddByRectangle on GeneralNotes. Returns GeneralNote. Parameters: Point2d CornerOne, Point2d CornerTwo, string FormattedText, object TextStyle. Method that creates a general note whose size is defined by the input points that define opposing diagonals of the note.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.AddByRectangle\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralNotes",
         "member_name": "AddByRectangle",
@@ -106,7 +96,7 @@
         "return_type": "GeneralNote",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralNotes.AddByRectangle([MarshalAs(UnmanagedType.Interface), Point2d CornerOne, [MarshalAs(UnmanagedType.Interface), Point2d CornerTwo, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object TextStyle): GeneralNote",
+        "signature": "GeneralNotes.AddByRectangle(Point2d CornerOne, Point2d CornerTwo, string FormattedText, object TextStyle): GeneralNote",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.AddByRectangle",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.AddByRectangle",
         "access_chain_part": "",
@@ -115,13 +105,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "GeneralNotes::AddFitted",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddFitted on GeneralNotes. Returns GeneralNote. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object TextStyle. Method that creates a fitted general note positioned at the specified point on the sheet.",
+      "text_for_embedding": "METHOD: GeneralNotes.AddFitted(Point2d PlacementPoint, string FormattedText, object TextStyle): GeneralNote\nDescription: Method AddFitted on GeneralNotes. Returns GeneralNote. Parameters: Point2d PlacementPoint, string FormattedText, object TextStyle. Method that creates a fitted general note positioned at the specified point on the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.AddFitted\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeneralNotes",
         "member_name": "AddFitted",
@@ -129,7 +119,7 @@
         "return_type": "GeneralNote",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeneralNotes.AddFitted([MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.BStr), string FormattedText, [MarshalAs(UnmanagedType.Struct), In, object TextStyle): GeneralNote",
+        "signature": "GeneralNotes.AddFitted(Point2d PlacementPoint, string FormattedText, object TextStyle): GeneralNote",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.AddFitted",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingNotes->DrawingNotes > GeneralNotes->GeneralNotes.AddFitted",
         "access_chain_part": "",
@@ -138,7 +128,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     }
   ]

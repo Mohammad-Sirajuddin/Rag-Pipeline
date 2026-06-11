@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BOMRow::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BOMRow. The BOMRow object represents an item in the BOM based on the parent BOMView. Properties: AttributeSets, Merged, Promoted, RolledUp, ComponentDefinitions, BOMStructure, ItemNumber, ItemQuantity, TotalQuantity, TotalQuantityOverridden, ChildRows, ItemNumberLocked, OccurrencePropertySets, ComponentOccurrences, ReferencedFileDescriptor. Methods: GetReferenceKey. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.",
-      "metadata": {
-        "type_name": "BOMRow",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BOMRow::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on BOMRow. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: BOMRow.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on BOMRow. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.AttributeSets\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "AttributeSets",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "BOMRow::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on BOMRow. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: BOMRow.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on BOMRow. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.GetReferenceKey\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "GetReferenceKey",
@@ -60,7 +50,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BOMRow.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "BOMRow.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.GetReferenceKey",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.GetReferenceKey",
         "access_chain_part": "",
@@ -69,13 +59,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "BOMRow::Merged",
       "chunk_type": "member",
-      "text_for_embedding": "Property Merged on BOMRow. Returns bool. Read-only.  Property that returns whether this row is a result of a merging multiple rows. If true, the ComponentDefinitions property returns all the associated component definitions. This property will return False for all rows in the data BOMView.",
+      "text_for_embedding": "PROPERTY: BOMRow.Merged: bool [get]\nDescription: Property Merged on BOMRow. Returns bool. Read-only.  Property that returns whether this row is a result of a merging multiple rows. If true, the ComponentDefinitions property returns all the associated component definitions. This property will return False for all rows in the data BOMView.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.Merged\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "Merged",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "BOMRow::Promoted",
       "chunk_type": "member",
-      "text_for_embedding": "Property Promoted on BOMRow. Returns bool. Read-only.  Property that returns whether this row was promoted (for instance, as a result of the parent subassembly being marked phantom). This property will return False for all rows in the data BOMView.",
+      "text_for_embedding": "PROPERTY: BOMRow.Promoted: bool [get]\nDescription: Property Promoted on BOMRow. Returns bool. Read-only.  Property that returns whether this row was promoted (for instance, as a result of the parent subassembly being marked phantom). This property will return False for all rows in the data BOMView.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.Promoted\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "Promoted",
@@ -121,7 +111,7 @@
     {
       "chunk_id": "BOMRow::RolledUp",
       "chunk_type": "member",
-      "text_for_embedding": "Property RolledUp on BOMRow. Returns bool. Read-only.  Indicates whether this row is a result of rolling up multiple promoted rows of the same ComponentDefinition.",
+      "text_for_embedding": "PROPERTY: BOMRow.RolledUp: bool [get]\nDescription: Property RolledUp on BOMRow. Returns bool. Read-only.  Indicates whether this row is a result of rolling up multiple promoted rows of the same ComponentDefinition.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.RolledUp\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "RolledUp",
@@ -144,7 +134,7 @@
     {
       "chunk_id": "BOMRow::ComponentDefinitions",
       "chunk_type": "member",
-      "text_for_embedding": "Property ComponentDefinitions on BOMRow. Returns ComponentDefinitionsEnumerator. Read-only.  Property that returns the ComponentDefinitions associated with this row in the BOM. These could be part, sheet metal, assembly, weldment or a virtual component definitions. This enumerator will return just one component definition unless this row is a merged one, in which case all associated component definitions are returned. The first component definition in the enumerator is always the primary component definition.",
+      "text_for_embedding": "PROPERTY: BOMRow.ComponentDefinitions: ComponentDefinitionsEnumerator [get]\nDescription: Property ComponentDefinitions on BOMRow. Returns ComponentDefinitionsEnumerator. Read-only.  Property that returns the ComponentDefinitions associated with this row in the BOM. These could be part, sheet metal, assembly, weldment or a virtual component definitions. This enumerator will return just one component definition unless this row is a merged one, in which case all associated component definitions are returned. The first component definition in the enumerator is always the primary component definition.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.ComponentDefinitions\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "ComponentDefinitions",
@@ -167,7 +157,7 @@
     {
       "chunk_id": "BOMRow::BOMStructure",
       "chunk_type": "member",
-      "text_for_embedding": "Property BOMStructure on BOMRow. Returns BOMStructureEnum. Read-write.  Gets and sets how the BOM item represented by this row is used/viewed relating to design.",
+      "text_for_embedding": "PROPERTY: BOMRow.BOMStructure: BOMStructureEnum [get/set]\nDescription: Property BOMStructure on BOMRow. Returns BOMStructureEnum. Read-write.  Gets and sets how the BOM item represented by this row is used/viewed relating to design.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.BOMStructure\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "BOMStructure",
@@ -190,7 +180,7 @@
     {
       "chunk_id": "BOMRow::ItemNumber",
       "chunk_type": "member",
-      "text_for_embedding": "Property ItemNumber on BOMRow. Returns string. Read-write.  Gets and sets the item number of the BOM item.",
+      "text_for_embedding": "PROPERTY: BOMRow.ItemNumber: string [get/set]\nDescription: Property ItemNumber on BOMRow. Returns string. Read-write.  Gets and sets the item number of the BOM item.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.ItemNumber\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "ItemNumber",
@@ -213,7 +203,7 @@
     {
       "chunk_id": "BOMRow::ItemQuantity",
       "chunk_type": "member",
-      "text_for_embedding": "Property ItemQuantity on BOMRow. Returns int. Read-only.  Property that gets the number of instances not marked as phantom or reference represented by this BOM row.",
+      "text_for_embedding": "PROPERTY: BOMRow.ItemQuantity: int [get]\nDescription: Property ItemQuantity on BOMRow. Returns int. Read-only.  Property that gets the number of instances not marked as phantom or reference represented by this BOM row.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.ItemQuantity\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "ItemQuantity",
@@ -236,7 +226,7 @@
     {
       "chunk_id": "BOMRow::TotalQuantity",
       "chunk_type": "member",
-      "text_for_embedding": "Property TotalQuantity on BOMRow. Returns string. Read-write.  Gets and sets the total quantity of the BOM item.&amp;nbsp;Overrides cannot be set for parts only views.",
+      "text_for_embedding": "PROPERTY: BOMRow.TotalQuantity: string [get/set]\nDescription: Property TotalQuantity on BOMRow. Returns string. Read-write.  Gets and sets the total quantity of the BOM item.&amp;nbsp;Overrides cannot be set for parts only views.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.TotalQuantity\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "TotalQuantity",
@@ -259,7 +249,7 @@
     {
       "chunk_id": "BOMRow::TotalQuantityOverridden",
       "chunk_type": "member",
-      "text_for_embedding": "Property TotalQuantityOverridden on BOMRow. Returns bool. Read-write.  Gets and sets whether the TotalQuantity property has been overridden.&amp;nbsp;This property can only be set to False, in which case the override on the value will be removed.",
+      "text_for_embedding": "PROPERTY: BOMRow.TotalQuantityOverridden: bool [get/set]\nDescription: Property TotalQuantityOverridden on BOMRow. Returns bool. Read-write.  Gets and sets whether the TotalQuantity property has been overridden.&amp;nbsp;This property can only be set to False, in which case the override on the value will be removed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.TotalQuantityOverridden\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "TotalQuantityOverridden",
@@ -282,7 +272,7 @@
     {
       "chunk_id": "BOMRow::ChildRows",
       "chunk_type": "member",
-      "text_for_embedding": "Property ChildRows on BOMRow. Returns BOMRowsEnumerator. Read-only.  Property that gets the BOMRowsEnumerator object containing the locally-stored rows under this BOMRow. This property will return Nothing for BOMRows in a parts-only view and if there are no sub-rows for this BOMRow.",
+      "text_for_embedding": "PROPERTY: BOMRow.ChildRows: BOMRowsEnumerator [get]\nDescription: Property ChildRows on BOMRow. Returns BOMRowsEnumerator. Read-only.  Property that gets the BOMRowsEnumerator object containing the locally-stored rows under this BOMRow. This property will return Nothing for BOMRows in a parts-only view and if there are no sub-rows for this BOMRow.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.ChildRows\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "ChildRows",
@@ -305,7 +295,7 @@
     {
       "chunk_id": "BOMRow::ItemNumberLocked",
       "chunk_type": "member",
-      "text_for_embedding": "Property ItemNumberLocked on BOMRow. Returns bool. Read-write.  Gets and sets whether the item identifier can be edited.",
+      "text_for_embedding": "PROPERTY: BOMRow.ItemNumberLocked: bool [get/set]\nDescription: Property ItemNumberLocked on BOMRow. Returns bool. Read-write.  Gets and sets whether the item identifier can be edited.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.ItemNumberLocked\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "ItemNumberLocked",
@@ -328,7 +318,7 @@
     {
       "chunk_id": "BOMRow::OccurrencePropertySets",
       "chunk_type": "member",
-      "text_for_embedding": "Property OccurrencePropertySets on BOMRow. Returns PropertySets. Read-only.  Read-only property that returns a PropertySets object associated with this BOMRow. This only applies to non merged component rows with Instance Properties.",
+      "text_for_embedding": "PROPERTY: BOMRow.OccurrencePropertySets: PropertySets [get]\nDescription: Property OccurrencePropertySets on BOMRow. Returns PropertySets. Read-only.  Read-only property that returns a PropertySets object associated with this BOMRow. This only applies to non merged component rows with Instance Properties.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.OccurrencePropertySets\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "OccurrencePropertySets",
@@ -351,7 +341,7 @@
     {
       "chunk_id": "BOMRow::ComponentOccurrences",
       "chunk_type": "member",
-      "text_for_embedding": "Property ComponentOccurrences on BOMRow. Returns ComponentOccurrencesEnumerator. Read-only.  Gets the ComponentOccurrences associated with this row in the BOM.",
+      "text_for_embedding": "PROPERTY: BOMRow.ComponentOccurrences: ComponentOccurrencesEnumerator [get]\nDescription: Property ComponentOccurrences on BOMRow. Returns ComponentOccurrencesEnumerator. Read-only.  Gets the ComponentOccurrences associated with this row in the BOM.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.ComponentOccurrences\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "ComponentOccurrences",
@@ -374,7 +364,7 @@
     {
       "chunk_id": "BOMRow::ReferencedFileDescriptor",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedFileDescriptor on BOMRow. Returns FileDescriptor. Read-only.  Gets the FileDescriptor for the component referenced by this row. This only applies to non merged component rows and non local components and immediately referenced components. Therefore this would only be useful in the data view.",
+      "text_for_embedding": "PROPERTY: BOMRow.ReferencedFileDescriptor: FileDescriptor [get]\nDescription: Property ReferencedFileDescriptor on BOMRow. Returns FileDescriptor. Read-only.  Gets the FileDescriptor for the component referenced by this row. This only applies to non merged component rows and non local components and immediately referenced components. Therefore this would only be useful in the data view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > DrawingBOMs->DrawingBOMs > [index]->DrawingBOM > DrawingBOMRows->DrawingBOMRows > [index]->DrawingBOMRow > BOMRow->BOMRow.ReferencedFileDescriptor\nDocument Types: drawing",
       "metadata": {
         "type_name": "BOMRow",
         "member_name": "ReferencedFileDescriptor",

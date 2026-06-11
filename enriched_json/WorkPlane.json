@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "WorkPlane::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface WorkPlane. Represents a work plane. See here for an overview. Properties: Parent, AttributeSets, Adaptive, Construction, Definition, DefinitionType, Dependents, DrivenBy, Grounded, Name, Plane, Visible, HealthStatus, ReferencedEntity, HasReferenceComponent, ReferenceComponent, IsPatternElement, Shared, Consumed, ConsumeInputs, IsParentSketch, ParentSketch, AutoResize, IsOwnedByFeature, OwnedBy, IsCoordinateSystemElement, Exported. Methods: Delete, GetSize, SetSize, GetPosition, SetByThreePoints, SetByTwoLines, SetByPlaneAndPoint, SetByLinePlaneAndAngle, SetByPlaneAndOffset, SetByNormalToCurve, _SetByTwoPlanes, SetByTwoPlanes, SetByLineAndTangent, SetByPlaneAndTangent, SetByPointAndTangent, SetByTorusMidPlane, SetFixed, GetReferenceKey, SetEndOfPart, FlipNormal. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "WorkPlane::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on WorkPlane. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Parent: ComponentDefinition [get]\nDescription: Property Parent on WorkPlane. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Parent",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "WorkPlane::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on WorkPlane. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: WorkPlane.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on WorkPlane. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.AttributeSets\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "AttributeSets",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "WorkPlane::Adaptive",
       "chunk_type": "member",
-      "text_for_embedding": "Property Adaptive on WorkPlane. Returns bool. Read-write.  Specifies whether the work plane is adaptive.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Adaptive: bool [get/set]\nDescription: Property Adaptive on WorkPlane. Returns bool. Read-write.  Specifies whether the work plane is adaptive.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Adaptive\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Adaptive",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "WorkPlane::Construction",
       "chunk_type": "member",
-      "text_for_embedding": "Property Construction on WorkPlane. Returns bool. Read-only.  Boolean property that returns whether the work plane is a construction work plane or not. A construction work plane is hidden from the user and is not displayed graphically or listed in the browser. Some properties and methods of the WorkPlane object will behave differently for a construction work plane. These are Adaptive, Name, Visible, GetSize, and SetSize.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Construction: bool [get]\nDescription: Property Construction on WorkPlane. Returns bool. Read-only.  Boolean property that returns whether the work plane is a construction work plane or not. A construction work plane is hidden from the user and is not displayed graphically or listed in the browser. Some properties and methods of the WorkPlane object will behave differently for a construction work plane. These are Adaptive, Name, Visible, GetSize, and SetSize.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Construction\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Construction",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "WorkPlane::Definition",
       "chunk_type": "member",
-      "text_for_embedding": "Property Definition on WorkPlane. Returns object. Read-only.  Property that returns one of the work plane definition objects. Which definition object returned will depend on how the work plane is defined. The DefinitionType property can be used to determine the type of definition the Definition property will return.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Definition: object [get]\nDescription: Property Definition on WorkPlane. Returns object. Read-only.  Property that returns one of the work plane definition objects. Which definition object returned will depend on how the work plane is defined. The DefinitionType property can be used to determine the type of definition the Definition property will return.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Definition\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Definition",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "WorkPlane::DefinitionType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DefinitionType on WorkPlane. Returns WorkPlaneDefinitionEnum. Read-only.  Property that returns the type of definition that is used to define the work plane. This can be kThreePointsWorkPlane, kTwoLinesWorkPlane, kLineAndPointWorkPlane, kPlaneAndPointWorkPlane, kLinePlaneAndAngleWorkPlane, kPlaneAndOffsetWorkPlane, kLineAndTangentWorkPlane, kPlaneAndTangentWorkPlane, kSketchWorkPlane, kFixedWorkPlane, kNormalToCurveWorkPlane, kTwoPlanesWorkPlane, kTorusMidPlaneWorkPlane, or AssemblyWorkPlane.",
+      "text_for_embedding": "PROPERTY: WorkPlane.DefinitionType: WorkPlaneDefinitionEnum [get]\nDescription: Property DefinitionType on WorkPlane. Returns WorkPlaneDefinitionEnum. Read-only.  Property that returns the type of definition that is used to define the work plane. This can be kThreePointsWorkPlane, kTwoLinesWorkPlane, kLineAndPointWorkPlane, kPlaneAndPointWorkPlane, kLinePlaneAndAngleWorkPlane, kPlaneAndOffsetWorkPlane, kLineAndTangentWorkPlane, kPlaneAndTangentWorkPlane, kSketchWorkPlane, kFixedWorkPlane, kNormalToCurveWorkPlane, kTwoPlanesWorkPlane, kTorusMidPlaneWorkPlane, or AssemblyWorkPlane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.DefinitionType\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "DefinitionType",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "WorkPlane::Dependents",
       "chunk_type": "member",
-      "text_for_embedding": "Property Dependents on WorkPlane. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that have a direct dependency on the work plane.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Dependents: ObjectCollection [get]\nDescription: Property Dependents on WorkPlane. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that have a direct dependency on the work plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Dependents\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Dependents",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "WorkPlane::DrivenBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property DrivenBy on WorkPlane. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that the work plane is dependent on.",
+      "text_for_embedding": "PROPERTY: WorkPlane.DrivenBy: ObjectCollection [get]\nDescription: Property DrivenBy on WorkPlane. Returns ObjectCollection. Read-only.  Property that returns the collection of objects that the work plane is dependent on.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.DrivenBy\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "DrivenBy",
@@ -211,7 +201,7 @@
     {
       "chunk_id": "WorkPlane::Grounded",
       "chunk_type": "member",
-      "text_for_embedding": "Property Grounded on WorkPlane. Returns bool. Read-write.  Gets/Sets the Boolean flag that specifies whether this work plane is grounded or not.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Grounded: bool [get/set]\nDescription: Property Grounded on WorkPlane. Returns bool. Read-write.  Gets/Sets the Boolean flag that specifies whether this work plane is grounded or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Grounded\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Grounded",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "WorkPlane::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on WorkPlane. Returns string. Read-write.  Specifies the name of the work plane.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Name: string [get/set]\nDescription: Property Name on WorkPlane. Returns string. Read-write.  Specifies the name of the work plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Name\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Name",
@@ -257,7 +247,7 @@
     {
       "chunk_id": "WorkPlane::Plane",
       "chunk_type": "member",
-      "text_for_embedding": "Property Plane on WorkPlane. Returns Plane. Read-only.  Property that returns a Plane's geometry. The Plane object returned provides information about the position and normal of the work plane.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Plane: Plane [get]\nDescription: Property Plane on WorkPlane. Returns Plane. Read-only.  Property that returns a Plane's geometry. The Plane object returned provides information about the position and normal of the work plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Plane\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Plane",
@@ -280,7 +270,7 @@
     {
       "chunk_id": "WorkPlane::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on WorkPlane. Returns bool. Read-write.  Specifies the visibility of the work plane.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Visible: bool [get/set]\nDescription: Property Visible on WorkPlane. Returns bool. Read-write.  Specifies the visibility of the work plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Visible\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Visible",
@@ -303,7 +293,7 @@
     {
       "chunk_id": "WorkPlane::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on WorkPlane. Returns void. Parameters: bool RetainDependents. Method that deletes the work plane. Optionally the dependent objects will be deleted. This method will fail in the case where this object was created as a result of a derived part. The HasReferenceComponent property can be used to determine when this is the case.",
+      "text_for_embedding": "METHOD: WorkPlane.Delete(bool RetainDependents): void\nDescription: Method Delete on WorkPlane. Returns void. Parameters: bool RetainDependents. Method that deletes the work plane. Optionally the dependent objects will be deleted. This method will fail in the case where this object was created as a result of a derived part. The HasReferenceComponent property can be used to determine when this is the case.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Delete\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Delete",
@@ -326,7 +316,7 @@
     {
       "chunk_id": "WorkPlane::GetSize",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSize on WorkPlane. Returns void. Parameters: Point Point1, Point Point2. Method that gets the current size of the displayed graphics for the work plane. The returned points are in the coordinate space of the workplane.",
+      "text_for_embedding": "METHOD: WorkPlane.GetSize(Point Point1, Point Point2): void\nDescription: Method GetSize on WorkPlane. Returns void. Parameters: Point Point1, Point Point2. Method that gets the current size of the displayed graphics for the work plane. The returned points are in the coordinate space of the workplane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.GetSize\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "GetSize",
@@ -349,7 +339,7 @@
     {
       "chunk_id": "WorkPlane::SetSize",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetSize on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Point Point1, [MarshalAs(UnmanagedType.Interface), Point Point2. Method that sets the current size of the displayed graphics for the work plane.",
+      "text_for_embedding": "METHOD: WorkPlane.SetSize(Point Point1, Point Point2): void\nDescription: Method SetSize on WorkPlane. Returns void. Parameters: Point Point1, Point Point2. Method that sets the current size of the displayed graphics for the work plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetSize\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "SetSize",
@@ -357,7 +347,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlane.SetSize([MarshalAs(UnmanagedType.Interface), Point Point1, [MarshalAs(UnmanagedType.Interface), Point Point2): void",
+        "signature": "WorkPlane.SetSize(Point Point1, Point Point2): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetSize",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetSize",
@@ -366,13 +356,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkPlane::GetPosition",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPosition on WorkPlane. Returns void. Parameters: Point Origin, UnitVector XAxis, UnitVector YAxis. Method that returns the position and orientation of a work plane. When sketches are created on a work plane they inherit the work plane's origin and orientation. This method is useful to predetermine what the orientation will be before the sketch is created.",
+      "text_for_embedding": "METHOD: WorkPlane.GetPosition(Point Origin, UnitVector XAxis, UnitVector YAxis): void\nDescription: Method GetPosition on WorkPlane. Returns void. Parameters: Point Origin, UnitVector XAxis, UnitVector YAxis. Method that returns the position and orientation of a work plane. When sketches are created on a work plane they inherit the work plane's origin and orientation. This method is useful to predetermine what the orientation will be before the sketch is created.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.GetPosition\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "GetPosition",
@@ -395,7 +385,7 @@
     {
       "chunk_id": "WorkPlane::HealthStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Property HealthStatus on WorkPlane. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.",
+      "text_for_embedding": "PROPERTY: WorkPlane.HealthStatus: HealthStatusEnum [get]\nDescription: Property HealthStatus on WorkPlane. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.HealthStatus\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "HealthStatus",
@@ -418,7 +408,7 @@
     {
       "chunk_id": "WorkPlane::SetByThreePoints",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByThreePoints on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Point1, [MarshalAs(UnmanagedType.IDispatch), object Point2, [MarshalAs(UnmanagedType.IDispatch), object Point3. Method that redefines the work plane to be based on the three input points.",
+      "text_for_embedding": "METHOD: WorkPlane.SetByThreePoints(object Point1, object Point2, object Point3): void\nDescription: Method SetByThreePoints on WorkPlane. Returns void. Parameters: object Point1, object Point2, object Point3. Method that redefines the work plane to be based on the three input points.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByThreePoints\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "SetByThreePoints",
@@ -426,7 +416,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlane.SetByThreePoints([MarshalAs(UnmanagedType.IDispatch), object Point1, [MarshalAs(UnmanagedType.IDispatch), object Point2, [MarshalAs(UnmanagedType.IDispatch), object Point3): void",
+        "signature": "WorkPlane.SetByThreePoints(object Point1, object Point2, object Point3): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByThreePoints",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByThreePoints",
@@ -435,13 +425,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlane::SetByTwoLines",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByTwoLines on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line1, [MarshalAs(UnmanagedType.IDispatch), object Line2. Method that redefines the work plane to be based on the two input lines.",
+      "text_for_embedding": "METHOD: WorkPlane.SetByTwoLines(object Line1, object Line2): void\nDescription: Method SetByTwoLines on WorkPlane. Returns void. Parameters: object Line1, object Line2. Method that redefines the work plane to be based on the two input lines.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTwoLines\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "SetByTwoLines",
@@ -449,240 +439,10 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlane.SetByTwoLines([MarshalAs(UnmanagedType.IDispatch), object Line1, [MarshalAs(UnmanagedType.IDispatch), object Line2): void",
+        "signature": "WorkPlane.SetByTwoLines(object Line1, object Line2): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTwoLines",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTwoLines",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByPlaneAndPoint",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByPlaneAndPoint on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.IDispatch), object Point. Method that redefines the work plane to be parallel to the input plane and passing through the input point.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByPlaneAndPoint",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByPlaneAndPoint([MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.IDispatch), object Point): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndPoint",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndPoint",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByLinePlaneAndAngle",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByLinePlaneAndAngle on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), object Angle. Method that redefines the work plane to be through the input line at the specified angle from the input plane.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByLinePlaneAndAngle",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByLinePlaneAndAngle([MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), object Angle): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLinePlaneAndAngle",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLinePlaneAndAngle",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "6"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByPlaneAndOffset",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByPlaneAndOffset on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), object Offset. Method that redefines the work plane to be parallel to the input plane at a specified distance in the specified direction.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByPlaneAndOffset",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByPlaneAndOffset([MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), object Offset): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndOffset",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndOffset",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByNormalToCurve",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByNormalToCurve on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CurveEntity, [MarshalAs(UnmanagedType.IDispatch), object Point. Method that redefines the work plane to pass through the input point and normal to the input curve.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByNormalToCurve",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByNormalToCurve([MarshalAs(UnmanagedType.IDispatch), object CurveEntity, [MarshalAs(UnmanagedType.IDispatch), object Point): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByNormalToCurve",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByNormalToCurve",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::_SetByTwoPlanes",
-      "chunk_type": "member",
-      "text_for_embedding": "Method _SetByTwoPlanes on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "_SetByTwoPlanes",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane._SetByTwoPlanes([MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane._SetByTwoPlanes",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane._SetByTwoPlanes",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByTwoPlanes",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByTwoPlanes on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, [MarshalAs(UnmanagedType.Struct), In, object QuadrantPoint. Method that redefines a bisection work plane to be based on the two planes.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByTwoPlanes",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByTwoPlanes([MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, [MarshalAs(UnmanagedType.Struct), In, object QuadrantPoint): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTwoPlanes",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTwoPlanes",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "7"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByLineAndTangent",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByLineAndTangent on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Interface), Point ProximityPoint. Method that redefines the work plane to be through the input line and tangent to the input surface.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByLineAndTangent",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByLineAndTangent([MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Interface), Point ProximityPoint): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLineAndTangent",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLineAndTangent",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "6"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByPlaneAndTangent",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByPlaneAndTangent on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Interface), Point ProximityPoint. Method that redefines the work plane to be parallel to the input plane and tangent to the input surface.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByPlaneAndTangent",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByPlaneAndTangent([MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Interface), Point ProximityPoint): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndTangent",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndTangent",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "6"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByPointAndTangent",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByPointAndTangent on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Point, [MarshalAs(UnmanagedType.Interface), Face Face. Method that redefines the work plane to pass through the input point and tangent to the input surface.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByPointAndTangent",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByPointAndTangent([MarshalAs(UnmanagedType.IDispatch), object Point, [MarshalAs(UnmanagedType.Interface), Face Face): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPointAndTangent",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPointAndTangent",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "WorkPlane::SetByTorusMidPlane",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetByTorusMidPlane on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Face Face. Method that redefines the work plane to be at the mid-plane of the torus specified by the input face.",
-      "metadata": {
-        "type_name": "WorkPlane",
-        "member_name": "SetByTorusMidPlane",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "WorkPlane.SetByTorusMidPlane([MarshalAs(UnmanagedType.Interface), Face Face): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTorusMidPlane",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTorusMidPlane",
         "access_chain_assembly": "",
         "doc_types": "part",
         "is_universal": "False",
@@ -692,9 +452,239 @@
       }
     },
     {
+      "chunk_id": "WorkPlane::SetByPlaneAndPoint",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByPlaneAndPoint(object Plane, object Point): void\nDescription: Method SetByPlaneAndPoint on WorkPlane. Returns void. Parameters: object Plane, object Point. Method that redefines the work plane to be parallel to the input plane and passing through the input point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndPoint\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByPlaneAndPoint",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByPlaneAndPoint(object Plane, object Point): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndPoint",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndPoint",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::SetByLinePlaneAndAngle",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByLinePlaneAndAngle(object Line, object Plane, object Angle): void\nDescription: Method SetByLinePlaneAndAngle on WorkPlane. Returns void. Parameters: object Line, object Plane, object Angle. Method that redefines the work plane to be through the input line at the specified angle from the input plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLinePlaneAndAngle\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByLinePlaneAndAngle",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByLinePlaneAndAngle(object Line, object Plane, object Angle): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLinePlaneAndAngle",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLinePlaneAndAngle",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::SetByPlaneAndOffset",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByPlaneAndOffset(object Plane, object Offset): void\nDescription: Method SetByPlaneAndOffset on WorkPlane. Returns void. Parameters: object Plane, object Offset. Method that redefines the work plane to be parallel to the input plane at a specified distance in the specified direction.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndOffset\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByPlaneAndOffset",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByPlaneAndOffset(object Plane, object Offset): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndOffset",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndOffset",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::SetByNormalToCurve",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByNormalToCurve(object CurveEntity, object Point): void\nDescription: Method SetByNormalToCurve on WorkPlane. Returns void. Parameters: object CurveEntity, object Point. Method that redefines the work plane to pass through the input point and normal to the input curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByNormalToCurve\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByNormalToCurve",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByNormalToCurve(object CurveEntity, object Point): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByNormalToCurve",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByNormalToCurve",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::_SetByTwoPlanes",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane._SetByTwoPlanes(object Plane1, object Plane2): void\nDescription: Method _SetByTwoPlanes on WorkPlane. Returns void. Parameters: object Plane1, object Plane2.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane._SetByTwoPlanes\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "_SetByTwoPlanes",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane._SetByTwoPlanes(object Plane1, object Plane2): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane._SetByTwoPlanes",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane._SetByTwoPlanes",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::SetByTwoPlanes",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByTwoPlanes(object Plane1, object Plane2, object QuadrantPoint): void\nDescription: Method SetByTwoPlanes on WorkPlane. Returns void. Parameters: object Plane1, object Plane2, object QuadrantPoint. Method that redefines a bisection work plane to be based on the two planes.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTwoPlanes\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByTwoPlanes",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByTwoPlanes(object Plane1, object Plane2, object QuadrantPoint): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTwoPlanes",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTwoPlanes",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::SetByLineAndTangent",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByLineAndTangent(object Line, Face Face, Point ProximityPoint): void\nDescription: Method SetByLineAndTangent on WorkPlane. Returns void. Parameters: object Line, Face Face, Point ProximityPoint. Method that redefines the work plane to be through the input line and tangent to the input surface.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLineAndTangent\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByLineAndTangent",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByLineAndTangent(object Line, Face Face, Point ProximityPoint): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLineAndTangent",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByLineAndTangent",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::SetByPlaneAndTangent",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByPlaneAndTangent(object Plane, Face Face, Point ProximityPoint): void\nDescription: Method SetByPlaneAndTangent on WorkPlane. Returns void. Parameters: object Plane, Face Face, Point ProximityPoint. Method that redefines the work plane to be parallel to the input plane and tangent to the input surface.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndTangent\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByPlaneAndTangent",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByPlaneAndTangent(object Plane, Face Face, Point ProximityPoint): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndTangent",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPlaneAndTangent",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::SetByPointAndTangent",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByPointAndTangent(object Point, Face Face): void\nDescription: Method SetByPointAndTangent on WorkPlane. Returns void. Parameters: object Point, Face Face. Method that redefines the work plane to pass through the input point and tangent to the input surface.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPointAndTangent\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByPointAndTangent",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByPointAndTangent(object Point, Face Face): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPointAndTangent",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByPointAndTangent",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "WorkPlane::SetByTorusMidPlane",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: WorkPlane.SetByTorusMidPlane(Face Face): void\nDescription: Method SetByTorusMidPlane on WorkPlane. Returns void. Parameters: Face Face. Method that redefines the work plane to be at the mid-plane of the torus specified by the input face.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTorusMidPlane\nDocument Types: part",
+      "metadata": {
+        "type_name": "WorkPlane",
+        "member_name": "SetByTorusMidPlane",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "WorkPlane.SetByTorusMidPlane(Face Face): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTorusMidPlane",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetByTorusMidPlane",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
       "chunk_id": "WorkPlane::SetFixed",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetFixed on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Point OriginPoint, [MarshalAs(UnmanagedType.Interface), UnitVector XAxis, [MarshalAs(UnmanagedType.Interface), UnitVector YAxis. Method that redefines the work plane at the position and orientation defined by the point and X and Y axis vectors.",
+      "text_for_embedding": "METHOD: WorkPlane.SetFixed(Point OriginPoint, UnitVector XAxis, UnitVector YAxis): void\nDescription: Method SetFixed on WorkPlane. Returns void. Parameters: Point OriginPoint, UnitVector XAxis, UnitVector YAxis. Method that redefines the work plane at the position and orientation defined by the point and X and Y axis vectors.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetFixed\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "SetFixed",
@@ -702,7 +692,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlane.SetFixed([MarshalAs(UnmanagedType.Interface), Point OriginPoint, [MarshalAs(UnmanagedType.Interface), UnitVector XAxis, [MarshalAs(UnmanagedType.Interface), UnitVector YAxis): void",
+        "signature": "WorkPlane.SetFixed(Point OriginPoint, UnitVector XAxis, UnitVector YAxis): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetFixed",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetFixed",
@@ -711,13 +701,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlane::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on WorkPlane. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: WorkPlane.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on WorkPlane. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.GetReferenceKey\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "GetReferenceKey",
@@ -725,7 +715,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlane.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "WorkPlane.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.GetReferenceKey",
@@ -734,13 +724,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "WorkPlane::ReferencedEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedEntity on WorkPlane. Returns WorkPlane. Read-only.  Property that returns the referenced WorkPlane in the case where this work plane was created using a referenced component. An example of this is when a work plane is selected as part of a derived part. The HasReferenceComponent property indicates if this work plane is based on a referenced component or not. This property returns Nothing in the case where it is not based on a referenced component.",
+      "text_for_embedding": "PROPERTY: WorkPlane.ReferencedEntity: WorkPlane [get]\nDescription: Property ReferencedEntity on WorkPlane. Returns WorkPlane. Read-only.  Property that returns the referenced WorkPlane in the case where this work plane was created using a referenced component. An example of this is when a work plane is selected as part of a derived part. The HasReferenceComponent property indicates if this work plane is based on a referenced component or not. This property returns Nothing in the case where it is not based on a referenced component.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.ReferencedEntity\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "ReferencedEntity",
@@ -763,7 +753,7 @@
     {
       "chunk_id": "WorkPlane::HasReferenceComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasReferenceComponent on WorkPlane. Returns bool. Read-only.  Property that specifies if the object was created as the result of a derived part.",
+      "text_for_embedding": "PROPERTY: WorkPlane.HasReferenceComponent: bool [get]\nDescription: Property HasReferenceComponent on WorkPlane. Returns bool. Read-only.  Property that specifies if the object was created as the result of a derived part.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.HasReferenceComponent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "HasReferenceComponent",
@@ -786,7 +776,7 @@
     {
       "chunk_id": "WorkPlane::ReferenceComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferenceComponent on WorkPlane. Returns ReferenceComponent. Read-only.  Property that returns the ReferenceComponent that resulted in the creation of this feature.",
+      "text_for_embedding": "PROPERTY: WorkPlane.ReferenceComponent: ReferenceComponent [get]\nDescription: Property ReferenceComponent on WorkPlane. Returns ReferenceComponent. Read-only.  Property that returns the ReferenceComponent that resulted in the creation of this feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.ReferenceComponent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "ReferenceComponent",
@@ -809,7 +799,7 @@
     {
       "chunk_id": "WorkPlane::SetEndOfPart",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetEndOfPart on WorkPlane. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature.",
+      "text_for_embedding": "METHOD: WorkPlane.SetEndOfPart(bool Before): void\nDescription: Method SetEndOfPart on WorkPlane. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.SetEndOfPart\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "SetEndOfPart",
@@ -832,7 +822,7 @@
     {
       "chunk_id": "WorkPlane::IsPatternElement",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsPatternElement on WorkPlane. Returns bool. Read-only.  Property that gets whether the work plane was created by a pattern. If so, edits and delete are not allowed.",
+      "text_for_embedding": "PROPERTY: WorkPlane.IsPatternElement: bool [get]\nDescription: Property IsPatternElement on WorkPlane. Returns bool. Read-only.  Property that gets whether the work plane was created by a pattern. If so, edits and delete are not allowed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.IsPatternElement\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "IsPatternElement",
@@ -855,7 +845,7 @@
     {
       "chunk_id": "WorkPlane::FlipNormal",
       "chunk_type": "member",
-      "text_for_embedding": "Method FlipNormal on WorkPlane. Returns void. Parameters: no parameters. Method that reverses the normal of the work plane. The current normal direction can be determined by using the Plane object returned by Plane property of the work plane.",
+      "text_for_embedding": "METHOD: WorkPlane.FlipNormal(): void\nDescription: Method FlipNormal on WorkPlane. Returns void. Parameters: no parameters. Method that reverses the normal of the work plane. The current normal direction can be determined by using the Plane object returned by Plane property of the work plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.FlipNormal\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "FlipNormal",
@@ -878,7 +868,7 @@
     {
       "chunk_id": "WorkPlane::Shared",
       "chunk_type": "member",
-      "text_for_embedding": "Property Shared on WorkPlane. Returns bool. Read-write.  Gets and sets whether the work plane is shared or not.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Shared: bool [get/set]\nDescription: Property Shared on WorkPlane. Returns bool. Read-write.  Gets and sets whether the work plane is shared or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Shared\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Shared",
@@ -901,7 +891,7 @@
     {
       "chunk_id": "WorkPlane::Consumed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Consumed on WorkPlane. Returns bool. Read-only.  Gets whether the WorkPlane is consumed or not.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Consumed: bool [get]\nDescription: Property Consumed on WorkPlane. Returns bool. Read-only.  Gets whether the WorkPlane is consumed or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Consumed\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Consumed",
@@ -924,7 +914,7 @@
     {
       "chunk_id": "WorkPlane::ConsumeInputs",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConsumeInputs on WorkPlane. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.",
+      "text_for_embedding": "PROPERTY: WorkPlane.ConsumeInputs: bool [get/set]\nDescription: Property ConsumeInputs on WorkPlane. Returns bool. Read-write.  Gets and sets whether the inputs to this feature should be nested under this feature in the browser.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.ConsumeInputs\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "ConsumeInputs",
@@ -947,7 +937,7 @@
     {
       "chunk_id": "WorkPlane::IsParentSketch",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsParentSketch on WorkPlane. Returns bool. Read-only.  Property that indicates whether the work plane belongs to a 3d sketch.",
+      "text_for_embedding": "PROPERTY: WorkPlane.IsParentSketch: bool [get]\nDescription: Property IsParentSketch on WorkPlane. Returns bool. Read-only.  Property that indicates whether the work plane belongs to a 3d sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.IsParentSketch\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "IsParentSketch",
@@ -970,7 +960,7 @@
     {
       "chunk_id": "WorkPlane::ParentSketch",
       "chunk_type": "member",
-      "text_for_embedding": "Property ParentSketch on WorkPlane. Returns Sketch3D. Read-only.  Gets the parent 3d sketch if this work plane belongs to a 3d sketch, Gets Nothing otherwise.",
+      "text_for_embedding": "PROPERTY: WorkPlane.ParentSketch: Sketch3D [get]\nDescription: Property ParentSketch on WorkPlane. Returns Sketch3D. Read-only.  Gets the parent 3d sketch if this work plane belongs to a 3d sketch, Gets Nothing otherwise.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.ParentSketch\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "ParentSketch",
@@ -993,7 +983,7 @@
     {
       "chunk_id": "WorkPlane::AutoResize",
       "chunk_type": "member",
-      "text_for_embedding": "Property AutoResize on WorkPlane. Returns bool. Read-write.  Gets and sets whether this work plane should be resized automatically based on the component size.",
+      "text_for_embedding": "PROPERTY: WorkPlane.AutoResize: bool [get/set]\nDescription: Property AutoResize on WorkPlane. Returns bool. Read-write.  Gets and sets whether this work plane should be resized automatically based on the component size.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.AutoResize\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "AutoResize",
@@ -1016,7 +1006,7 @@
     {
       "chunk_id": "WorkPlane::IsOwnedByFeature",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsOwnedByFeature on WorkPlane. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.",
+      "text_for_embedding": "PROPERTY: WorkPlane.IsOwnedByFeature: bool [get]\nDescription: Property IsOwnedByFeature on WorkPlane. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.IsOwnedByFeature\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "IsOwnedByFeature",
@@ -1039,7 +1029,7 @@
     {
       "chunk_id": "WorkPlane::OwnedBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property OwnedBy on WorkPlane. Returns PartFeature. Read-only.  Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False.",
+      "text_for_embedding": "PROPERTY: WorkPlane.OwnedBy: PartFeature [get]\nDescription: Property OwnedBy on WorkPlane. Returns PartFeature. Read-only.  Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.OwnedBy\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "OwnedBy",
@@ -1062,7 +1052,7 @@
     {
       "chunk_id": "WorkPlane::IsCoordinateSystemElement",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsCoordinateSystemElement on WorkPlane. Returns bool. Read-only.  Property that returns whether the work plane belongs to a coordinate system. If so, edits and delete are not allowed.",
+      "text_for_embedding": "PROPERTY: WorkPlane.IsCoordinateSystemElement: bool [get]\nDescription: Property IsCoordinateSystemElement on WorkPlane. Returns bool. Read-only.  Property that returns whether the work plane belongs to a coordinate system. If so, edits and delete are not allowed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.IsCoordinateSystemElement\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "IsCoordinateSystemElement",
@@ -1085,7 +1075,7 @@
     {
       "chunk_id": "WorkPlane::Exported",
       "chunk_type": "member",
-      "text_for_embedding": "Property Exported on WorkPlane. Returns bool. Read-write.  Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived.",
+      "text_for_embedding": "PROPERTY: WorkPlane.Exported: bool [get/set]\nDescription: Property Exported on WorkPlane. Returns bool. Read-write.  Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes > [index]->WorkPlane.Exported\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlane",
         "member_name": "Exported",

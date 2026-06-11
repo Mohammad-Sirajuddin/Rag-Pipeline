@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "PathEntity::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface PathEntity. The PathEntity object represents a curve within a path. Properties: Parent, Curve, CurveType, SketchEntity, OpposedToSketchEntity. Methods: GetReferenceKey. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.",
-      "metadata": {
-        "type_name": "PathEntity",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "PathEntity::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on PathEntity. Returns Path. Read-only.  Property that returns the parent Path of the entity.",
+      "text_for_embedding": "PROPERTY: PathEntity.Parent: Path [get]\nDescription: Property Parent on PathEntity. Returns Path. Read-only.  Property that returns the parent Path of the entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "PathEntity",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "PathEntity::Curve",
       "chunk_type": "member",
-      "text_for_embedding": "Property Curve on PathEntity. Returns object. Read-only.  Property that returns the geometry of the entity. The geometry is returned such that the entities are connected in a head-to-tail fashion.",
+      "text_for_embedding": "PROPERTY: PathEntity.Curve: object [get]\nDescription: Property Curve on PathEntity. Returns object. Read-only.  Property that returns the geometry of the entity. The geometry is returned such that the entities are connected in a head-to-tail fashion.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.Curve\nDocument Types: part",
       "metadata": {
         "type_name": "PathEntity",
         "member_name": "Curve",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "PathEntity::CurveType",
       "chunk_type": "member",
-      "text_for_embedding": "Property CurveType on PathEntity. Returns CurveTypeEnum. Read-only.  Property that returns the type of the curve referenced by the path entity. This property allows you to determine what type of object will be returned by the Curve property.",
+      "text_for_embedding": "PROPERTY: PathEntity.CurveType: CurveTypeEnum [get]\nDescription: Property CurveType on PathEntity. Returns CurveTypeEnum. Read-only.  Property that returns the type of the curve referenced by the path entity. This property allows you to determine what type of object will be returned by the Curve property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.CurveType\nDocument Types: part",
       "metadata": {
         "type_name": "PathEntity",
         "member_name": "CurveType",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "PathEntity::SketchEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEntity on PathEntity. Returns object. Read-only.  Property that gets the sketch entity (2D or 3D) this entity was derived from.",
+      "text_for_embedding": "PROPERTY: PathEntity.SketchEntity: object [get]\nDescription: Property SketchEntity on PathEntity. Returns object. Read-only.  Property that gets the sketch entity (2D or 3D) this entity was derived from.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.SketchEntity\nDocument Types: part",
       "metadata": {
         "type_name": "PathEntity",
         "member_name": "SketchEntity",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "PathEntity::OpposedToSketchEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Property OpposedToSketchEntity on PathEntity. Returns bool. Read-only.  Property that returns a Boolean indicating if the parametric flow of the path entity is in the same direction as the sketch entity it was derived from.",
+      "text_for_embedding": "PROPERTY: PathEntity.OpposedToSketchEntity: bool [get]\nDescription: Property OpposedToSketchEntity on PathEntity. Returns bool. Read-only.  Property that returns a Boolean indicating if the parametric flow of the path entity is in the same direction as the sketch entity it was derived from.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.OpposedToSketchEntity\nDocument Types: part",
       "metadata": {
         "type_name": "PathEntity",
         "member_name": "OpposedToSketchEntity",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "PathEntity::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on PathEntity. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: PathEntity.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on PathEntity. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.GetReferenceKey\nDocument Types: part",
       "metadata": {
         "type_name": "PathEntity",
         "member_name": "GetReferenceKey",
@@ -151,7 +141,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PathEntity.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "PathEntity.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > CreatePath->Path > [index]->PathEntity.GetReferenceKey",
@@ -160,7 +150,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     }
   ]

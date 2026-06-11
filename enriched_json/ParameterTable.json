@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ParameterTable::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ParameterTable. The ParameterTable object represents the connection to a spreadsheet. From the ParameterTable object you can access the spreadsheet and the properties that define how the spreadsheet is read. In addition, the ParameterTable object provides access to the parameters that were created as a result of reading in the spreadsheet. Properties: TableParameters, Linked, FileName, WorkSheet, StartCell, AttributeSets, ReferencedFileDescriptor. Methods: Delete, GetReferenceKey, Export. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.",
-      "metadata": {
-        "type_name": "ParameterTable",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ParameterTable::TableParameters",
       "chunk_type": "member",
-      "text_for_embedding": "Property TableParameters on ParameterTable. Returns TableParameters. Read-only.  Property that returns the TableParameters collection object.",
+      "text_for_embedding": "PROPERTY: ParameterTable.TableParameters: TableParameters [get]\nDescription: Property TableParameters on ParameterTable. Returns TableParameters. Read-only.  Property that returns the TableParameters collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.TableParameters\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "TableParameters",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "ParameterTable::Linked",
       "chunk_type": "member",
-      "text_for_embedding": "Property Linked on ParameterTable. Returns bool. Read-only.  Property that specifies if the Excel document is linked or embedded to the Autodesk Inventor document.",
+      "text_for_embedding": "PROPERTY: ParameterTable.Linked: bool [get]\nDescription: Property Linked on ParameterTable. Returns bool. Read-only.  Property that specifies if the Excel document is linked or embedded to the Autodesk Inventor document.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.Linked\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "Linked",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "ParameterTable::FileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileName on ParameterTable. Returns string. Read-write.  Gets/Sets the File Name of this linked table. Fails if this table is embedded. Setting a new File Name may add new parameters, update existing ones, and may turn some to DriverLost.",
+      "text_for_embedding": "PROPERTY: ParameterTable.FileName: string [get/set]\nDescription: Property FileName on ParameterTable. Returns string. Read-write.  Gets/Sets the File Name of this linked table. Fails if this table is embedded. Setting a new File Name may add new parameters, update existing ones, and may turn some to DriverLost.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.FileName\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "FileName",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "ParameterTable::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on ParameterTable. Returns void. Parameters: no parameters. Method that deletes the ParameterTable object.",
+      "text_for_embedding": "METHOD: ParameterTable.Delete(): void\nDescription: Method Delete on ParameterTable. Returns void. Parameters: no parameters. Method that deletes the ParameterTable object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "Delete",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "ParameterTable::WorkSheet",
       "chunk_type": "member",
-      "text_for_embedding": "Property WorkSheet on ParameterTable. Returns object. Read-only.  Property that returns the Excel WorkSheet object. Using the Excel Automation interface you can query and modify the contents of the sheet.",
+      "text_for_embedding": "PROPERTY: ParameterTable.WorkSheet: object [get]\nDescription: Property WorkSheet on ParameterTable. Returns object. Read-only.  Property that returns the Excel WorkSheet object. Using the Excel Automation interface you can query and modify the contents of the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.WorkSheet\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "WorkSheet",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "ParameterTable::StartCell",
       "chunk_type": "member",
-      "text_for_embedding": "Property StartCell on ParameterTable. Returns string. Read-write.  Gets the starting cell in the WorkSheet from which the table is derived.",
+      "text_for_embedding": "PROPERTY: ParameterTable.StartCell: string [get/set]\nDescription: Property StartCell on ParameterTable. Returns string. Read-write.  Gets the starting cell in the WorkSheet from which the table is derived.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.StartCell\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "StartCell",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "ParameterTable::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on ParameterTable. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: ParameterTable.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on ParameterTable. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.AttributeSets\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "AttributeSets",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "ParameterTable::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on ParameterTable. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: ParameterTable.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on ParameterTable. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.GetReferenceKey\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "GetReferenceKey",
@@ -196,7 +186,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ParameterTable.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "ParameterTable.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.GetReferenceKey",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.GetReferenceKey",
         "access_chain_part": "",
@@ -205,13 +195,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ParameterTable::ReferencedFileDescriptor",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedFileDescriptor on ParameterTable. Returns ReferencedOLEFileDescriptor. Read-only.  Gets the description of the linked file.",
+      "text_for_embedding": "PROPERTY: ParameterTable.ReferencedFileDescriptor: ReferencedOLEFileDescriptor [get]\nDescription: Property ReferencedFileDescriptor on ParameterTable. Returns ReferencedOLEFileDescriptor. Read-only.  Gets the description of the linked file.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.ReferencedFileDescriptor\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "ReferencedFileDescriptor",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "ParameterTable::Export",
       "chunk_type": "member",
-      "text_for_embedding": "Method Export on ParameterTable. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, FileFormatEnum FileFormat, [MarshalAs(UnmanagedType.Struct), In, object Options. Exports the ParameterTable to an external file.",
+      "text_for_embedding": "METHOD: ParameterTable.Export(string FileName, FileFormatEnum FileFormat, object Options): void\nDescription: Method Export on ParameterTable. Returns void. Parameters: string FileName, FileFormatEnum FileFormat, object Options. Exports the ParameterTable to an external file.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.Export\nDocument Types: drawing",
       "metadata": {
         "type_name": "ParameterTable",
         "member_name": "Export",
@@ -242,7 +232,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ParameterTable.Export([MarshalAs(UnmanagedType.BStr), string FileName, FileFormatEnum FileFormat, [MarshalAs(UnmanagedType.Struct), In, object Options): void",
+        "signature": "ParameterTable.Export(string FileName, FileFormatEnum FileFormat, object Options): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.Export",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > ParameterTables->ParameterTables > [index]->ParameterTable.Export",
         "access_chain_part": "",
@@ -251,7 +241,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     }
   ]

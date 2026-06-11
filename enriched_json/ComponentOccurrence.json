@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ComponentOccurrence::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ComponentOccurrence. This object represents an individual occurrence within an assembly. An occurrence can be either a part or subassembly. Information obtained from the occurrence is returned in the context of the component definition that served as the starting point to access the occurrence. Properties: Parent, HasBodyOverride, SurfaceBodies, Name, ContextDefinition, Definition, DefinitionDocumentType, ParentOccurrence, OccurrencePath, SubOccurrences, Transformation, Constraints, Grounded, Visible, Adaptive, Enabled, RenderStyle, MassProperties, PatternElement, AttributeSets, IsiPartMember, iMateDefinitions, DisabledActionTypes, RangeBox, PreciseRangeBox, OrientedMinimumRangeBox, ActivePositionalState, BOMStructure, Flexible, ReferencedDocumentDescriptor, ActivePositionalRepresentation, ActiveLevelOfDetailRepresentation, ActiveDesignViewRepresentation, IsiAssemblyMember, CustomAdaptive, InterchangeableComponents, Suppressed, OverrideOpacity, ShowDegreesOfFreedom, IsSubstituteOccurrence, ContactSet, Excluded, ReferencedFileDescriptor, _DisplayName, DefinitionReference, Reference, LocalAdaptive, Edited, IsPatternElement, _IsSimulationOccurrence, ... and 12 more. Methods: SetTransformWithoutConstraints, CreateGeometryProxy, Delete, Delete2, Replace, Replace2, GetRenderStyle, SetRenderStyle, GetReferenceKey, ChangeRowOfiPartMember, Edit, GetDisplayMode, SetDisplayMode, SetLevelOfDetailRepresentation, SetDesignViewRepresentation, ChangeRowOfiAssemblyMember, Suppress, Unsuppress, ExitEdit, GetDegreesOfFreedom, _Replace, _GetDisplayMode, ShowRelationships. Access path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.",
-      "metadata": {
-        "type_name": "ComponentOccurrence",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ComponentOccurrence::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ComponentOccurrence. Returns AssemblyComponentDefinition. Read-only.  Gets the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Parent: AssemblyComponentDefinition [get]\nDescription: Property Parent on ComponentOccurrence. Returns AssemblyComponentDefinition. Read-only.  Gets the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Parent",
@@ -49,7 +39,7 @@
     {
       "chunk_id": "ComponentOccurrence::HasBodyOverride",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasBodyOverride on ComponentOccurrence. Returns bool. Read-only.  Property that returns a Boolean specifying whether the occurrence path contains body-modifying assembly features.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.HasBodyOverride: bool [get]\nDescription: Property HasBodyOverride on ComponentOccurrence. Returns bool. Read-only.  Property that returns a Boolean specifying whether the occurrence path contains body-modifying assembly features.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.HasBodyOverride\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "HasBodyOverride",
@@ -72,7 +62,7 @@
     {
       "chunk_id": "ComponentOccurrence::SurfaceBodies",
       "chunk_type": "member",
-      "text_for_embedding": "Property SurfaceBodies on ComponentOccurrence. Returns SurfaceBodies. Read-only.  Property that returns the SurfaceBodies collection for the occurrence. This property applies to occurrences that represent a part and provides access to the B-Rep of that part. The B-Rep queries will return coordinate data in the context of the component definition that served as the starting point to access the occurrence, which can also be accessed through the ContextDefinition property.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.SurfaceBodies: SurfaceBodies [get]\nDescription: Property SurfaceBodies on ComponentOccurrence. Returns SurfaceBodies. Read-only.  Property that returns the SurfaceBodies collection for the occurrence. This property applies to occurrences that represent a part and provides access to the B-Rep of that part. The B-Rep queries will return coordinate data in the context of the component definition that served as the starting point to access the occurrence, which can also be accessed through the ContextDefinition property.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SurfaceBodies\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "SurfaceBodies",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "ComponentOccurrence::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on ComponentOccurrence. Returns string. Read-write.  Gets/Sets the human-readable name of this Component Occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Name: string [get/set]\nDescription: Property Name on ComponentOccurrence. Returns string. Read-write.  Gets/Sets the human-readable name of this Component Occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Name",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "ComponentOccurrence::ContextDefinition",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContextDefinition on ComponentOccurrence. Returns ComponentDefinition. Read-only.  Property that returns the object this occurrence is in the context of. For example, all coordinate data returned by the definition is in the space of this ComponentDefinition.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ContextDefinition: ComponentDefinition [get]\nDescription: Property ContextDefinition on ComponentOccurrence. Returns ComponentDefinition. Read-only.  Property that returns the object this occurrence is in the context of. For example, all coordinate data returned by the definition is in the space of this ComponentDefinition.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ContextDefinition\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ContextDefinition",
@@ -141,7 +131,7 @@
     {
       "chunk_id": "ComponentOccurrence::Definition",
       "chunk_type": "member",
-      "text_for_embedding": "Property Definition on ComponentOccurrence. Returns ComponentDefinition. Read-only.  Property that returns the object this occurrence references.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Definition: ComponentDefinition [get]\nDescription: Property Definition on ComponentOccurrence. Returns ComponentDefinition. Read-only.  Property that returns the object this occurrence references.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Definition\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Definition",
@@ -164,7 +154,7 @@
     {
       "chunk_id": "ComponentOccurrence::DefinitionDocumentType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DefinitionDocumentType on ComponentOccurrence. Returns DocumentTypeEnum. Read-only.  Gets the type of the Document whose occurrence this is.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.DefinitionDocumentType: DocumentTypeEnum [get]\nDescription: Property DefinitionDocumentType on ComponentOccurrence. Returns DocumentTypeEnum. Read-only.  Gets the type of the Document whose occurrence this is.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.DefinitionDocumentType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "DefinitionDocumentType",
@@ -187,7 +177,7 @@
     {
       "chunk_id": "ComponentOccurrence::ParentOccurrence",
       "chunk_type": "member",
-      "text_for_embedding": "Property ParentOccurrence on ComponentOccurrence. Returns ComponentOccurrence. Read-only.  Property that returns the parent of this occurrence. This property is only valid for the occurrences in a multi-level assembly that are not in the top level. The parent occurrence is the occurrence representing the subassembly this occurrence is contained within.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ParentOccurrence: ComponentOccurrence [get]\nDescription: Property ParentOccurrence on ComponentOccurrence. Returns ComponentOccurrence. Read-only.  Property that returns the parent of this occurrence. This property is only valid for the occurrences in a multi-level assembly that are not in the top level. The parent occurrence is the occurrence representing the subassembly this occurrence is contained within.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ParentOccurrence\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ParentOccurrence",
@@ -210,7 +200,7 @@
     {
       "chunk_id": "ComponentOccurrence::OccurrencePath",
       "chunk_type": "member",
-      "text_for_embedding": "Property OccurrencePath on ComponentOccurrence. Returns ComponentOccurrencesEnumerator. Read-only.  Gets the path of immediate (directly instanced) occurrences that make up this occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.OccurrencePath: ComponentOccurrencesEnumerator [get]\nDescription: Property OccurrencePath on ComponentOccurrence. Returns ComponentOccurrencesEnumerator. Read-only.  Gets the path of immediate (directly instanced) occurrences that make up this occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.OccurrencePath\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "OccurrencePath",
@@ -233,7 +223,7 @@
     {
       "chunk_id": "ComponentOccurrence::SubOccurrences",
       "chunk_type": "member",
-      "text_for_embedding": "Property SubOccurrences on ComponentOccurrence. Returns ComponentOccurrencesEnumerator. Read-only.  Property that returns the collection of occurrences for an occurrence. This property applies to occurrences that represent a subassembly. The collection returned provides access to the occurrences contained within the subassembly. If this collection is obtained from an occurrence that represents a part, it will not contain any occurrences.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.SubOccurrences: ComponentOccurrencesEnumerator [get]\nDescription: Property SubOccurrences on ComponentOccurrence. Returns ComponentOccurrencesEnumerator. Read-only.  Property that returns the collection of occurrences for an occurrence. This property applies to occurrences that represent a subassembly. The collection returned provides access to the occurrences contained within the subassembly. If this collection is obtained from an occurrence that represents a part, it will not contain any occurrences.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SubOccurrences\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "SubOccurrences",
@@ -256,7 +246,7 @@
     {
       "chunk_id": "ComponentOccurrence::Transformation",
       "chunk_type": "member",
-      "text_for_embedding": "Property Transformation on ComponentOccurrence. Returns Matrix. Read-write.  Property that returns and sets the transformation for the occurrence. The transformation matrix defines the position and orientation of the component within the assembly. When setting the transform of an occurrence the actual change in position and orientation of the occurrence is limited by the constraints on the occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Transformation: Matrix [get/set]\nDescription: Property Transformation on ComponentOccurrence. Returns Matrix. Read-write.  Property that returns and sets the transformation for the occurrence. The transformation matrix defines the position and orientation of the component within the assembly. When setting the transform of an occurrence the actual change in position and orientation of the occurrence is limited by the constraints on the occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Transformation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Transformation",
@@ -279,7 +269,7 @@
     {
       "chunk_id": "ComponentOccurrence::SetTransformWithoutConstraints",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetTransformWithoutConstraints on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Matrix Matrix. Method that sets the position and orientation of the occurrence, ignoring any constraints on the occurrence. When the assembly is recomputed the occurrence will reposition to honor the constraints.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.SetTransformWithoutConstraints(Matrix Matrix): void\nDescription: Method SetTransformWithoutConstraints on ComponentOccurrence. Returns void. Parameters: Matrix Matrix. Method that sets the position and orientation of the occurrence, ignoring any constraints on the occurrence. When the assembly is recomputed the occurrence will reposition to honor the constraints.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetTransformWithoutConstraints\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "SetTransformWithoutConstraints",
@@ -287,8 +277,31 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.SetTransformWithoutConstraints([MarshalAs(UnmanagedType.Interface), Matrix Matrix): void",
+        "signature": "ComponentOccurrence.SetTransformWithoutConstraints(Matrix Matrix): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetTransformWithoutConstraints",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "ComponentOccurrence::CreateGeometryProxy",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: ComponentOccurrence.CreateGeometryProxy(object Geometry, object Result): void\nDescription: Method CreateGeometryProxy on ComponentOccurrence. Returns void. Parameters: object Geometry, object Result. Method that creates a proxy object for input object. A proxy object represents another object within the assembly space. Queries made on the proxy object are returned with respect to the assembly space, not the space the real geometry exists in.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.CreateGeometryProxy\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "ComponentOccurrence",
+        "member_name": "CreateGeometryProxy",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "ComponentOccurrence.CreateGeometryProxy(object Geometry, object Result): void",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.CreateGeometryProxy",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -300,32 +313,9 @@
       }
     },
     {
-      "chunk_id": "ComponentOccurrence::CreateGeometryProxy",
-      "chunk_type": "member",
-      "text_for_embedding": "Method CreateGeometryProxy on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Geometry, object Result. Method that creates a proxy object for input object. A proxy object represents another object within the assembly space. Queries made on the proxy object are returned with respect to the assembly space, not the space the real geometry exists in.",
-      "metadata": {
-        "type_name": "ComponentOccurrence",
-        "member_name": "CreateGeometryProxy",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "ComponentOccurrence.CreateGeometryProxy([MarshalAs(UnmanagedType.IDispatch), object Geometry, object Result): void",
-        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.CreateGeometryProxy",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "3"
-      }
-    },
-    {
       "chunk_id": "ComponentOccurrence::Constraints",
       "chunk_type": "member",
-      "text_for_embedding": "Property Constraints on ComponentOccurrence. Returns AssemblyConstraintsEnumerator. Read-only.  Property returns the collection of constraints that are acting on the occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Constraints: AssemblyConstraintsEnumerator [get]\nDescription: Property Constraints on ComponentOccurrence. Returns AssemblyConstraintsEnumerator. Read-only.  Property returns the collection of constraints that are acting on the occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Constraints\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Constraints",
@@ -348,7 +338,7 @@
     {
       "chunk_id": "ComponentOccurrence::Grounded",
       "chunk_type": "member",
-      "text_for_embedding": "Property Grounded on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is grounded or not.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Grounded: bool [get/set]\nDescription: Property Grounded on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is grounded or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Grounded\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Grounded",
@@ -371,7 +361,7 @@
     {
       "chunk_id": "ComponentOccurrence::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is visible or not.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Visible: bool [get/set]\nDescription: Property Visible on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is visible or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Visible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Visible",
@@ -394,7 +384,7 @@
     {
       "chunk_id": "ComponentOccurrence::Adaptive",
       "chunk_type": "member",
-      "text_for_embedding": "Property Adaptive on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is adaptive or not.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Adaptive: bool [get/set]\nDescription: Property Adaptive on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is adaptive or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Adaptive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Adaptive",
@@ -417,7 +407,7 @@
     {
       "chunk_id": "ComponentOccurrence::Enabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property Enabled on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is enabled or not.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Enabled: bool [get/set]\nDescription: Property Enabled on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is enabled or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Enabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Enabled",
@@ -440,7 +430,7 @@
     {
       "chunk_id": "ComponentOccurrence::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on ComponentOccurrence. Returns void. Parameters: no parameters. Method that deletes the occurrence. This is the equivalent of the user deleting the occurrence interactively.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.Delete(): void\nDescription: Method Delete on ComponentOccurrence. Returns void. Parameters: no parameters. Method that deletes the occurrence. This is the equivalent of the user deleting the occurrence interactively.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Delete",
@@ -463,7 +453,7 @@
     {
       "chunk_id": "ComponentOccurrence::Delete2",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete2 on ComponentOccurrence. Returns void. Parameters: bool SkipDocumentSave. Deletes this component occurrence.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.Delete2(bool SkipDocumentSave): void\nDescription: Method Delete2 on ComponentOccurrence. Returns void. Parameters: bool SkipDocumentSave. Deletes this component occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Delete2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Delete2",
@@ -486,7 +476,7 @@
     {
       "chunk_id": "ComponentOccurrence::Replace",
       "chunk_type": "member",
-      "text_for_embedding": "Method Replace on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, bool ReplaceAll. Method that replaces the occurrence or all instances of an occurrence with another file.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.Replace(string FileName, bool ReplaceAll): void\nDescription: Method Replace on ComponentOccurrence. Returns void. Parameters: string FileName, bool ReplaceAll. Method that replaces the occurrence or all instances of an occurrence with another file.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Replace\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Replace",
@@ -494,7 +484,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.Replace([MarshalAs(UnmanagedType.BStr), string FileName, bool ReplaceAll): void",
+        "signature": "ComponentOccurrence.Replace(string FileName, bool ReplaceAll): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Replace",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -503,13 +493,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::Replace2",
       "chunk_type": "member",
-      "text_for_embedding": "Method Replace2 on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, bool ReplaceAll, [MarshalAs(UnmanagedType.Struct), In, object SaveEdits, [MarshalAs(UnmanagedType.Struct), In, object KeepAdaptivity. Replaces this component occurrence with another component. Can save replaced component and unset adaptivity.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.Replace2(string FileName, bool ReplaceAll, object SaveEdits, object KeepAdaptivity): void\nDescription: Method Replace2 on ComponentOccurrence. Returns void. Parameters: string FileName, bool ReplaceAll, object SaveEdits, object KeepAdaptivity. Replaces this component occurrence with another component. Can save replaced component and unset adaptivity.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Replace2\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Replace2",
@@ -517,7 +507,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.Replace2([MarshalAs(UnmanagedType.BStr), string FileName, bool ReplaceAll, [MarshalAs(UnmanagedType.Struct), In, object SaveEdits, [MarshalAs(UnmanagedType.Struct), In, object KeepAdaptivity): void",
+        "signature": "ComponentOccurrence.Replace2(string FileName, bool ReplaceAll, object SaveEdits, object KeepAdaptivity): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Replace2",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -526,13 +516,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::RenderStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Property RenderStyle on ComponentOccurrence. Returns RenderStyle. Read-write. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.RenderStyle: RenderStyle [get/set]\nDescription: Property RenderStyle on ComponentOccurrence. Returns RenderStyle. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.RenderStyle\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "RenderStyle",
@@ -555,7 +545,7 @@
     {
       "chunk_id": "ComponentOccurrence::GetRenderStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetRenderStyle on ComponentOccurrence. Returns RenderStyle. Parameters: StyleSourceTypeEnum StyleSourceType.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.GetRenderStyle(StyleSourceTypeEnum StyleSourceType): RenderStyle\nDescription: Method GetRenderStyle on ComponentOccurrence. Returns RenderStyle. Parameters: StyleSourceTypeEnum StyleSourceType.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.GetRenderStyle\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "GetRenderStyle",
@@ -578,7 +568,7 @@
     {
       "chunk_id": "ComponentOccurrence::SetRenderStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetRenderStyle on ComponentOccurrence. Returns void. Parameters: StyleSourceTypeEnum StyleSourceType, [MarshalAs(UnmanagedType.Struct), In, object RenderStyle.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, object RenderStyle): void\nDescription: Method SetRenderStyle on ComponentOccurrence. Returns void. Parameters: StyleSourceTypeEnum StyleSourceType, object RenderStyle.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetRenderStyle\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "SetRenderStyle",
@@ -586,7 +576,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, [MarshalAs(UnmanagedType.Struct), In, object RenderStyle): void",
+        "signature": "ComponentOccurrence.SetRenderStyle(StyleSourceTypeEnum StyleSourceType, object RenderStyle): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetRenderStyle",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -595,13 +585,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::MassProperties",
       "chunk_type": "member",
-      "text_for_embedding": "Property MassProperties on ComponentOccurrence. Returns MassProperties. Read-only.  Property that returns the MassProperties object. This supports performing mass properties calculations for this particular occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.MassProperties: MassProperties [get]\nDescription: Property MassProperties on ComponentOccurrence. Returns MassProperties. Read-only.  Property that returns the MassProperties object. This supports performing mass properties calculations for this particular occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.MassProperties\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "MassProperties",
@@ -624,7 +614,7 @@
     {
       "chunk_id": "ComponentOccurrence::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on ComponentOccurrence. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.GetReferenceKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "GetReferenceKey",
@@ -632,7 +622,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "ComponentOccurrence.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -641,13 +631,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::PatternElement",
       "chunk_type": "member",
-      "text_for_embedding": "Property PatternElement on ComponentOccurrence. Returns OccurrencePatternElement. Read-only.  Property that returns the pattern element this occurrence represents. In the case where this occurrence is not part of a pattern this property returns Nothing. The IsPatternElement property can be used to check if this occurrence is part of a pattern.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.PatternElement: OccurrencePatternElement [get]\nDescription: Property PatternElement on ComponentOccurrence. Returns OccurrencePatternElement. Read-only.  Property that returns the pattern element this occurrence represents. In the case where this occurrence is not part of a pattern this property returns Nothing. The IsPatternElement property can be used to check if this occurrence is part of a pattern.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.PatternElement\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "PatternElement",
@@ -670,7 +660,7 @@
     {
       "chunk_id": "ComponentOccurrence::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on ComponentOccurrence. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on ComponentOccurrence. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.AttributeSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "AttributeSets",
@@ -693,7 +683,7 @@
     {
       "chunk_id": "ComponentOccurrence::ChangeRowOfiPartMember",
       "chunk_type": "member",
-      "text_for_embedding": "Method ChangeRowOfiPartMember on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object NewRow, [MarshalAs(UnmanagedType.Struct), In, object CustomInput. Method that changes the row in the iPartTable this iPartMember represents. This method can be used only if the iPartMember property is True.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.ChangeRowOfiPartMember(object NewRow, object CustomInput): void\nDescription: Method ChangeRowOfiPartMember on ComponentOccurrence. Returns void. Parameters: object NewRow, object CustomInput. Method that changes the row in the iPartTable this iPartMember represents. This method can be used only if the iPartMember property is True.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ChangeRowOfiPartMember\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ChangeRowOfiPartMember",
@@ -701,7 +691,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.ChangeRowOfiPartMember([MarshalAs(UnmanagedType.Struct), object NewRow, [MarshalAs(UnmanagedType.Struct), In, object CustomInput): void",
+        "signature": "ComponentOccurrence.ChangeRowOfiPartMember(object NewRow, object CustomInput): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ChangeRowOfiPartMember",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -710,13 +700,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::IsiPartMember",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsiPartMember on ComponentOccurrence. Returns bool. Read-only.  Property that specifies if the ComponentOccurence is an iPartMember. The property is True if the ComponentOccurence is an iPartMember.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.IsiPartMember: bool [get]\nDescription: Property IsiPartMember on ComponentOccurrence. Returns bool. Read-only.  Property that specifies if the ComponentOccurence is an iPartMember. The property is True if the ComponentOccurence is an iPartMember.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.IsiPartMember\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "IsiPartMember",
@@ -739,7 +729,7 @@
     {
       "chunk_id": "ComponentOccurrence::Edit",
       "chunk_type": "member",
-      "text_for_embedding": "Method Edit on ComponentOccurrence. Returns void. Parameters: no parameters. Activates this component occurrence for editing by the end user via the user interface.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.Edit(): void\nDescription: Method Edit on ComponentOccurrence. Returns void. Parameters: no parameters. Activates this component occurrence for editing by the end user via the user interface.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Edit\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Edit",
@@ -762,7 +752,7 @@
     {
       "chunk_id": "ComponentOccurrence::iMateDefinitions",
       "chunk_type": "member",
-      "text_for_embedding": "Property iMateDefinitions on ComponentOccurrence. Returns iMateDefinitionsEnumerator. Read-only.  Property that returns the iMateDefinitions that are available from this occurrence. The iMateDefinition objects returned are actually proxies for the various iMateDefinition objects. These can be used as input to the Add and ValidResult methods of the iMateResults object.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.iMateDefinitions: iMateDefinitionsEnumerator [get]\nDescription: Property iMateDefinitions on ComponentOccurrence. Returns iMateDefinitionsEnumerator. Read-only.  Property that returns the iMateDefinitions that are available from this occurrence. The iMateDefinition objects returned are actually proxies for the various iMateDefinition objects. These can be used as input to the Add and ValidResult methods of the iMateResults object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.iMateDefinitions\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "iMateDefinitions",
@@ -785,7 +775,7 @@
     {
       "chunk_id": "ComponentOccurrence::DisabledActionTypes",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisabledActionTypes on ComponentOccurrence. Returns ActionTypeEnum. Read-write.  Gets and sets the action types valid for this component occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.DisabledActionTypes: ActionTypeEnum [get/set]\nDescription: Property DisabledActionTypes on ComponentOccurrence. Returns ActionTypeEnum. Read-write.  Gets and sets the action types valid for this component occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.DisabledActionTypes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "DisabledActionTypes",
@@ -808,7 +798,7 @@
     {
       "chunk_id": "ComponentOccurrence::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on ComponentOccurrence. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.RangeBox: Box [get]\nDescription: Property RangeBox on ComponentOccurrence. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.RangeBox\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "RangeBox",
@@ -831,7 +821,7 @@
     {
       "chunk_id": "ComponentOccurrence::PreciseRangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property PreciseRangeBox on ComponentOccurrence. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that tightly encloses this object.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.PreciseRangeBox: Box [get]\nDescription: Property PreciseRangeBox on ComponentOccurrence. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that tightly encloses this object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.PreciseRangeBox\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "PreciseRangeBox",
@@ -854,7 +844,7 @@
     {
       "chunk_id": "ComponentOccurrence::OrientedMinimumRangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property OrientedMinimumRangeBox on ComponentOccurrence. Returns OrientedBox. Read-only.  Read-only property that returns the oriented minimum range box for this object.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.OrientedMinimumRangeBox: OrientedBox [get]\nDescription: Property OrientedMinimumRangeBox on ComponentOccurrence. Returns OrientedBox. Read-only.  Read-only property that returns the oriented minimum range box for this object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.OrientedMinimumRangeBox\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "OrientedMinimumRangeBox",
@@ -877,7 +867,7 @@
     {
       "chunk_id": "ComponentOccurrence::ActivePositionalState",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActivePositionalState on ComponentOccurrence. Returns string. Read-write. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ActivePositionalState: string [get/set]\nDescription: Property ActivePositionalState on ComponentOccurrence. Returns string. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ActivePositionalState\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ActivePositionalState",
@@ -900,7 +890,7 @@
     {
       "chunk_id": "ComponentOccurrence::BOMStructure",
       "chunk_type": "member",
-      "text_for_embedding": "Property BOMStructure on ComponentOccurrence. Returns BOMStructureEnum. Read-write.  Gets and sets the BOM structure override.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.BOMStructure: BOMStructureEnum [get/set]\nDescription: Property BOMStructure on ComponentOccurrence. Returns BOMStructureEnum. Read-write.  Gets and sets the BOM structure override.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.BOMStructure\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "BOMStructure",
@@ -923,7 +913,7 @@
     {
       "chunk_id": "ComponentOccurrence::GetDisplayMode",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetDisplayMode on ComponentOccurrence. Returns DisplayModeEnum. Parameters: DisplayModeSourceTypeEnum DisplayModeSourceType. Gets the display mode type - default or override.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.GetDisplayMode(DisplayModeSourceTypeEnum DisplayModeSourceType): DisplayModeEnum\nDescription: Method GetDisplayMode on ComponentOccurrence. Returns DisplayModeEnum. Parameters: DisplayModeSourceTypeEnum DisplayModeSourceType. Gets the display mode type - default or override.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.GetDisplayMode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "GetDisplayMode",
@@ -946,7 +936,7 @@
     {
       "chunk_id": "ComponentOccurrence::SetDisplayMode",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetDisplayMode on ComponentOccurrence. Returns void. Parameters: DisplayModeSourceTypeEnum DisplayModeSourceType, [MarshalAs(UnmanagedType.Struct), In, object DisplayMode. Sets the display mode and type - default or override.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.SetDisplayMode(DisplayModeSourceTypeEnum DisplayModeSourceType, object DisplayMode): void\nDescription: Method SetDisplayMode on ComponentOccurrence. Returns void. Parameters: DisplayModeSourceTypeEnum DisplayModeSourceType, object DisplayMode. Sets the display mode and type - default or override.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetDisplayMode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "SetDisplayMode",
@@ -954,7 +944,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.SetDisplayMode(DisplayModeSourceTypeEnum DisplayModeSourceType, [MarshalAs(UnmanagedType.Struct), In, object DisplayMode): void",
+        "signature": "ComponentOccurrence.SetDisplayMode(DisplayModeSourceTypeEnum DisplayModeSourceType, object DisplayMode): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetDisplayMode",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -963,13 +953,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::Flexible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Flexible on ComponentOccurrence. Returns bool. Read-write.  Only works for assembly occurrences.&amp;nbsp;Gets and sets the Boolean flag that specifies whether the assembly is flexible.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Flexible: bool [get/set]\nDescription: Property Flexible on ComponentOccurrence. Returns bool. Read-write.  Only works for assembly occurrences.&amp;nbsp;Gets and sets the Boolean flag that specifies whether the assembly is flexible.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Flexible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Flexible",
@@ -992,7 +982,7 @@
     {
       "chunk_id": "ComponentOccurrence::ReferencedDocumentDescriptor",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedDocumentDescriptor on ComponentOccurrence. Returns DocumentDescriptor. Read-only.  Property that returns an enumeration of descriptors that represent the native document references held by this document.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ReferencedDocumentDescriptor: DocumentDescriptor [get]\nDescription: Property ReferencedDocumentDescriptor on ComponentOccurrence. Returns DocumentDescriptor. Read-only.  Property that returns an enumeration of descriptors that represent the native document references held by this document.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ReferencedDocumentDescriptor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ReferencedDocumentDescriptor",
@@ -1015,7 +1005,7 @@
     {
       "chunk_id": "ComponentOccurrence::ActivePositionalRepresentation",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActivePositionalRepresentation on ComponentOccurrence. Returns string. Read-write.  Gets and sets the active Positional Representation for this occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ActivePositionalRepresentation: string [get/set]\nDescription: Property ActivePositionalRepresentation on ComponentOccurrence. Returns string. Read-write.  Gets and sets the active Positional Representation for this occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ActivePositionalRepresentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ActivePositionalRepresentation",
@@ -1038,7 +1028,7 @@
     {
       "chunk_id": "ComponentOccurrence::ActiveLevelOfDetailRepresentation",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveLevelOfDetailRepresentation on ComponentOccurrence. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ActiveLevelOfDetailRepresentation: string [get]\nDescription: Property ActiveLevelOfDetailRepresentation on ComponentOccurrence. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ActiveLevelOfDetailRepresentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ActiveLevelOfDetailRepresentation",
@@ -1061,7 +1051,7 @@
     {
       "chunk_id": "ComponentOccurrence::SetLevelOfDetailRepresentation",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetLevelOfDetailRepresentation on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Representation, bool SkipDocumentSave.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.SetLevelOfDetailRepresentation(string Representation, bool SkipDocumentSave): void\nDescription: Method SetLevelOfDetailRepresentation on ComponentOccurrence. Returns void. Parameters: string Representation, bool SkipDocumentSave.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetLevelOfDetailRepresentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "SetLevelOfDetailRepresentation",
@@ -1069,7 +1059,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.SetLevelOfDetailRepresentation([MarshalAs(UnmanagedType.BStr), string Representation, bool SkipDocumentSave): void",
+        "signature": "ComponentOccurrence.SetLevelOfDetailRepresentation(string Representation, bool SkipDocumentSave): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetLevelOfDetailRepresentation",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1078,13 +1068,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::ActiveDesignViewRepresentation",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveDesignViewRepresentation on ComponentOccurrence. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ActiveDesignViewRepresentation: string [get]\nDescription: Property ActiveDesignViewRepresentation on ComponentOccurrence. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ActiveDesignViewRepresentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ActiveDesignViewRepresentation",
@@ -1107,7 +1097,7 @@
     {
       "chunk_id": "ComponentOccurrence::SetDesignViewRepresentation",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetDesignViewRepresentation on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Representation, [MarshalAs(UnmanagedType.BStr), string Reserved, bool Associative. Method that sets a design view representation for an assembly occurrence.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.SetDesignViewRepresentation(string Representation, string Reserved, bool Associative): void\nDescription: Method SetDesignViewRepresentation on ComponentOccurrence. Returns void. Parameters: string Representation, string Reserved, bool Associative. Method that sets a design view representation for an assembly occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetDesignViewRepresentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "SetDesignViewRepresentation",
@@ -1115,7 +1105,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.SetDesignViewRepresentation([MarshalAs(UnmanagedType.BStr), string Representation, [MarshalAs(UnmanagedType.BStr), string Reserved, bool Associative): void",
+        "signature": "ComponentOccurrence.SetDesignViewRepresentation(string Representation, string Reserved, bool Associative): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.SetDesignViewRepresentation",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1124,13 +1114,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::IsiAssemblyMember",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsiAssemblyMember on ComponentOccurrence. Returns bool. Read-only.  Property that returns whether the ComponentOccurrence is an iAssemblyMember. The property returns True if the ComponentOccurrence is an iAssemblyMember. This property always returns False for occurrences of part documents.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.IsiAssemblyMember: bool [get]\nDescription: Property IsiAssemblyMember on ComponentOccurrence. Returns bool. Read-only.  Property that returns whether the ComponentOccurrence is an iAssemblyMember. The property returns True if the ComponentOccurrence is an iAssemblyMember. This property always returns False for occurrences of part documents.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.IsiAssemblyMember\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "IsiAssemblyMember",
@@ -1153,7 +1143,7 @@
     {
       "chunk_id": "ComponentOccurrence::CustomAdaptive",
       "chunk_type": "member",
-      "text_for_embedding": "Property CustomAdaptive on ComponentOccurrence. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.CustomAdaptive: bool [get/set]\nDescription: Property CustomAdaptive on ComponentOccurrence. Returns bool. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.CustomAdaptive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "CustomAdaptive",
@@ -1176,7 +1166,7 @@
     {
       "chunk_id": "ComponentOccurrence::InterchangeableComponents",
       "chunk_type": "member",
-      "text_for_embedding": "Property InterchangeableComponents on ComponentOccurrence. Returns object. Read-write. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.InterchangeableComponents: object [get/set]\nDescription: Property InterchangeableComponents on ComponentOccurrence. Returns object. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.InterchangeableComponents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "InterchangeableComponents",
@@ -1199,7 +1189,7 @@
     {
       "chunk_id": "ComponentOccurrence::ChangeRowOfiAssemblyMember",
       "chunk_type": "member",
-      "text_for_embedding": "Method ChangeRowOfiAssemblyMember on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object NewRow, [MarshalAs(UnmanagedType.Struct), In, object Options. Method that changes the row in the iAssemblyFactory this occurrence references. This method can be used only if the IsiAssemblyMember property returns True.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.ChangeRowOfiAssemblyMember(object NewRow, object Options): void\nDescription: Method ChangeRowOfiAssemblyMember on ComponentOccurrence. Returns void. Parameters: object NewRow, object Options. Method that changes the row in the iAssemblyFactory this occurrence references. This method can be used only if the IsiAssemblyMember property returns True.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ChangeRowOfiAssemblyMember\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ChangeRowOfiAssemblyMember",
@@ -1207,7 +1197,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence.ChangeRowOfiAssemblyMember([MarshalAs(UnmanagedType.Struct), object NewRow, [MarshalAs(UnmanagedType.Struct), In, object Options): void",
+        "signature": "ComponentOccurrence.ChangeRowOfiAssemblyMember(object NewRow, object Options): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ChangeRowOfiAssemblyMember",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1216,13 +1206,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::Suppressed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Suppressed on ComponentOccurrence. Returns bool. Read-only.  Property that returns whether this occurrence is suppressed or not.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Suppressed: bool [get]\nDescription: Property Suppressed on ComponentOccurrence. Returns bool. Read-only.  Property that returns whether this occurrence is suppressed or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Suppressed\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Suppressed",
@@ -1245,7 +1235,7 @@
     {
       "chunk_id": "ComponentOccurrence::Suppress",
       "chunk_type": "member",
-      "text_for_embedding": "Method Suppress on ComponentOccurrence. Returns void. Parameters: bool SkipDocumentSave. Suppresses this occurrence.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.Suppress(bool SkipDocumentSave): void\nDescription: Method Suppress on ComponentOccurrence. Returns void. Parameters: bool SkipDocumentSave. Suppresses this occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Suppress\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Suppress",
@@ -1268,7 +1258,7 @@
     {
       "chunk_id": "ComponentOccurrence::Unsuppress",
       "chunk_type": "member",
-      "text_for_embedding": "Method Unsuppress on ComponentOccurrence. Returns void. Parameters: no parameters. Method that unsuppresses the occurrence.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.Unsuppress(): void\nDescription: Method Unsuppress on ComponentOccurrence. Returns void. Parameters: no parameters. Method that unsuppresses the occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Unsuppress\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Unsuppress",
@@ -1291,7 +1281,7 @@
     {
       "chunk_id": "ComponentOccurrence::OverrideOpacity",
       "chunk_type": "member",
-      "text_for_embedding": "Property OverrideOpacity on ComponentOccurrence. Returns double. Read-write.  Gets and sets the opacity of an occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.OverrideOpacity: double [get/set]\nDescription: Property OverrideOpacity on ComponentOccurrence. Returns double. Read-write.  Gets and sets the opacity of an occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.OverrideOpacity\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "OverrideOpacity",
@@ -1314,7 +1304,7 @@
     {
       "chunk_id": "ComponentOccurrence::ExitEdit",
       "chunk_type": "member",
-      "text_for_embedding": "Method ExitEdit on ComponentOccurrence. Returns void. Parameters: ExitTypeEnum ExitTo. Method that causes the component occurrence to return from the edit mode and into the environment specified by the input argument. If the ComponentOccurrence is not currently active (i.e. this is not the same occurrence as returned by AssemblyComponentDefinition.ActiveOccurrence), then this method does nothing.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.ExitEdit(ExitTypeEnum ExitTo): void\nDescription: Method ExitEdit on ComponentOccurrence. Returns void. Parameters: ExitTypeEnum ExitTo. Method that causes the component occurrence to return from the edit mode and into the environment specified by the input argument. If the ComponentOccurrence is not currently active (i.e. this is not the same occurrence as returned by AssemblyComponentDefinition.ActiveOccurrence), then this method does nothing.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ExitEdit\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ExitEdit",
@@ -1337,7 +1327,7 @@
     {
       "chunk_id": "ComponentOccurrence::ShowDegreesOfFreedom",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowDegreesOfFreedom on ComponentOccurrence. Returns bool. Read-write.  Gets and sets whether to display the degrees of freedom for the occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ShowDegreesOfFreedom: bool [get/set]\nDescription: Property ShowDegreesOfFreedom on ComponentOccurrence. Returns bool. Read-write.  Gets and sets whether to display the degrees of freedom for the occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ShowDegreesOfFreedom\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ShowDegreesOfFreedom",
@@ -1360,7 +1350,7 @@
     {
       "chunk_id": "ComponentOccurrence::GetDegreesOfFreedom",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetDegreesOfFreedom on ComponentOccurrence. Returns void. Parameters: int TranslationDegreesCount, ObjectsEnumerator TranslationDegreesVectors, int RotationDegreesCount, ObjectsEnumerator RotationDegreesVectors, Point DOFCenter. Method that returns the available degrees of freedom for the occurrence.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.GetDegreesOfFreedom(int TranslationDegreesCount, ObjectsEnumerator TranslationDegreesVectors, int RotationDegreesCount, ObjectsEnumerator RotationDegreesVectors, Point DOFCenter): void\nDescription: Method GetDegreesOfFreedom on ComponentOccurrence. Returns void. Parameters: int TranslationDegreesCount, ObjectsEnumerator TranslationDegreesVectors, int RotationDegreesCount, ObjectsEnumerator RotationDegreesVectors, Point DOFCenter. Method that returns the available degrees of freedom for the occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.GetDegreesOfFreedom\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "GetDegreesOfFreedom",
@@ -1383,7 +1373,7 @@
     {
       "chunk_id": "ComponentOccurrence::IsSubstituteOccurrence",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsSubstituteOccurrence on ComponentOccurrence. Returns bool. Read-only.  Property that returns whether this occurrence references a substitute part in the context of a substitute model state.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.IsSubstituteOccurrence: bool [get]\nDescription: Property IsSubstituteOccurrence on ComponentOccurrence. Returns bool. Read-only.  Property that returns whether this occurrence references a substitute part in the context of a substitute model state.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.IsSubstituteOccurrence\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "IsSubstituteOccurrence",
@@ -1406,7 +1396,7 @@
     {
       "chunk_id": "ComponentOccurrence::ContactSet",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContactSet on ComponentOccurrence. Returns bool. Read-write.  Gets and sets whether the component belongs in the contact set.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ContactSet: bool [get/set]\nDescription: Property ContactSet on ComponentOccurrence. Returns bool. Read-write.  Gets and sets whether the component belongs in the contact set.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ContactSet\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ContactSet",
@@ -1429,7 +1419,7 @@
     {
       "chunk_id": "ComponentOccurrence::Excluded",
       "chunk_type": "member",
-      "text_for_embedding": "Property Excluded on ComponentOccurrence. Returns bool. Read-write.  Read-write property that gets and sets whether the occurrence is excluded in the active row of the iAssembly factory.&amp;nbsp;This property returns False and cannot be set to True if the parent document is not an iAssembly.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Excluded: bool [get/set]\nDescription: Property Excluded on ComponentOccurrence. Returns bool. Read-write.  Read-write property that gets and sets whether the occurrence is excluded in the active row of the iAssembly factory.&amp;nbsp;This property returns False and cannot be set to True if the parent document is not an iAssembly.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Excluded\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Excluded",
@@ -1452,7 +1442,7 @@
     {
       "chunk_id": "ComponentOccurrence::ReferencedFileDescriptor",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedFileDescriptor on ComponentOccurrence. Returns ReferencedFileDescriptor. Read-only. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ReferencedFileDescriptor: ReferencedFileDescriptor [get]\nDescription: Property ReferencedFileDescriptor on ComponentOccurrence. Returns ReferencedFileDescriptor. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ReferencedFileDescriptor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ReferencedFileDescriptor",
@@ -1475,7 +1465,7 @@
     {
       "chunk_id": "ComponentOccurrence::_Replace",
       "chunk_type": "member",
-      "text_for_embedding": "Method _Replace on ComponentOccurrence. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, bool ReplaceAll.",
+      "text_for_embedding": "METHOD: ComponentOccurrence._Replace(string FileName, bool ReplaceAll): void\nDescription: Method _Replace on ComponentOccurrence. Returns void. Parameters: string FileName, bool ReplaceAll.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence._Replace\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "_Replace",
@@ -1483,7 +1473,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ComponentOccurrence._Replace([MarshalAs(UnmanagedType.BStr), string FileName, bool ReplaceAll): void",
+        "signature": "ComponentOccurrence._Replace(string FileName, bool ReplaceAll): void",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence._Replace",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -1492,13 +1482,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ComponentOccurrence::_DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property _DisplayName on ComponentOccurrence. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence._DisplayName: string [get]\nDescription: Property _DisplayName on ComponentOccurrence. Returns string. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence._DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "_DisplayName",
@@ -1521,7 +1511,7 @@
     {
       "chunk_id": "ComponentOccurrence::DefinitionReference",
       "chunk_type": "member",
-      "text_for_embedding": "Property DefinitionReference on ComponentOccurrence. Returns ComponentDefinitionReference. Read-only. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.DefinitionReference: ComponentDefinitionReference [get]\nDescription: Property DefinitionReference on ComponentOccurrence. Returns ComponentDefinitionReference. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.DefinitionReference\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "DefinitionReference",
@@ -1544,7 +1534,7 @@
     {
       "chunk_id": "ComponentOccurrence::Reference",
       "chunk_type": "member",
-      "text_for_embedding": "Property Reference on ComponentOccurrence. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Reference: bool [get/set]\nDescription: Property Reference on ComponentOccurrence. Returns bool. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Reference\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Reference",
@@ -1567,7 +1557,7 @@
     {
       "chunk_id": "ComponentOccurrence::LocalAdaptive",
       "chunk_type": "member",
-      "text_for_embedding": "Property LocalAdaptive on ComponentOccurrence. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.LocalAdaptive: bool [get/set]\nDescription: Property LocalAdaptive on ComponentOccurrence. Returns bool. Read-write. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.LocalAdaptive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "LocalAdaptive",
@@ -1590,7 +1580,7 @@
     {
       "chunk_id": "ComponentOccurrence::_GetDisplayMode",
       "chunk_type": "member",
-      "text_for_embedding": "Method _GetDisplayMode on ComponentOccurrence. Returns void. Parameters: DisplayModeSourceTypeEnum DisplayModeSourceType.",
+      "text_for_embedding": "METHOD: ComponentOccurrence._GetDisplayMode(DisplayModeSourceTypeEnum DisplayModeSourceType): void\nDescription: Method _GetDisplayMode on ComponentOccurrence. Returns void. Parameters: DisplayModeSourceTypeEnum DisplayModeSourceType.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence._GetDisplayMode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "_GetDisplayMode",
@@ -1613,7 +1603,7 @@
     {
       "chunk_id": "ComponentOccurrence::Edited",
       "chunk_type": "member",
-      "text_for_embedding": "Property Edited on ComponentOccurrence. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Edited: bool [get]\nDescription: Property Edited on ComponentOccurrence. Returns bool. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Edited\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Edited",
@@ -1636,7 +1626,7 @@
     {
       "chunk_id": "ComponentOccurrence::IsPatternElement",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsPatternElement on ComponentOccurrence. Returns bool. Read-only.  Property that indicates whether this occurrence represents a pattern element. In the case where this occurrence represents a pattern element, this property returns True. The PatternElement property can be used to get that pattern element.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.IsPatternElement: bool [get]\nDescription: Property IsPatternElement on ComponentOccurrence. Returns bool. Read-only.  Property that indicates whether this occurrence represents a pattern element. In the case where this occurrence represents a pattern element, this property returns True. The PatternElement property can be used to get that pattern element.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.IsPatternElement\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "IsPatternElement",
@@ -1659,7 +1649,7 @@
     {
       "chunk_id": "ComponentOccurrence::_IsSimulationOccurrence",
       "chunk_type": "member",
-      "text_for_embedding": "Property _IsSimulationOccurrence on ComponentOccurrence. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence._IsSimulationOccurrence: bool [get]\nDescription: Property _IsSimulationOccurrence on ComponentOccurrence. Returns bool. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence._IsSimulationOccurrence\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "_IsSimulationOccurrence",
@@ -1682,7 +1672,7 @@
     {
       "chunk_id": "ComponentOccurrence::IsAssociativeToDesignViewRepresentation",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsAssociativeToDesignViewRepresentation on ComponentOccurrence. Returns bool. Read-write.  Gets and sets whether this occurrence is associative to a design view representation.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.IsAssociativeToDesignViewRepresentation: bool [get/set]\nDescription: Property IsAssociativeToDesignViewRepresentation on ComponentOccurrence. Returns bool. Read-write.  Gets and sets whether this occurrence is associative to a design view representation.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.IsAssociativeToDesignViewRepresentation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "IsAssociativeToDesignViewRepresentation",
@@ -1705,7 +1695,7 @@
     {
       "chunk_id": "ComponentOccurrence::Appearance",
       "chunk_type": "member",
-      "text_for_embedding": "Property Appearance on ComponentOccurrence. Returns Asset. Read-write.  Gets and sets the current appearance of the component occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Appearance: Asset [get/set]\nDescription: Property Appearance on ComponentOccurrence. Returns Asset. Read-write.  Gets and sets the current appearance of the component occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Appearance\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Appearance",
@@ -1728,7 +1718,7 @@
     {
       "chunk_id": "ComponentOccurrence::AppearanceSourceType",
       "chunk_type": "member",
-      "text_for_embedding": "Property AppearanceSourceType on ComponentOccurrence. Returns AppearanceSourceTypeEnum. Read-write.  Gets and sets the source of the appearance for the component occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.AppearanceSourceType: AppearanceSourceTypeEnum [get/set]\nDescription: Property AppearanceSourceType on ComponentOccurrence. Returns AppearanceSourceTypeEnum. Read-write.  Gets and sets the source of the appearance for the component occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.AppearanceSourceType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "AppearanceSourceType",
@@ -1751,7 +1741,7 @@
     {
       "chunk_id": "ComponentOccurrence::ShowRelationships",
       "chunk_type": "member",
-      "text_for_embedding": "Method ShowRelationships on ComponentOccurrence. Returns void. Parameters: no parameters. Method that shows all of the assembly constraints, joints and iMate objects associated with this occurrence.",
+      "text_for_embedding": "METHOD: ComponentOccurrence.ShowRelationships(): void\nDescription: Method ShowRelationships on ComponentOccurrence. Returns void. Parameters: no parameters. Method that shows all of the assembly constraints, joints and iMate objects associated with this occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ShowRelationships\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ShowRelationships",
@@ -1774,7 +1764,7 @@
     {
       "chunk_id": "ComponentOccurrence::Joints",
       "chunk_type": "member",
-      "text_for_embedding": "Property Joints on ComponentOccurrence. Returns AssemblyJointsEnumerator. Read-only.  Inventor Only: Gets the enumerator that presents the joints applied on this Component Occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Joints: AssemblyJointsEnumerator [get]\nDescription: Property Joints on ComponentOccurrence. Returns AssemblyJointsEnumerator. Read-only.  Inventor Only: Gets the enumerator that presents the joints applied on this Component Occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Joints\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Joints",
@@ -1797,7 +1787,7 @@
     {
       "chunk_id": "ComponentOccurrence::IsAssociativelyImported",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsAssociativelyImported on ComponentOccurrence. Returns bool. Read-only.  Gets whether this occurrence is an associatively imported occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.IsAssociativelyImported: bool [get]\nDescription: Property IsAssociativelyImported on ComponentOccurrence. Returns bool. Read-only.  Gets whether this occurrence is an associatively imported occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.IsAssociativelyImported\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "IsAssociativelyImported",
@@ -1820,7 +1810,7 @@
     {
       "chunk_id": "ComponentOccurrence::HasAssociativeImportedComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasAssociativeImportedComponent on ComponentOccurrence. Returns bool. Read-only.  Read-only property that returns whether the ComponentOccurrence has an associative imported component.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.HasAssociativeImportedComponent: bool [get]\nDescription: Property HasAssociativeImportedComponent on ComponentOccurrence. Returns bool. Read-only.  Read-only property that returns whether the ComponentOccurrence has an associative imported component.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.HasAssociativeImportedComponent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "HasAssociativeImportedComponent",
@@ -1843,7 +1833,7 @@
     {
       "chunk_id": "ComponentOccurrence::ImportedComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property ImportedComponent on ComponentOccurrence. Returns ImportedComponent. Read-only.  Read-only property that returns the associative ImportedComponent object if the HasAssociativeImportedComponent returns True.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ImportedComponent: ImportedComponent [get]\nDescription: Property ImportedComponent on ComponentOccurrence. Returns ImportedComponent. Read-only.  Read-only property that returns the associative ImportedComponent object if the HasAssociativeImportedComponent returns True.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ImportedComponent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ImportedComponent",
@@ -1866,7 +1856,7 @@
     {
       "chunk_id": "ComponentOccurrence::Transparent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Transparent on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is transparent or not.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.Transparent: bool [get/set]\nDescription: Property Transparent on ComponentOccurrence. Returns bool. Read-write.  'Put' is Inventor Only: Gets/Sets the Boolean flag that specifies whether this Occurrence is transparent or not.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.Transparent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "Transparent",
@@ -1889,7 +1879,7 @@
     {
       "chunk_id": "ComponentOccurrence::AssociativeForeignFilename",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssociativeForeignFilename on ComponentOccurrence. Returns string. Read-only.  Read-only property that returns the full file name of the associative foreign file. This property returns empty string if the IsAssociativelyImported returns False.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.AssociativeForeignFilename: string [get]\nDescription: Property AssociativeForeignFilename on ComponentOccurrence. Returns string. Read-only.  Read-only property that returns the full file name of the associative foreign file. This property returns empty string if the IsAssociativelyImported returns False.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.AssociativeForeignFilename\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "AssociativeForeignFilename",
@@ -1912,7 +1902,7 @@
     {
       "chunk_id": "ComponentOccurrence::ActiveModelState",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveModelState on ComponentOccurrence. Returns string. Read-write.  Read-write property that gets and sets the name of the active model state for an assembly occurrence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.ActiveModelState: string [get/set]\nDescription: Property ActiveModelState on ComponentOccurrence. Returns string. Read-write.  Read-write property that gets and sets the name of the active model state for an assembly occurrence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.ActiveModelState\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "ActiveModelState",
@@ -1935,7 +1925,7 @@
     {
       "chunk_id": "ComponentOccurrence::OccurrencePropertySets",
       "chunk_type": "member",
-      "text_for_embedding": "Property OccurrencePropertySets on ComponentOccurrence. Returns PropertySets. Read-only.  Read-only property that returns a PropertySets object associated with the occurence.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.OccurrencePropertySets: PropertySets [get]\nDescription: Property OccurrencePropertySets on ComponentOccurrence. Returns PropertySets. Read-only.  Read-only property that returns a PropertySets object associated with the occurence.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.OccurrencePropertySets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "OccurrencePropertySets",
@@ -1958,7 +1948,7 @@
     {
       "chunk_id": "ComponentOccurrence::OccurrencePropertySetsEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property OccurrencePropertySetsEnabled on ComponentOccurrence. Returns bool. Read-write.  Read-write property that gets and sets whether this occurrence has a PropertySets object.",
+      "text_for_embedding": "PROPERTY: ComponentOccurrence.OccurrencePropertySetsEnabled: bool [get/set]\nDescription: Property OccurrencePropertySetsEnabled on ComponentOccurrence. Returns bool. Read-write.  Read-write property that gets and sets whether this occurrence has a PropertySets object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > get__MigrateLODToModelState->ModelState > SubstituteOccurrence->ComponentOccurrence.OccurrencePropertySetsEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ComponentOccurrence",
         "member_name": "OccurrencePropertySetsEnabled",

@@ -13,19 +13,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Publication::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Publication. Publication object. Properties: Parent, PublicationComponents, DisplayName, ActiveStoryboard, Storyboards, CurrentFrameTime, MarkedViews, GraphicsDataSetsCollection, ClientGraphicsCollection, DeferUpdates, InitialCamera, InternalName, InPreviewMode, DesignViewAssociative, TopSceneComponent. Methods: GetReferenceKey, CreateGeometryIntent, SetActiveStoryboard, Activate, Delete, GetClonedEntity, SetComponentsOverrideOpacity, SetComponentsOverrideVisibility, ClearComponentsOverrideVisibility. Access path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.",
-      "metadata": {
-        "type_name": "Publication",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Publication::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on Publication. Returns _PresentationDocument. Read-only.  Gets the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: Publication.Parent: _PresentationDocument [get]\nDescription: Property Parent on Publication. Returns _PresentationDocument. Read-only.  Gets the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "Parent",
@@ -48,7 +38,7 @@
     {
       "chunk_id": "Publication::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on Publication. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object.",
+      "text_for_embedding": "METHOD: Publication.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on Publication. Returns void. Parameters: byte ReferenceKey, int KeyContext. Generate the sequence of bytes, called this object's reference key, which can be held onto beyond document edits and which will allow the caller to be bound back to the live object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.GetReferenceKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "GetReferenceKey",
@@ -56,7 +46,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Publication.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "Publication.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -65,13 +55,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Publication::PublicationComponents",
       "chunk_type": "member",
-      "text_for_embedding": "Property PublicationComponents on Publication. Returns PublicationComponents. Read-only.  Read-only property that returns PublicationComponents collection object.",
+      "text_for_embedding": "PROPERTY: Publication.PublicationComponents: PublicationComponents [get]\nDescription: Property PublicationComponents on Publication. Returns PublicationComponents. Read-only.  Read-only property that returns PublicationComponents collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.PublicationComponents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "PublicationComponents",
@@ -94,7 +84,7 @@
     {
       "chunk_id": "Publication::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on Publication. Returns string. Read-write.  Read-only property that gets the publication display name.",
+      "text_for_embedding": "PROPERTY: Publication.DisplayName: string [get/set]\nDescription: Property DisplayName on Publication. Returns string. Read-write.  Read-only property that gets the publication display name.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "DisplayName",
@@ -117,7 +107,7 @@
     {
       "chunk_id": "Publication::ActiveStoryboard",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveStoryboard on Publication. Returns Storyboard. Read-only.  Read-only property that returns the active storyboard.",
+      "text_for_embedding": "PROPERTY: Publication.ActiveStoryboard: Storyboard [get]\nDescription: Property ActiveStoryboard on Publication. Returns Storyboard. Read-only.  Read-only property that returns the active storyboard.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.ActiveStoryboard\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "ActiveStoryboard",
@@ -140,7 +130,7 @@
     {
       "chunk_id": "Publication::CreateGeometryIntent",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateGeometryIntent on Publication. Returns GeometryIntent. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Geometry, [MarshalAs(UnmanagedType.Struct), In, object Intent. Method that creates a GeometryIntent object for the publication.",
+      "text_for_embedding": "METHOD: Publication.CreateGeometryIntent(object Geometry, object Intent): GeometryIntent\nDescription: Method CreateGeometryIntent on Publication. Returns GeometryIntent. Parameters: object Geometry, object Intent. Method that creates a GeometryIntent object for the publication.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.CreateGeometryIntent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "CreateGeometryIntent",
@@ -148,7 +138,7 @@
         "return_type": "GeometryIntent",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Publication.CreateGeometryIntent([MarshalAs(UnmanagedType.IDispatch), object Geometry, [MarshalAs(UnmanagedType.Struct), In, object Intent): GeometryIntent",
+        "signature": "Publication.CreateGeometryIntent(object Geometry, object Intent): GeometryIntent",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.CreateGeometryIntent",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -157,13 +147,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Publication::Storyboards",
       "chunk_type": "member",
-      "text_for_embedding": "Property Storyboards on Publication. Returns Storyboards. Read-only.  Read-only property that returns the Storyboards collection object.",
+      "text_for_embedding": "PROPERTY: Publication.Storyboards: Storyboards [get]\nDescription: Property Storyboards on Publication. Returns Storyboards. Read-only.  Read-only property that returns the Storyboards collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.Storyboards\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "Storyboards",
@@ -186,7 +176,7 @@
     {
       "chunk_id": "Publication::CurrentFrameTime",
       "chunk_type": "member",
-      "text_for_embedding": "Property CurrentFrameTime on Publication. Returns double. Read-write.  Read-write property that gets and sets the current frame time in active storyboard.",
+      "text_for_embedding": "PROPERTY: Publication.CurrentFrameTime: double [get/set]\nDescription: Property CurrentFrameTime on Publication. Returns double. Read-write.  Read-write property that gets and sets the current frame time in active storyboard.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.CurrentFrameTime\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "CurrentFrameTime",
@@ -209,7 +199,7 @@
     {
       "chunk_id": "Publication::SetActiveStoryboard",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetActiveStoryboard on Publication. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), Storyboard Storyboard, [MarshalAs(UnmanagedType.Struct), In, object CurrentFrameTime. Method that sets the active storyboard with specified current frame time.",
+      "text_for_embedding": "METHOD: Publication.SetActiveStoryboard(Storyboard Storyboard, object CurrentFrameTime): void\nDescription: Method SetActiveStoryboard on Publication. Returns void. Parameters: Storyboard Storyboard, object CurrentFrameTime. Method that sets the active storyboard with specified current frame time.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.SetActiveStoryboard\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "SetActiveStoryboard",
@@ -217,7 +207,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Publication.SetActiveStoryboard([MarshalAs(UnmanagedType.Interface), Storyboard Storyboard, [MarshalAs(UnmanagedType.Struct), In, object CurrentFrameTime): void",
+        "signature": "Publication.SetActiveStoryboard(Storyboard Storyboard, object CurrentFrameTime): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.SetActiveStoryboard",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -226,13 +216,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Publication::MarkedViews",
       "chunk_type": "member",
-      "text_for_embedding": "Property MarkedViews on Publication. Returns PublicationMarkedViews. Read-only.  Read-only property that returns the PublicationMarkedViews collection object.",
+      "text_for_embedding": "PROPERTY: Publication.MarkedViews: PublicationMarkedViews [get]\nDescription: Property MarkedViews on Publication. Returns PublicationMarkedViews. Read-only.  Read-only property that returns the PublicationMarkedViews collection object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.MarkedViews\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "MarkedViews",
@@ -255,7 +245,7 @@
     {
       "chunk_id": "Publication::GraphicsDataSetsCollection",
       "chunk_type": "member",
-      "text_for_embedding": "Property GraphicsDataSetsCollection on Publication. Returns GraphicsDataSetsCollection. Read-only.  Read-only property that gets the GraphicsDataSetsCollection.",
+      "text_for_embedding": "PROPERTY: Publication.GraphicsDataSetsCollection: GraphicsDataSetsCollection [get]\nDescription: Property GraphicsDataSetsCollection on Publication. Returns GraphicsDataSetsCollection. Read-only.  Read-only property that gets the GraphicsDataSetsCollection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.GraphicsDataSetsCollection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "GraphicsDataSetsCollection",
@@ -278,7 +268,7 @@
     {
       "chunk_id": "Publication::ClientGraphicsCollection",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientGraphicsCollection on Publication. Returns ClientGraphicsCollection. Read-only.  Read-only property that gets the ClientGraphicsCollection.",
+      "text_for_embedding": "PROPERTY: Publication.ClientGraphicsCollection: ClientGraphicsCollection [get]\nDescription: Property ClientGraphicsCollection on Publication. Returns ClientGraphicsCollection. Read-only.  Read-only property that gets the ClientGraphicsCollection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.ClientGraphicsCollection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "ClientGraphicsCollection",
@@ -301,7 +291,7 @@
     {
       "chunk_id": "Publication::DeferUpdates",
       "chunk_type": "member",
-      "text_for_embedding": "Property DeferUpdates on Publication. Returns bool. Read-write.  Read-write property that indicates whether to defer updating of the publication when edit its contents.",
+      "text_for_embedding": "PROPERTY: Publication.DeferUpdates: bool [get/set]\nDescription: Property DeferUpdates on Publication. Returns bool. Read-write.  Read-write property that indicates whether to defer updating of the publication when edit its contents.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.DeferUpdates\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "DeferUpdates",
@@ -324,7 +314,7 @@
     {
       "chunk_id": "Publication::Activate",
       "chunk_type": "member",
-      "text_for_embedding": "Method Activate on Publication. Returns void. Parameters: no parameters. Method that makes this publication the active one.",
+      "text_for_embedding": "METHOD: Publication.Activate(): void\nDescription: Method Activate on Publication. Returns void. Parameters: no parameters. Method that makes this publication the active one.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.Activate\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "Activate",
@@ -347,7 +337,7 @@
     {
       "chunk_id": "Publication::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on Publication. Returns void. Parameters: no parameters. Method that deletes this publication.",
+      "text_for_embedding": "METHOD: Publication.Delete(): void\nDescription: Method Delete on Publication. Returns void. Parameters: no parameters. Method that deletes this publication.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "Delete",
@@ -370,7 +360,7 @@
     {
       "chunk_id": "Publication::InitialCamera",
       "chunk_type": "member",
-      "text_for_embedding": "Property InitialCamera on Publication. Returns Camera. Read-only.  Read-only property that returns the initial camera for the publication.",
+      "text_for_embedding": "PROPERTY: Publication.InitialCamera: Camera [get]\nDescription: Property InitialCamera on Publication. Returns Camera. Read-only.  Read-only property that returns the initial camera for the publication.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.InitialCamera\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "InitialCamera",
@@ -393,7 +383,7 @@
     {
       "chunk_id": "Publication::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on Publication. Returns string. Read-only.  Read-only property that returns the publication internal name.",
+      "text_for_embedding": "PROPERTY: Publication.InternalName: string [get]\nDescription: Property InternalName on Publication. Returns string. Read-only.  Read-only property that returns the publication internal name.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.InternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "InternalName",
@@ -416,7 +406,7 @@
     {
       "chunk_id": "Publication::InPreviewMode",
       "chunk_type": "member",
-      "text_for_embedding": "Property InPreviewMode on Publication. Returns bool. Read-write.  Read-write property that gets and sets whether in the preview mode or not. The preview mode can be in PublicationTweak creation and edit, or animation preview mode.",
+      "text_for_embedding": "PROPERTY: Publication.InPreviewMode: bool [get/set]\nDescription: Property InPreviewMode on Publication. Returns bool. Read-write.  Read-write property that gets and sets whether in the preview mode or not. The preview mode can be in PublicationTweak creation and edit, or animation preview mode.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.InPreviewMode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "InPreviewMode",
@@ -439,7 +429,7 @@
     {
       "chunk_id": "Publication::DesignViewAssociative",
       "chunk_type": "member",
-      "text_for_embedding": "Property DesignViewAssociative on Publication. Returns bool. Read-write.  Read-write property that gets and sets whether the publication design view is associative or not.",
+      "text_for_embedding": "PROPERTY: Publication.DesignViewAssociative: bool [get/set]\nDescription: Property DesignViewAssociative on Publication. Returns bool. Read-write.  Read-write property that gets and sets whether the publication design view is associative or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.DesignViewAssociative\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "DesignViewAssociative",
@@ -462,7 +452,7 @@
     {
       "chunk_id": "Publication::GetClonedEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetClonedEntity on Publication. Returns object. Parameters: [MarshalAs(UnmanagedType.Struct), object SourceEntity. Method that gets the cloned entity if this Publication is copied from another Publication object.",
+      "text_for_embedding": "METHOD: Publication.GetClonedEntity(object SourceEntity): object\nDescription: Method GetClonedEntity on Publication. Returns object. Parameters: object SourceEntity. Method that gets the cloned entity if this Publication is copied from another Publication object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.GetClonedEntity\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "GetClonedEntity",
@@ -470,7 +460,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Publication.GetClonedEntity([MarshalAs(UnmanagedType.Struct), object SourceEntity): object",
+        "signature": "Publication.GetClonedEntity(object SourceEntity): object",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.GetClonedEntity",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -479,13 +469,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Publication::SetComponentsOverrideOpacity",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetComponentsOverrideOpacity on Publication. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection __MIDL__Publication0000, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, double __MIDL__Publication0001. Method that sets the override opacity of a set of PublicationComponent objects.",
+      "text_for_embedding": "METHOD: Publication.SetComponentsOverrideOpacity(ObjectCollection __MIDL__Publication0000, double __MIDL__Publication0001): void\nDescription: Method SetComponentsOverrideOpacity on Publication. Returns void. Parameters: ObjectCollection __MIDL__Publication0000, double __MIDL__Publication0001. Method that sets the override opacity of a set of PublicationComponent objects.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.SetComponentsOverrideOpacity\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "SetComponentsOverrideOpacity",
@@ -493,7 +483,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Publication.SetComponentsOverrideOpacity([MarshalAs(UnmanagedType.Interface), ObjectCollection __MIDL__Publication0000, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, double __MIDL__Publication0001): void",
+        "signature": "Publication.SetComponentsOverrideOpacity(ObjectCollection __MIDL__Publication0000, double __MIDL__Publication0001): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.SetComponentsOverrideOpacity",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -502,13 +492,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Publication::SetComponentsOverrideVisibility",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetComponentsOverrideVisibility on Publication. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection __MIDL__Publication0002, bool __MIDL__Publication0003. Method that sets the override visibility of a set of PublicationComponent objects.",
+      "text_for_embedding": "METHOD: Publication.SetComponentsOverrideVisibility(ObjectCollection __MIDL__Publication0002, bool __MIDL__Publication0003): void\nDescription: Method SetComponentsOverrideVisibility on Publication. Returns void. Parameters: ObjectCollection __MIDL__Publication0002, bool __MIDL__Publication0003. Method that sets the override visibility of a set of PublicationComponent objects.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.SetComponentsOverrideVisibility\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "SetComponentsOverrideVisibility",
@@ -516,31 +506,8 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Publication.SetComponentsOverrideVisibility([MarshalAs(UnmanagedType.Interface), ObjectCollection __MIDL__Publication0002, bool __MIDL__Publication0003): void",
+        "signature": "Publication.SetComponentsOverrideVisibility(ObjectCollection __MIDL__Publication0002, bool __MIDL__Publication0003): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.SetComponentsOverrideVisibility",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "3"
-      }
-    },
-    {
-      "chunk_id": "Publication::ClearComponentsOverrideVisibility",
-      "chunk_type": "member",
-      "text_for_embedding": "Method ClearComponentsOverrideVisibility on Publication. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection __MIDL__Publication0004. Method that clears the override visibility of a set of PublicationComponent objects.",
-      "metadata": {
-        "type_name": "Publication",
-        "member_name": "ClearComponentsOverrideVisibility",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "Publication.ClearComponentsOverrideVisibility([MarshalAs(UnmanagedType.Interface), ObjectCollection __MIDL__Publication0004): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.ClearComponentsOverrideVisibility",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -552,9 +519,32 @@
       }
     },
     {
+      "chunk_id": "Publication::ClearComponentsOverrideVisibility",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: Publication.ClearComponentsOverrideVisibility(ObjectCollection __MIDL__Publication0004): void\nDescription: Method ClearComponentsOverrideVisibility on Publication. Returns void. Parameters: ObjectCollection __MIDL__Publication0004. Method that clears the override visibility of a set of PublicationComponent objects.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.ClearComponentsOverrideVisibility\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "Publication",
+        "member_name": "ClearComponentsOverrideVisibility",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Publication.ClearComponentsOverrideVisibility(ObjectCollection __MIDL__Publication0004): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.ClearComponentsOverrideVisibility",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
       "chunk_id": "Publication::TopSceneComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property TopSceneComponent on Publication. Returns PublicationComponent. Read-only. ",
+      "text_for_embedding": "PROPERTY: Publication.TopSceneComponent: PublicationComponent [get]\nDescription: Property TopSceneComponent on Publication. Returns PublicationComponent. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (cast)->PresentationDocument > get_ActivePublication->Publication.TopSceneComponent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Publication",
         "member_name": "TopSceneComponent",

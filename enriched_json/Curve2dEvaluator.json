@@ -13,19 +13,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Curve2dEvaluator::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Curve2dEvaluator. The Curve2dEvaluator object. See the article in the overviews section. Properties: RangeBox, Continuity. Methods: GetEndPoints, GetParamExtents, GetParamAtPoint, GetPointAtParam, GetTangent, GetCurvature, GetFirstDerivatives, GetSecondDerivatives, GetThirdDerivatives, GetParamAtLength, GetLengthAtParam, GetParamAnomaly, GetStrokes. Access path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.",
-      "metadata": {
-        "type_name": "Curve2dEvaluator",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Curve2dEvaluator::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on Curve2dEvaluator. Returns Box2d. Read-only.  Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: Curve2dEvaluator.RangeBox: Box2d [get]\nDescription: Property RangeBox on Curve2dEvaluator. Returns Box2d. Read-only.  Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.RangeBox\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "RangeBox",
@@ -48,7 +38,7 @@
     {
       "chunk_id": "Curve2dEvaluator::GetEndPoints",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEndPoints on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double StartPoint, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double EndPoint. Gets the end points of the curve if the curve is bounded.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetEndPoints(double StartPoint, double EndPoint): void\nDescription: Method GetEndPoints on Curve2dEvaluator. Returns void. Parameters: double StartPoint, double EndPoint. Gets the end points of the curve if the curve is bounded.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetEndPoints\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetEndPoints",
@@ -56,7 +46,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetEndPoints([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double StartPoint, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double EndPoint): void",
+        "signature": "Curve2dEvaluator.GetEndPoints(double StartPoint, double EndPoint): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetEndPoints",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -65,13 +55,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetParamExtents",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetParamExtents on Curve2dEvaluator. Returns void. Parameters: double MinParam, double MaxParam. Gets the valid parameter range of the curve if the curve is bounded.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetParamExtents(double MinParam, double MaxParam): void\nDescription: Method GetParamExtents on Curve2dEvaluator. Returns void. Parameters: double MinParam, double MaxParam. Gets the valid parameter range of the curve if the curve is bounded.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetParamExtents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetParamExtents",
@@ -94,7 +84,7 @@
     {
       "chunk_id": "Curve2dEvaluator::GetParamAtPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetParamAtPoint on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Points, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double GuessParams, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double MaxDeviations, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, SolutionNatureEnum SolTypes. Calculates the parameter value on the curve that is equal to the specified point. The point must lie on the curve.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetParamAtPoint(double Points, double GuessParams, double MaxDeviations, double Params, SolutionNatureEnum SolTypes): void\nDescription: Method GetParamAtPoint on Curve2dEvaluator. Returns void. Parameters: double Points, double GuessParams, double MaxDeviations, double Params, SolutionNatureEnum SolTypes. Calculates the parameter value on the curve that is equal to the specified point. The point must lie on the curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetParamAtPoint\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetParamAtPoint",
@@ -102,7 +92,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetParamAtPoint([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Points, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double GuessParams, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double MaxDeviations, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, SolutionNatureEnum SolTypes): void",
+        "signature": "Curve2dEvaluator.GetParamAtPoint(double Points, double GuessParams, double MaxDeviations, double Params, SolutionNatureEnum SolTypes): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetParamAtPoint",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -111,13 +101,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "20"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetPointAtParam",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPointAtParam on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Points. Calculates the coordinate points at the given parameter values on the curve.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetPointAtParam(double Params, double Points): void\nDescription: Method GetPointAtParam on Curve2dEvaluator. Returns void. Parameters: double Params, double Points. Calculates the coordinate points at the given parameter values on the curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetPointAtParam\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetPointAtParam",
@@ -125,7 +115,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetPointAtParam([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Points): void",
+        "signature": "Curve2dEvaluator.GetPointAtParam(double Params, double Points): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetPointAtParam",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -134,13 +124,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetTangent",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetTangent on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Tangents. Calculates the tangency directions at the given parameter values on the curve.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetTangent(double Params, double Tangents): void\nDescription: Method GetTangent on Curve2dEvaluator. Returns void. Parameters: double Params, double Tangents. Calculates the tangency directions at the given parameter values on the curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetTangent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetTangent",
@@ -148,7 +138,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetTangent([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Tangents): void",
+        "signature": "Curve2dEvaluator.GetTangent(double Params, double Tangents): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetTangent",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -157,13 +147,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetCurvature",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetCurvature on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Directions, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Curvatures. Calculates the curvature direction and magnitude of the curve at the given parameter values.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetCurvature(double Params, double Directions, double Curvatures): void\nDescription: Method GetCurvature on Curve2dEvaluator. Returns void. Parameters: double Params, double Directions, double Curvatures. Calculates the curvature direction and magnitude of the curve at the given parameter values.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetCurvature\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetCurvature",
@@ -171,7 +161,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetCurvature([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Directions, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Curvatures): void",
+        "signature": "Curve2dEvaluator.GetCurvature(double Params, double Directions, double Curvatures): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetCurvature",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -180,13 +170,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "12"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetFirstDerivatives",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetFirstDerivatives on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double FirstDerivs. Calculates the first order derivatives at the given parameter values on the curve.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetFirstDerivatives(double Params, double FirstDerivs): void\nDescription: Method GetFirstDerivatives on Curve2dEvaluator. Returns void. Parameters: double Params, double FirstDerivs. Calculates the first order derivatives at the given parameter values on the curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetFirstDerivatives\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetFirstDerivatives",
@@ -194,7 +184,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetFirstDerivatives([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double FirstDerivs): void",
+        "signature": "Curve2dEvaluator.GetFirstDerivatives(double Params, double FirstDerivs): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetFirstDerivatives",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -203,13 +193,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetSecondDerivatives",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSecondDerivatives on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double SecondDerivs. Calculates the second order derivatives at the given parameter values on the curve.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetSecondDerivatives(double Params, double SecondDerivs): void\nDescription: Method GetSecondDerivatives on Curve2dEvaluator. Returns void. Parameters: double Params, double SecondDerivs. Calculates the second order derivatives at the given parameter values on the curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetSecondDerivatives\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetSecondDerivatives",
@@ -217,7 +207,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetSecondDerivatives([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double SecondDerivs): void",
+        "signature": "Curve2dEvaluator.GetSecondDerivatives(double Params, double SecondDerivs): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetSecondDerivatives",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -226,13 +216,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetThirdDerivatives",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetThirdDerivatives on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double ThirdDerivs. Calculates the third order derivatives at the given parameter values on the curve.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetThirdDerivatives(double Params, double ThirdDerivs): void\nDescription: Method GetThirdDerivatives on Curve2dEvaluator. Returns void. Parameters: double Params, double ThirdDerivs. Calculates the third order derivatives at the given parameter values on the curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetThirdDerivatives\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetThirdDerivatives",
@@ -240,7 +230,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetThirdDerivatives([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Params, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double ThirdDerivs): void",
+        "signature": "Curve2dEvaluator.GetThirdDerivatives(double Params, double ThirdDerivs): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetThirdDerivatives",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -249,13 +239,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetParamAtLength",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetParamAtLength on Curve2dEvaluator. Returns void. Parameters: double FromParam, double Length, double Param. Calculates the parameter value at the point measured from the specified starting parameter along the curve.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetParamAtLength(double FromParam, double Length, double Param): void\nDescription: Method GetParamAtLength on Curve2dEvaluator. Returns void. Parameters: double FromParam, double Length, double Param. Calculates the parameter value at the point measured from the specified starting parameter along the curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetParamAtLength\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetParamAtLength",
@@ -278,7 +268,7 @@
     {
       "chunk_id": "Curve2dEvaluator::GetLengthAtParam",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetLengthAtParam on Curve2dEvaluator. Returns void. Parameters: double FromParam, double ToParam, double Length. Calculate the length of the curve as measured between the specified parameter values.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetLengthAtParam(double FromParam, double ToParam, double Length): void\nDescription: Method GetLengthAtParam on Curve2dEvaluator. Returns void. Parameters: double FromParam, double ToParam, double Length. Calculate the length of the curve as measured between the specified parameter values.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetLengthAtParam\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetLengthAtParam",
@@ -301,7 +291,7 @@
     {
       "chunk_id": "Curve2dEvaluator::Continuity",
       "chunk_type": "member",
-      "text_for_embedding": "Property Continuity on Curve2dEvaluator. Returns int. Read-only.  Gets the level of continuity of the curve. The continuity is the largest order of continuity maintained for the entire curve.",
+      "text_for_embedding": "PROPERTY: Curve2dEvaluator.Continuity: int [get]\nDescription: Property Continuity on Curve2dEvaluator. Returns int. Read-only.  Gets the level of continuity of the curve. The continuity is the largest order of continuity maintained for the entire curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.Continuity\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "Continuity",
@@ -324,7 +314,7 @@
     {
       "chunk_id": "Curve2dEvaluator::GetParamAnomaly",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetParamAnomaly on Curve2dEvaluator. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Periodicity, bool IsSingular, bool UnboundedParam. Gets general information about the parameterization of the curve, such as whether or not it is periodic, singular, or unbounded in the parameter domain.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetParamAnomaly(double Periodicity, bool IsSingular, bool UnboundedParam): void\nDescription: Method GetParamAnomaly on Curve2dEvaluator. Returns void. Parameters: double Periodicity, bool IsSingular, bool UnboundedParam. Gets general information about the parameterization of the curve, such as whether or not it is periodic, singular, or unbounded in the parameter domain.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetParamAnomaly\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetParamAnomaly",
@@ -332,7 +322,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetParamAnomaly([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Periodicity, bool IsSingular, bool UnboundedParam): void",
+        "signature": "Curve2dEvaluator.GetParamAnomaly(double Periodicity, bool IsSingular, bool UnboundedParam): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetParamAnomaly",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -341,13 +331,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "Curve2dEvaluator::GetStrokes",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetStrokes on Curve2dEvaluator. Returns void. Parameters: double FromParam, double ToParam, double Tolerance, int VertexCount, [MarshalAs(UnmanagedType.SafeArray, double VertexCoordinates. Calculates a set of connected line segments that approximate the curve within the specified tolerance.",
+      "text_for_embedding": "METHOD: Curve2dEvaluator.GetStrokes(double FromParam, double ToParam, double Tolerance, int VertexCount, double VertexCoordinates): void\nDescription: Method GetStrokes on Curve2dEvaluator. Returns void. Parameters: double FromParam, double ToParam, double Tolerance, int VertexCount, double VertexCoordinates. Calculates a set of connected line segments that approximate the curve within the specified tolerance.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetStrokes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Curve2dEvaluator",
         "member_name": "GetStrokes",
@@ -355,7 +345,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Curve2dEvaluator.GetStrokes(double FromParam, double ToParam, double Tolerance, int VertexCount, [MarshalAs(UnmanagedType.SafeArray, double VertexCoordinates): void",
+        "signature": "Curve2dEvaluator.GetStrokes(double FromParam, double ToParam, double Tolerance, int VertexCount, double VertexCoordinates): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateArc2d->Arc2d > Evaluator->Curve2dEvaluator.GetStrokes",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -364,7 +354,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "5"
       }
     }
   ]

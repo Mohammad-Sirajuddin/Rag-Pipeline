@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "WorkPlanes::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface WorkPlanes. The WorkPlanes collection object provides access to all of the &lt;link Inventor::WorkPlane, WorkPlane&gt; objects in the parent document and provides methods to create new work planes. Inherits: IEnumerable. Properties: Parent, Count. Methods: GetEnumerator, AddByThreePoints, AddByTwoLines, AddByLineAndPoint, AddByPlaneAndPoint, AddByLinePlaneAndAngle, AddByPlaneAndOffset, AddByPointAndTangent, AddByLineAndTangent, AddByPlaneAndTangent, AddByNormalToCurve, _AddByTwoPlanes, AddByTwoPlanes, AddFixed, AddByTorusMidPlane. Collection of WorkPlane (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.",
-      "metadata": {
-        "type_name": "WorkPlanes",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "WorkPlanes::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on WorkPlanes. Returns WorkPlane by index.",
+      "text_for_embedding": "PROPERTY: WorkPlanes.Item: WorkPlane [get]\nDescription: Item indexer on WorkPlanes. Returns WorkPlane by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes[index]\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "Item",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "WorkPlanes::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on WorkPlanes. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.",
+      "text_for_embedding": "PROPERTY: WorkPlanes.Parent: ComponentDefinition [get]\nDescription: Property Parent on WorkPlanes. Returns ComponentDefinition. Read-only.  Property returning the parent &lt;link Inventor::ComponentDefinition, ComponentDefinition&gt; object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "Parent",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "WorkPlanes::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on WorkPlanes. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: WorkPlanes.Count: int [get]\nDescription: Property Count on WorkPlanes. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.Count\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "Count",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "WorkPlanes::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on WorkPlanes. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: WorkPlanes.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on WorkPlanes. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "GetEnumerator",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "WorkPlanes::AddByThreePoints",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByThreePoints on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Point1, [MarshalAs(UnmanagedType.IDispatch), object Point2, [MarshalAs(UnmanagedType.IDispatch), object Point3, bool Construction. Method that creates a new work plane based on the three input points. The three input points must be unique non-coincident points. Point1 to Point2 defines the positive X axis and Point3 defines the positive Y direction. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByThreePoints(object Point1, object Point2, object Point3, bool Construction): WorkPlane\nDescription: Method AddByThreePoints on WorkPlanes. Returns WorkPlane. Parameters: object Point1, object Point2, object Point3, bool Construction. Method that creates a new work plane based on the three input points. The three input points must be unique non-coincident points. Point1 to Point2 defines the positive X axis and Point3 defines the positive Y direction. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByThreePoints\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByThreePoints",
@@ -128,7 +118,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByThreePoints([MarshalAs(UnmanagedType.IDispatch), object Point1, [MarshalAs(UnmanagedType.IDispatch), object Point2, [MarshalAs(UnmanagedType.IDispatch), object Point3, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByThreePoints(object Point1, object Point2, object Point3, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByThreePoints",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByThreePoints",
@@ -137,13 +127,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByTwoLines",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByTwoLines on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line1, [MarshalAs(UnmanagedType.IDispatch), object Line2, bool Construction. Method that creates a new work plane based on the two input lines. Line1 defines the X axis. If the two lines are not in the same plane, the plane is calculated by crossing the vectors defined by Line1 and Line2. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByTwoLines(object Line1, object Line2, bool Construction): WorkPlane\nDescription: Method AddByTwoLines on WorkPlanes. Returns WorkPlane. Parameters: object Line1, object Line2, bool Construction. Method that creates a new work plane based on the two input lines. Line1 defines the X axis. If the two lines are not in the same plane, the plane is calculated by crossing the vectors defined by Line1 and Line2. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTwoLines\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByTwoLines",
@@ -151,7 +141,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByTwoLines([MarshalAs(UnmanagedType.IDispatch), object Line1, [MarshalAs(UnmanagedType.IDispatch), object Line2, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByTwoLines(object Line1, object Line2, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTwoLines",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTwoLines",
@@ -160,13 +150,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByLineAndPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByLineAndPoint on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Point, bool Construction.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByLineAndPoint(object Line, object Point, bool Construction): WorkPlane\nDescription: Method AddByLineAndPoint on WorkPlanes. Returns WorkPlane. Parameters: object Line, object Point, bool Construction.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLineAndPoint\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByLineAndPoint",
@@ -174,7 +164,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByLineAndPoint([MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Point, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByLineAndPoint(object Line, object Point, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLineAndPoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLineAndPoint",
@@ -183,13 +173,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByPlaneAndPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByPlaneAndPoint on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.IDispatch), object Point, bool Construction. Method that creates a new work plane that is parallel to the input plane and passes through the input point. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByPlaneAndPoint(object Plane, object Point, bool Construction): WorkPlane\nDescription: Method AddByPlaneAndPoint on WorkPlanes. Returns WorkPlane. Parameters: object Plane, object Point, bool Construction. Method that creates a new work plane that is parallel to the input plane and passes through the input point. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndPoint\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByPlaneAndPoint",
@@ -197,7 +187,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByPlaneAndPoint([MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.IDispatch), object Point, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByPlaneAndPoint(object Plane, object Point, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndPoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndPoint",
@@ -206,13 +196,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByLinePlaneAndAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByLinePlaneAndAngle on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), object Angle, bool Construction. Method that creates a new work plane through the input line at the specified angle from the input plane. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByLinePlaneAndAngle(object Line, object Plane, object Angle, bool Construction): WorkPlane\nDescription: Method AddByLinePlaneAndAngle on WorkPlanes. Returns WorkPlane. Parameters: object Line, object Plane, object Angle, bool Construction. Method that creates a new work plane through the input line at the specified angle from the input plane. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLinePlaneAndAngle\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByLinePlaneAndAngle",
@@ -220,7 +210,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByLinePlaneAndAngle([MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), object Angle, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByLinePlaneAndAngle(object Line, object Plane, object Angle, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLinePlaneAndAngle",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLinePlaneAndAngle",
@@ -229,13 +219,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByPlaneAndOffset",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByPlaneAndOffset on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), object Offset, bool Construction. Method that creates a new work plane that is parallel to the input plane at a specified distance in the specified direction. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByPlaneAndOffset(object Plane, object Offset, bool Construction): WorkPlane\nDescription: Method AddByPlaneAndOffset on WorkPlanes. Returns WorkPlane. Parameters: object Plane, object Offset, bool Construction. Method that creates a new work plane that is parallel to the input plane at a specified distance in the specified direction. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndOffset\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByPlaneAndOffset",
@@ -243,7 +233,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByPlaneAndOffset([MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), object Offset, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByPlaneAndOffset(object Plane, object Offset, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndOffset",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndOffset",
@@ -252,13 +242,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByPointAndTangent",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByPointAndTangent on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Point, [MarshalAs(UnmanagedType.Interface), Face Face, bool Construction. Method that creates a new work plane through the input point and tangent to the input surface. The input point must lie on the input surface. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByPointAndTangent(object Point, Face Face, bool Construction): WorkPlane\nDescription: Method AddByPointAndTangent on WorkPlanes. Returns WorkPlane. Parameters: object Point, Face Face, bool Construction. Method that creates a new work plane through the input point and tangent to the input surface. The input point must lie on the input surface. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPointAndTangent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByPointAndTangent",
@@ -266,7 +256,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByPointAndTangent([MarshalAs(UnmanagedType.IDispatch), object Point, [MarshalAs(UnmanagedType.Interface), Face Face, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByPointAndTangent(object Point, Face Face, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPointAndTangent",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPointAndTangent",
@@ -275,13 +265,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByLineAndTangent",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByLineAndTangent on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Interface), Point ProximityPoint, bool Construction. Method that creates a new work plane through the input line and tangent to the input surface.&amp;nbsp;This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByLineAndTangent(object Line, Face Face, Point ProximityPoint, bool Construction): WorkPlane\nDescription: Method AddByLineAndTangent on WorkPlanes. Returns WorkPlane. Parameters: object Line, Face Face, Point ProximityPoint, bool Construction. Method that creates a new work plane through the input line and tangent to the input surface.&amp;nbsp;This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLineAndTangent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByLineAndTangent",
@@ -289,7 +279,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByLineAndTangent([MarshalAs(UnmanagedType.IDispatch), object Line, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Interface), Point ProximityPoint, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByLineAndTangent(object Line, Face Face, Point ProximityPoint, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLineAndTangent",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByLineAndTangent",
@@ -298,13 +288,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByPlaneAndTangent",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByPlaneAndTangent on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Interface), Point ProximityPoint, bool Construction. Method that creates a new work plane that is parallel to the input plane and tangent to the input surface. Valid geometry for the face includes cylinders, cones, and spheres. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByPlaneAndTangent(object Plane, Face Face, Point ProximityPoint, bool Construction): WorkPlane\nDescription: Method AddByPlaneAndTangent on WorkPlanes. Returns WorkPlane. Parameters: object Plane, Face Face, Point ProximityPoint, bool Construction. Method that creates a new work plane that is parallel to the input plane and tangent to the input surface. Valid geometry for the face includes cylinders, cones, and spheres. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndTangent\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByPlaneAndTangent",
@@ -312,7 +302,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByPlaneAndTangent([MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Interface), Face Face, [MarshalAs(UnmanagedType.Interface), Point ProximityPoint, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByPlaneAndTangent(object Plane, Face Face, Point ProximityPoint, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndTangent",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByPlaneAndTangent",
@@ -321,13 +311,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByNormalToCurve",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByNormalToCurve on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CurveEntity, [MarshalAs(UnmanagedType.IDispatch), object Point, bool Construction. Method that creates a new work plane that passes through the point and is normal to the input curve. The point must lie on the curve, as described below. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByNormalToCurve(object CurveEntity, object Point, bool Construction): WorkPlane\nDescription: Method AddByNormalToCurve on WorkPlanes. Returns WorkPlane. Parameters: object CurveEntity, object Point, bool Construction. Method that creates a new work plane that passes through the point and is normal to the input curve. The point must lie on the curve, as described below. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByNormalToCurve\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByNormalToCurve",
@@ -335,7 +325,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByNormalToCurve([MarshalAs(UnmanagedType.IDispatch), object CurveEntity, [MarshalAs(UnmanagedType.IDispatch), object Point, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByNormalToCurve(object CurveEntity, object Point, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByNormalToCurve",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByNormalToCurve",
@@ -344,13 +334,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlanes::_AddByTwoPlanes",
       "chunk_type": "member",
-      "text_for_embedding": "Method _AddByTwoPlanes on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, bool Construction.",
+      "text_for_embedding": "METHOD: WorkPlanes._AddByTwoPlanes(object Plane1, object Plane2, bool Construction): WorkPlane\nDescription: Method _AddByTwoPlanes on WorkPlanes. Returns WorkPlane. Parameters: object Plane1, object Plane2, bool Construction.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes._AddByTwoPlanes\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "_AddByTwoPlanes",
@@ -358,7 +348,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes._AddByTwoPlanes([MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, bool Construction): WorkPlane",
+        "signature": "WorkPlanes._AddByTwoPlanes(object Plane1, object Plane2, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes._AddByTwoPlanes",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes._AddByTwoPlanes",
@@ -367,13 +357,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByTwoPlanes",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByTwoPlanes on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, [MarshalAs(UnmanagedType.Struct), In, object QuadrantPoint, bool Construction. Creates a new work plane that bisects the two input planes. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByTwoPlanes(object Plane1, object Plane2, object QuadrantPoint, bool Construction): WorkPlane\nDescription: Method AddByTwoPlanes on WorkPlanes. Returns WorkPlane. Parameters: object Plane1, object Plane2, object QuadrantPoint, bool Construction. Creates a new work plane that bisects the two input planes. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTwoPlanes\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByTwoPlanes",
@@ -381,7 +371,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByTwoPlanes([MarshalAs(UnmanagedType.IDispatch), object Plane1, [MarshalAs(UnmanagedType.IDispatch), object Plane2, [MarshalAs(UnmanagedType.Struct), In, object QuadrantPoint, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByTwoPlanes(object Plane1, object Plane2, object QuadrantPoint, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTwoPlanes",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTwoPlanes",
@@ -390,13 +380,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddFixed",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddFixed on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.Interface), Point OriginPoint, [MarshalAs(UnmanagedType.Interface), UnitVector XAxis, [MarshalAs(UnmanagedType.Interface), UnitVector YAxis, bool Construction. Method that creates a new work plane at the position and orientation defined by the point and X and Y axis vectors. When used to create a work plane within an assembly the resulting work plane will return an AssemblyWorkPlaneDef definition.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddFixed(Point OriginPoint, UnitVector XAxis, UnitVector YAxis, bool Construction): WorkPlane\nDescription: Method AddFixed on WorkPlanes. Returns WorkPlane. Parameters: Point OriginPoint, UnitVector XAxis, UnitVector YAxis, bool Construction. Method that creates a new work plane at the position and orientation defined by the point and X and Y axis vectors. When used to create a work plane within an assembly the resulting work plane will return an AssemblyWorkPlaneDef definition.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddFixed\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddFixed",
@@ -404,7 +394,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddFixed([MarshalAs(UnmanagedType.Interface), Point OriginPoint, [MarshalAs(UnmanagedType.Interface), UnitVector XAxis, [MarshalAs(UnmanagedType.Interface), UnitVector YAxis, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddFixed(Point OriginPoint, UnitVector XAxis, UnitVector YAxis, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddFixed",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddFixed",
@@ -413,13 +403,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "WorkPlanes::AddByTorusMidPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByTorusMidPlane on WorkPlanes. Returns WorkPlane. Parameters: [MarshalAs(UnmanagedType.Interface), Face Face, bool Construction. Method that creates a new work plane at the mid-plane of the torus specified by the input face. This method is not currently supported when creating a work plane within an assembly.",
+      "text_for_embedding": "METHOD: WorkPlanes.AddByTorusMidPlane(Face Face, bool Construction): WorkPlane\nDescription: Method AddByTorusMidPlane on WorkPlanes. Returns WorkPlane. Parameters: Face Face, bool Construction. Method that creates a new work plane at the mid-plane of the torus specified by the input face. This method is not currently supported when creating a work plane within an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTorusMidPlane\nDocument Types: part",
       "metadata": {
         "type_name": "WorkPlanes",
         "member_name": "AddByTorusMidPlane",
@@ -427,7 +417,7 @@
         "return_type": "WorkPlane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "WorkPlanes.AddByTorusMidPlane([MarshalAs(UnmanagedType.Interface), Face Face, bool Construction): WorkPlane",
+        "signature": "WorkPlanes.AddByTorusMidPlane(Face Face, bool Construction): WorkPlane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTorusMidPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > WorkPlanes->WorkPlanes.AddByTorusMidPlane",
@@ -436,7 +426,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     }
   ]

@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "EdgeDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface EdgeDefinition. The EdgeDefinition represents a transient definition of an Edge object. Properties: AssociativeID, FaceOne, FaceTwo, IsParamReversed, ModelSpaceCurve, ParameterSpaceCurveOne, ParameterSpaceCurveTwo, StartVertex, EndVertex. Access path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.",
-      "metadata": {
-        "type_name": "EdgeDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "EdgeDefinition::AssociativeID",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssociativeID on EdgeDefinition. Returns int. Read-write.  Gets and sets the associate ID of this edge.&amp;nbsp;This ID will be transferred to the corresponding edge when this SurfaceBodyDefinition is used to create a SurfaceBody.&amp;nbsp;It is used by Inventor as the identifier for the edge and is used for tracking this geometry f.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.AssociativeID: int [get/set]\nDescription: Property AssociativeID on EdgeDefinition. Returns int. Read-write.  Gets and sets the associate ID of this edge.&amp;nbsp;This ID will be transferred to the corresponding edge when this SurfaceBodyDefinition is used to create a SurfaceBody.&amp;nbsp;It is used by Inventor as the identifier for the edge and is used for tracking this geometry f.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.AssociativeID\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "AssociativeID",
@@ -49,7 +39,7 @@
     {
       "chunk_id": "EdgeDefinition::FaceOne",
       "chunk_type": "member",
-      "text_for_embedding": "Property FaceOne on EdgeDefinition. Returns FaceDefinition. Read-write.  Gets and sets the associated FaceDefinition object.&amp;nbsp;This is used in two cases.&amp;nbsp;The first case is where the edge is being defined by a parameter space curve and this face defines the parameter space of the curve provided through the ParameterSpaceCurveOne pro.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.FaceOne: FaceDefinition [get/set]\nDescription: Property FaceOne on EdgeDefinition. Returns FaceDefinition. Read-write.  Gets and sets the associated FaceDefinition object.&amp;nbsp;This is used in two cases.&amp;nbsp;The first case is where the edge is being defined by a parameter space curve and this face defines the parameter space of the curve provided through the ParameterSpaceCurveOne pro.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.FaceOne\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "FaceOne",
@@ -72,7 +62,7 @@
     {
       "chunk_id": "EdgeDefinition::FaceTwo",
       "chunk_type": "member",
-      "text_for_embedding": "Property FaceTwo on EdgeDefinition. Returns FaceDefinition. Read-write.  Gets and sets the associated FaceDefinition object.&amp;nbsp;This is used in two cases.&amp;nbsp;The first case is where the edge is being defined by a parameter space curve and this face defines the parameter space of the curve provided through the ParameterSpaceCurveTwo pro.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.FaceTwo: FaceDefinition [get/set]\nDescription: Property FaceTwo on EdgeDefinition. Returns FaceDefinition. Read-write.  Gets and sets the associated FaceDefinition object.&amp;nbsp;This is used in two cases.&amp;nbsp;The first case is where the edge is being defined by a parameter space curve and this face defines the parameter space of the curve provided through the ParameterSpaceCurveTwo pro.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.FaceTwo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "FaceTwo",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "EdgeDefinition::IsParamReversed",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsParamReversed on EdgeDefinition. Returns bool. Read-write.  Gets and sets if the orientation of this EdgeUse is in the same direction or not relative to the associated EdgeDefinition object.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.IsParamReversed: bool [get/set]\nDescription: Property IsParamReversed on EdgeDefinition. Returns bool. Read-write.  Gets and sets if the orientation of this EdgeUse is in the same direction or not relative to the associated EdgeDefinition object.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.IsParamReversed\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "IsParamReversed",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "EdgeDefinition::ModelSpaceCurve",
       "chunk_type": "member",
-      "text_for_embedding": "Property ModelSpaceCurve on EdgeDefinition. Returns object. Read-write.  Gets and sets the definition of the edge in model space.&amp;nbsp;This can be Nothing in the case where no model space geometry is specified for this edge.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.ModelSpaceCurve: object [get/set]\nDescription: Property ModelSpaceCurve on EdgeDefinition. Returns object. Read-write.  Gets and sets the definition of the edge in model space.&amp;nbsp;This can be Nothing in the case where no model space geometry is specified for this edge.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.ModelSpaceCurve\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "ModelSpaceCurve",
@@ -141,7 +131,7 @@
     {
       "chunk_id": "EdgeDefinition::ParameterSpaceCurveOne",
       "chunk_type": "member",
-      "text_for_embedding": "Property ParameterSpaceCurveOne on EdgeDefinition. Returns object. Read-write.  Gets and sets the definition of the edge in parameter space.&amp;nbsp;If this is provided then the FaceOne property must also be set to define the parameter space this curve is defined within. This can be Nothing in the case where no parameter space curve is defined f.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.ParameterSpaceCurveOne: object [get/set]\nDescription: Property ParameterSpaceCurveOne on EdgeDefinition. Returns object. Read-write.  Gets and sets the definition of the edge in parameter space.&amp;nbsp;If this is provided then the FaceOne property must also be set to define the parameter space this curve is defined within. This can be Nothing in the case where no parameter space curve is defined f.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.ParameterSpaceCurveOne\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "ParameterSpaceCurveOne",
@@ -164,7 +154,7 @@
     {
       "chunk_id": "EdgeDefinition::ParameterSpaceCurveTwo",
       "chunk_type": "member",
-      "text_for_embedding": "Property ParameterSpaceCurveTwo on EdgeDefinition. Returns object. Read-write.  Gets and sets the definition of the edge in parameter space.&amp;nbsp;If this is provided then the FaceTwo property must also be set to define the parameter space this curve is defined within. This can be Nothing in the case where no parameter space curve is defined f.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.ParameterSpaceCurveTwo: object [get/set]\nDescription: Property ParameterSpaceCurveTwo on EdgeDefinition. Returns object. Read-write.  Gets and sets the definition of the edge in parameter space.&amp;nbsp;If this is provided then the FaceTwo property must also be set to define the parameter space this curve is defined within. This can be Nothing in the case where no parameter space curve is defined f.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.ParameterSpaceCurveTwo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "ParameterSpaceCurveTwo",
@@ -187,7 +177,7 @@
     {
       "chunk_id": "EdgeDefinition::StartVertex",
       "chunk_type": "member",
-      "text_for_embedding": "Property StartVertex on EdgeDefinition. Returns VertexDefinition. Read-write.  Gets and sets the starting vertex of the edge.&amp;nbsp;This can be Nothing where no start vertex is specifically defined.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.StartVertex: VertexDefinition [get/set]\nDescription: Property StartVertex on EdgeDefinition. Returns VertexDefinition. Read-write.  Gets and sets the starting vertex of the edge.&amp;nbsp;This can be Nothing where no start vertex is specifically defined.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.StartVertex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "StartVertex",
@@ -210,7 +200,7 @@
     {
       "chunk_id": "EdgeDefinition::EndVertex",
       "chunk_type": "member",
-      "text_for_embedding": "Property EndVertex on EdgeDefinition. Returns VertexDefinition. Read-write.  Gets and sets the end vertex of the edge.&amp;nbsp;This can be Nothing where no end vertex is specifically defined.",
+      "text_for_embedding": "PROPERTY: EdgeDefinition.EndVertex: VertexDefinition [get/set]\nDescription: Property EndVertex on EdgeDefinition. Returns VertexDefinition. Read-write.  Gets and sets the end vertex of the edge.&amp;nbsp;This can be Nothing where no end vertex is specifically defined.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSurfaceBodyDefinition->SurfaceBodyDefinition > EdgeDefinitions->EdgeDefinitions > [index]->EdgeDefinition.EndVertex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "EdgeDefinition",
         "member_name": "EndVertex",

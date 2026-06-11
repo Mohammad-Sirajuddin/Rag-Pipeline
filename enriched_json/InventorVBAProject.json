@@ -12,19 +12,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "InventorVBAProject::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface InventorVBAProject. Represents Autodesk Inventor's VBA project. Properties: Name, Saved, ProjectType, VBProject, InventorVBAComponents, Parent. Methods: SaveAs, Save, Close. Access path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.",
-      "metadata": {
-        "type_name": "InventorVBAProject",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "InventorVBAProject::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on InventorVBAProject. Returns string. Read-write.  Gets/Sets the projects display name.",
+      "text_for_embedding": "PROPERTY: InventorVBAProject.Name: string [get/set]\nDescription: Property Name on InventorVBAProject. Returns string. Read-write.  Gets/Sets the projects display name.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "Name",
@@ -47,7 +37,7 @@
     {
       "chunk_id": "InventorVBAProject::SaveAs",
       "chunk_type": "member",
-      "text_for_embedding": "Method SaveAs on InventorVBAProject. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that saves the project to a specified location. Please note that this method works only for user-defined VBA projects. It will not work with Application or Document VBA projects, which are built in.",
+      "text_for_embedding": "METHOD: InventorVBAProject.SaveAs(string FullFileName): void\nDescription: Method SaveAs on InventorVBAProject. Returns void. Parameters: string FullFileName. Method that saves the project to a specified location. Please note that this method works only for user-defined VBA projects. It will not work with Application or Document VBA projects, which are built in.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.SaveAs\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "SaveAs",
@@ -55,7 +45,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "InventorVBAProject.SaveAs([MarshalAs(UnmanagedType.BStr), string FullFileName): void",
+        "signature": "InventorVBAProject.SaveAs(string FullFileName): void",
         "access_chain": "Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.SaveAs",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -64,13 +54,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "InventorVBAProject::Save",
       "chunk_type": "member",
-      "text_for_embedding": "Method Save on InventorVBAProject. Returns void. Parameters: no parameters. Method that saves the VBA project.",
+      "text_for_embedding": "METHOD: InventorVBAProject.Save(): void\nDescription: Method Save on InventorVBAProject. Returns void. Parameters: no parameters. Method that saves the VBA project.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.Save\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "Save",
@@ -93,7 +83,7 @@
     {
       "chunk_id": "InventorVBAProject::Saved",
       "chunk_type": "member",
-      "text_for_embedding": "Property Saved on InventorVBAProject. Returns bool. Read-only.  Property that indicates if this project has been saved or not.",
+      "text_for_embedding": "PROPERTY: InventorVBAProject.Saved: bool [get]\nDescription: Property Saved on InventorVBAProject. Returns bool. Read-only.  Property that indicates if this project has been saved or not.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.Saved\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "Saved",
@@ -116,7 +106,7 @@
     {
       "chunk_id": "InventorVBAProject::Close",
       "chunk_type": "member",
-      "text_for_embedding": "Method Close on InventorVBAProject. Returns void. Parameters: no parameters. Method that closes this project. Please note that this method works only for user-defined VBA projects. It will not work with Application or Document VBA projects, which are built in.",
+      "text_for_embedding": "METHOD: InventorVBAProject.Close(): void\nDescription: Method Close on InventorVBAProject. Returns void. Parameters: no parameters. Method that closes this project. Please note that this method works only for user-defined VBA projects. It will not work with Application or Document VBA projects, which are built in.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.Close\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "Close",
@@ -139,7 +129,7 @@
     {
       "chunk_id": "InventorVBAProject::ProjectType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProjectType on InventorVBAProject. Returns VBAProjectTypeEnum. Read-only.  Property that returns a constant specifying the type of VBA project this project is.",
+      "text_for_embedding": "PROPERTY: InventorVBAProject.ProjectType: VBAProjectTypeEnum [get]\nDescription: Property ProjectType on InventorVBAProject. Returns VBAProjectTypeEnum. Read-only.  Property that returns a constant specifying the type of VBA project this project is.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.ProjectType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "ProjectType",
@@ -162,7 +152,7 @@
     {
       "chunk_id": "InventorVBAProject::VBProject",
       "chunk_type": "member",
-      "text_for_embedding": "Property VBProject on InventorVBAProject. Returns object. Read-only.  Property that returns the VBA project that corresponds to this InventorVBAProject.",
+      "text_for_embedding": "PROPERTY: InventorVBAProject.VBProject: object [get]\nDescription: Property VBProject on InventorVBAProject. Returns object. Read-only.  Property that returns the VBA project that corresponds to this InventorVBAProject.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.VBProject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "VBProject",
@@ -185,7 +175,7 @@
     {
       "chunk_id": "InventorVBAProject::InventorVBAComponents",
       "chunk_type": "member",
-      "text_for_embedding": "Property InventorVBAComponents on InventorVBAProject. Returns InventorVBAComponents. Read-only.  Gets the InventorVBAComponents contained in this project.",
+      "text_for_embedding": "PROPERTY: InventorVBAProject.InventorVBAComponents: InventorVBAComponents [get]\nDescription: Property InventorVBAComponents on InventorVBAProject. Returns InventorVBAComponents. Read-only.  Gets the InventorVBAComponents contained in this project.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.InventorVBAComponents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "InventorVBAComponents",
@@ -208,7 +198,7 @@
     {
       "chunk_id": "InventorVBAProject::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on InventorVBAProject. Returns Application. Read-only.  Property that returns the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: InventorVBAProject.Parent: Application [get]\nDescription: Property Parent on InventorVBAProject. Returns Application. Read-only.  Property that returns the parent object from whom this object can logically be reached.\nAccess Path: Application > VBAProjects->InventorVBAProjects > [index]->InventorVBAProject.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "InventorVBAProject",
         "member_name": "Parent",

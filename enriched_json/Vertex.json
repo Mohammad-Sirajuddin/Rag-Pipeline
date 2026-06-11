@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Vertex::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Vertex. The Vertex object represents a transient point in boundary representation data. Properties: Parent, Edges, Faces, Point, IsTolerant, Tolerance, AttributeSets, TransientKey, AssociativeID. Methods: GetPoint, GetReferenceKey, GetSourceVertex. Access path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.",
-      "metadata": {
-        "type_name": "Vertex",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Vertex::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on Vertex. Returns SurfaceBody. Read-only.  Property that returns the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: Vertex.Parent: SurfaceBody [get]\nDescription: Property Parent on Vertex. Returns SurfaceBody. Read-only.  Property that returns the parent object from whom this object can logically be reached.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "Parent",
@@ -49,7 +39,7 @@
     {
       "chunk_id": "Vertex::Edges",
       "chunk_type": "member",
-      "text_for_embedding": "Property Edges on Vertex. Returns Edges. Read-only.  Gets the &lt;link Inventor::Edges, Edges&gt; referenced by this Vertex.",
+      "text_for_embedding": "PROPERTY: Vertex.Edges: Edges [get]\nDescription: Property Edges on Vertex. Returns Edges. Read-only.  Gets the &lt;link Inventor::Edges, Edges&gt; referenced by this Vertex.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.Edges\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "Edges",
@@ -72,7 +62,7 @@
     {
       "chunk_id": "Vertex::Faces",
       "chunk_type": "member",
-      "text_for_embedding": "Property Faces on Vertex. Returns Faces. Read-only.  Property that returns the &lt;link Inventor::Faces, Faces&gt; that this Vertex is referenced from.",
+      "text_for_embedding": "PROPERTY: Vertex.Faces: Faces [get]\nDescription: Property Faces on Vertex. Returns Faces. Read-only.  Property that returns the &lt;link Inventor::Faces, Faces&gt; that this Vertex is referenced from.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.Faces\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "Faces",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "Vertex::GetPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPoint on Vertex. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Point. Method that gets the coordinates of the vertex point.",
+      "text_for_embedding": "METHOD: Vertex.GetPoint(double Point): void\nDescription: Method GetPoint on Vertex. Returns void. Parameters: double Point. Method that gets the coordinates of the vertex point.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.GetPoint\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "GetPoint",
@@ -103,7 +93,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Vertex.GetPoint([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Point): void",
+        "signature": "Vertex.GetPoint(double Point): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.GetPoint",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -112,13 +102,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "Vertex::Point",
       "chunk_type": "member",
-      "text_for_embedding": "Property Point on Vertex. Returns Point. Read-only.  Property that returns a Point geometry object. The Point object returned provides information about the position of the vertex.",
+      "text_for_embedding": "PROPERTY: Vertex.Point: Point [get]\nDescription: Property Point on Vertex. Returns Point. Read-only.  Property that returns a Point geometry object. The Point object returned provides information about the position of the vertex.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.Point\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "Point",
@@ -141,7 +131,7 @@
     {
       "chunk_id": "Vertex::IsTolerant",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsTolerant on Vertex. Returns bool. Read-only.  Indicates if this vertex is using tolerant modeling to allow a non-exact model.",
+      "text_for_embedding": "PROPERTY: Vertex.IsTolerant: bool [get]\nDescription: Property IsTolerant on Vertex. Returns bool. Read-only.  Indicates if this vertex is using tolerant modeling to allow a non-exact model.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.IsTolerant\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "IsTolerant",
@@ -164,7 +154,7 @@
     {
       "chunk_id": "Vertex::Tolerance",
       "chunk_type": "member",
-      "text_for_embedding": "Property Tolerance on Vertex. Returns double. Read-only.  Returns the tolerance being used for modeling calculations and this Vertex.",
+      "text_for_embedding": "PROPERTY: Vertex.Tolerance: double [get]\nDescription: Property Tolerance on Vertex. Returns double. Read-only.  Returns the tolerance being used for modeling calculations and this Vertex.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.Tolerance\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "Tolerance",
@@ -187,7 +177,7 @@
     {
       "chunk_id": "Vertex::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on Vertex. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: Vertex.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on Vertex. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.AttributeSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "AttributeSets",
@@ -210,7 +200,7 @@
     {
       "chunk_id": "Vertex::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on Vertex. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: Vertex.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on Vertex. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.GetReferenceKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "GetReferenceKey",
@@ -218,7 +208,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Vertex.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "Vertex.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -227,13 +217,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Vertex::TransientKey",
       "chunk_type": "member",
-      "text_for_embedding": "Property TransientKey on Vertex. Returns int. Read-only.  Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview",
+      "text_for_embedding": "PROPERTY: Vertex.TransientKey: int [get]\nDescription: Property TransientKey on Vertex. Returns int. Read-only.  Property that obtains an ID key that can be used to bind back to the live object. This transient key is only valid as long as the document state has not changed. For more information, see the ReferenceKeys overview\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.TransientKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "TransientKey",
@@ -256,7 +246,7 @@
     {
       "chunk_id": "Vertex::GetSourceVertex",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSourceVertex on Vertex. Returns Vertex. Parameters: bool GetLeafSource. Method that gets the source vertex that has been overridden by this vertex. The method returns Nothing if this vertex is not an override. An error is returned if this method is called on a vertex in a part.",
+      "text_for_embedding": "METHOD: Vertex.GetSourceVertex(bool GetLeafSource): Vertex\nDescription: Method GetSourceVertex on Vertex. Returns Vertex. Parameters: bool GetLeafSource. Method that gets the source vertex that has been overridden by this vertex. The method returns Nothing if this vertex is not an override. An error is returned if this method is called on a vertex in a part.\nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.GetSourceVertex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "GetSourceVertex",
@@ -279,7 +269,7 @@
     {
       "chunk_id": "Vertex::AssociativeID",
       "chunk_type": "member",
-      "text_for_embedding": "Property AssociativeID on Vertex. Returns int. Read-write. ",
+      "text_for_embedding": "PROPERTY: Vertex.AssociativeID: int [get/set]\nDescription: Property AssociativeID on Vertex. Returns int. Read-write. \nAccess Path: Application > TransientBRep->TransientBRep > CreateSilhouetteCurve->SurfaceBody > Vertices->Vertices > [index]->Vertex.AssociativeID\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Vertex",
         "member_name": "AssociativeID",

@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "LoftedFlangeDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface LoftedFlangeDefinition. The LoftedFlangeDefinition object represents all of the information that defines a lofted flange feature. The LoftedFlangeDefinition object is used in two ways. First it is used as input when creating a lofted flange feature. Second it is used to query and edit existing lofted flange features. Properties: BendRadius, Converge, ExtentDirection, FacetTolerance, OutputType, Parent, ProfileOne, ProfileTwo, UnfoldMethod, IsUnfoldMethodOverridden, Operation, AffectedBodies, UseDefaultSheetMetalRule, SheetMetalRule. Methods: Copy, SetOutputType.",
-      "metadata": {
-        "type_name": "LoftedFlangeDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "LoftedFlangeDefinition::BendRadius",
       "chunk_type": "member",
-      "text_for_embedding": "Property BendRadius on LoftedFlangeDefinition. Returns object. Read-write.  Read-write property that provides access to the bend radius of a lofted flange feature.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.BendRadius: object [get/set]\nDescription: Property BendRadius on LoftedFlangeDefinition. Returns object. Read-write.  Read-write property that provides access to the bend radius of a lofted flange feature.\nAccess Path: LoftedFlangeDefinition.BendRadius\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "BendRadius",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::Converge",
       "chunk_type": "member",
-      "text_for_embedding": "Property Converge on LoftedFlangeDefinition. Returns bool. Read-write.  Read-write property that defines whether the corner of the lofted flange should converge.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.Converge: bool [get/set]\nDescription: Property Converge on LoftedFlangeDefinition. Returns bool. Read-write.  Read-write property that defines whether the corner of the lofted flange should converge.\nAccess Path: LoftedFlangeDefinition.Converge\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "Converge",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on LoftedFlangeDefinition. Returns LoftedFlangeDefinition. Parameters: no parameters. Method that creates a copy of this LoftedFlangeDefinition object. The new LoftedFlangeDefinition object is independent of any feature. It can edited and used as input to edit an existing feature or to create a new lofted flange feature.",
+      "text_for_embedding": "METHOD: LoftedFlangeDefinition.Copy(): LoftedFlangeDefinition\nDescription: Method Copy on LoftedFlangeDefinition. Returns LoftedFlangeDefinition. Parameters: no parameters. Method that creates a copy of this LoftedFlangeDefinition object. The new LoftedFlangeDefinition object is independent of any feature. It can edited and used as input to edit an existing feature or to create a new lofted flange feature.\nAccess Path: LoftedFlangeDefinition.Copy\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "Copy",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::ExtentDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExtentDirection on LoftedFlangeDefinition. Returns PartFeatureExtentDirectionEnum. Read-write.  Gets and sets the which side of the sketch entities is the direction for the material to be added.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.ExtentDirection: PartFeatureExtentDirectionEnum [get/set]\nDescription: Property ExtentDirection on LoftedFlangeDefinition. Returns PartFeatureExtentDirectionEnum. Read-write.  Gets and sets the which side of the sketch entities is the direction for the material to be added.\nAccess Path: LoftedFlangeDefinition.ExtentDirection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "ExtentDirection",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::FacetTolerance",
       "chunk_type": "member",
-      "text_for_embedding": "Property FacetTolerance on LoftedFlangeDefinition. Returns Parameter. Read-only.  Property that returns the parameter controlling the tolerance used to calculate the lofted flange. This will return Nothing in the case where the OutputType property returns kDieFormedLoftedFlange and where the LoftedFlangeDefinition object is not associated with an existing lofted flange.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.FacetTolerance: Parameter [get]\nDescription: Property FacetTolerance on LoftedFlangeDefinition. Returns Parameter. Read-only.  Property that returns the parameter controlling the tolerance used to calculate the lofted flange. This will return Nothing in the case where the OutputType property returns kDieFormedLoftedFlange and where the LoftedFlangeDefinition object is not associated with an existing lofted flange.\nAccess Path: LoftedFlangeDefinition.FacetTolerance\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "FacetTolerance",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::OutputType",
       "chunk_type": "member",
-      "text_for_embedding": "Property OutputType on LoftedFlangeDefinition. Returns LoftedFlangeOutputTypeEnum. Read-only.  Property that returns the technique being used to calculate the shape of the lofted flange. To set the output type use the SetOutputType method.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.OutputType: LoftedFlangeOutputTypeEnum [get]\nDescription: Property OutputType on LoftedFlangeDefinition. Returns LoftedFlangeOutputTypeEnum. Read-only.  Property that returns the technique being used to calculate the shape of the lofted flange. To set the output type use the SetOutputType method.\nAccess Path: LoftedFlangeDefinition.OutputType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "OutputType",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on LoftedFlangeDefinition. Returns LoftedFlangeFeature. Read-only.  Property that returns the parent LoftedFlangeFeature object.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.Parent: LoftedFlangeFeature [get]\nDescription: Property Parent on LoftedFlangeDefinition. Returns LoftedFlangeFeature. Read-only.  Property that returns the parent LoftedFlangeFeature object.\nAccess Path: LoftedFlangeDefinition.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "Parent",
@@ -183,7 +173,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::ProfileOne",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProfileOne on LoftedFlangeDefinition. Returns Path. Read-write.  Gets and sets the first of two profiles defining the lofted flange.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.ProfileOne: Path [get/set]\nDescription: Property ProfileOne on LoftedFlangeDefinition. Returns Path. Read-write.  Gets and sets the first of two profiles defining the lofted flange.\nAccess Path: LoftedFlangeDefinition.ProfileOne\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "ProfileOne",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::ProfileTwo",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProfileTwo on LoftedFlangeDefinition. Returns Path. Read-write.  Gets and sets the second of two profiles defining the lofted flange.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.ProfileTwo: Path [get/set]\nDescription: Property ProfileTwo on LoftedFlangeDefinition. Returns Path. Read-write.  Gets and sets the second of two profiles defining the lofted flange.\nAccess Path: LoftedFlangeDefinition.ProfileTwo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "ProfileTwo",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::SetOutputType",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetOutputType on LoftedFlangeDefinition. Returns void. Parameters: LoftedFlangeOutputTypeEnum OutputType, [MarshalAs(UnmanagedType.Struct), In, object FacetTolerance. Method that sets the technique that will be used to calculate the lofted flange.",
+      "text_for_embedding": "METHOD: LoftedFlangeDefinition.SetOutputType(LoftedFlangeOutputTypeEnum OutputType, object FacetTolerance): void\nDescription: Method SetOutputType on LoftedFlangeDefinition. Returns void. Parameters: LoftedFlangeOutputTypeEnum OutputType, object FacetTolerance. Method that sets the technique that will be used to calculate the lofted flange.\nAccess Path: LoftedFlangeDefinition.SetOutputType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "SetOutputType",
@@ -237,7 +227,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "LoftedFlangeDefinition.SetOutputType(LoftedFlangeOutputTypeEnum OutputType, [MarshalAs(UnmanagedType.Struct), In, object FacetTolerance): void",
+        "signature": "LoftedFlangeDefinition.SetOutputType(LoftedFlangeOutputTypeEnum OutputType, object FacetTolerance): void",
         "access_chain": "LoftedFlangeDefinition.SetOutputType",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -246,13 +236,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "LoftedFlangeDefinition::UnfoldMethod",
       "chunk_type": "member",
-      "text_for_embedding": "Property UnfoldMethod on LoftedFlangeDefinition. Returns UnfoldMethod. Read-write.  Gets and set the UnfoldMethod object that defines how the bends associated with this lofted flange feature are unfolded.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.UnfoldMethod: UnfoldMethod [get/set]\nDescription: Property UnfoldMethod on LoftedFlangeDefinition. Returns UnfoldMethod. Read-write.  Gets and set the UnfoldMethod object that defines how the bends associated with this lofted flange feature are unfolded.\nAccess Path: LoftedFlangeDefinition.UnfoldMethod\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "UnfoldMethod",
@@ -275,7 +265,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::IsUnfoldMethodOverridden",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsUnfoldMethodOverridden on LoftedFlangeDefinition. Returns bool. Read-write.  Read-write property that gets and set whether the unfold method has been overridden for this feature. Setting this property to False clears the override.&amp;nbsp;Setting the property to True returns a failure.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.IsUnfoldMethodOverridden: bool [get/set]\nDescription: Property IsUnfoldMethodOverridden on LoftedFlangeDefinition. Returns bool. Read-write.  Read-write property that gets and set whether the unfold method has been overridden for this feature. Setting this property to False clears the override.&amp;nbsp;Setting the property to True returns a failure.\nAccess Path: LoftedFlangeDefinition.IsUnfoldMethodOverridden\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "IsUnfoldMethodOverridden",
@@ -298,7 +288,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::Operation",
       "chunk_type": "member",
-      "text_for_embedding": "Property Operation on LoftedFlangeDefinition. Returns PartFeatureOperationEnum. Read-write.  Gets and sets the type of operation used to add the feature to the model.&amp;nbsp;Valid inputs are kNewBodyOperation, kJoinOperation.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.Operation: PartFeatureOperationEnum [get/set]\nDescription: Property Operation on LoftedFlangeDefinition. Returns PartFeatureOperationEnum. Read-write.  Gets and sets the type of operation used to add the feature to the model.&amp;nbsp;Valid inputs are kNewBodyOperation, kJoinOperation.\nAccess Path: LoftedFlangeDefinition.Operation\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "Operation",
@@ -321,7 +311,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::AffectedBodies",
       "chunk_type": "member",
-      "text_for_embedding": "Property AffectedBodies on LoftedFlangeDefinition. Returns ObjectCollection. Read-write.  Gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.AffectedBodies: ObjectCollection [get/set]\nDescription: Property AffectedBodies on LoftedFlangeDefinition. Returns ObjectCollection. Read-write.  Gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body.\nAccess Path: LoftedFlangeDefinition.AffectedBodies\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "AffectedBodies",
@@ -344,7 +334,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::UseDefaultSheetMetalRule",
       "chunk_type": "member",
-      "text_for_embedding": "Property UseDefaultSheetMetalRule on LoftedFlangeDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to use the document active sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body and this can only be set to True from False.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.UseDefaultSheetMetalRule: bool [get/set]\nDescription: Property UseDefaultSheetMetalRule on LoftedFlangeDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether to use the document active sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body and this can only be set to True from False.\nAccess Path: LoftedFlangeDefinition.UseDefaultSheetMetalRule\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "UseDefaultSheetMetalRule",
@@ -367,7 +357,7 @@
     {
       "chunk_id": "LoftedFlangeDefinition::SheetMetalRule",
       "chunk_type": "member",
-      "text_for_embedding": "Property SheetMetalRule on LoftedFlangeDefinition. Returns SheetMetalStyle. Read-write.  Read-write property that gets and sets the sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body. When set this property the default sheet metal rule will be overridden and.",
+      "text_for_embedding": "PROPERTY: LoftedFlangeDefinition.SheetMetalRule: SheetMetalStyle [get/set]\nDescription: Property SheetMetalRule on LoftedFlangeDefinition. Returns SheetMetalStyle. Read-write.  Read-write property that gets and sets the sheet metal style for the body the feature is in. Set this property is applicable only when the feature is the first feature in a solid body. When set this property the default sheet metal rule will be overridden and.\nAccess Path: LoftedFlangeDefinition.SheetMetalRule\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LoftedFlangeDefinition",
         "member_name": "SheetMetalRule",

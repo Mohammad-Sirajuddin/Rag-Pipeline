@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "CommandCategory::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface CommandCategory. The CommandCategory object represents the list of commands that are displayed in the Customize dialog. Command categories serve as a logical grouping of commands to allow the user to more easily find a specific command. See the article in the overviews section. Inherits: IEnumerable. Properties: Parent, BuiltIn, Count, DisplayName, InternalName, ClientId. Methods: Add, Delete, Remove, GetEnumerator, get_ItemByName. Collection of object (indexed access). Access path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.",
-      "metadata": {
-        "type_name": "CommandCategory",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "CommandCategory::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on CommandCategory. Returns CommandManager. Read-only.  Property that returns the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: CommandCategory.Parent: CommandManager [get]\nDescription: Property Parent on CommandCategory. Returns CommandManager. Read-only.  Property that returns the parent object from whom this object can logically be reached.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "Parent",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "CommandCategory::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on CommandCategory. Returns void. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Command. Method that adds a control definition or a command bar to the command category.",
+      "text_for_embedding": "METHOD: CommandCategory.Add(object Command): void\nDescription: Method Add on CommandCategory. Returns void. Parameters: object Command. Method that adds a control definition or a command bar to the command category.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.Add\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "Add",
@@ -58,7 +48,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandCategory.Add([MarshalAs(UnmanagedType.IDispatch), object Command): void",
+        "signature": "CommandCategory.Add(object Command): void",
         "access_chain": "Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.Add",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -67,13 +57,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "CommandCategory::BuiltIn",
       "chunk_type": "member",
-      "text_for_embedding": "Property BuiltIn on CommandCategory. Returns bool. Read-only.  Property that specifies if the control or definition is a standard Autodesk Inventor control or definition. Built-in ones have restrictions in the edits that can be performed.",
+      "text_for_embedding": "PROPERTY: CommandCategory.BuiltIn: bool [get]\nDescription: Property BuiltIn on CommandCategory. Returns bool. Read-only.  Property that specifies if the control or definition is a standard Autodesk Inventor control or definition. Built-in ones have restrictions in the edits that can be performed.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.BuiltIn\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "BuiltIn",
@@ -96,7 +86,7 @@
     {
       "chunk_id": "CommandCategory::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on CommandCategory. Returns int. Read-only.  Property that returns the number of commands in this category.",
+      "text_for_embedding": "PROPERTY: CommandCategory.Count: int [get]\nDescription: Property Count on CommandCategory. Returns int. Read-only.  Property that returns the number of commands in this category.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.Count\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "Count",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "CommandCategory::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on CommandCategory. Returns void. Parameters: no parameters. Method that deletes the command category. If this category contains commands, these are moved to the default command category. This method fails for built-in categories.",
+      "text_for_embedding": "METHOD: CommandCategory.Delete(): void\nDescription: Method Delete on CommandCategory. Returns void. Parameters: no parameters. Method that deletes the command category. If this category contains commands, these are moved to the default command category. This method fails for built-in categories.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "Delete",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "CommandCategory::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on CommandCategory. Returns string. Read-only.  Property that returns the display name of the command category. This is the name displayed to the user and can vary between locales.",
+      "text_for_embedding": "PROPERTY: CommandCategory.DisplayName: string [get]\nDescription: Property DisplayName on CommandCategory. Returns string. Read-only.  Property that returns the display name of the command category. This is the name displayed to the user and can vary between locales.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "DisplayName",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "CommandCategory::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on CommandCategory. Returns string. Read-only.  Property that returns the name of the command category. The name is the internal English name of the command category. This name will remain constant and is not affected by locale. The name is never displayed to the user. The display name is what's shown to the user.",
+      "text_for_embedding": "PROPERTY: CommandCategory.InternalName: string [get]\nDescription: Property InternalName on CommandCategory. Returns string. Read-only.  Property that returns the name of the command category. The name is the internal English name of the command category. This name will remain constant and is not affected by locale. The name is never displayed to the user. The display name is what's shown to the user.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.InternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "InternalName",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "CommandCategory::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on CommandCategory. Returns object by index.",
+      "text_for_embedding": "PROPERTY: CommandCategory.Item: object [get]\nDescription: Item indexer on CommandCategory. Returns object by index.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory[index]\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "Item",
@@ -211,7 +201,7 @@
     {
       "chunk_id": "CommandCategory::Remove",
       "chunk_type": "member",
-      "text_for_embedding": "Method Remove on CommandCategory. Returns void. Parameters: int Index. Method that removes a control definition or a command bar from the command category.",
+      "text_for_embedding": "METHOD: CommandCategory.Remove(int Index): void\nDescription: Method Remove on CommandCategory. Returns void. Parameters: int Index. Method that removes a control definition or a command bar from the command category.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.Remove\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "Remove",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "CommandCategory::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on CommandCategory. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: CommandCategory.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on CommandCategory. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.GetEnumerator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "GetEnumerator",
@@ -257,7 +247,7 @@
     {
       "chunk_id": "CommandCategory::ClientId",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientId on CommandCategory. Returns string. Read-only.  Property that returns the string that uniquely identifies the client.",
+      "text_for_embedding": "PROPERTY: CommandCategory.ClientId: string [get]\nDescription: Property ClientId on CommandCategory. Returns string. Read-only.  Property that returns the string that uniquely identifies the client.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.ClientId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "ClientId",
@@ -280,7 +270,7 @@
     {
       "chunk_id": "CommandCategory::get_ItemByName",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_ItemByName on CommandCategory. Returns object. Parameters: [MarshalAs(UnmanagedType.BStr), string Name.",
+      "text_for_embedding": "METHOD: CommandCategory.get_ItemByName(string Name): object\nDescription: Method get_ItemByName on CommandCategory. Returns object. Parameters: string Name.\nAccess Path: Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.get_ItemByName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "CommandCategory",
         "member_name": "get_ItemByName",
@@ -288,7 +278,7 @@
         "return_type": "object",
         "chunk_type": "member",
         "type": "method",
-        "signature": "CommandCategory.get_ItemByName([MarshalAs(UnmanagedType.BStr), string Name): object",
+        "signature": "CommandCategory.get_ItemByName(string Name): object",
         "access_chain": "Application > CommandManager->CommandManager > CommandCategories->CommandCategories > [index]->CommandCategory.get_ItemByName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -297,7 +287,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     }
   ]

@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "UserParameters::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface UserParameters. Provides access to the user parameters ( &lt;link Inventor::UserParameter, UserParameter&gt; objects) associated with the object the collection was obtained from. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddByExpression, _AddByValue, AddByValue. Collection of UserParameter (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.",
-      "metadata": {
-        "type_name": "UserParameters",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "UserParameters::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on UserParameters. Returns UserParameter by index.",
+      "text_for_embedding": "PROPERTY: UserParameters.Item: UserParameter [get]\nDescription: Item indexer on UserParameters. Returns UserParameter by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "UserParameters",
         "member_name": "Item",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "UserParameters::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on UserParameters. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: UserParameters.Count: int [get]\nDescription: Property Count on UserParameters. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "UserParameters",
         "member_name": "Count",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "UserParameters::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on UserParameters. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: UserParameters.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on UserParameters. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "UserParameters",
         "member_name": "GetEnumerator",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "UserParameters::AddByExpression",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByExpression on UserParameters. Returns UserParameter. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Expression, [MarshalAs(UnmanagedType.Struct), object UnitsSpecifier. Method that creates a new parameter given a name and expression.",
+      "text_for_embedding": "METHOD: UserParameters.AddByExpression(string Name, string Expression, object UnitsSpecifier): UserParameter\nDescription: Method AddByExpression on UserParameters. Returns UserParameter. Parameters: string Name, string Expression, object UnitsSpecifier. Method that creates a new parameter given a name and expression.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.AddByExpression\nDocument Types: drawing",
       "metadata": {
         "type_name": "UserParameters",
         "member_name": "AddByExpression",
@@ -105,7 +95,7 @@
         "return_type": "UserParameter",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UserParameters.AddByExpression([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.BStr), string Expression, [MarshalAs(UnmanagedType.Struct), object UnitsSpecifier): UserParameter",
+        "signature": "UserParameters.AddByExpression(string Name, string Expression, object UnitsSpecifier): UserParameter",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.AddByExpression",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.AddByExpression",
         "access_chain_part": "",
@@ -114,13 +104,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "UserParameters::_AddByValue",
       "chunk_type": "member",
-      "text_for_embedding": "Method _AddByValue on UserParameters. Returns UserParameter. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, double Value, [MarshalAs(UnmanagedType.Struct), object UnitsSpecifier.",
+      "text_for_embedding": "METHOD: UserParameters._AddByValue(string Name, double Value, object UnitsSpecifier): UserParameter\nDescription: Method _AddByValue on UserParameters. Returns UserParameter. Parameters: string Name, double Value, object UnitsSpecifier.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters._AddByValue\nDocument Types: drawing",
       "metadata": {
         "type_name": "UserParameters",
         "member_name": "_AddByValue",
@@ -128,7 +118,7 @@
         "return_type": "UserParameter",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UserParameters._AddByValue([MarshalAs(UnmanagedType.BStr), string Name, double Value, [MarshalAs(UnmanagedType.Struct), object UnitsSpecifier): UserParameter",
+        "signature": "UserParameters._AddByValue(string Name, double Value, object UnitsSpecifier): UserParameter",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters._AddByValue",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters._AddByValue",
         "access_chain_part": "",
@@ -137,13 +127,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "UserParameters::AddByValue",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByValue on UserParameters. Returns UserParameter. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.Struct), object Value, [MarshalAs(UnmanagedType.Struct), object UnitsSpecifier. Method that creates a new parameter given a name and equation.",
+      "text_for_embedding": "METHOD: UserParameters.AddByValue(string Name, object Value, object UnitsSpecifier): UserParameter\nDescription: Method AddByValue on UserParameters. Returns UserParameter. Parameters: string Name, object Value, object UnitsSpecifier. Method that creates a new parameter given a name and equation.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.AddByValue\nDocument Types: drawing",
       "metadata": {
         "type_name": "UserParameters",
         "member_name": "AddByValue",
@@ -151,7 +141,7 @@
         "return_type": "UserParameter",
         "chunk_type": "member",
         "type": "method",
-        "signature": "UserParameters.AddByValue([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.Struct), object Value, [MarshalAs(UnmanagedType.Struct), object UnitsSpecifier): UserParameter",
+        "signature": "UserParameters.AddByValue(string Name, object Value, object UnitsSpecifier): UserParameter",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.AddByValue",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > Parameters->Parameters > UserParameters->UserParameters.AddByValue",
         "access_chain_part": "",
@@ -160,7 +150,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     }
   ]

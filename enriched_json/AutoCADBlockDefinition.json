@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "AutoCADBlockDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface AutoCADBlockDefinition. The AutoCADBlockDefinition object represents an AutoCAD block definition. Properties: AttributeSets, IsReferenced, Name, Parent. Methods: GetReferenceKey, CopyTo, Delete, GetPromptTags. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.",
-      "metadata": {
-        "type_name": "AutoCADBlockDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "AutoCADBlockDefinition::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on AutoCADBlockDefinition. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: AutoCADBlockDefinition.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on AutoCADBlockDefinition. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.AttributeSets\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlockDefinition",
         "member_name": "AttributeSets",
@@ -49,7 +39,7 @@
     {
       "chunk_id": "AutoCADBlockDefinition::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on AutoCADBlockDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: AutoCADBlockDefinition.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on AutoCADBlockDefinition. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.GetReferenceKey\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlockDefinition",
         "member_name": "GetReferenceKey",
@@ -57,7 +47,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AutoCADBlockDefinition.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "AutoCADBlockDefinition.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.GetReferenceKey",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.GetReferenceKey",
         "access_chain_part": "",
@@ -66,13 +56,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "AutoCADBlockDefinition::CopyTo",
       "chunk_type": "member",
-      "text_for_embedding": "Method CopyTo on AutoCADBlockDefinition. Returns AutoCADBlockDefinition. Parameters: [MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument, bool ReplaceExisting.",
+      "text_for_embedding": "METHOD: AutoCADBlockDefinition.CopyTo(_DrawingDocument TargetDocument, bool ReplaceExisting): AutoCADBlockDefinition\nDescription: Method CopyTo on AutoCADBlockDefinition. Returns AutoCADBlockDefinition. Parameters: _DrawingDocument TargetDocument, bool ReplaceExisting.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.CopyTo\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlockDefinition",
         "member_name": "CopyTo",
@@ -80,7 +70,7 @@
         "return_type": "AutoCADBlockDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AutoCADBlockDefinition.CopyTo([MarshalAs(UnmanagedType.Interface), _DrawingDocument TargetDocument, bool ReplaceExisting): AutoCADBlockDefinition",
+        "signature": "AutoCADBlockDefinition.CopyTo(_DrawingDocument TargetDocument, bool ReplaceExisting): AutoCADBlockDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.CopyTo",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.CopyTo",
         "access_chain_part": "",
@@ -89,13 +79,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "AutoCADBlockDefinition::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on AutoCADBlockDefinition. Returns void. Parameters: no parameters. Method that deletes the AutoCADBlockDefinition object. This method will fail in the case where the definition is being referenced. This can be determined by using the IsReferenced property.",
+      "text_for_embedding": "METHOD: AutoCADBlockDefinition.Delete(): void\nDescription: Method Delete on AutoCADBlockDefinition. Returns void. Parameters: no parameters. Method that deletes the AutoCADBlockDefinition object. This method will fail in the case where the definition is being referenced. This can be determined by using the IsReferenced property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlockDefinition",
         "member_name": "Delete",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "AutoCADBlockDefinition::GetPromptTags",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPromptTags on AutoCADBlockDefinition. Returns void. Parameters: object Tags, [MarshalAs(UnmanagedType.Struct), object Prompts. Method that returns the tags and their corresponding prompts for field text (attributes) within the block definition.",
+      "text_for_embedding": "METHOD: AutoCADBlockDefinition.GetPromptTags(object Tags, object Prompts): void\nDescription: Method GetPromptTags on AutoCADBlockDefinition. Returns void. Parameters: object Tags, object Prompts. Method that returns the tags and their corresponding prompts for field text (attributes) within the block definition.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.GetPromptTags\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlockDefinition",
         "member_name": "GetPromptTags",
@@ -126,7 +116,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AutoCADBlockDefinition.GetPromptTags(object Tags, [MarshalAs(UnmanagedType.Struct), object Prompts): void",
+        "signature": "AutoCADBlockDefinition.GetPromptTags(object Tags, object Prompts): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.GetPromptTags",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.GetPromptTags",
         "access_chain_part": "",
@@ -135,13 +125,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "AutoCADBlockDefinition::IsReferenced",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsReferenced on AutoCADBlockDefinition. Returns bool. Read-only.  Property that specifies if the definition is being referenced or not. A definition is referenced when an instance of the definition has been placed on a sheet. A referenced definition cannot be deleted.",
+      "text_for_embedding": "PROPERTY: AutoCADBlockDefinition.IsReferenced: bool [get]\nDescription: Property IsReferenced on AutoCADBlockDefinition. Returns bool. Read-only.  Property that specifies if the definition is being referenced or not. A definition is referenced when an instance of the definition has been placed on a sheet. A referenced definition cannot be deleted.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.IsReferenced\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlockDefinition",
         "member_name": "IsReferenced",
@@ -164,7 +154,7 @@
     {
       "chunk_id": "AutoCADBlockDefinition::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on AutoCADBlockDefinition. Returns string. Read-only.  Property that indicates the name of this object or instance.",
+      "text_for_embedding": "PROPERTY: AutoCADBlockDefinition.Name: string [get]\nDescription: Property Name on AutoCADBlockDefinition. Returns string. Read-only.  Property that indicates the name of this object or instance.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.Name\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlockDefinition",
         "member_name": "Name",
@@ -187,7 +177,7 @@
     {
       "chunk_id": "AutoCADBlockDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on AutoCADBlockDefinition. Returns _DrawingDocument. Read-only.  Property returning the parent DrawingDocument object.",
+      "text_for_embedding": "PROPERTY: AutoCADBlockDefinition.Parent: _DrawingDocument [get]\nDescription: Property Parent on AutoCADBlockDefinition. Returns _DrawingDocument. Read-only.  Property returning the parent DrawingDocument object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > AutoCADBlockDefinitions->AutoCADBlockDefinitions > [index]->AutoCADBlockDefinition.Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlockDefinition",
         "member_name": "Parent",

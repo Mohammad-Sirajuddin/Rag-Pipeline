@@ -12,19 +12,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "MessageSection::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface MessageSection. A MessageSection object can be used to clear, adopt or retain error/warning messages created during the section. Properties: Parent, HasErrors, HasWarnings. Methods: AdoptMessages, ClearMessages, End. Access path: Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.",
-      "metadata": {
-        "type_name": "MessageSection",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "MessageSection::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on MessageSection. Returns ErrorManager. Read-only.  Property that returns the parent ErrorManager object.",
+      "text_for_embedding": "PROPERTY: MessageSection.Parent: ErrorManager [get]\nDescription: Property Parent on MessageSection. Returns ErrorManager. Read-only.  Property that returns the parent ErrorManager object.\nAccess Path: Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "MessageSection",
         "member_name": "Parent",
@@ -47,7 +37,7 @@
     {
       "chunk_id": "MessageSection::AdoptMessages",
       "chunk_type": "member",
-      "text_for_embedding": "Method AdoptMessages on MessageSection. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Message, bool Error, [MarshalAs(UnmanagedType.Struct), In, object Reserved. Method that adopts all messages within this section under the specified message and terminates the section.",
+      "text_for_embedding": "METHOD: MessageSection.AdoptMessages(string Message, bool Error, object Reserved): void\nDescription: Method AdoptMessages on MessageSection. Returns void. Parameters: string Message, bool Error, object Reserved. Method that adopts all messages within this section under the specified message and terminates the section.\nAccess Path: Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.AdoptMessages\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "MessageSection",
         "member_name": "AdoptMessages",
@@ -55,7 +45,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "MessageSection.AdoptMessages([MarshalAs(UnmanagedType.BStr), string Message, bool Error, [MarshalAs(UnmanagedType.Struct), In, object Reserved): void",
+        "signature": "MessageSection.AdoptMessages(string Message, bool Error, object Reserved): void",
         "access_chain": "Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.AdoptMessages",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -64,13 +54,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "MessageSection::ClearMessages",
       "chunk_type": "member",
-      "text_for_embedding": "Method ClearMessages on MessageSection. Returns void. Parameters: no parameters. Method that clears all messages within this section and terminates the section.",
+      "text_for_embedding": "METHOD: MessageSection.ClearMessages(): void\nDescription: Method ClearMessages on MessageSection. Returns void. Parameters: no parameters. Method that clears all messages within this section and terminates the section.\nAccess Path: Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.ClearMessages\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "MessageSection",
         "member_name": "ClearMessages",
@@ -93,7 +83,7 @@
     {
       "chunk_id": "MessageSection::HasErrors",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasErrors on MessageSection. Returns bool. Read-only.  Property that returns whether this message section has any errors reported in it.",
+      "text_for_embedding": "PROPERTY: MessageSection.HasErrors: bool [get]\nDescription: Property HasErrors on MessageSection. Returns bool. Read-only.  Property that returns whether this message section has any errors reported in it.\nAccess Path: Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.HasErrors\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "MessageSection",
         "member_name": "HasErrors",
@@ -116,7 +106,7 @@
     {
       "chunk_id": "MessageSection::HasWarnings",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasWarnings on MessageSection. Returns bool. Read-only.  Property that returns whether this message section has any warnings reported in it.",
+      "text_for_embedding": "PROPERTY: MessageSection.HasWarnings: bool [get]\nDescription: Property HasWarnings on MessageSection. Returns bool. Read-only.  Property that returns whether this message section has any warnings reported in it.\nAccess Path: Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.HasWarnings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "MessageSection",
         "member_name": "HasWarnings",
@@ -139,7 +129,7 @@
     {
       "chunk_id": "MessageSection::End",
       "chunk_type": "member",
-      "text_for_embedding": "Method End on MessageSection. Returns void. Parameters: no parameters. Method that retains all the messages within this section as is and terminates the section. Calling this method is not required if either the ClearMessages or the AdoptMessages method has been called.",
+      "text_for_embedding": "METHOD: MessageSection.End(): void\nDescription: Method End on MessageSection. Returns void. Parameters: no parameters. Method that retains all the messages within this section as is and terminates the section. Calling this method is not required if either the ClearMessages or the AdoptMessages method has been called.\nAccess Path: Application > ErrorManager->ErrorManager > StartMessageSection->MessageSection.End\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "MessageSection",
         "member_name": "End",

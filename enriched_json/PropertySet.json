@@ -8,26 +8,17 @@
   "castable_to": [],
   "element_type": "Property",
   "access_chain": [
-    "ApprenticeServer",
-    "Open->ApprenticeServerDocument",
+    "Application",
+    "ActiveDocument->_Document",
+    "(inherits)->Document",
     "PropertySets->PropertySets",
     "Add->PropertySet"
   ],
   "chunks": [
     {
-      "chunk_id": "PropertySet::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface PropertySet. Object that represents a PropertySet. This is a collection of related Properties. See the article in the overviews section. Inherits: IEnumerable. Properties: Parent, DisplayName, InternalName, Count, Dirty, Name, _CodePage, _Locale. Methods: Add, Delete, get_ItemByPropId, GetEnumerator, GetPropertyInfo, SetPropertyValues. Collection of Property (indexed access). Access path: ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.",
-      "metadata": {
-        "type_name": "PropertySet",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "PropertySet::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on PropertySet. Returns PropertySets. Read-only.  Property that returns the parent object from whom this object can logically be reached.",
+      "text_for_embedding": "PROPERTY: PropertySet.Parent: PropertySets [get]\nDescription: Property Parent on PropertySet. Returns PropertySets. Read-only.  Property that returns the parent object from whom this object can logically be reached.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "Parent",
@@ -36,7 +27,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet.Parent: PropertySets [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.Parent",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Parent",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -50,7 +41,7 @@
     {
       "chunk_id": "PropertySet::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on PropertySet. Returns string. Read-write.  Gets/Sets the human-readable name associated with this Property Set.",
+      "text_for_embedding": "PROPERTY: PropertySet.DisplayName: string [get/set]\nDescription: Property DisplayName on PropertySet. Returns string. Read-write.  Gets/Sets the human-readable name associated with this Property Set.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "DisplayName",
@@ -59,7 +50,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet.DisplayName: string [get/set]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.DisplayName",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.DisplayName",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -73,7 +64,7 @@
     {
       "chunk_id": "PropertySet::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on PropertySet. Returns string. Read-only.  Gets the unambiguous, internal name (FMTID) associated with this PropertySet.",
+      "text_for_embedding": "PROPERTY: PropertySet.InternalName: string [get]\nDescription: Property InternalName on PropertySet. Returns string. Read-only.  Gets the unambiguous, internal name (FMTID) associated with this PropertySet.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.InternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "InternalName",
@@ -82,7 +73,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet.InternalName: string [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.InternalName",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.InternalName",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -96,7 +87,7 @@
     {
       "chunk_id": "PropertySet::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on PropertySet. Returns Property. Parameters: [MarshalAs(UnmanagedType.Struct), object PropValue, [MarshalAs(UnmanagedType.Struct), In, object Name, [MarshalAs(UnmanagedType.Struct), In, object PropId. Adds a new Property to this PropertySet.",
+      "text_for_embedding": "METHOD: PropertySet.Add(object PropValue, object Name, object PropId): Property\nDescription: Method Add on PropertySet. Returns Property. Parameters: object PropValue, object Name, object PropId. Adds a new Property to this PropertySet.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Add\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "Add",
@@ -104,8 +95,8 @@
         "return_type": "Property",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PropertySet.Add([MarshalAs(UnmanagedType.Struct), object PropValue, [MarshalAs(UnmanagedType.Struct), In, object Name, [MarshalAs(UnmanagedType.Struct), In, object PropId): Property",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.Add",
+        "signature": "PropertySet.Add(object PropValue, object Name, object PropId): Property",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Add",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -113,13 +104,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "PropertySet::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on PropertySet. Returns void. Parameters: no parameters. Method that deletes this PropertySet.",
+      "text_for_embedding": "METHOD: PropertySet.Delete(): void\nDescription: Method Delete on PropertySet. Returns void. Parameters: no parameters. Method that deletes this PropertySet.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "Delete",
@@ -128,7 +119,7 @@
         "chunk_type": "member",
         "type": "method",
         "signature": "PropertySet.Delete(): void",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.Delete",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Delete",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -142,7 +133,7 @@
     {
       "chunk_id": "PropertySet::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on PropertySet. Returns Property by index.",
+      "text_for_embedding": "PROPERTY: PropertySet.Item: Property [get]\nDescription: Item indexer on PropertySet. Returns Property by index.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet[index]\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "Item",
@@ -151,7 +142,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet.Item: Property [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet[index]",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet[index]",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -165,7 +156,7 @@
     {
       "chunk_id": "PropertySet::get_ItemByPropId",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_ItemByPropId on PropertySet. Returns Property. Parameters: int PropId.",
+      "text_for_embedding": "METHOD: PropertySet.get_ItemByPropId(int PropId): Property\nDescription: Method get_ItemByPropId on PropertySet. Returns Property. Parameters: int PropId.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.get_ItemByPropId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "get_ItemByPropId",
@@ -174,7 +165,7 @@
         "chunk_type": "member",
         "type": "method",
         "signature": "PropertySet.get_ItemByPropId(int PropId): Property",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.get_ItemByPropId",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.get_ItemByPropId",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -188,7 +179,7 @@
     {
       "chunk_id": "PropertySet::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on PropertySet. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: PropertySet.Count: int [get]\nDescription: Property Count on PropertySet. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Count\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "Count",
@@ -197,7 +188,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet.Count: int [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.Count",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Count",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -211,7 +202,7 @@
     {
       "chunk_id": "PropertySet::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on PropertySet. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: PropertySet.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on PropertySet. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.GetEnumerator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "GetEnumerator",
@@ -220,7 +211,7 @@
         "chunk_type": "member",
         "type": "method",
         "signature": "PropertySet.GetEnumerator(): IEnumerator",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.GetEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.GetEnumerator",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -234,7 +225,7 @@
     {
       "chunk_id": "PropertySet::Dirty",
       "chunk_type": "member",
-      "text_for_embedding": "Property Dirty on PropertySet. Returns bool. Read-only.  Property that returns a Boolean flag that indicates whether any of the Properties have been edited, deleted or created.",
+      "text_for_embedding": "PROPERTY: PropertySet.Dirty: bool [get]\nDescription: Property Dirty on PropertySet. Returns bool. Read-only.  Property that returns a Boolean flag that indicates whether any of the Properties have been edited, deleted or created.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Dirty\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "Dirty",
@@ -243,7 +234,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet.Dirty: bool [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.Dirty",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Dirty",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -257,7 +248,7 @@
     {
       "chunk_id": "PropertySet::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on PropertySet. Returns string. Read-only.  Gets the name of this PropertySet.",
+      "text_for_embedding": "PROPERTY: PropertySet.Name: string [get]\nDescription: Property Name on PropertySet. Returns string. Read-only.  Gets the name of this PropertySet.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "Name",
@@ -266,7 +257,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet.Name: string [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.Name",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.Name",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -280,7 +271,7 @@
     {
       "chunk_id": "PropertySet::GetPropertyInfo",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetPropertyInfo on PropertySet. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, int Ids, [MarshalAs(UnmanagedType.SafeArray, string Names, [MarshalAs(UnmanagedType.SafeArray, object Values. Method that returns property info in the PropertySet.",
+      "text_for_embedding": "METHOD: PropertySet.GetPropertyInfo(int Ids, string Names, object Values): void\nDescription: Method GetPropertyInfo on PropertySet. Returns void. Parameters: int Ids, string Names, object Values. Method that returns property info in the PropertySet.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.GetPropertyInfo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "GetPropertyInfo",
@@ -288,8 +279,8 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PropertySet.GetPropertyInfo([MarshalAs(UnmanagedType.SafeArray, int Ids, [MarshalAs(UnmanagedType.SafeArray, string Names, [MarshalAs(UnmanagedType.SafeArray, object Values): void",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.GetPropertyInfo",
+        "signature": "PropertySet.GetPropertyInfo(int Ids, string Names, object Values): void",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.GetPropertyInfo",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -297,13 +288,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "PropertySet::SetPropertyValues",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetPropertyValues on PropertySet. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, string PropertyNames, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, object PropertyValues.",
+      "text_for_embedding": "METHOD: PropertySet.SetPropertyValues(string PropertyNames, object PropertyValues): void\nDescription: Method SetPropertyValues on PropertySet. Returns void. Parameters: string PropertyNames, object PropertyValues.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.SetPropertyValues\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "SetPropertyValues",
@@ -311,8 +302,8 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PropertySet.SetPropertyValues([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, string PropertyNames, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, object PropertyValues): void",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet.SetPropertyValues",
+        "signature": "PropertySet.SetPropertyValues(string PropertyNames, object PropertyValues): void",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet.SetPropertyValues",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -320,13 +311,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PropertySet::_CodePage",
       "chunk_type": "member",
-      "text_for_embedding": "Property _CodePage on PropertySet. Returns int. Read-only. ",
+      "text_for_embedding": "PROPERTY: PropertySet._CodePage: int [get]\nDescription: Property _CodePage on PropertySet. Returns int. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet._CodePage\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "_CodePage",
@@ -335,7 +326,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet._CodePage: int [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet._CodePage",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet._CodePage",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -349,7 +340,7 @@
     {
       "chunk_id": "PropertySet::_Locale",
       "chunk_type": "member",
-      "text_for_embedding": "Property _Locale on PropertySet. Returns int. Read-only. ",
+      "text_for_embedding": "PROPERTY: PropertySet._Locale: int [get]\nDescription: Property _Locale on PropertySet. Returns int. Read-only. \nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet._Locale\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySet",
         "member_name": "_Locale",
@@ -358,7 +349,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySet._Locale: int [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets > Add->PropertySet._Locale",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets > Add->PropertySet._Locale",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",

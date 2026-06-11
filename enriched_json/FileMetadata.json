@@ -12,19 +12,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "FileMetadata::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface FileMetadata. A container object for defining the name and file properties for an Inventor file. Properties: FullFileName, FileName, FileNameOverridden, DisplayName, DisplayNameOverridden, FileProperties, Document, TemplateFileName, BOMStructure. Access path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.",
-      "metadata": {
-        "type_name": "FileMetadata",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "FileMetadata::FullFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property FullFileName on FileMetadata. Returns string. Read-write.  Gets and sets the full file name (with the extension and the path).",
+      "text_for_embedding": "PROPERTY: FileMetadata.FullFileName: string [get/set]\nDescription: Property FullFileName on FileMetadata. Returns string. Read-write.  Gets and sets the full file name (with the extension and the path).\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.FullFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "FullFileName",
@@ -47,7 +37,7 @@
     {
       "chunk_id": "FileMetadata::FileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileName on FileMetadata. Returns string. Read-write.  Gets and sets just the file name portion (no extension and no path) of the FullFileName string.",
+      "text_for_embedding": "PROPERTY: FileMetadata.FileName: string [get/set]\nDescription: Property FileName on FileMetadata. Returns string. Read-write.  Gets and sets just the file name portion (no extension and no path) of the FullFileName string.\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.FileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "FileName",
@@ -70,7 +60,7 @@
     {
       "chunk_id": "FileMetadata::FileNameOverridden",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileNameOverridden on FileMetadata. Returns bool. Read-write.  Gets and sets whether the file name has been overridden. This property should be set by the (PDM) application that overrides the file name to indicate that the overridden file name should not be changed by the command or the user. Defaults to False.",
+      "text_for_embedding": "PROPERTY: FileMetadata.FileNameOverridden: bool [get/set]\nDescription: Property FileNameOverridden on FileMetadata. Returns bool. Read-write.  Gets and sets whether the file name has been overridden. This property should be set by the (PDM) application that overrides the file name to indicate that the overridden file name should not be changed by the command or the user. Defaults to False.\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.FileNameOverridden\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "FileNameOverridden",
@@ -93,7 +83,7 @@
     {
       "chunk_id": "FileMetadata::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on FileMetadata. Returns string. Read-write.  Gets and sets name of the file.",
+      "text_for_embedding": "PROPERTY: FileMetadata.DisplayName: string [get/set]\nDescription: Property DisplayName on FileMetadata. Returns string. Read-write.  Gets and sets name of the file.\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "DisplayName",
@@ -116,7 +106,7 @@
     {
       "chunk_id": "FileMetadata::DisplayNameOverridden",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayNameOverridden on FileMetadata. Returns bool. Read-write.  Gets and sets whether the display name has been overridden. This property should be set by the (PDM) application that overrides the display name to indicate that the overridden display name should not be changed by the command or the user. Defaults to False.",
+      "text_for_embedding": "PROPERTY: FileMetadata.DisplayNameOverridden: bool [get/set]\nDescription: Property DisplayNameOverridden on FileMetadata. Returns bool. Read-write.  Gets and sets whether the display name has been overridden. This property should be set by the (PDM) application that overrides the display name to indicate that the overridden display name should not be changed by the command or the user. Defaults to False.\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.DisplayNameOverridden\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "DisplayNameOverridden",
@@ -139,7 +129,7 @@
     {
       "chunk_id": "FileMetadata::FileProperties",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileProperties on FileMetadata. Returns string. Read-write.  Gets and sets an XML string containing the values for file properties.",
+      "text_for_embedding": "PROPERTY: FileMetadata.FileProperties: string [get/set]\nDescription: Property FileProperties on FileMetadata. Returns string. Read-write.  Gets and sets an XML string containing the values for file properties.\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.FileProperties\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "FileProperties",
@@ -162,7 +152,7 @@
     {
       "chunk_id": "FileMetadata::Document",
       "chunk_type": "member",
-      "text_for_embedding": "Property Document on FileMetadata. Returns _Document. Read-write.  Gets and sets the document object for which the file name and properties are being requested. This can be set to Nothing if the document hasn’t yet been created.",
+      "text_for_embedding": "PROPERTY: FileMetadata.Document: _Document [get/set]\nDescription: Property Document on FileMetadata. Returns _Document. Read-write.  Gets and sets the document object for which the file name and properties are being requested. This can be set to Nothing if the document hasn’t yet been created.\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.Document\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "Document",
@@ -185,7 +175,7 @@
     {
       "chunk_id": "FileMetadata::TemplateFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property TemplateFileName on FileMetadata. Returns string. Read-write.  Gets and sets the full filename of the file used as the template when create a new file.",
+      "text_for_embedding": "PROPERTY: FileMetadata.TemplateFileName: string [get/set]\nDescription: Property TemplateFileName on FileMetadata. Returns string. Read-write.  Gets and sets the full filename of the file used as the template when create a new file.\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.TemplateFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "TemplateFileName",
@@ -208,7 +198,7 @@
     {
       "chunk_id": "FileMetadata::BOMStructure",
       "chunk_type": "member",
-      "text_for_embedding": "Property BOMStructure on FileMetadata. Returns BOMStructureEnum. Read-write.  Gets and sets the default BOM structure.",
+      "text_for_embedding": "PROPERTY: FileMetadata.BOMStructure: BOMStructureEnum [get/set]\nDescription: Property BOMStructure on FileMetadata. Returns BOMStructureEnum. Read-write.  Gets and sets the default BOM structure.\nAccess Path: Application > TransientObjects->TransientObjects > CreateFileMetadata->FileMetadata.BOMStructure\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileMetadata",
         "member_name": "BOMStructure",

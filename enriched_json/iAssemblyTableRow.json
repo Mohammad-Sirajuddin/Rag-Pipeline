@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "iAssemblyTableRow::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface iAssemblyTableRow. The iAssemblyTableRow object represents a row in the iAssembly factory table. Inherits: IEnumerable. Properties: Parent, Count, Index, MemberName, DocumentName, DocumentNameModifiable, IsDocumentNameBasedOnMemberName, AttributeSets. Methods: GetEnumerator, Delete, Copy, IsExcluded, GetReferenceKey. Collection of iAssemblyTableCell (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.",
-      "metadata": {
-        "type_name": "iAssemblyTableRow",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "iAssemblyTableRow::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on iAssemblyTableRow. Returns iAssemblyFactory. Read-only.  Property that returns the parent iAssemblyFactory object.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.Parent: iAssemblyFactory [get]\nDescription: Property Parent on iAssemblyTableRow. Returns iAssemblyFactory. Read-only.  Property that returns the parent iAssemblyFactory object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.Parent\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "Parent",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "iAssemblyTableRow::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on iAssemblyTableRow. Returns int. Read-only.  Property that specifies the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.Count: int [get]\nDescription: Property Count on iAssemblyTableRow. Returns int. Read-only.  Property that specifies the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.Count\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "iAssemblyTableRow::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on iAssemblyTableRow. Returns iAssemblyTableCell by index.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.Item: iAssemblyTableCell [get]\nDescription: Item indexer on iAssemblyTableRow. Returns iAssemblyTableCell by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow[index]\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "Item",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "iAssemblyTableRow::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on iAssemblyTableRow. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: iAssemblyTableRow.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on iAssemblyTableRow. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.GetEnumerator\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "GetEnumerator",
@@ -121,7 +111,7 @@
     {
       "chunk_id": "iAssemblyTableRow::Index",
       "chunk_type": "member",
-      "text_for_embedding": "Property Index on iAssemblyTableRow. Returns int. Read-only.  Property that returns the index of this row within the iAssembly factory table.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.Index: int [get]\nDescription: Property Index on iAssemblyTableRow. Returns int. Read-only.  Property that returns the index of this row within the iAssembly factory table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.Index\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "Index",
@@ -144,7 +134,7 @@
     {
       "chunk_id": "iAssemblyTableRow::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on iAssemblyTableRow. Returns void. Parameters: no parameters. Method that deletes this row in the factory.",
+      "text_for_embedding": "METHOD: iAssemblyTableRow.Delete(): void\nDescription: Method Delete on iAssemblyTableRow. Returns void. Parameters: no parameters. Method that deletes this row in the factory.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.Delete\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "Delete",
@@ -167,7 +157,7 @@
     {
       "chunk_id": "iAssemblyTableRow::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on iAssemblyTableRow. Returns iAssemblyTableRow. Parameters: [MarshalAs(UnmanagedType.BStr), string NewMemberName. Method that creates a new row with all values equal to the original row.",
+      "text_for_embedding": "METHOD: iAssemblyTableRow.Copy(string NewMemberName): iAssemblyTableRow\nDescription: Method Copy on iAssemblyTableRow. Returns iAssemblyTableRow. Parameters: string NewMemberName. Method that creates a new row with all values equal to the original row.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.Copy\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "Copy",
@@ -175,7 +165,7 @@
         "return_type": "iAssemblyTableRow",
         "chunk_type": "member",
         "type": "method",
-        "signature": "iAssemblyTableRow.Copy([MarshalAs(UnmanagedType.BStr), string NewMemberName): iAssemblyTableRow",
+        "signature": "iAssemblyTableRow.Copy(string NewMemberName): iAssemblyTableRow",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.Copy",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -184,13 +174,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "iAssemblyTableRow::MemberName",
       "chunk_type": "member",
-      "text_for_embedding": "Property MemberName on iAssemblyTableRow. Returns string. Read-only.  Property that returns the member name corresponding to this row in the iAssembly table.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.MemberName: string [get]\nDescription: Property MemberName on iAssemblyTableRow. Returns string. Read-only.  Property that returns the member name corresponding to this row in the iAssembly table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.MemberName\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "MemberName",
@@ -213,7 +203,7 @@
     {
       "chunk_id": "iAssemblyTableRow::DocumentName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DocumentName on iAssemblyTableRow. Returns string. Read-write.  Gets and sets the document name corresponding to this row in the iAssembly table.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.DocumentName: string [get/set]\nDescription: Property DocumentName on iAssemblyTableRow. Returns string. Read-write.  Gets and sets the document name corresponding to this row in the iAssembly table.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.DocumentName\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "DocumentName",
@@ -236,7 +226,7 @@
     {
       "chunk_id": "iAssemblyTableRow::DocumentNameModifiable",
       "chunk_type": "member",
-      "text_for_embedding": "Property DocumentNameModifiable on iAssemblyTableRow. Returns bool. Read-only.  Property that returns whether the name of the document corresponding to this member can be modified.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.DocumentNameModifiable: bool [get]\nDescription: Property DocumentNameModifiable on iAssemblyTableRow. Returns bool. Read-only.  Property that returns whether the name of the document corresponding to this member can be modified.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.DocumentNameModifiable\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "DocumentNameModifiable",
@@ -259,7 +249,7 @@
     {
       "chunk_id": "iAssemblyTableRow::IsDocumentNameBasedOnMemberName",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsDocumentNameBasedOnMemberName on iAssemblyTableRow. Returns bool. Read-only.  Gets whether the member's filename is based on the member name or an explicitly set filename.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.IsDocumentNameBasedOnMemberName: bool [get]\nDescription: Property IsDocumentNameBasedOnMemberName on iAssemblyTableRow. Returns bool. Read-only.  Gets whether the member's filename is based on the member name or an explicitly set filename.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.IsDocumentNameBasedOnMemberName\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "IsDocumentNameBasedOnMemberName",
@@ -282,7 +272,7 @@
     {
       "chunk_id": "iAssemblyTableRow::IsExcluded",
       "chunk_type": "member",
-      "text_for_embedding": "Method IsExcluded on iAssemblyTableRow. Returns bool. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Object. Method that returns whether the input object is excluded in this member.",
+      "text_for_embedding": "METHOD: iAssemblyTableRow.IsExcluded(object Object): bool\nDescription: Method IsExcluded on iAssemblyTableRow. Returns bool. Parameters: object Object. Method that returns whether the input object is excluded in this member.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.IsExcluded\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "IsExcluded",
@@ -290,7 +280,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "iAssemblyTableRow.IsExcluded([MarshalAs(UnmanagedType.IDispatch), object Object): bool",
+        "signature": "iAssemblyTableRow.IsExcluded(object Object): bool",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.IsExcluded",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -299,13 +289,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "iAssemblyTableRow::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on iAssemblyTableRow. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: iAssemblyTableRow.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on iAssemblyTableRow. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.AttributeSets\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "AttributeSets",
@@ -328,7 +318,7 @@
     {
       "chunk_id": "iAssemblyTableRow::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on iAssemblyTableRow. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: iAssemblyTableRow.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on iAssemblyTableRow. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.GetReferenceKey\nDocument Types: assembly",
       "metadata": {
         "type_name": "iAssemblyTableRow",
         "member_name": "GetReferenceKey",
@@ -336,7 +326,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "iAssemblyTableRow.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "iAssemblyTableRow.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > CreateFactory->iAssemblyFactory > DefaultRow->iAssemblyTableRow.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -345,7 +335,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     }
   ]

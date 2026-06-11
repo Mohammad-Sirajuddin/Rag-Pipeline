@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "HoleTables::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface HoleTables. The HoleTables collection object represents all the hole tables on a sheet. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, AddSelected, AddByFeatureType. Collection of HoleTable (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.",
-      "metadata": {
-        "type_name": "HoleTables",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "HoleTables::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on HoleTables. Returns HoleTable by index.",
+      "text_for_embedding": "PROPERTY: HoleTables.Item: HoleTable [get]\nDescription: Item indexer on HoleTables. Returns HoleTable by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTables",
         "member_name": "Item",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "HoleTables::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on HoleTables. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: HoleTables.Count: int [get]\nDescription: Property Count on HoleTables. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTables",
         "member_name": "Count",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "HoleTables::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on HoleTables. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: HoleTables.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on HoleTables. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTables",
         "member_name": "GetEnumerator",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "HoleTables::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on HoleTables. Returns HoleTable. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView DrawingView, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.Struct), In, object HoleTableStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a new hole table by including all holes in the input drawing view. Only those feature types specified in the input (or the default) hole table style will be included. The newly created HoleTable is returned.",
+      "text_for_embedding": "METHOD: HoleTables.Add(DrawingView DrawingView, Point2d PlacementPoint, object HoleTableStyle, object Layer): HoleTable\nDescription: Method Add on HoleTables. Returns HoleTable. Parameters: DrawingView DrawingView, Point2d PlacementPoint, object HoleTableStyle, object Layer. Method that creates a new hole table by including all holes in the input drawing view. Only those feature types specified in the input (or the default) hole table style will be included. The newly created HoleTable is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTables",
         "member_name": "Add",
@@ -105,7 +95,7 @@
         "return_type": "HoleTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "HoleTables.Add([MarshalAs(UnmanagedType.Interface), DrawingView DrawingView, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.Struct), In, object HoleTableStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): HoleTable",
+        "signature": "HoleTables.Add(DrawingView DrawingView, Point2d PlacementPoint, object HoleTableStyle, object Layer): HoleTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.Add",
         "access_chain_part": "",
@@ -114,13 +104,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "HoleTables::AddSelected",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddSelected on HoleTables. Returns HoleTable. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Holes, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.Struct), In, object HoleTableStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a new hole table by including only the specified holes. The newly created HoleTable is returned.",
+      "text_for_embedding": "METHOD: HoleTables.AddSelected(ObjectCollection Holes, Point2d PlacementPoint, object HoleTableStyle, object Layer): HoleTable\nDescription: Method AddSelected on HoleTables. Returns HoleTable. Parameters: ObjectCollection Holes, Point2d PlacementPoint, object HoleTableStyle, object Layer. Method that creates a new hole table by including only the specified holes. The newly created HoleTable is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.AddSelected\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTables",
         "member_name": "AddSelected",
@@ -128,7 +118,7 @@
         "return_type": "HoleTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "HoleTables.AddSelected([MarshalAs(UnmanagedType.Interface), ObjectCollection Holes, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, [MarshalAs(UnmanagedType.Struct), In, object HoleTableStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): HoleTable",
+        "signature": "HoleTables.AddSelected(ObjectCollection Holes, Point2d PlacementPoint, object HoleTableStyle, object Layer): HoleTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.AddSelected",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.AddSelected",
         "access_chain_part": "",
@@ -137,13 +127,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "HoleTables::AddByFeatureType",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByFeatureType on HoleTables. Returns HoleTable. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView DrawingView, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, bool IncludeDrilledHoleFeatures, bool IncludeCounterBoreHoleFeatures, bool IncludeCounterSinkHoleFeatures, bool IncludeThreadedHoleFeatures, bool IncludeCircularCuts, bool IncludeCentermarks, bool IncludeRecoveredPunchCenters, [MarshalAs(UnmanagedType.Struct), In, object HoleTableStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a new hole table by including only the holes that are of the specified type in the input drawing view. The newly created HoleTable is returned.",
+      "text_for_embedding": "METHOD: HoleTables.AddByFeatureType(DrawingView DrawingView, Point2d PlacementPoint, bool IncludeDrilledHoleFeatures, bool IncludeCounterBoreHoleFeatures, bool IncludeCounterSinkHoleFeatures, bool IncludeThreadedHoleFeatures, bool IncludeCircularCuts, bool IncludeCentermarks, bool IncludeRecoveredPunchCenters, object HoleTableStyle, object Layer): HoleTable\nDescription: Method AddByFeatureType on HoleTables. Returns HoleTable. Parameters: DrawingView DrawingView, Point2d PlacementPoint, bool IncludeDrilledHoleFeatures, bool IncludeCounterBoreHoleFeatures, bool IncludeCounterSinkHoleFeatures, bool IncludeThreadedHoleFeatures, bool IncludeCircularCuts, bool IncludeCentermarks, bool IncludeRecoveredPunchCenters, object HoleTableStyle, object Layer. Method that creates a new hole table by including only the holes that are of the specified type in the input drawing view. The newly created HoleTable is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.AddByFeatureType\nDocument Types: drawing",
       "metadata": {
         "type_name": "HoleTables",
         "member_name": "AddByFeatureType",
@@ -151,7 +141,7 @@
         "return_type": "HoleTable",
         "chunk_type": "member",
         "type": "method",
-        "signature": "HoleTables.AddByFeatureType([MarshalAs(UnmanagedType.Interface), DrawingView DrawingView, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, bool IncludeDrilledHoleFeatures, bool IncludeCounterBoreHoleFeatures, bool IncludeCounterSinkHoleFeatures, bool IncludeThreadedHoleFeatures, bool IncludeCircularCuts, bool IncludeCentermarks, bool IncludeRecoveredPunchCenters, [MarshalAs(UnmanagedType.Struct), In, object HoleTableStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): HoleTable",
+        "signature": "HoleTables.AddByFeatureType(DrawingView DrawingView, Point2d PlacementPoint, bool IncludeDrilledHoleFeatures, bool IncludeCounterBoreHoleFeatures, bool IncludeCounterSinkHoleFeatures, bool IncludeThreadedHoleFeatures, bool IncludeCircularCuts, bool IncludeCentermarks, bool IncludeRecoveredPunchCenters, object HoleTableStyle, object Layer): HoleTable",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.AddByFeatureType",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > HoleTables->HoleTables.AddByFeatureType",
         "access_chain_part": "",
@@ -160,7 +150,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "17"
+        "param_count": "11"
       }
     }
   ]

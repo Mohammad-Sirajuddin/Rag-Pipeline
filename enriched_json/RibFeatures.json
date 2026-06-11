@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "RibFeatures::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface RibFeatures. The Part RibFeatures collection object. A is a closed, thin-walled support shape. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, CreateDefinition. Collection of RibFeature (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.",
-      "metadata": {
-        "type_name": "RibFeatures",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "RibFeatures::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on RibFeatures. Returns RibFeature by index.",
+      "text_for_embedding": "PROPERTY: RibFeatures.Item: RibFeature [get]\nDescription: Item indexer on RibFeatures. Returns RibFeature by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures[index]\nDocument Types: part",
       "metadata": {
         "type_name": "RibFeatures",
         "member_name": "Item",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "RibFeatures::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on RibFeatures. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: RibFeatures.Count: int [get]\nDescription: Property Count on RibFeatures. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.Count\nDocument Types: part",
       "metadata": {
         "type_name": "RibFeatures",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "RibFeatures::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on RibFeatures. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: RibFeatures.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on RibFeatures. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "RibFeatures",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "RibFeatures::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on RibFeatures. Returns RibFeature. Parameters: [MarshalAs(UnmanagedType.Interface), RibDefinition Definition. Method that creates a new Rib feature.&amp;nbsp;The newly created RibFeature object is returned.",
+      "text_for_embedding": "METHOD: RibFeatures.Add(RibDefinition Definition): RibFeature\nDescription: Method Add on RibFeatures. Returns RibFeature. Parameters: RibDefinition Definition. Method that creates a new Rib feature.&amp;nbsp;The newly created RibFeature object is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.Add\nDocument Types: part",
       "metadata": {
         "type_name": "RibFeatures",
         "member_name": "Add",
@@ -106,7 +96,7 @@
         "return_type": "RibFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "RibFeatures.Add([MarshalAs(UnmanagedType.Interface), RibDefinition Definition): RibFeature",
+        "signature": "RibFeatures.Add(RibDefinition Definition): RibFeature",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.Add",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.Add",
@@ -115,13 +105,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "RibFeatures::CreateDefinition",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateDefinition on RibFeatures. Returns RibDefinition. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection ProfileCurves, bool IsRib, bool DirectionReversed, [MarshalAs(UnmanagedType.Struct), object Thickness. Method that creates a new RibDefinition object.&amp;nbsp;The object created does not represent a rib feature but instead is a representation of the information that defines a rib feature.&amp;nbsp;You can use this object as input to the RibFeatures.Add method to create the actual feature.",
+      "text_for_embedding": "METHOD: RibFeatures.CreateDefinition(ObjectCollection ProfileCurves, bool IsRib, bool DirectionReversed, object Thickness): RibDefinition\nDescription: Method CreateDefinition on RibFeatures. Returns RibDefinition. Parameters: ObjectCollection ProfileCurves, bool IsRib, bool DirectionReversed, object Thickness. Method that creates a new RibDefinition object.&amp;nbsp;The object created does not represent a rib feature but instead is a representation of the information that defines a rib feature.&amp;nbsp;You can use this object as input to the RibFeatures.Add method to create the actual feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.CreateDefinition\nDocument Types: part",
       "metadata": {
         "type_name": "RibFeatures",
         "member_name": "CreateDefinition",
@@ -129,7 +119,7 @@
         "return_type": "RibDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "RibFeatures.CreateDefinition([MarshalAs(UnmanagedType.Interface), ObjectCollection ProfileCurves, bool IsRib, bool DirectionReversed, [MarshalAs(UnmanagedType.Struct), object Thickness): RibDefinition",
+        "signature": "RibFeatures.CreateDefinition(ObjectCollection ProfileCurves, bool IsRib, bool DirectionReversed, object Thickness): RibDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.CreateDefinition",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures.CreateDefinition",
@@ -138,7 +128,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     }
   ]

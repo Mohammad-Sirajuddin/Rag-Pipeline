@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ClientNodeResources::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ClientNodeResources. This object is accessible through the . But it is in fact, just the one associated with the Document. In other words, all of the ClientNodeResource objects that are used inside the various BrowserPanes of this Document are to be found here. Inherits: IEnumerable. Properties: Count. Methods: ItemById, GetEnumerator, Add, AddNodeResource. Collection of ClientNodeResource (indexed access). Access path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.",
-      "metadata": {
-        "type_name": "ClientNodeResources",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ClientNodeResources::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on ClientNodeResources. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: ClientNodeResources.Count: int [get]\nDescription: Property Count on ClientNodeResources. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.Count\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientNodeResources",
         "member_name": "Count",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "ClientNodeResources::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on ClientNodeResources. Returns ClientNodeResource by index.",
+      "text_for_embedding": "PROPERTY: ClientNodeResources.Item: ClientNodeResource [get]\nDescription: Item indexer on ClientNodeResources. Returns ClientNodeResource by index.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources[index]\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientNodeResources",
         "member_name": "Item",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "ClientNodeResources::ItemById",
       "chunk_type": "member",
-      "text_for_embedding": "Method ItemById on ClientNodeResources. Returns ClientNodeResource. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId, int Id. Returns the specified NodeResource object from the collection.",
+      "text_for_embedding": "METHOD: ClientNodeResources.ItemById(string ClientId, int Id): ClientNodeResource\nDescription: Method ItemById on ClientNodeResources. Returns ClientNodeResource. Parameters: string ClientId, int Id. Returns the specified NodeResource object from the collection.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.ItemById\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientNodeResources",
         "member_name": "ItemById",
@@ -82,7 +72,7 @@
         "return_type": "ClientNodeResource",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientNodeResources.ItemById([MarshalAs(UnmanagedType.BStr), string ClientId, int Id): ClientNodeResource",
+        "signature": "ClientNodeResources.ItemById(string ClientId, int Id): ClientNodeResource",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.ItemById",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -91,13 +81,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ClientNodeResources::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on ClientNodeResources. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: ClientNodeResources.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on ClientNodeResources. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.GetEnumerator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientNodeResources",
         "member_name": "GetEnumerator",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "ClientNodeResources::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on ClientNodeResources. Returns ClientNodeResource. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId, int Id, [ComAliasName(\"stdole.IPictureDisp\"), MarshalAs(UnmanagedType.Interface), stdole.IPictureDisp Icon.",
+      "text_for_embedding": "METHOD: ClientNodeResources.Add(string ClientId, int Id, stdole.IPictureDisp Icon): ClientNodeResource\nDescription: Method Add on ClientNodeResources. Returns ClientNodeResource. Parameters: string ClientId, int Id, stdole.IPictureDisp Icon.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.Add\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientNodeResources",
         "member_name": "Add",
@@ -128,7 +118,7 @@
         "return_type": "ClientNodeResource",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientNodeResources.Add([MarshalAs(UnmanagedType.BStr), string ClientId, int Id, [ComAliasName(\"stdole.IPictureDisp\"), MarshalAs(UnmanagedType.Interface), stdole.IPictureDisp Icon): ClientNodeResource",
+        "signature": "ClientNodeResources.Add(string ClientId, int Id, stdole.IPictureDisp Icon): ClientNodeResource",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.Add",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -137,13 +127,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ClientNodeResources::AddNodeResource",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddNodeResource on ClientNodeResources. Returns ClientNodeResource. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId, int Id, [MarshalAs(UnmanagedType.BStr), string IconName. Method which creates new client resource object.",
+      "text_for_embedding": "METHOD: ClientNodeResources.AddNodeResource(string ClientId, int Id, string IconName): ClientNodeResource\nDescription: Method AddNodeResource on ClientNodeResources. Returns ClientNodeResource. Parameters: string ClientId, int Id, string IconName. Method which creates new client resource object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.AddNodeResource\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientNodeResources",
         "member_name": "AddNodeResource",
@@ -151,7 +141,7 @@
         "return_type": "ClientNodeResource",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientNodeResources.AddNodeResource([MarshalAs(UnmanagedType.BStr), string ClientId, int Id, [MarshalAs(UnmanagedType.BStr), string IconName): ClientNodeResource",
+        "signature": "ClientNodeResources.AddNodeResource(string ClientId, int Id, string IconName): ClientNodeResource",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > BrowserPanes->BrowserPanes > ClientNodeResources->ClientNodeResources.AddNodeResource",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -160,7 +150,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     }
   ]

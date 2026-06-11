@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "IntersectionCurveProxy::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface IntersectionCurveProxy. Represent a part IntersectionCurveProxy object within an assembly. Properties: AttributeSets, EntityOne, EntityTwo, Name, Parent, SketchEntities, NativeObject, ContainingOccurrence. Methods: BreakLink, Delete, Edit, GetReferenceKey.",
-      "metadata": {
-        "type_name": "IntersectionCurveProxy",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "IntersectionCurveProxy::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on IntersectionCurveProxy. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: IntersectionCurveProxy.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on IntersectionCurveProxy. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: IntersectionCurveProxy.AttributeSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "AttributeSets",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::BreakLink",
       "chunk_type": "member",
-      "text_for_embedding": "Method BreakLink on IntersectionCurveProxy. Returns void. Parameters: no parameters. Method that breaks the link between the intersection curve and the model.&amp;nbsp;This breaks the associativity to the model, allowing you to edit the individual sketch entities.",
+      "text_for_embedding": "METHOD: IntersectionCurveProxy.BreakLink(): void\nDescription: Method BreakLink on IntersectionCurveProxy. Returns void. Parameters: no parameters. Method that breaks the link between the intersection curve and the model.&amp;nbsp;This breaks the associativity to the model, allowing you to edit the individual sketch entities.\nAccess Path: IntersectionCurveProxy.BreakLink\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "BreakLink",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on IntersectionCurveProxy. Returns void. Parameters: no parameters. Method that deletes the intersection curve. This will delete all of the related sketch entities.",
+      "text_for_embedding": "METHOD: IntersectionCurveProxy.Delete(): void\nDescription: Method Delete on IntersectionCurveProxy. Returns void. Parameters: no parameters. Method that deletes the intersection curve. This will delete all of the related sketch entities.\nAccess Path: IntersectionCurveProxy.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "Delete",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::Edit",
       "chunk_type": "member",
-      "text_for_embedding": "Method Edit on IntersectionCurveProxy. Returns IntersectionCurve. Parameters: [MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo. Method that edits all of the inputs used to compute the intersection curve.&amp;nbsp;This method is more efficient than setting each of the individual properties since this will result in a single compute rather than computing after each property edit.",
+      "text_for_embedding": "METHOD: IntersectionCurveProxy.Edit(object EntityOne, object EntityTwo): IntersectionCurve\nDescription: Method Edit on IntersectionCurveProxy. Returns IntersectionCurve. Parameters: object EntityOne, object EntityTwo. Method that edits all of the inputs used to compute the intersection curve.&amp;nbsp;This method is more efficient than setting each of the individual properties since this will result in a single compute rather than computing after each property edit.\nAccess Path: IntersectionCurveProxy.Edit\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "Edit",
@@ -99,7 +89,7 @@
         "return_type": "IntersectionCurve",
         "chunk_type": "member",
         "type": "method",
-        "signature": "IntersectionCurveProxy.Edit([MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo): IntersectionCurve",
+        "signature": "IntersectionCurveProxy.Edit(object EntityOne, object EntityTwo): IntersectionCurve",
         "access_chain": "IntersectionCurveProxy.Edit",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -108,13 +98,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "IntersectionCurveProxy::EntityOne",
       "chunk_type": "member",
-      "text_for_embedding": "Property EntityOne on IntersectionCurveProxy. Returns object. Read-write.  Read-write property that defines the first entity involved in the intersection.",
+      "text_for_embedding": "PROPERTY: IntersectionCurveProxy.EntityOne: object [get/set]\nDescription: Property EntityOne on IntersectionCurveProxy. Returns object. Read-write.  Read-write property that defines the first entity involved in the intersection.\nAccess Path: IntersectionCurveProxy.EntityOne\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "EntityOne",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::EntityTwo",
       "chunk_type": "member",
-      "text_for_embedding": "Property EntityTwo on IntersectionCurveProxy. Returns object. Read-write.  Read-write property that defines the second entity(s) involved in the intersection.",
+      "text_for_embedding": "PROPERTY: IntersectionCurveProxy.EntityTwo: object [get/set]\nDescription: Property EntityTwo on IntersectionCurveProxy. Returns object. Read-write.  Read-write property that defines the second entity(s) involved in the intersection.\nAccess Path: IntersectionCurveProxy.EntityTwo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "EntityTwo",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on IntersectionCurveProxy. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: IntersectionCurveProxy.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on IntersectionCurveProxy. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: IntersectionCurveProxy.GetReferenceKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "GetReferenceKey",
@@ -168,7 +158,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "IntersectionCurveProxy.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "IntersectionCurveProxy.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "IntersectionCurveProxy.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -177,13 +167,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "IntersectionCurveProxy::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on IntersectionCurveProxy. Returns string. Read-write.  Property that gets and sets name of the intersection curve.",
+      "text_for_embedding": "PROPERTY: IntersectionCurveProxy.Name: string [get/set]\nDescription: Property Name on IntersectionCurveProxy. Returns string. Read-write.  Property that gets and sets name of the intersection curve.\nAccess Path: IntersectionCurveProxy.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "Name",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on IntersectionCurveProxy. Returns Sketch3D. Read-only.  Read-only property that returns the parent 3D sketch of the intersection curve.",
+      "text_for_embedding": "PROPERTY: IntersectionCurveProxy.Parent: Sketch3D [get]\nDescription: Property Parent on IntersectionCurveProxy. Returns Sketch3D. Read-only.  Read-only property that returns the parent 3D sketch of the intersection curve.\nAccess Path: IntersectionCurveProxy.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "Parent",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::SketchEntities",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEntities on IntersectionCurveProxy. Returns SketchEntities3DEnumerator. Read-only.  Read-only property that returns a collection of sketch entities that belong to the intersection curve. The sketch entities returned by this property cannot be edited or deleted because they are associated with the intersection curve in the model.&amp;nbsp;The BreakLink method can be used to break this association so they are individually editable.",
+      "text_for_embedding": "PROPERTY: IntersectionCurveProxy.SketchEntities: SketchEntities3DEnumerator [get]\nDescription: Property SketchEntities on IntersectionCurveProxy. Returns SketchEntities3DEnumerator. Read-only.  Read-only property that returns a collection of sketch entities that belong to the intersection curve. The sketch entities returned by this property cannot be edited or deleted because they are associated with the intersection curve in the model.&amp;nbsp;The BreakLink method can be used to break this association so they are individually editable.\nAccess Path: IntersectionCurveProxy.SketchEntities\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "SketchEntities",
@@ -252,7 +242,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::NativeObject",
       "chunk_type": "member",
-      "text_for_embedding": "Property NativeObject on IntersectionCurveProxy. Returns IntersectionCurve. Read-only.  Gets the object in the context of the definition instead of the containing assembly.",
+      "text_for_embedding": "PROPERTY: IntersectionCurveProxy.NativeObject: IntersectionCurve [get]\nDescription: Property NativeObject on IntersectionCurveProxy. Returns IntersectionCurve. Read-only.  Gets the object in the context of the definition instead of the containing assembly.\nAccess Path: IntersectionCurveProxy.NativeObject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "NativeObject",
@@ -275,7 +265,7 @@
     {
       "chunk_id": "IntersectionCurveProxy::ContainingOccurrence",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContainingOccurrence on IntersectionCurveProxy. Returns ComponentOccurrence. Read-only.  Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence.",
+      "text_for_embedding": "PROPERTY: IntersectionCurveProxy.ContainingOccurrence: ComponentOccurrence [get]\nDescription: Property ContainingOccurrence on IntersectionCurveProxy. Returns ComponentOccurrence. Read-only.  Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence.\nAccess Path: IntersectionCurveProxy.ContainingOccurrence\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "IntersectionCurveProxy",
         "member_name": "ContainingOccurrence",

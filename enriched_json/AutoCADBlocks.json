@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "AutoCADBlocks::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface AutoCADBlocks. The AutoCADBlocks collection object provides access to the instances of the blocks on a specific sheet. It also provides the ability to place blocks onto a sheet. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add. Collection of AutoCADBlock (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.",
-      "metadata": {
-        "type_name": "AutoCADBlocks",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "AutoCADBlocks::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on AutoCADBlocks. Returns AutoCADBlock by index.",
+      "text_for_embedding": "PROPERTY: AutoCADBlocks.Item: AutoCADBlock [get]\nDescription: Item indexer on AutoCADBlocks. Returns AutoCADBlock by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlocks",
         "member_name": "Item",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "AutoCADBlocks::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on AutoCADBlocks. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: AutoCADBlocks.Count: int [get]\nDescription: Property Count on AutoCADBlocks. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlocks",
         "member_name": "Count",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "AutoCADBlocks::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on AutoCADBlocks. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: AutoCADBlocks.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on AutoCADBlocks. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlocks",
         "member_name": "GetEnumerator",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "AutoCADBlocks::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on AutoCADBlocks. Returns AutoCADBlock. Parameters: [MarshalAs(UnmanagedType.Interface), AutoCADBlockDefinition Definition, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Rotation, double Scale, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings, bool Static. Method that places an AutoCAD block onto the sheet.",
+      "text_for_embedding": "METHOD: AutoCADBlocks.Add(AutoCADBlockDefinition Definition, Point2d Position, double Rotation, double Scale, object PromptStrings, bool Static): AutoCADBlock\nDescription: Method Add on AutoCADBlocks. Returns AutoCADBlock. Parameters: AutoCADBlockDefinition Definition, Point2d Position, double Rotation, double Scale, object PromptStrings, bool Static. Method that places an AutoCAD block onto the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "AutoCADBlocks",
         "member_name": "Add",
@@ -105,7 +95,7 @@
         "return_type": "AutoCADBlock",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AutoCADBlocks.Add([MarshalAs(UnmanagedType.Interface), AutoCADBlockDefinition Definition, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Rotation, double Scale, [MarshalAs(UnmanagedType.Struct), In, object PromptStrings, bool Static): AutoCADBlock",
+        "signature": "AutoCADBlocks.Add(AutoCADBlockDefinition Definition, Point2d Position, double Rotation, double Scale, object PromptStrings, bool Static): AutoCADBlock",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > AutoCADBlocks->AutoCADBlocks.Add",
         "access_chain_part": "",
@@ -114,7 +104,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "6"
       }
     }
   ]

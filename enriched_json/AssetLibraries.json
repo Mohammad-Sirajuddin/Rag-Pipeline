@@ -13,19 +13,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "AssetLibraries::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface AssetLibraries. The AssetLibraries collection object provides access to the various asset libraries and also supports opening and migrating existing libraries, and creating new libraries. A library can contain both appearance and physical material assets. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, Open, MigrateInventorStyle. Collection of AssetLibrary (indexed access). Access path: Application > AssetLibraries->AssetLibraries.",
-      "metadata": {
-        "type_name": "AssetLibraries",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "AssetLibraries::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on AssetLibraries. Returns int. Read-only.  Gets the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: AssetLibraries.Count: int [get]\nDescription: Property Count on AssetLibraries. Returns int. Read-only.  Gets the number of items in this collection.\nAccess Path: Application > AssetLibraries->AssetLibraries.Count\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AssetLibraries",
         "member_name": "Count",
@@ -48,7 +38,7 @@
     {
       "chunk_id": "AssetLibraries::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on AssetLibraries. Returns AssetLibrary by index.",
+      "text_for_embedding": "PROPERTY: AssetLibraries.Item: AssetLibrary [get]\nDescription: Item indexer on AssetLibraries. Returns AssetLibrary by index.\nAccess Path: Application > AssetLibraries->AssetLibraries[index]\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AssetLibraries",
         "member_name": "Item",
@@ -71,7 +61,7 @@
     {
       "chunk_id": "AssetLibraries::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on AssetLibraries. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: AssetLibraries.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on AssetLibraries. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > AssetLibraries->AssetLibraries.GetEnumerator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AssetLibraries",
         "member_name": "GetEnumerator",
@@ -94,7 +84,7 @@
     {
       "chunk_id": "AssetLibraries::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on AssetLibraries. Returns AssetLibrary. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that creates a new asset library. The newly created AssetLibrary object is returned. The library can contain both appearance and material assets.",
+      "text_for_embedding": "METHOD: AssetLibraries.Add(string FullFileName): AssetLibrary\nDescription: Method Add on AssetLibraries. Returns AssetLibrary. Parameters: string FullFileName. Method that creates a new asset library. The newly created AssetLibrary object is returned. The library can contain both appearance and material assets.\nAccess Path: Application > AssetLibraries->AssetLibraries.Add\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AssetLibraries",
         "member_name": "Add",
@@ -102,7 +92,7 @@
         "return_type": "AssetLibrary",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AssetLibraries.Add([MarshalAs(UnmanagedType.BStr), string FullFileName): AssetLibrary",
+        "signature": "AssetLibraries.Add(string FullFileName): AssetLibrary",
         "access_chain": "Application > AssetLibraries->AssetLibraries.Add",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -111,13 +101,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "AssetLibraries::Open",
       "chunk_type": "member",
-      "text_for_embedding": "Method Open on AssetLibraries. Returns AssetLibrary. Parameters: [MarshalAs(UnmanagedType.BStr), string FullFileName. Method that open an existing asset library. The opened AssetLibrary object is returned.",
+      "text_for_embedding": "METHOD: AssetLibraries.Open(string FullFileName): AssetLibrary\nDescription: Method Open on AssetLibraries. Returns AssetLibrary. Parameters: string FullFileName. Method that open an existing asset library. The opened AssetLibrary object is returned.\nAccess Path: Application > AssetLibraries->AssetLibraries.Open\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AssetLibraries",
         "member_name": "Open",
@@ -125,7 +115,7 @@
         "return_type": "AssetLibrary",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AssetLibraries.Open([MarshalAs(UnmanagedType.BStr), string FullFileName): AssetLibrary",
+        "signature": "AssetLibraries.Open(string FullFileName): AssetLibrary",
         "access_chain": "Application > AssetLibraries->AssetLibraries.Open",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -134,13 +124,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "AssetLibraries::MigrateInventorStyle",
       "chunk_type": "member",
-      "text_for_embedding": "Method MigrateInventorStyle on AssetLibraries. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string InventorLibraryPath, bool ImportMaterialStyles, [MarshalAs(UnmanagedType.BStr), string TargetLibrary. Method that migrates existing inventor color and material styles into an existing or new library.",
+      "text_for_embedding": "METHOD: AssetLibraries.MigrateInventorStyle(string InventorLibraryPath, bool ImportMaterialStyles, string TargetLibrary): void\nDescription: Method MigrateInventorStyle on AssetLibraries. Returns void. Parameters: string InventorLibraryPath, bool ImportMaterialStyles, string TargetLibrary. Method that migrates existing inventor color and material styles into an existing or new library.\nAccess Path: Application > AssetLibraries->AssetLibraries.MigrateInventorStyle\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "AssetLibraries",
         "member_name": "MigrateInventorStyle",
@@ -148,7 +138,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "AssetLibraries.MigrateInventorStyle([MarshalAs(UnmanagedType.BStr), string InventorLibraryPath, bool ImportMaterialStyles, [MarshalAs(UnmanagedType.BStr), string TargetLibrary): void",
+        "signature": "AssetLibraries.MigrateInventorStyle(string InventorLibraryPath, bool ImportMaterialStyles, string TargetLibrary): void",
         "access_chain": "Application > AssetLibraries->AssetLibraries.MigrateInventorStyle",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -157,7 +147,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     }
   ]

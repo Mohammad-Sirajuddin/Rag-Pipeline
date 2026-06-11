@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "GeometryIntent::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface GeometryIntent. The GeometryIntent object represents a geometry intent for use in various annotation and view creations. Properties: Geometry, Intent, IntentType, PointOnSheet, Point. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CreateGeometryIntent->GeometryIntent.",
-      "metadata": {
-        "type_name": "GeometryIntent",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "GeometryIntent::Geometry",
       "chunk_type": "member",
-      "text_for_embedding": "Property Geometry on GeometryIntent. Returns object. Read-only.  Property that returns the geometry associated with the intent.",
+      "text_for_embedding": "PROPERTY: GeometryIntent.Geometry: object [get]\nDescription: Property Geometry on GeometryIntent. Returns object. Read-only.  Property that returns the geometry associated with the intent.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CreateGeometryIntent->GeometryIntent.Geometry\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometryIntent",
         "member_name": "Geometry",
@@ -49,7 +39,7 @@
     {
       "chunk_id": "GeometryIntent::Intent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Intent on GeometryIntent. Returns object. Read-only.  Property that returns the intent point on the input geometry. This can be a value from PointIntentEnum, a geometry if the intent is the intersection of two geometries, a Point2d object that specifies a sheet point on the geometry or a double value indicating the parameter on the input curve geometry.",
+      "text_for_embedding": "PROPERTY: GeometryIntent.Intent: object [get]\nDescription: Property Intent on GeometryIntent. Returns object. Read-only.  Property that returns the intent point on the input geometry. This can be a value from PointIntentEnum, a geometry if the intent is the intersection of two geometries, a Point2d object that specifies a sheet point on the geometry or a double value indicating the parameter on the input curve geometry.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CreateGeometryIntent->GeometryIntent.Intent\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometryIntent",
         "member_name": "Intent",
@@ -72,7 +62,7 @@
     {
       "chunk_id": "GeometryIntent::IntentType",
       "chunk_type": "member",
-      "text_for_embedding": "Property IntentType on GeometryIntent. Returns IntentTypeEnum. Read-only.  Property that returns intent type indicating the type of value that the Intent property will return. Possible return values are kPointEnumIntent (a PointIntentEnum will be returned), kPoint2dIntent (a Point2d object will be returned), kParameterIntent (a double value will be returned), kGeometryIntent (a DrawingCurve or a SketchEntity will be returned) or kNoPointIntent (the GeometryIntent is not a point and the Intent property will not return a meaningful value).",
+      "text_for_embedding": "PROPERTY: GeometryIntent.IntentType: IntentTypeEnum [get]\nDescription: Property IntentType on GeometryIntent. Returns IntentTypeEnum. Read-only.  Property that returns intent type indicating the type of value that the Intent property will return. Possible return values are kPointEnumIntent (a PointIntentEnum will be returned), kPoint2dIntent (a Point2d object will be returned), kParameterIntent (a double value will be returned), kGeometryIntent (a DrawingCurve or a SketchEntity will be returned) or kNoPointIntent (the GeometryIntent is not a point and the Intent property will not return a meaningful value).\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CreateGeometryIntent->GeometryIntent.IntentType\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometryIntent",
         "member_name": "IntentType",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "GeometryIntent::PointOnSheet",
       "chunk_type": "member",
-      "text_for_embedding": "Property PointOnSheet on GeometryIntent. Returns Point2d. Read-only.  Property that returns the point on sheet represented by a point intent. This property returns Nothing if this is not a point intent.",
+      "text_for_embedding": "PROPERTY: GeometryIntent.PointOnSheet: Point2d [get]\nDescription: Property PointOnSheet on GeometryIntent. Returns Point2d. Read-only.  Property that returns the point on sheet represented by a point intent. This property returns Nothing if this is not a point intent.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CreateGeometryIntent->GeometryIntent.PointOnSheet\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometryIntent",
         "member_name": "PointOnSheet",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "GeometryIntent::Point",
       "chunk_type": "member",
-      "text_for_embedding": "Property Point on GeometryIntent. Returns Point. Read-only.  Read-only property that returns a 3d point define by the geometry intent.&amp;nbsp;This property returns nothing there is not a 3d point intent.",
+      "text_for_embedding": "PROPERTY: GeometryIntent.Point: Point [get]\nDescription: Property Point on GeometryIntent. Returns Point. Read-only.  Read-only property that returns a 3d point define by the geometry intent.&amp;nbsp;This property returns nothing there is not a 3d point intent.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > CreateGeometryIntent->GeometryIntent.Point\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometryIntent",
         "member_name": "Point",

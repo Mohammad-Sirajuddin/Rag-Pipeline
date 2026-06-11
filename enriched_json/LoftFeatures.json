@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "LoftFeatures::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface LoftFeatures. The LoftFeatures collection object provides access to existing loft features and supports the ability to create new loft features. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, CreateMapCurves, _Add, Add, CreateLoftDefinition. Collection of LoftFeature (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.",
-      "metadata": {
-        "type_name": "LoftFeatures",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "LoftFeatures::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on LoftFeatures. Returns LoftFeature by index.",
+      "text_for_embedding": "PROPERTY: LoftFeatures.Item: LoftFeature [get]\nDescription: Item indexer on LoftFeatures. Returns LoftFeature by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures[index]\nDocument Types: part",
       "metadata": {
         "type_name": "LoftFeatures",
         "member_name": "Item",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "LoftFeatures::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on LoftFeatures. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: LoftFeatures.Count: int [get]\nDescription: Property Count on LoftFeatures. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.Count\nDocument Types: part",
       "metadata": {
         "type_name": "LoftFeatures",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "LoftFeatures::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on LoftFeatures. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: LoftFeatures.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on LoftFeatures. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "LoftFeatures",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "LoftFeatures::CreateMapCurves",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateMapCurves on LoftFeatures. Returns MapPointCurves. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Sections. Method that creates a new MapPointCurves object. You then use functionality provided by the resulting MapPointCurves object to define the specific point mapping.",
+      "text_for_embedding": "METHOD: LoftFeatures.CreateMapCurves(ObjectCollection Sections): MapPointCurves\nDescription: Method CreateMapCurves on LoftFeatures. Returns MapPointCurves. Parameters: ObjectCollection Sections. Method that creates a new MapPointCurves object. You then use functionality provided by the resulting MapPointCurves object to define the specific point mapping.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.CreateMapCurves\nDocument Types: part",
       "metadata": {
         "type_name": "LoftFeatures",
         "member_name": "CreateMapCurves",
@@ -106,7 +96,7 @@
         "return_type": "MapPointCurves",
         "chunk_type": "member",
         "type": "method",
-        "signature": "LoftFeatures.CreateMapCurves([MarshalAs(UnmanagedType.Interface), ObjectCollection Sections): MapPointCurves",
+        "signature": "LoftFeatures.CreateMapCurves(ObjectCollection Sections): MapPointCurves",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.CreateMapCurves",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.CreateMapCurves",
@@ -115,13 +105,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "LoftFeatures::_Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method _Add on LoftFeatures. Returns LoftFeature. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Sections, PartFeatureOperationEnum Operation, LoftConditionEnum StartSectionCondition, [MarshalAs(UnmanagedType.Struct), In, object StartSectionImpact, [MarshalAs(UnmanagedType.Struct), In, object StartSectionAngle, LoftConditionEnum EndSectionCondition, [MarshalAs(UnmanagedType.Struct), In, object EndSectionImpact, [MarshalAs(UnmanagedType.Struct), In, object EndSectionAngle, bool Closed, [MarshalAs(UnmanagedType.Struct), In, object Rails, [MarshalAs(UnmanagedType.Struct), In, object MapPointCurves.",
+      "text_for_embedding": "METHOD: LoftFeatures._Add(ObjectCollection Sections, PartFeatureOperationEnum Operation, LoftConditionEnum StartSectionCondition, object StartSectionImpact, object StartSectionAngle, LoftConditionEnum EndSectionCondition, object EndSectionImpact, object EndSectionAngle, bool Closed, object Rails, object MapPointCurves): LoftFeature\nDescription: Method _Add on LoftFeatures. Returns LoftFeature. Parameters: ObjectCollection Sections, PartFeatureOperationEnum Operation, LoftConditionEnum StartSectionCondition, object StartSectionImpact, object StartSectionAngle, LoftConditionEnum EndSectionCondition, object EndSectionImpact, object EndSectionAngle, bool Closed, object Rails, object MapPointCurves.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures._Add\nDocument Types: part",
       "metadata": {
         "type_name": "LoftFeatures",
         "member_name": "_Add",
@@ -129,7 +119,7 @@
         "return_type": "LoftFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "LoftFeatures._Add([MarshalAs(UnmanagedType.Interface), ObjectCollection Sections, PartFeatureOperationEnum Operation, LoftConditionEnum StartSectionCondition, [MarshalAs(UnmanagedType.Struct), In, object StartSectionImpact, [MarshalAs(UnmanagedType.Struct), In, object StartSectionAngle, LoftConditionEnum EndSectionCondition, [MarshalAs(UnmanagedType.Struct), In, object EndSectionImpact, [MarshalAs(UnmanagedType.Struct), In, object EndSectionAngle, bool Closed, [MarshalAs(UnmanagedType.Struct), In, object Rails, [MarshalAs(UnmanagedType.Struct), In, object MapPointCurves): LoftFeature",
+        "signature": "LoftFeatures._Add(ObjectCollection Sections, PartFeatureOperationEnum Operation, LoftConditionEnum StartSectionCondition, object StartSectionImpact, object StartSectionAngle, LoftConditionEnum EndSectionCondition, object EndSectionImpact, object EndSectionAngle, bool Closed, object Rails, object MapPointCurves): LoftFeature",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures._Add",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures._Add",
@@ -138,13 +128,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "24"
+        "param_count": "11"
       }
     },
     {
       "chunk_id": "LoftFeatures::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on LoftFeatures. Returns LoftFeature. Parameters: [MarshalAs(UnmanagedType.Interface), LoftDefinition Definition. Method that creates a new loft.",
+      "text_for_embedding": "METHOD: LoftFeatures.Add(LoftDefinition Definition): LoftFeature\nDescription: Method Add on LoftFeatures. Returns LoftFeature. Parameters: LoftDefinition Definition. Method that creates a new loft.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.Add\nDocument Types: part",
       "metadata": {
         "type_name": "LoftFeatures",
         "member_name": "Add",
@@ -152,7 +142,7 @@
         "return_type": "LoftFeature",
         "chunk_type": "member",
         "type": "method",
-        "signature": "LoftFeatures.Add([MarshalAs(UnmanagedType.Interface), LoftDefinition Definition): LoftFeature",
+        "signature": "LoftFeatures.Add(LoftDefinition Definition): LoftFeature",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.Add",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.Add",
@@ -161,13 +151,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "LoftFeatures::CreateLoftDefinition",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateLoftDefinition on LoftFeatures. Returns LoftDefinition. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Sections, PartFeatureOperationEnum Operation. Method that creates a LoftDefinition object that defines the input definition for a loft feature.",
+      "text_for_embedding": "METHOD: LoftFeatures.CreateLoftDefinition(ObjectCollection Sections, PartFeatureOperationEnum Operation): LoftDefinition\nDescription: Method CreateLoftDefinition on LoftFeatures. Returns LoftDefinition. Parameters: ObjectCollection Sections, PartFeatureOperationEnum Operation. Method that creates a LoftDefinition object that defines the input definition for a loft feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.CreateLoftDefinition\nDocument Types: part",
       "metadata": {
         "type_name": "LoftFeatures",
         "member_name": "CreateLoftDefinition",
@@ -175,7 +165,7 @@
         "return_type": "LoftDefinition",
         "chunk_type": "member",
         "type": "method",
-        "signature": "LoftFeatures.CreateLoftDefinition([MarshalAs(UnmanagedType.Interface), ObjectCollection Sections, PartFeatureOperationEnum Operation): LoftDefinition",
+        "signature": "LoftFeatures.CreateLoftDefinition(ObjectCollection Sections, PartFeatureOperationEnum Operation): LoftDefinition",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.CreateLoftDefinition",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > LoftFeatures->LoftFeatures.CreateLoftDefinition",
@@ -184,7 +174,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     }
   ]

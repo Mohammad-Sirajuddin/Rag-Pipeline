@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ClientGraphics::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ClientGraphics. The ClientGraphics object is a collection of objects. Inherits: IEnumerable. Properties: Parent, Count, ClientId, RangeBox, Selectable, Visible, NonTransacting. Methods: get_ItemById, AddNode, Delete, GetEnumerator. Collection of GraphicsNode (indexed access). Access path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.",
-      "metadata": {
-        "type_name": "ClientGraphics",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ClientGraphics::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on ClientGraphics. Returns ClientGraphicsCollection. Read-only.  Property returns the logical parent of this object.",
+      "text_for_embedding": "PROPERTY: ClientGraphics.Parent: ClientGraphicsCollection [get]\nDescription: Property Parent on ClientGraphics. Returns ClientGraphicsCollection. Read-only.  Property returns the logical parent of this object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "ClientGraphics::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on ClientGraphics. Returns int. Read-only.  Property that returns the number of GraphicsNode objects associated with this ClientGraphics object.",
+      "text_for_embedding": "PROPERTY: ClientGraphics.Count: int [get]\nDescription: Property Count on ClientGraphics. Returns int. Read-only.  Property that returns the number of GraphicsNode objects associated with this ClientGraphics object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.Count\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "Count",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "ClientGraphics::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on ClientGraphics. Returns GraphicsNode by index.",
+      "text_for_embedding": "PROPERTY: ClientGraphics.Item: GraphicsNode [get]\nDescription: Item indexer on ClientGraphics. Returns GraphicsNode by index.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics[index]\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "Item",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "ClientGraphics::get_ItemById",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_ItemById on ClientGraphics. Returns GraphicsNode. Parameters: int NodeId.",
+      "text_for_embedding": "METHOD: ClientGraphics.get_ItemById(int NodeId): GraphicsNode\nDescription: Method get_ItemById on ClientGraphics. Returns GraphicsNode. Parameters: int NodeId.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.get_ItemById\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "get_ItemById",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "ClientGraphics::ClientId",
       "chunk_type": "member",
-      "text_for_embedding": "Property ClientId on ClientGraphics. Returns string. Read-only.  Property that returns the ID of this ClientGraphics object.",
+      "text_for_embedding": "PROPERTY: ClientGraphics.ClientId: string [get]\nDescription: Property ClientId on ClientGraphics. Returns string. Read-only.  Property that returns the ID of this ClientGraphics object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.ClientId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "ClientId",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "ClientGraphics::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on ClientGraphics. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: ClientGraphics.RangeBox: Box [get]\nDescription: Property RangeBox on ClientGraphics. Returns Box. Read-only.  Property that returns a Box object which contains the opposing points of a rectangular box that is guaranteed to enclose this object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.RangeBox\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "RangeBox",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "ClientGraphics::AddNode",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddNode on ClientGraphics. Returns GraphicsNode. Parameters: int NodeId. Method that creates a new GraphicsNode object.",
+      "text_for_embedding": "METHOD: ClientGraphics.AddNode(int NodeId): GraphicsNode\nDescription: Method AddNode on ClientGraphics. Returns GraphicsNode. Parameters: int NodeId. Method that creates a new GraphicsNode object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.AddNode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "AddNode",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "ClientGraphics::Selectable",
       "chunk_type": "member",
-      "text_for_embedding": "Property Selectable on ClientGraphics. Returns GraphicsSelectabilityEnum. Read-write.  Property that gets and sets whether all of the GraphicsNode objects within the ClientGraphics object are selectable. When getting this property valid values are kAllGraphicsSelectable, kNoGraphicsSelectable, and kSomeGraphicsSelectable. When setting this property kAllGraphicsSelectable and kNoGraphicsSelectable are valid.",
+      "text_for_embedding": "PROPERTY: ClientGraphics.Selectable: GraphicsSelectabilityEnum [get/set]\nDescription: Property Selectable on ClientGraphics. Returns GraphicsSelectabilityEnum. Read-write.  Property that gets and sets whether all of the GraphicsNode objects within the ClientGraphics object are selectable. When getting this property valid values are kAllGraphicsSelectable, kNoGraphicsSelectable, and kSomeGraphicsSelectable. When setting this property kAllGraphicsSelectable and kNoGraphicsSelectable are valid.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.Selectable\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "Selectable",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "ClientGraphics::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on ClientGraphics. Returns GraphicsVisibilityEnum. Read-write.  Property that gets and sets whether all of the GraphicsNode objects within the ClientGraphics object are visible. When getting this property valid values are kAllGraphicsVisible, kNoGraphicsVisible, and kSomeGraphicsVisible. When setting this property kAllGraphicsVisible and kNoGraphicsVisible are valid.",
+      "text_for_embedding": "PROPERTY: ClientGraphics.Visible: GraphicsVisibilityEnum [get/set]\nDescription: Property Visible on ClientGraphics. Returns GraphicsVisibilityEnum. Read-write.  Property that gets and sets whether all of the GraphicsNode objects within the ClientGraphics object are visible. When getting this property valid values are kAllGraphicsVisible, kNoGraphicsVisible, and kSomeGraphicsVisible. When setting this property kAllGraphicsVisible and kNoGraphicsVisible are valid.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.Visible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "Visible",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "ClientGraphics::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on ClientGraphics. Returns void. Parameters: no parameters. Method that deletes this ClientGraphics object. This will delete all of its associated GraphicsNode objects too.",
+      "text_for_embedding": "METHOD: ClientGraphics.Delete(): void\nDescription: Method Delete on ClientGraphics. Returns void. Parameters: no parameters. Method that deletes this ClientGraphics object. This will delete all of its associated GraphicsNode objects too.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "Delete",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "ClientGraphics::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on ClientGraphics. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: ClientGraphics.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on ClientGraphics. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.GetEnumerator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "GetEnumerator",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "ClientGraphics::NonTransacting",
       "chunk_type": "member",
-      "text_for_embedding": "Property NonTransacting on ClientGraphics. Returns bool. Read-only.  Read-only property that returns whether the creation of this ClientGraphics object and all its associated data is non-transacting.",
+      "text_for_embedding": "PROPERTY: ClientGraphics.NonTransacting: bool [get]\nDescription: Property NonTransacting on ClientGraphics. Returns bool. Read-only.  Read-only property that returns whether the creation of this ClientGraphics object and all its associated data is non-transacting.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection > [index]->ClientGraphics.NonTransacting\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphics",
         "member_name": "NonTransacting",

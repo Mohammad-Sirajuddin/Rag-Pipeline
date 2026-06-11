@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "IntersectionCurve::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface IntersectionCurve. The IntersectionCurve object represents the results of creating an intersection curve calculation. It consists of one or more sketch entities that represent the intersection of the original input entities. Properties: AttributeSets, EntityOne, EntityTwo, Name, Parent, SketchEntities. Methods: BreakLink, Delete, Edit, GetReferenceKey. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.",
-      "metadata": {
-        "type_name": "IntersectionCurve",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "IntersectionCurve::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on IntersectionCurve. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: IntersectionCurve.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on IntersectionCurve. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.AttributeSets\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "AttributeSets",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "IntersectionCurve::BreakLink",
       "chunk_type": "member",
-      "text_for_embedding": "Method BreakLink on IntersectionCurve. Returns void. Parameters: no parameters. Method that breaks the link between the intersection curve and the model.&amp;nbsp;This breaks the associativity to the model, allowing you to edit the individual sketch entities.",
+      "text_for_embedding": "METHOD: IntersectionCurve.BreakLink(): void\nDescription: Method BreakLink on IntersectionCurve. Returns void. Parameters: no parameters. Method that breaks the link between the intersection curve and the model.&amp;nbsp;This breaks the associativity to the model, allowing you to edit the individual sketch entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.BreakLink\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "BreakLink",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "IntersectionCurve::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on IntersectionCurve. Returns void. Parameters: no parameters. Method that deletes the intersection curve. This will delete all of the related sketch entities.",
+      "text_for_embedding": "METHOD: IntersectionCurve.Delete(): void\nDescription: Method Delete on IntersectionCurve. Returns void. Parameters: no parameters. Method that deletes the intersection curve. This will delete all of the related sketch entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.Delete\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "Delete",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "IntersectionCurve::Edit",
       "chunk_type": "member",
-      "text_for_embedding": "Method Edit on IntersectionCurve. Returns IntersectionCurve. Parameters: [MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo. Method that edits all of the inputs used to compute the intersection curve.&amp;nbsp;This method is more efficient than setting each of the individual properties since this will result in a single compute rather than computing after each property edit.",
+      "text_for_embedding": "METHOD: IntersectionCurve.Edit(object EntityOne, object EntityTwo): IntersectionCurve\nDescription: Method Edit on IntersectionCurve. Returns IntersectionCurve. Parameters: object EntityOne, object EntityTwo. Method that edits all of the inputs used to compute the intersection curve.&amp;nbsp;This method is more efficient than setting each of the individual properties since this will result in a single compute rather than computing after each property edit.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.Edit\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "Edit",
@@ -106,7 +96,7 @@
         "return_type": "IntersectionCurve",
         "chunk_type": "member",
         "type": "method",
-        "signature": "IntersectionCurve.Edit([MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo): IntersectionCurve",
+        "signature": "IntersectionCurve.Edit(object EntityOne, object EntityTwo): IntersectionCurve",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.Edit",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.Edit",
@@ -115,13 +105,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "IntersectionCurve::EntityOne",
       "chunk_type": "member",
-      "text_for_embedding": "Property EntityOne on IntersectionCurve. Returns object. Read-write.  Read-write property that defines the first entity involved in the intersection.",
+      "text_for_embedding": "PROPERTY: IntersectionCurve.EntityOne: object [get/set]\nDescription: Property EntityOne on IntersectionCurve. Returns object. Read-write.  Read-write property that defines the first entity involved in the intersection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.EntityOne\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "EntityOne",
@@ -144,7 +134,7 @@
     {
       "chunk_id": "IntersectionCurve::EntityTwo",
       "chunk_type": "member",
-      "text_for_embedding": "Property EntityTwo on IntersectionCurve. Returns object. Read-write.  Read-write property that defines the second entity(s) involved in the intersection.",
+      "text_for_embedding": "PROPERTY: IntersectionCurve.EntityTwo: object [get/set]\nDescription: Property EntityTwo on IntersectionCurve. Returns object. Read-write.  Read-write property that defines the second entity(s) involved in the intersection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.EntityTwo\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "EntityTwo",
@@ -167,7 +157,7 @@
     {
       "chunk_id": "IntersectionCurve::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on IntersectionCurve. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: IntersectionCurve.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on IntersectionCurve. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.GetReferenceKey\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "GetReferenceKey",
@@ -175,7 +165,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "IntersectionCurve.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "IntersectionCurve.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.GetReferenceKey",
@@ -184,13 +174,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "IntersectionCurve::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on IntersectionCurve. Returns string. Read-write.  Property that gets and sets name of the intersection curve.",
+      "text_for_embedding": "PROPERTY: IntersectionCurve.Name: string [get/set]\nDescription: Property Name on IntersectionCurve. Returns string. Read-write.  Property that gets and sets name of the intersection curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.Name\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "Name",
@@ -213,7 +203,7 @@
     {
       "chunk_id": "IntersectionCurve::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on IntersectionCurve. Returns Sketch3D. Read-only.  Read-only property that returns the parent 3D sketch of the intersection curve.",
+      "text_for_embedding": "PROPERTY: IntersectionCurve.Parent: Sketch3D [get]\nDescription: Property Parent on IntersectionCurve. Returns Sketch3D. Read-only.  Read-only property that returns the parent 3D sketch of the intersection curve.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "Parent",
@@ -236,7 +226,7 @@
     {
       "chunk_id": "IntersectionCurve::SketchEntities",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEntities on IntersectionCurve. Returns SketchEntities3DEnumerator. Read-only.  Read-only property that returns a collection of sketch entities that belong to the intersection curve. The sketch entities returned by this property cannot be edited or deleted because they are associated with the intersection curve in the model.&amp;nbsp;The BreakLink method can be used to break this association so they are individually editable.",
+      "text_for_embedding": "PROPERTY: IntersectionCurve.SketchEntities: SketchEntities3DEnumerator [get]\nDescription: Property SketchEntities on IntersectionCurve. Returns SketchEntities3DEnumerator. Read-only.  Read-only property that returns a collection of sketch entities that belong to the intersection curve. The sketch entities returned by this property cannot be edited or deleted because they are associated with the intersection curve in the model.&amp;nbsp;The BreakLink method can be used to break this association so they are individually editable.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > IntersectionCurves->IntersectionCurves > [index]->IntersectionCurve.SketchEntities\nDocument Types: part",
       "metadata": {
         "type_name": "IntersectionCurve",
         "member_name": "SketchEntities",

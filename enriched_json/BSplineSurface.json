@@ -12,19 +12,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BSplineSurface::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BSplineSurface. The BSplineSurface object represent a surface curved according to BSpline poles, order, weights, and knots. Properties: Evaluator. Methods: GetBSplineInfo, GetBSplineData, PutBSplineInfoAndData, get_PoleAtIndex, set_PoleAtIndex, Copy. Access path: Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.",
-      "metadata": {
-        "type_name": "BSplineSurface",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BSplineSurface::GetBSplineInfo",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetBSplineInfo on BSplineSurface. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, int Order, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, int NumPoles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, int NumKnots, bool IsRational, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, bool IsPeriodic, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, bool IsClosed, bool IsPlanar, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double PlaneVector. Gets general information about the definition of the spline, including its order, number of poles and knots, and its rational, periodic, closed, and planar states.",
+      "text_for_embedding": "METHOD: BSplineSurface.GetBSplineInfo(int Order, int NumPoles, int NumKnots, bool IsRational, bool IsPeriodic, bool IsClosed, bool IsPlanar, double PlaneVector): void\nDescription: Method GetBSplineInfo on BSplineSurface. Returns void. Parameters: int Order, int NumPoles, int NumKnots, bool IsRational, bool IsPeriodic, bool IsClosed, bool IsPlanar, double PlaneVector. Gets general information about the definition of the spline, including its order, number of poles and knots, and its rational, periodic, closed, and planar states.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.GetBSplineInfo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineSurface",
         "member_name": "GetBSplineInfo",
@@ -32,7 +22,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BSplineSurface.GetBSplineInfo([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, int Order, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, int NumPoles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, int NumKnots, bool IsRational, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, bool IsPeriodic, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, bool IsClosed, bool IsPlanar, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double PlaneVector): void",
+        "signature": "BSplineSurface.GetBSplineInfo(int Order, int NumPoles, int NumKnots, bool IsRational, bool IsPeriodic, bool IsClosed, bool IsPlanar, double PlaneVector): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.GetBSplineInfo",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -41,13 +31,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "26"
+        "param_count": "8"
       }
     },
     {
       "chunk_id": "BSplineSurface::GetBSplineData",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetBSplineData on BSplineSurface. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Poles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double KnotsU, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double KnotsV, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Weights. Get the data defining this B-spline.",
+      "text_for_embedding": "METHOD: BSplineSurface.GetBSplineData(double Poles, double KnotsU, double KnotsV, double Weights): void\nDescription: Method GetBSplineData on BSplineSurface. Returns void. Parameters: double Poles, double KnotsU, double KnotsV, double Weights. Get the data defining this B-spline.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.GetBSplineData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineSurface",
         "member_name": "GetBSplineData",
@@ -55,7 +45,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BSplineSurface.GetBSplineData([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Poles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double KnotsU, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double KnotsV, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Weights): void",
+        "signature": "BSplineSurface.GetBSplineData(double Poles, double KnotsU, double KnotsV, double Weights): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.GetBSplineData",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -64,13 +54,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "16"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "BSplineSurface::PutBSplineInfoAndData",
       "chunk_type": "member",
-      "text_for_embedding": "Method PutBSplineInfoAndData on BSplineSurface. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, int Order, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Poles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double KnotsU, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double KnotsV, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Weights, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, bool IsPeriodic. Sets the definition data of the spline surface.",
+      "text_for_embedding": "METHOD: BSplineSurface.PutBSplineInfoAndData(int Order, double Poles, double KnotsU, double KnotsV, double Weights, bool IsPeriodic): void\nDescription: Method PutBSplineInfoAndData on BSplineSurface. Returns void. Parameters: int Order, double Poles, double KnotsU, double KnotsV, double Weights, bool IsPeriodic. Sets the definition data of the spline surface.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.PutBSplineInfoAndData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineSurface",
         "member_name": "PutBSplineInfoAndData",
@@ -78,7 +68,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BSplineSurface.PutBSplineInfoAndData([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, int Order, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Poles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double KnotsU, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double KnotsV, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Weights, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, bool IsPeriodic): void",
+        "signature": "BSplineSurface.PutBSplineInfoAndData(int Order, double Poles, double KnotsU, double KnotsV, double Weights, bool IsPeriodic): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.PutBSplineInfoAndData",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -87,13 +77,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "24"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "BSplineSurface::get_PoleAtIndex",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_PoleAtIndex on BSplineSurface. Returns Point. Parameters: int IndexU, int IndexV.",
+      "text_for_embedding": "METHOD: BSplineSurface.get_PoleAtIndex(int IndexU, int IndexV): Point\nDescription: Method get_PoleAtIndex on BSplineSurface. Returns Point. Parameters: int IndexU, int IndexV.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.get_PoleAtIndex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineSurface",
         "member_name": "get_PoleAtIndex",
@@ -116,7 +106,7 @@
     {
       "chunk_id": "BSplineSurface::set_PoleAtIndex",
       "chunk_type": "member",
-      "text_for_embedding": "Method set_PoleAtIndex on BSplineSurface. Returns void. Parameters: int IndexU, int IndexV, [MarshalAs(UnmanagedType.Interface), Point _param3.",
+      "text_for_embedding": "METHOD: BSplineSurface.set_PoleAtIndex(int IndexU, int IndexV, Point _param3): void\nDescription: Method set_PoleAtIndex on BSplineSurface. Returns void. Parameters: int IndexU, int IndexV, Point _param3.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.set_PoleAtIndex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineSurface",
         "member_name": "set_PoleAtIndex",
@@ -124,7 +114,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BSplineSurface.set_PoleAtIndex(int IndexU, int IndexV, [MarshalAs(UnmanagedType.Interface), Point _param3): void",
+        "signature": "BSplineSurface.set_PoleAtIndex(int IndexU, int IndexV, Point _param3): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.set_PoleAtIndex",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -133,13 +123,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "BSplineSurface::Evaluator",
       "chunk_type": "member",
-      "text_for_embedding": "Property Evaluator on BSplineSurface. Returns SurfaceEvaluator. Read-only.  Gets the surface evaluator for this surface.",
+      "text_for_embedding": "PROPERTY: BSplineSurface.Evaluator: SurfaceEvaluator [get]\nDescription: Property Evaluator on BSplineSurface. Returns SurfaceEvaluator. Read-only.  Gets the surface evaluator for this surface.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.Evaluator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineSurface",
         "member_name": "Evaluator",
@@ -162,7 +152,7 @@
     {
       "chunk_id": "BSplineSurface::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on BSplineSurface. Returns BSplineSurface. Parameters: no parameters. Creates a copy of this BSplineSurface object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original BSplineSurface object.",
+      "text_for_embedding": "METHOD: BSplineSurface.Copy(): BSplineSurface\nDescription: Method Copy on BSplineSurface. Returns BSplineSurface. Parameters: no parameters. Creates a copy of this BSplineSurface object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original BSplineSurface object.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineSurface->BSplineSurface.Copy\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineSurface",
         "member_name": "Copy",

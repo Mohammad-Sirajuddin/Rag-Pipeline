@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SketchLines::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SketchLines. The SketchLines object provides access to all of the objects in a sketch and provides methods to create additional sketch lines. See the article in the overviews section. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddByTwoPoints, AddAsTwoPointRectangle, AddAsThreePointRectangle, AddAsTwoPointCenteredRectangle, AddAsThreePointCenteredRectangle, AddAsPolygon. Collection of SketchLine (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.",
-      "metadata": {
-        "type_name": "SketchLines",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SketchLines::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on SketchLines. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: SketchLines.Count: int [get]\nDescription: Property Count on SketchLines. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "Count",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "SketchLines::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on SketchLines. Returns SketchLine by index.",
+      "text_for_embedding": "PROPERTY: SketchLines.Item: SketchLine [get]\nDescription: Item indexer on SketchLines. Returns SketchLine by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "Item",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "SketchLines::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on SketchLines. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: SketchLines.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on SketchLines. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "SketchLines::AddByTwoPoints",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByTwoPoints on SketchLines. Returns SketchLine. Parameters: [MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint. Method that creates a new sketch line based on the two input points. The new sketch line is returned.",
+      "text_for_embedding": "METHOD: SketchLines.AddByTwoPoints(object StartPoint, object EndPoint): SketchLine\nDescription: Method AddByTwoPoints on SketchLines. Returns SketchLine. Parameters: object StartPoint, object EndPoint. Method that creates a new sketch line based on the two input points. The new sketch line is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddByTwoPoints\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "AddByTwoPoints",
@@ -107,7 +97,7 @@
         "return_type": "SketchLine",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchLines.AddByTwoPoints([MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint): SketchLine",
+        "signature": "SketchLines.AddByTwoPoints(object StartPoint, object EndPoint): SketchLine",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddByTwoPoints",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddByTwoPoints",
         "access_chain_part": "",
@@ -116,13 +106,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "SketchLines::AddAsTwoPointRectangle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAsTwoPointRectangle on SketchLines. Returns SketchEntitiesEnumerator. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CornerPointOne, [MarshalAs(UnmanagedType.IDispatch), object CornerPointTwo. Method that creates four lines to represent a rectangle where the diagonal corners of the rectangle are defined by the two input points and the rectangle is aligned with the sketch X and Y axes. The four new sketch lines are returned in an SketchEntitiesEnumerator object.",
+      "text_for_embedding": "METHOD: SketchLines.AddAsTwoPointRectangle(object CornerPointOne, object CornerPointTwo): SketchEntitiesEnumerator\nDescription: Method AddAsTwoPointRectangle on SketchLines. Returns SketchEntitiesEnumerator. Parameters: object CornerPointOne, object CornerPointTwo. Method that creates four lines to represent a rectangle where the diagonal corners of the rectangle are defined by the two input points and the rectangle is aligned with the sketch X and Y axes. The four new sketch lines are returned in an SketchEntitiesEnumerator object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsTwoPointRectangle\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "AddAsTwoPointRectangle",
@@ -130,7 +120,7 @@
         "return_type": "SketchEntitiesEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchLines.AddAsTwoPointRectangle([MarshalAs(UnmanagedType.IDispatch), object CornerPointOne, [MarshalAs(UnmanagedType.IDispatch), object CornerPointTwo): SketchEntitiesEnumerator",
+        "signature": "SketchLines.AddAsTwoPointRectangle(object CornerPointOne, object CornerPointTwo): SketchEntitiesEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsTwoPointRectangle",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsTwoPointRectangle",
         "access_chain_part": "",
@@ -139,13 +129,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "SketchLines::AddAsThreePointRectangle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAsThreePointRectangle on SketchLines. Returns SketchEntitiesEnumerator. Parameters: [MarshalAs(UnmanagedType.IDispatch), object BasePointOne, [MarshalAs(UnmanagedType.IDispatch), object BasePointTwo, [MarshalAs(UnmanagedType.Interface), Point2d HeightPoint. Method that creates four lines to represent a rectangle where the base of the rectangle is defined by two points and the height is defined by a third point. The input points for the base can be either Point2d objects defining an X-Y point in space, or an existing SketchPoint object.",
+      "text_for_embedding": "METHOD: SketchLines.AddAsThreePointRectangle(object BasePointOne, object BasePointTwo, Point2d HeightPoint): SketchEntitiesEnumerator\nDescription: Method AddAsThreePointRectangle on SketchLines. Returns SketchEntitiesEnumerator. Parameters: object BasePointOne, object BasePointTwo, Point2d HeightPoint. Method that creates four lines to represent a rectangle where the base of the rectangle is defined by two points and the height is defined by a third point. The input points for the base can be either Point2d objects defining an X-Y point in space, or an existing SketchPoint object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsThreePointRectangle\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "AddAsThreePointRectangle",
@@ -153,7 +143,7 @@
         "return_type": "SketchEntitiesEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchLines.AddAsThreePointRectangle([MarshalAs(UnmanagedType.IDispatch), object BasePointOne, [MarshalAs(UnmanagedType.IDispatch), object BasePointTwo, [MarshalAs(UnmanagedType.Interface), Point2d HeightPoint): SketchEntitiesEnumerator",
+        "signature": "SketchLines.AddAsThreePointRectangle(object BasePointOne, object BasePointTwo, Point2d HeightPoint): SketchEntitiesEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsThreePointRectangle",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsThreePointRectangle",
         "access_chain_part": "",
@@ -162,13 +152,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "SketchLines::AddAsTwoPointCenteredRectangle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAsTwoPointCenteredRectangle on SketchLines. Returns SketchEntitiesEnumerator. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object CornerPoint. Method that creates four lines to represent a rectangle where the center of the rectangle is defined by a point and the corner of the rectangle is defined by the second point and the rectangle is aligned with the sketch x and y axes.&amp;nbsp;The input points can be either Point2d objects defining an x-y point in space, or an existing SketchPoint object.&amp;nbsp;If an existing sketch point is input, the lines will become connected to that point.&amp;nbsp;The created sketch lines are returned in a SketchEntitiesEnumerator object.&amp;nbsp;This includes the four lines representing the rectangle and the two internal construction lines.",
+      "text_for_embedding": "METHOD: SketchLines.AddAsTwoPointCenteredRectangle(object CenterPoint, object CornerPoint): SketchEntitiesEnumerator\nDescription: Method AddAsTwoPointCenteredRectangle on SketchLines. Returns SketchEntitiesEnumerator. Parameters: object CenterPoint, object CornerPoint. Method that creates four lines to represent a rectangle where the center of the rectangle is defined by a point and the corner of the rectangle is defined by the second point and the rectangle is aligned with the sketch x and y axes.&amp;nbsp;The input points can be either Point2d objects defining an x-y point in space, or an existing SketchPoint object.&amp;nbsp;If an existing sketch point is input, the lines will become connected to that point.&amp;nbsp;The created sketch lines are returned in a SketchEntitiesEnumerator object.&amp;nbsp;This includes the four lines representing the rectangle and the two internal construction lines.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsTwoPointCenteredRectangle\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "AddAsTwoPointCenteredRectangle",
@@ -176,7 +166,7 @@
         "return_type": "SketchEntitiesEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchLines.AddAsTwoPointCenteredRectangle([MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object CornerPoint): SketchEntitiesEnumerator",
+        "signature": "SketchLines.AddAsTwoPointCenteredRectangle(object CenterPoint, object CornerPoint): SketchEntitiesEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsTwoPointCenteredRectangle",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsTwoPointCenteredRectangle",
         "access_chain_part": "",
@@ -185,13 +175,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "SketchLines::AddAsThreePointCenteredRectangle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAsThreePointCenteredRectangle on SketchLines. Returns SketchEntitiesEnumerator. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object EdgePoint, [MarshalAs(UnmanagedType.Interface), Point2d WidthPoint. Method that creates four lines to represent a rectangle where the center of the rectangle is defined by a point, the length and orientation is defined by a second point, and the width defined by a third point.",
+      "text_for_embedding": "METHOD: SketchLines.AddAsThreePointCenteredRectangle(object CenterPoint, object EdgePoint, Point2d WidthPoint): SketchEntitiesEnumerator\nDescription: Method AddAsThreePointCenteredRectangle on SketchLines. Returns SketchEntitiesEnumerator. Parameters: object CenterPoint, object EdgePoint, Point2d WidthPoint. Method that creates four lines to represent a rectangle where the center of the rectangle is defined by a point, the length and orientation is defined by a second point, and the width defined by a third point.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsThreePointCenteredRectangle\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "AddAsThreePointCenteredRectangle",
@@ -199,7 +189,7 @@
         "return_type": "SketchEntitiesEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchLines.AddAsThreePointCenteredRectangle([MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object EdgePoint, [MarshalAs(UnmanagedType.Interface), Point2d WidthPoint): SketchEntitiesEnumerator",
+        "signature": "SketchLines.AddAsThreePointCenteredRectangle(object CenterPoint, object EdgePoint, Point2d WidthPoint): SketchEntitiesEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsThreePointCenteredRectangle",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsThreePointCenteredRectangle",
         "access_chain_part": "",
@@ -208,13 +198,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "SketchLines::AddAsPolygon",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAsPolygon on SketchLines. Returns SketchEntitiesEnumerator. Parameters: int NumberOfSides, [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object CircumferencePoint, bool Inscribed. Method that creates a polygon with up to 120 sides. The sketch lines representing the polygon are returned.",
+      "text_for_embedding": "METHOD: SketchLines.AddAsPolygon(int NumberOfSides, object CenterPoint, object CircumferencePoint, bool Inscribed): SketchEntitiesEnumerator\nDescription: Method AddAsPolygon on SketchLines. Returns SketchEntitiesEnumerator. Parameters: int NumberOfSides, object CenterPoint, object CircumferencePoint, bool Inscribed. Method that creates a polygon with up to 120 sides. The sketch lines representing the polygon are returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsPolygon\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchLines",
         "member_name": "AddAsPolygon",
@@ -222,7 +212,7 @@
         "return_type": "SketchEntitiesEnumerator",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchLines.AddAsPolygon(int NumberOfSides, [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object CircumferencePoint, bool Inscribed): SketchEntitiesEnumerator",
+        "signature": "SketchLines.AddAsPolygon(int NumberOfSides, object CenterPoint, object CircumferencePoint, bool Inscribed): SketchEntitiesEnumerator",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsPolygon",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchLines->SketchLines.AddAsPolygon",
         "access_chain_part": "",
@@ -231,7 +221,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     }
   ]

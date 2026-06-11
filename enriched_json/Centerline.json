@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Centerline::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Centerline. The Centerline object represents a centerline on a sheet. Properties: Parent, AttributeSets, Visible, CenterlineType, ModelWorkFeature, Attached, StartPoint, EndPoint, Geometry, GeometryType, Layer, Style, FitPoints, PatternCenter. Methods: GetReferenceKey, Delete, GetBisectorEntities. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.",
-      "metadata": {
-        "type_name": "Centerline",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Centerline::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on Centerline. Returns Sheet. Read-only.  Property that returns the parent Sheet object.",
+      "text_for_embedding": "PROPERTY: Centerline.Parent: Sheet [get]\nDescription: Property Parent on Centerline. Returns Sheet. Read-only.  Property that returns the parent Sheet object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "Parent",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "Centerline::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on Centerline. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: Centerline.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on Centerline. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.AttributeSets\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "AttributeSets",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "Centerline::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on Centerline. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: Centerline.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on Centerline. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.GetReferenceKey\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "GetReferenceKey",
@@ -81,7 +71,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Centerline.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "Centerline.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.GetReferenceKey",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.GetReferenceKey",
         "access_chain_part": "",
@@ -90,13 +80,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Centerline::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on Centerline. Returns void. Parameters: no parameters. Method that deletes the Centerline.",
+      "text_for_embedding": "METHOD: Centerline.Delete(): void\nDescription: Method Delete on Centerline. Returns void. Parameters: no parameters. Method that deletes the Centerline.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "Delete",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "Centerline::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on Centerline. Returns bool. Read-write.  Read-write property that gets and sets whether the centerline is visible.",
+      "text_for_embedding": "PROPERTY: Centerline.Visible: bool [get/set]\nDescription: Property Visible on Centerline. Returns bool. Read-write.  Read-write property that gets and sets whether the centerline is visible.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.Visible\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "Visible",
@@ -142,7 +132,7 @@
     {
       "chunk_id": "Centerline::CenterlineType",
       "chunk_type": "member",
-      "text_for_embedding": "Property CenterlineType on Centerline. Returns CenterlineTypeEnum. Read-only.  Property that gets the centerline type. This could return kRegularCenterline, kBisectorCenterline, kCenteredPatternCenterline or kWorkFeatureCenterline. If the property returns kWorkFeatureCenterline, the centerline is associated with a model work feature. The work feature can be obtained using the ModelWorkFeature property.",
+      "text_for_embedding": "PROPERTY: Centerline.CenterlineType: CenterlineTypeEnum [get]\nDescription: Property CenterlineType on Centerline. Returns CenterlineTypeEnum. Read-only.  Property that gets the centerline type. This could return kRegularCenterline, kBisectorCenterline, kCenteredPatternCenterline or kWorkFeatureCenterline. If the property returns kWorkFeatureCenterline, the centerline is associated with a model work feature. The work feature can be obtained using the ModelWorkFeature property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.CenterlineType\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "CenterlineType",
@@ -165,7 +155,7 @@
     {
       "chunk_id": "Centerline::ModelWorkFeature",
       "chunk_type": "member",
-      "text_for_embedding": "Property ModelWorkFeature on Centerline. Returns object. Read-only.  Property that returns the model work feature associated with this centerline. This property returns Nothing if the CenterlineType property is not kWorkFeatureCenterline.",
+      "text_for_embedding": "PROPERTY: Centerline.ModelWorkFeature: object [get]\nDescription: Property ModelWorkFeature on Centerline. Returns object. Read-only.  Property that returns the model work feature associated with this centerline. This property returns Nothing if the CenterlineType property is not kWorkFeatureCenterline.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.ModelWorkFeature\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "ModelWorkFeature",
@@ -188,7 +178,7 @@
     {
       "chunk_id": "Centerline::Attached",
       "chunk_type": "member",
-      "text_for_embedding": "Property Attached on Centerline. Returns bool. Read-only.  Property that returns whether the centerline is sick. Returns False if the centerline is sick.",
+      "text_for_embedding": "PROPERTY: Centerline.Attached: bool [get]\nDescription: Property Attached on Centerline. Returns bool. Read-only.  Property that returns whether the centerline is sick. Returns False if the centerline is sick.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.Attached\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "Attached",
@@ -211,7 +201,7 @@
     {
       "chunk_id": "Centerline::StartPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property StartPoint on Centerline. Returns Point2d. Read-write.  Read-write property that gets and sets the start point of the centerline.",
+      "text_for_embedding": "PROPERTY: Centerline.StartPoint: Point2d [get/set]\nDescription: Property StartPoint on Centerline. Returns Point2d. Read-write.  Read-write property that gets and sets the start point of the centerline.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.StartPoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "StartPoint",
@@ -234,7 +224,7 @@
     {
       "chunk_id": "Centerline::EndPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property EndPoint on Centerline. Returns Point2d. Read-write.  Read-write property that gets and sets the end point of the centerline.",
+      "text_for_embedding": "PROPERTY: Centerline.EndPoint: Point2d [get/set]\nDescription: Property EndPoint on Centerline. Returns Point2d. Read-write.  Read-write property that gets and sets the end point of the centerline.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.EndPoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "EndPoint",
@@ -257,7 +247,7 @@
     {
       "chunk_id": "Centerline::Geometry",
       "chunk_type": "member",
-      "text_for_embedding": "Property Geometry on Centerline. Returns object. Read-only.  Property that returns the geometry that defines the shape of the centerline object.",
+      "text_for_embedding": "PROPERTY: Centerline.Geometry: object [get]\nDescription: Property Geometry on Centerline. Returns object. Read-only.  Property that returns the geometry that defines the shape of the centerline object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.Geometry\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "Geometry",
@@ -280,7 +270,7 @@
     {
       "chunk_id": "Centerline::GeometryType",
       "chunk_type": "member",
-      "text_for_embedding": "Property GeometryType on Centerline. Returns CurveTypeEnum. Read-only.  Property that returns the type of the curve used to define the centerline. This property allows you to determine what type of object will be returned by the Geometry.",
+      "text_for_embedding": "PROPERTY: Centerline.GeometryType: CurveTypeEnum [get]\nDescription: Property GeometryType on Centerline. Returns CurveTypeEnum. Read-only.  Property that returns the type of the curve used to define the centerline. This property allows you to determine what type of object will be returned by the Geometry.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.GeometryType\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "GeometryType",
@@ -303,7 +293,7 @@
     {
       "chunk_id": "Centerline::Layer",
       "chunk_type": "member",
-      "text_for_embedding": "Property Layer on Centerline. Returns Layer. Read-write.  Gets and sets the layer associated with this object.",
+      "text_for_embedding": "PROPERTY: Centerline.Layer: Layer [get/set]\nDescription: Property Layer on Centerline. Returns Layer. Read-write.  Gets and sets the layer associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.Layer\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "Layer",
@@ -326,7 +316,7 @@
     {
       "chunk_id": "Centerline::Style",
       "chunk_type": "member",
-      "text_for_embedding": "Property Style on Centerline. Returns CentermarkStyle. Read-write.  Gets and sets the style associated with this centerline.",
+      "text_for_embedding": "PROPERTY: Centerline.Style: CentermarkStyle [get/set]\nDescription: Property Style on Centerline. Returns CentermarkStyle. Read-write.  Gets and sets the style associated with this centerline.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.Style\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "Style",
@@ -349,7 +339,7 @@
     {
       "chunk_id": "Centerline::FitPoints",
       "chunk_type": "member",
-      "text_for_embedding": "Property FitPoints on Centerline. Returns ObjectsEnumerator. Read-only.  Property that returns the collection of objects that define the path of the centerline.",
+      "text_for_embedding": "PROPERTY: Centerline.FitPoints: ObjectsEnumerator [get]\nDescription: Property FitPoints on Centerline. Returns ObjectsEnumerator. Read-only.  Property that returns the collection of objects that define the path of the centerline.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.FitPoints\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "FitPoints",
@@ -372,7 +362,7 @@
     {
       "chunk_id": "Centerline::GetBisectorEntities",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetBisectorEntities on Centerline. Returns void. Parameters: GeometryIntent EntityOne, GeometryIntent EntityTwo. Returns the two entities that the centerline bisects. This method is only valid for kBisectorCenterline type centerlines and will fail in all other cases.",
+      "text_for_embedding": "METHOD: Centerline.GetBisectorEntities(GeometryIntent EntityOne, GeometryIntent EntityTwo): void\nDescription: Method GetBisectorEntities on Centerline. Returns void. Parameters: GeometryIntent EntityOne, GeometryIntent EntityTwo. Returns the two entities that the centerline bisects. This method is only valid for kBisectorCenterline type centerlines and will fail in all other cases.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.GetBisectorEntities\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "GetBisectorEntities",
@@ -395,7 +385,7 @@
     {
       "chunk_id": "Centerline::PatternCenter",
       "chunk_type": "member",
-      "text_for_embedding": "Property PatternCenter on Centerline. Returns GeometryIntent. Read-only.  Property that returns the geometry the center that defines the center of the centerline pattern. This property is only valid for kCenteredPatternCenterline type centerlines and will return Nothing in all other cases.",
+      "text_for_embedding": "PROPERTY: Centerline.PatternCenter: GeometryIntent [get]\nDescription: Property PatternCenter on Centerline. Returns GeometryIntent. Read-only.  Property that returns the geometry the center that defines the center of the centerline pattern. This property is only valid for kCenteredPatternCenterline type centerlines and will return Nothing in all other cases.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Centerlines->Centerlines > [index]->Centerline.PatternCenter\nDocument Types: drawing",
       "metadata": {
         "type_name": "Centerline",
         "member_name": "PatternCenter",

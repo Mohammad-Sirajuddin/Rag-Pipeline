@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "RibDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface RibDefinition. RibDefinition Object. Properties: AffectedBody, DirectionReversed, DraftAngle, DraftProfileEnds, ExtendProfile, ExtentDistance, ExtentType, IsRib, Parent, ProfileCurves, Thickness, ThicknessDirection, BossSets. Methods: Copy, GetThicknessPlane, SetThicknessPlane, SetFiniteExtent, SetToNextExtent. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.",
-      "metadata": {
-        "type_name": "RibDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "RibDefinition::AffectedBody",
       "chunk_type": "member",
-      "text_for_embedding": "Property AffectedBody on RibDefinition. Returns SurfaceBody. Read-write.  Read-write property that gets and sets the solid body affected by the creation of this rib feature.&amp;nbsp;For parts containing multiple solid bodies, this property defaults to the primary solid body of the part, and can be set to any of the other solid bodies.",
+      "text_for_embedding": "PROPERTY: RibDefinition.AffectedBody: SurfaceBody [get/set]\nDescription: Property AffectedBody on RibDefinition. Returns SurfaceBody. Read-write.  Read-write property that gets and sets the solid body affected by the creation of this rib feature.&amp;nbsp;For parts containing multiple solid bodies, this property defaults to the primary solid body of the part, and can be set to any of the other solid bodies.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.AffectedBody\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "AffectedBody",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "RibDefinition::DirectionReversed",
       "chunk_type": "member",
-      "text_for_embedding": "Property DirectionReversed on RibDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the direction of the profile projection should be reversed. If the profile is projected normal to the sketch plane, setting this property to True causes the profile to be projected in the reverse direction of the.",
+      "text_for_embedding": "PROPERTY: RibDefinition.DirectionReversed: bool [get/set]\nDescription: Property DirectionReversed on RibDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the direction of the profile projection should be reversed. If the profile is projected normal to the sketch plane, setting this property to True causes the profile to be projected in the reverse direction of the.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.DirectionReversed\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "DirectionReversed",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "RibDefinition::DraftAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Property DraftAngle on RibDefinition. Returns IntPtr. Read-write.  Read-write property that provides access to the taper angle of a rib feature.&amp;nbsp;This property is writable when the RibDefinition object has been created using the RibFeatures.CreateDefinition or RibDefinition.Copy methods.",
+      "text_for_embedding": "PROPERTY: RibDefinition.DraftAngle: IntPtr [get/set]\nDescription: Property DraftAngle on RibDefinition. Returns IntPtr. Read-write.  Read-write property that provides access to the taper angle of a rib feature.&amp;nbsp;This property is writable when the RibDefinition object has been created using the RibFeatures.CreateDefinition or RibDefinition.Copy methods.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.DraftAngle\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "DraftAngle",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "RibDefinition::DraftProfileEnds",
       "chunk_type": "member",
-      "text_for_embedding": "Property DraftProfileEnds on RibDefinition. Returns bool. Read-write.  Read-write property that gets and sets the draft profile ends value.",
+      "text_for_embedding": "PROPERTY: RibDefinition.DraftProfileEnds: bool [get/set]\nDescription: Property DraftProfileEnds on RibDefinition. Returns bool. Read-write.  Read-write property that gets and sets the draft profile ends value.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.DraftProfileEnds\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "DraftProfileEnds",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "RibDefinition::ExtendProfile",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExtendProfile on RibDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the rib profile should be extended/trimmed to intersect faces, if necessary.&amp;nbsp;This property defaults to True for a newly created RibDefinition object.",
+      "text_for_embedding": "PROPERTY: RibDefinition.ExtendProfile: bool [get/set]\nDescription: Property ExtendProfile on RibDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the rib profile should be extended/trimmed to intersect faces, if necessary.&amp;nbsp;This property defaults to True for a newly created RibDefinition object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.ExtendProfile\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "ExtendProfile",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "RibDefinition::ExtentDistance",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExtentDistance on RibDefinition. Returns IntPtr. Read-only.  Read-only property that returns the parameter that corresponds to the distance value for rib feature defined with a finite extent.&amp;nbsp;This property returns a parameter only if the ExtentType is kFiniteRibExtent, else this property returns Nothing. Also, in the case where this is a newly created RibDefinition object or it has been copied from an existing RibDefinition object, this property returns Nothing since there isn’t a parameter created yet.",
+      "text_for_embedding": "PROPERTY: RibDefinition.ExtentDistance: IntPtr [get]\nDescription: Property ExtentDistance on RibDefinition. Returns IntPtr. Read-only.  Read-only property that returns the parameter that corresponds to the distance value for rib feature defined with a finite extent.&amp;nbsp;This property returns a parameter only if the ExtentType is kFiniteRibExtent, else this property returns Nothing. Also, in the case where this is a newly created RibDefinition object or it has been copied from an existing RibDefinition object, this property returns Nothing since there isn’t a parameter created yet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.ExtentDistance\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "ExtentDistance",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "RibDefinition::ExtentType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ExtentType on RibDefinition. Returns RibFeatureExtentEnum. Read-only.  Read-only property that returns the extent type of the rib feature.&amp;nbsp;The possible return values are kFiniteRibExtent and kToNextRibExtent.&amp;nbsp;When the RibDefinition object is initially created, this defaults to kToNextRibExtent.&amp;nbsp;If this property returns kFiniteRibExtent, the ExtentDistance property returns the correspond parameter.&amp;nbsp;Use the SetFiniteExtent and Set ToNextExtent methods to edit the extent type.",
+      "text_for_embedding": "PROPERTY: RibDefinition.ExtentType: RibFeatureExtentEnum [get]\nDescription: Property ExtentType on RibDefinition. Returns RibFeatureExtentEnum. Read-only.  Read-only property that returns the extent type of the rib feature.&amp;nbsp;The possible return values are kFiniteRibExtent and kToNextRibExtent.&amp;nbsp;When the RibDefinition object is initially created, this defaults to kToNextRibExtent.&amp;nbsp;If this property returns kFiniteRibExtent, the ExtentDistance property returns the correspond parameter.&amp;nbsp;Use the SetFiniteExtent and Set ToNextExtent methods to edit the extent type.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.ExtentType\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "ExtentType",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "RibDefinition::IsRib",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsRib on RibDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the sketch profile is projected lateral to the sketch plane (rib) or normal to the sketch plane (web) to create the feature.&amp;nbsp;A value of True indicates that the profile is projected lateral to the sketch plane.",
+      "text_for_embedding": "PROPERTY: RibDefinition.IsRib: bool [get/set]\nDescription: Property IsRib on RibDefinition. Returns bool. Read-write.  Read-write property that gets and sets whether the sketch profile is projected lateral to the sketch plane (rib) or normal to the sketch plane (web) to create the feature.&amp;nbsp;A value of True indicates that the profile is projected lateral to the sketch plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.IsRib\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "IsRib",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "RibDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on RibDefinition. Returns RibFeature. Read-only.  Read-only property that returns the parent RibFeature of this RibDefinition object.&amp;nbsp;In the case where this is a newly created RibDefinition object or it has been copied from an existing RibDefinition object, this property will return Nothing because there is not a logical parent for the object.",
+      "text_for_embedding": "PROPERTY: RibDefinition.Parent: RibFeature [get]\nDescription: Property Parent on RibDefinition. Returns RibFeature. Read-only.  Read-only property that returns the parent RibFeature of this RibDefinition object.&amp;nbsp;In the case where this is a newly created RibDefinition object or it has been copied from an existing RibDefinition object, this property will return Nothing because there is not a logical parent for the object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "Parent",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "RibDefinition::ProfileCurves",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProfileCurves on RibDefinition. Returns ObjectCollection. Read-write.  Read-write property that gets and sets the collection of sketch entities used as the profile for feature creation.",
+      "text_for_embedding": "PROPERTY: RibDefinition.ProfileCurves: ObjectCollection [get/set]\nDescription: Property ProfileCurves on RibDefinition. Returns ObjectCollection. Read-write.  Read-write property that gets and sets the collection of sketch entities used as the profile for feature creation.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.ProfileCurves\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "ProfileCurves",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "RibDefinition::Thickness",
       "chunk_type": "member",
-      "text_for_embedding": "Property Thickness on RibDefinition. Returns IntPtr. Read-write.  Read-write property that provides access to the thickness of the feature.&amp;nbsp;This property is writable when the RibDefinition object has been created using the RibFeatures.CreateDefinition or RibDefinition.Copy methods.&amp;nbsp;The value can be set using either a doubl.",
+      "text_for_embedding": "PROPERTY: RibDefinition.Thickness: IntPtr [get/set]\nDescription: Property Thickness on RibDefinition. Returns IntPtr. Read-write.  Read-write property that provides access to the thickness of the feature.&amp;nbsp;This property is writable when the RibDefinition object has been created using the RibFeatures.CreateDefinition or RibDefinition.Copy methods.&amp;nbsp;The value can be set using either a doubl.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.Thickness\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "Thickness",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "RibDefinition::ThicknessDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Property ThicknessDirection on RibDefinition. Returns PartFeatureExtentDirectionEnum. Read-write.  Read-write property that gets and sets the side of the profile on which to apply the thickness.&amp;nbsp;This property defaults to kSymmetricExtentDirection for a newly created RibDefinition object.",
+      "text_for_embedding": "PROPERTY: RibDefinition.ThicknessDirection: PartFeatureExtentDirectionEnum [get/set]\nDescription: Property ThicknessDirection on RibDefinition. Returns PartFeatureExtentDirectionEnum. Read-write.  Read-write property that gets and sets the side of the profile on which to apply the thickness.&amp;nbsp;This property defaults to kSymmetricExtentDirection for a newly created RibDefinition object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.ThicknessDirection\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "ThicknessDirection",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "RibDefinition::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on RibDefinition. Returns RibDefinition. Parameters: no parameters. Method that creates a copy of this RibDefinition object. The new RibDefinition object is independent of any feature. It can be edited and used as input to edit an existing feature or to create a new Rib feature. One typical use of this method is when you need to make several changes to an existing Rib feature. If you edit the RibDefinition object associated with the Rib feature, the feature will recompute after each edit. It’s more efficient to make a copy, edit the copy, and then assign the copy to the feature. This will result in a single recompute. The RibFeatures.CreateDefinition method can also be used to create an independent RibDefinition object. The difference is that one created with the Copy method will have the same initial values as the object is was copied from. One that’s created with the CreateDefinition method will be initialized to predefined default values.",
+      "text_for_embedding": "METHOD: RibDefinition.Copy(): RibDefinition\nDescription: Method Copy on RibDefinition. Returns RibDefinition. Parameters: no parameters. Method that creates a copy of this RibDefinition object. The new RibDefinition object is independent of any feature. It can be edited and used as input to edit an existing feature or to create a new Rib feature. One typical use of this method is when you need to make several changes to an existing Rib feature. If you edit the RibDefinition object associated with the Rib feature, the feature will recompute after each edit. It’s more efficient to make a copy, edit the copy, and then assign the copy to the feature. This will result in a single recompute. The RibFeatures.CreateDefinition method can also be used to create an independent RibDefinition object. The difference is that one created with the Copy method will have the same initial values as the object is was copied from. One that’s created with the CreateDefinition method will be initialized to predefined default values.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.Copy\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "Copy",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "RibDefinition::GetThicknessPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetThicknessPlane on RibDefinition. Returns void. Parameters: RibThicknessPlaneEnum HoldThicknessAt, object NeutralGeometry. Method that gets the plane at which the input thickness is held.",
+      "text_for_embedding": "METHOD: RibDefinition.GetThicknessPlane(RibThicknessPlaneEnum HoldThicknessAt, object NeutralGeometry): void\nDescription: Method GetThicknessPlane on RibDefinition. Returns void. Parameters: RibThicknessPlaneEnum HoldThicknessAt, object NeutralGeometry. Method that gets the plane at which the input thickness is held.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.GetThicknessPlane\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "GetThicknessPlane",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "RibDefinition::SetThicknessPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetThicknessPlane on RibDefinition. Returns void. Parameters: RibThicknessPlaneEnum HoldThicknessAt, [MarshalAs(UnmanagedType.Struct), In, object NeutralGeometry. Method that sets the plane at which the input thickness is held.",
+      "text_for_embedding": "METHOD: RibDefinition.SetThicknessPlane(RibThicknessPlaneEnum HoldThicknessAt, object NeutralGeometry): void\nDescription: Method SetThicknessPlane on RibDefinition. Returns void. Parameters: RibThicknessPlaneEnum HoldThicknessAt, object NeutralGeometry. Method that sets the plane at which the input thickness is held.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetThicknessPlane\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "SetThicknessPlane",
@@ -358,33 +348,10 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "RibDefinition.SetThicknessPlane(RibThicknessPlaneEnum HoldThicknessAt, [MarshalAs(UnmanagedType.Struct), In, object NeutralGeometry): void",
+        "signature": "RibDefinition.SetThicknessPlane(RibThicknessPlaneEnum HoldThicknessAt, object NeutralGeometry): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetThicknessPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetThicknessPlane",
-        "access_chain_assembly": "",
-        "doc_types": "part",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "RibDefinition::SetFiniteExtent",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetFiniteExtent on RibDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object Distance. Method that sets the extent type to be a finite distance.",
-      "metadata": {
-        "type_name": "RibDefinition",
-        "member_name": "SetFiniteExtent",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "RibDefinition.SetFiniteExtent([MarshalAs(UnmanagedType.Struct), object Distance): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetFiniteExtent",
-        "access_chain_drawing": "",
-        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetFiniteExtent",
         "access_chain_assembly": "",
         "doc_types": "part",
         "is_universal": "False",
@@ -394,9 +361,32 @@
       }
     },
     {
+      "chunk_id": "RibDefinition::SetFiniteExtent",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: RibDefinition.SetFiniteExtent(object Distance): void\nDescription: Method SetFiniteExtent on RibDefinition. Returns void. Parameters: object Distance. Method that sets the extent type to be a finite distance.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetFiniteExtent\nDocument Types: part",
+      "metadata": {
+        "type_name": "RibDefinition",
+        "member_name": "SetFiniteExtent",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "RibDefinition.SetFiniteExtent(object Distance): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetFiniteExtent",
+        "access_chain_drawing": "",
+        "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetFiniteExtent",
+        "access_chain_assembly": "",
+        "doc_types": "part",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
       "chunk_id": "RibDefinition::SetToNextExtent",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetToNextExtent on RibDefinition. Returns void. Parameters: no parameters. Method that sets the extent type to be ‘to next’ (i.e. it terminates on the next face).",
+      "text_for_embedding": "METHOD: RibDefinition.SetToNextExtent(): void\nDescription: Method SetToNextExtent on RibDefinition. Returns void. Parameters: no parameters. Method that sets the extent type to be ‘to next’ (i.e. it terminates on the next face).\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.SetToNextExtent\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "SetToNextExtent",
@@ -419,7 +409,7 @@
     {
       "chunk_id": "RibDefinition::BossSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property BossSets on RibDefinition. Returns BossSets. Read-only.  Read-only property that returns the BossSets collection object containing boss definitions of the rib feature.",
+      "text_for_embedding": "PROPERTY: RibDefinition.BossSets: BossSets [get]\nDescription: Property BossSets on RibDefinition. Returns BossSets. Read-only.  Read-only property that returns the BossSets collection object containing boss definitions of the rib feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > RibFeatures->RibFeatures > CreateDefinition->RibDefinition.BossSets\nDocument Types: part",
       "metadata": {
         "type_name": "RibDefinition",
         "member_name": "BossSets",

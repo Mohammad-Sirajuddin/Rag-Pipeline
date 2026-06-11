@@ -21,19 +21,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SweepDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SweepDefinition. The SweepDefinition object is the base class that defines the variables for sweep features. Properties: Parent, AffectedBodies, AffectedOccurrences, GuideRail, GuideSurface, Operation, Path, Profile, ProfileOrientation, ProfileScaling, SweepType, TaperAngle, TwistAngle. Methods: Copy, GetSectionTwists, SetSectionTwists. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition. Can be cast to: PathSweepDef, PathAndGuideRailSweepDef, PathAndGuideSurfaceSweepDef, PathAndSectionTwistsSweepDef.",
-      "metadata": {
-        "type_name": "SweepDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SweepDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on SweepDefinition. Returns SweepFeature. Read-only.  Property that returns the parent SweepFeature of the definition.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.Parent: SweepFeature [get]\nDescription: Property Parent on SweepDefinition. Returns SweepFeature. Read-only.  Property that returns the parent SweepFeature of the definition.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "Parent",
@@ -56,7 +46,7 @@
     {
       "chunk_id": "SweepDefinition::AffectedBodies",
       "chunk_type": "member",
-      "text_for_embedding": "Property AffectedBodies on SweepDefinition. Returns ObjectCollection. Read-write.  Read-write property that gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body.&amp;nbsp;This property applies only to features in a part.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.AffectedBodies: ObjectCollection [get/set]\nDescription: Property AffectedBodies on SweepDefinition. Returns ObjectCollection. Read-write.  Read-write property that gets and sets the collection of bodies affected by this feature.&amp;nbsp;If this property is not set for multi-body parts, the default solid body is used as the affected body.&amp;nbsp;This property applies only to features in a part.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.AffectedBodies\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "AffectedBodies",
@@ -79,7 +69,7 @@
     {
       "chunk_id": "SweepDefinition::AffectedOccurrences",
       "chunk_type": "member",
-      "text_for_embedding": "Property AffectedOccurrences on SweepDefinition. Returns ObjectCollection. Read-write.  Read-write property that gets and sets the collection of occurrences that should participate in this feature.&amp;nbsp;If this property is not set, all possible occurrences will participate.&amp;nbsp;This property applies only to features in an assembly.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.AffectedOccurrences: ObjectCollection [get/set]\nDescription: Property AffectedOccurrences on SweepDefinition. Returns ObjectCollection. Read-write.  Read-write property that gets and sets the collection of occurrences that should participate in this feature.&amp;nbsp;If this property is not set, all possible occurrences will participate.&amp;nbsp;This property applies only to features in an assembly.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.AffectedOccurrences\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "AffectedOccurrences",
@@ -102,7 +92,7 @@
     {
       "chunk_id": "SweepDefinition::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on SweepDefinition. Returns SweepDefinition. Parameters: no parameters. Method that creates a copy of this SweepDefinition object.&amp;nbsp;The new SweepDefinition object is independent of any feature.&amp;nbsp;It can edited and used as input to edit an existing feature or to create a new Sweep feature.",
+      "text_for_embedding": "METHOD: SweepDefinition.Copy(): SweepDefinition\nDescription: Method Copy on SweepDefinition. Returns SweepDefinition. Parameters: no parameters. Method that creates a copy of this SweepDefinition object.&amp;nbsp;The new SweepDefinition object is independent of any feature.&amp;nbsp;It can edited and used as input to edit an existing feature or to create a new Sweep feature.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.Copy\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "Copy",
@@ -125,7 +115,7 @@
     {
       "chunk_id": "SweepDefinition::GetSectionTwists",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetSectionTwists on SweepDefinition. Returns void. Parameters: ObjectCollection SectionTwistPoints, ObjectCollection SectionTwistVectors. Method that gets the twisted sweep sections and the twist conditions at these sections. This method is applicable when the SweepType is kPathAndSectionTwistSweepType.",
+      "text_for_embedding": "METHOD: SweepDefinition.GetSectionTwists(ObjectCollection SectionTwistPoints, ObjectCollection SectionTwistVectors): void\nDescription: Method GetSectionTwists on SweepDefinition. Returns void. Parameters: ObjectCollection SectionTwistPoints, ObjectCollection SectionTwistVectors. Method that gets the twisted sweep sections and the twist conditions at these sections. This method is applicable when the SweepType is kPathAndSectionTwistSweepType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.GetSectionTwists\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "GetSectionTwists",
@@ -148,7 +138,7 @@
     {
       "chunk_id": "SweepDefinition::SetSectionTwists",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetSectionTwists on SweepDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection SectionTwistPoints, [MarshalAs(UnmanagedType.Interface), ObjectCollection SectionTwistVectors. Method that sets the twisted sweep sections and the twist conditions at these sections. This method is applicable when the SweepType is kPathAndSectionTwistSweepType.",
+      "text_for_embedding": "METHOD: SweepDefinition.SetSectionTwists(ObjectCollection SectionTwistPoints, ObjectCollection SectionTwistVectors): void\nDescription: Method SetSectionTwists on SweepDefinition. Returns void. Parameters: ObjectCollection SectionTwistPoints, ObjectCollection SectionTwistVectors. Method that sets the twisted sweep sections and the twist conditions at these sections. This method is applicable when the SweepType is kPathAndSectionTwistSweepType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.SetSectionTwists\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "SetSectionTwists",
@@ -156,7 +146,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SweepDefinition.SetSectionTwists([MarshalAs(UnmanagedType.Interface), ObjectCollection SectionTwistPoints, [MarshalAs(UnmanagedType.Interface), ObjectCollection SectionTwistVectors): void",
+        "signature": "SweepDefinition.SetSectionTwists(ObjectCollection SectionTwistPoints, ObjectCollection SectionTwistVectors): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.SetSectionTwists",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.SetSectionTwists",
@@ -165,13 +155,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "SweepDefinition::GuideRail",
       "chunk_type": "member",
-      "text_for_embedding": "Property GuideRail on SweepDefinition. Returns Path. Read-write.  Read-write property that gets and sets the guide rail for the sweep which is the guide curve that controls the scaling and twist of the sweep profile. This property is applicable when the SweepType is kPathAndGuideRailSweepType.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.GuideRail: Path [get/set]\nDescription: Property GuideRail on SweepDefinition. Returns Path. Read-write.  Read-write property that gets and sets the guide rail for the sweep which is the guide curve that controls the scaling and twist of the sweep profile. This property is applicable when the SweepType is kPathAndGuideRailSweepType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.GuideRail\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "GuideRail",
@@ -194,7 +184,7 @@
     {
       "chunk_id": "SweepDefinition::GuideSurface",
       "chunk_type": "member",
-      "text_for_embedding": "Property GuideSurface on SweepDefinition. Returns object. Read-write.  Read-write property that gets and sets the guide surface the normal of which controls the twist of the swept profile about the path. This property is applicable when the SweepType is kPathAndGuideSurfaceSweepType.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.GuideSurface: object [get/set]\nDescription: Property GuideSurface on SweepDefinition. Returns object. Read-write.  Read-write property that gets and sets the guide surface the normal of which controls the twist of the swept profile about the path. This property is applicable when the SweepType is kPathAndGuideSurfaceSweepType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.GuideSurface\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "GuideSurface",
@@ -217,7 +207,7 @@
     {
       "chunk_id": "SweepDefinition::Operation",
       "chunk_type": "member",
-      "text_for_embedding": "Property Operation on SweepDefinition. Returns PartFeatureOperationEnum. Read-write.  Read-write property that gets and sets the type of operation used to add the feature to the model.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.Operation: PartFeatureOperationEnum [get/set]\nDescription: Property Operation on SweepDefinition. Returns PartFeatureOperationEnum. Read-write.  Read-write property that gets and sets the type of operation used to add the feature to the model.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.Operation\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "Operation",
@@ -240,7 +230,7 @@
     {
       "chunk_id": "SweepDefinition::Path",
       "chunk_type": "member",
-      "text_for_embedding": "Property Path on SweepDefinition. Returns Path. Read-write.  Read-write property that gets and sets the entity that defines the path of the sweep.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.Path: Path [get/set]\nDescription: Property Path on SweepDefinition. Returns Path. Read-write.  Read-write property that gets and sets the entity that defines the path of the sweep.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.Path\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "Path",
@@ -263,7 +253,7 @@
     {
       "chunk_id": "SweepDefinition::Profile",
       "chunk_type": "member",
-      "text_for_embedding": "Property Profile on SweepDefinition. Returns Profile. Read-write.  Read-write property that gets and sets the profile object used to define the shape of the sweep.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.Profile: Profile [get/set]\nDescription: Property Profile on SweepDefinition. Returns Profile. Read-write.  Read-write property that gets and sets the profile object used to define the shape of the sweep.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.Profile\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "Profile",
@@ -286,7 +276,7 @@
     {
       "chunk_id": "SweepDefinition::ProfileOrientation",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProfileOrientation on SweepDefinition. Returns SweepProfileOrientationEnum. Read-write.  Read-write property that gets and sets the orientation of sweep profile. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.ProfileOrientation: SweepProfileOrientationEnum [get/set]\nDescription: Property ProfileOrientation on SweepDefinition. Returns SweepProfileOrientationEnum. Read-write.  Read-write property that gets and sets the orientation of sweep profile. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.ProfileOrientation\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "ProfileOrientation",
@@ -309,7 +299,7 @@
     {
       "chunk_id": "SweepDefinition::ProfileScaling",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProfileScaling on SweepDefinition. Returns SweepProfileScalingEnum. Read-write.  Read-write property that gets and sets the scaling direction for sweep profile. This property is applicable when the SweepType is kPathAndGuideRailSweepType.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.ProfileScaling: SweepProfileScalingEnum [get/set]\nDescription: Property ProfileScaling on SweepDefinition. Returns SweepProfileScalingEnum. Read-write.  Read-write property that gets and sets the scaling direction for sweep profile. This property is applicable when the SweepType is kPathAndGuideRailSweepType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.ProfileScaling\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "ProfileScaling",
@@ -332,7 +322,7 @@
     {
       "chunk_id": "SweepDefinition::SweepType",
       "chunk_type": "member",
-      "text_for_embedding": "Property SweepType on SweepDefinition. Returns SweepTypeEnum. Read-write.  Read-write property that gets and sets the sweep type. When set this value the properties in this SweepDefinition which are not supported with the sweep type will be reset.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.SweepType: SweepTypeEnum [get/set]\nDescription: Property SweepType on SweepDefinition. Returns SweepTypeEnum. Read-write.  Read-write property that gets and sets the sweep type. When set this value the properties in this SweepDefinition which are not supported with the sweep type will be reset.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.SweepType\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "SweepType",
@@ -355,7 +345,7 @@
     {
       "chunk_id": "SweepDefinition::TaperAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Property TaperAngle on SweepDefinition. Returns object. Read-write.  Read-write property that gets and sets the taper angle of sweep. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType and when the ProfileOrientation is kNormalToPath.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.TaperAngle: object [get/set]\nDescription: Property TaperAngle on SweepDefinition. Returns object. Read-write.  Read-write property that gets and sets the taper angle of sweep. This property is applicable when the SweepType is kPathSweepType and kPathAndSectionTwistSweepType and when the ProfileOrientation is kNormalToPath.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.TaperAngle\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "TaperAngle",
@@ -378,7 +368,7 @@
     {
       "chunk_id": "SweepDefinition::TwistAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Property TwistAngle on SweepDefinition. Returns object. Read-write.  Read-write property that gets and sets the twist angle of sweep. This property is applicable when the SweepType is kPathSweepType and the ProfileOrientation is kNormalToPath.",
+      "text_for_embedding": "PROPERTY: SweepDefinition.TwistAngle: object [get/set]\nDescription: Property TwistAngle on SweepDefinition. Returns object. Read-write.  Read-write property that gets and sets the twist angle of sweep. This property is applicable when the SweepType is kPathSweepType and the ProfileOrientation is kNormalToPath.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Features->PartFeatures > SweepFeatures->SweepFeatures > CreateSweepDefinition->SweepDefinition.TwistAngle\nDocument Types: part",
       "metadata": {
         "type_name": "SweepDefinition",
         "member_name": "TwistAngle",

@@ -17,19 +17,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ChainDimensionSets::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ChainDimensionSets. The ChainDimensionSets collection object provides access to all of the chain dimension sets on the sheet. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, Add, AddUsingBaseDimension. Collection of ChainDimensionSet (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.",
-      "metadata": {
-        "type_name": "ChainDimensionSets",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ChainDimensionSets::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on ChainDimensionSets. Returns ChainDimensionSet by index.",
+      "text_for_embedding": "PROPERTY: ChainDimensionSets.Item: ChainDimensionSet [get]\nDescription: Item indexer on ChainDimensionSets. Returns ChainDimensionSet by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "ChainDimensionSets",
         "member_name": "Item",
@@ -52,7 +42,7 @@
     {
       "chunk_id": "ChainDimensionSets::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on ChainDimensionSets. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: ChainDimensionSets.Count: int [get]\nDescription: Property Count on ChainDimensionSets. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "ChainDimensionSets",
         "member_name": "Count",
@@ -75,7 +65,7 @@
     {
       "chunk_id": "ChainDimensionSets::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on ChainDimensionSets. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: ChainDimensionSets.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on ChainDimensionSets. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "ChainDimensionSets",
         "member_name": "GetEnumerator",
@@ -98,7 +88,7 @@
     {
       "chunk_id": "ChainDimensionSets::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on ChainDimensionSets. Returns ChainDimensionSet. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection GeometryIntents, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, DimensionTypeEnum DimensionType, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a chain dimension set using the specified geometries. Returns the newly created ChainDimensionSets object.",
+      "text_for_embedding": "METHOD: ChainDimensionSets.Add(ObjectCollection GeometryIntents, Point2d PlacementPoint, DimensionTypeEnum DimensionType, object DimensionStyle, object Layer): ChainDimensionSet\nDescription: Method Add on ChainDimensionSets. Returns ChainDimensionSet. Parameters: ObjectCollection GeometryIntents, Point2d PlacementPoint, DimensionTypeEnum DimensionType, object DimensionStyle, object Layer. Method that creates a chain dimension set using the specified geometries. Returns the newly created ChainDimensionSets object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.Add\nDocument Types: drawing",
       "metadata": {
         "type_name": "ChainDimensionSets",
         "member_name": "Add",
@@ -106,7 +96,7 @@
         "return_type": "ChainDimensionSet",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ChainDimensionSets.Add([MarshalAs(UnmanagedType.Interface), ObjectCollection GeometryIntents, [MarshalAs(UnmanagedType.Interface), Point2d PlacementPoint, DimensionTypeEnum DimensionType, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): ChainDimensionSet",
+        "signature": "ChainDimensionSets.Add(ObjectCollection GeometryIntents, Point2d PlacementPoint, DimensionTypeEnum DimensionType, object DimensionStyle, object Layer): ChainDimensionSet",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.Add",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.Add",
         "access_chain_part": "",
@@ -115,13 +105,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "11"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "ChainDimensionSets::AddUsingBaseDimension",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddUsingBaseDimension on ChainDimensionSets. Returns ChainDimensionSet. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Dimensions, [MarshalAs(UnmanagedType.Interface), ObjectCollection GeometryIntents, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer. Method that creates a chain dimension set based on the specified base dimension and using specified additional geometry. Returns the newly created ChainDimensionSet object.",
+      "text_for_embedding": "METHOD: ChainDimensionSets.AddUsingBaseDimension(ObjectCollection Dimensions, ObjectCollection GeometryIntents, object DimensionStyle, object Layer): ChainDimensionSet\nDescription: Method AddUsingBaseDimension on ChainDimensionSets. Returns ChainDimensionSet. Parameters: ObjectCollection Dimensions, ObjectCollection GeometryIntents, object DimensionStyle, object Layer. Method that creates a chain dimension set based on the specified base dimension and using specified additional geometry. Returns the newly created ChainDimensionSet object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.AddUsingBaseDimension\nDocument Types: drawing",
       "metadata": {
         "type_name": "ChainDimensionSets",
         "member_name": "AddUsingBaseDimension",
@@ -129,7 +119,7 @@
         "return_type": "ChainDimensionSet",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ChainDimensionSets.AddUsingBaseDimension([MarshalAs(UnmanagedType.Interface), ObjectCollection Dimensions, [MarshalAs(UnmanagedType.Interface), ObjectCollection GeometryIntents, [MarshalAs(UnmanagedType.Struct), In, object DimensionStyle, [MarshalAs(UnmanagedType.Struct), In, object Layer): ChainDimensionSet",
+        "signature": "ChainDimensionSets.AddUsingBaseDimension(ObjectCollection Dimensions, ObjectCollection GeometryIntents, object DimensionStyle, object Layer): ChainDimensionSet",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.AddUsingBaseDimension",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > ChainDimensionSets->ChainDimensionSets.AddUsingBaseDimension",
         "access_chain_part": "",
@@ -138,7 +128,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "4"
       }
     }
   ]

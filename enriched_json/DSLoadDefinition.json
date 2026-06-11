@@ -19,19 +19,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "DSLoadDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface DSLoadDefinition. DSLoadDefinition Object. Properties: Parent, DirectionEntity, GlyphColor, GlyphScale, IsAssociativeLoadDirection, IsDefinedByVectorComponents, IsDirectionEntityNaturalDirection, IsDisplayed, Location, LocationEntity, Magnitude, Vector, VectorXComponent, VectorYComponent, VectorZComponent, IsSuppressed. Methods: Copy, SetByMagnitudeAndDirection, SetByVector. Access path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.",
-      "metadata": {
-        "type_name": "DSLoadDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "DSLoadDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on DSLoadDefinition. Returns DSLoad. Read-only.  Gets the parent DSLoad object this definition object is associated with.&amp;nbsp;If this definition is not associated with a load then this property returns Nothing.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.Parent: DSLoad [get]\nDescription: Property Parent on DSLoadDefinition. Returns DSLoad. Read-only.  Gets the parent DSLoad object this definition object is associated with.&amp;nbsp;If this definition is not associated with a load then this property returns Nothing.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.Parent\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "Parent",
@@ -54,7 +44,7 @@
     {
       "chunk_id": "DSLoadDefinition::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on DSLoadDefinition. Returns DSLoadDefinition. Parameters: no parameters. Creates a copy of this DSLoadDefinition object. The new DSLoadDefinition object is independent of any load. It can edited and used as input to edit an existing load or to create a new load.&amp;nbsp;Creating a copy of a definition, editing it, and then assigning it back to the load can be a more efficient way of editing multiple inputs because it results in a single recompute.",
+      "text_for_embedding": "METHOD: DSLoadDefinition.Copy(): DSLoadDefinition\nDescription: Method Copy on DSLoadDefinition. Returns DSLoadDefinition. Parameters: no parameters. Creates a copy of this DSLoadDefinition object. The new DSLoadDefinition object is independent of any load. It can edited and used as input to edit an existing load or to create a new load.&amp;nbsp;Creating a copy of a definition, editing it, and then assigning it back to the load can be a more efficient way of editing multiple inputs because it results in a single recompute.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.Copy\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "Copy",
@@ -77,7 +67,7 @@
     {
       "chunk_id": "DSLoadDefinition::DirectionEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Property DirectionEntity on DSLoadDefinition. Returns object. Read-write.  Gets and sets Entity that defines the direction of the load.&amp;nbsp;Valid geometry includes planar and cylindrical faces, and linear edges.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.DirectionEntity: object [get/set]\nDescription: Property DirectionEntity on DSLoadDefinition. Returns object. Read-write.  Gets and sets Entity that defines the direction of the load.&amp;nbsp;Valid geometry includes planar and cylindrical faces, and linear edges.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.DirectionEntity\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "DirectionEntity",
@@ -100,7 +90,7 @@
     {
       "chunk_id": "DSLoadDefinition::GlyphColor",
       "chunk_type": "member",
-      "text_for_embedding": "Property GlyphColor on DSLoadDefinition. Returns Color. Read-write.  Gets and sets the color of the force or torque glyph as seen during the playback of the simulation.&amp;nbsp;The IsDisplayed property controls whether the glyph is displayed or not.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.GlyphColor: Color [get/set]\nDescription: Property GlyphColor on DSLoadDefinition. Returns Color. Read-write.  Gets and sets the color of the force or torque glyph as seen during the playback of the simulation.&amp;nbsp;The IsDisplayed property controls whether the glyph is displayed or not.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.GlyphColor\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "GlyphColor",
@@ -123,7 +113,7 @@
     {
       "chunk_id": "DSLoadDefinition::GlyphScale",
       "chunk_type": "member",
-      "text_for_embedding": "Property GlyphScale on DSLoadDefinition. Returns double. Read-write.  Gets and sets the scale of the load glyph. This property is writable when the DSLoadDefinition object has been created using the DSLoads.CreateLoadDefinition or DSLoadDefinition.Copy methods.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.GlyphScale: double [get/set]\nDescription: Property GlyphScale on DSLoadDefinition. Returns double. Read-write.  Gets and sets the scale of the load glyph. This property is writable when the DSLoadDefinition object has been created using the DSLoads.CreateLoadDefinition or DSLoadDefinition.Copy methods.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.GlyphScale\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "GlyphScale",
@@ -146,7 +136,7 @@
     {
       "chunk_id": "DSLoadDefinition::IsAssociativeLoadDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsAssociativeLoadDirection on DSLoadDefinition. Returns bool. Read-write.  Gets and sets the how the direction of the force or torque is defined.&amp;nbsp;If True, the direction of the force or torque is defined relative to the coordinate system of the component containing the force or torque.&amp;nbsp;If False, the direction of the force or torque.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.IsAssociativeLoadDirection: bool [get/set]\nDescription: Property IsAssociativeLoadDirection on DSLoadDefinition. Returns bool. Read-write.  Gets and sets the how the direction of the force or torque is defined.&amp;nbsp;If True, the direction of the force or torque is defined relative to the coordinate system of the component containing the force or torque.&amp;nbsp;If False, the direction of the force or torque.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.IsAssociativeLoadDirection\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "IsAssociativeLoadDirection",
@@ -169,7 +159,7 @@
     {
       "chunk_id": "DSLoadDefinition::IsDefinedByVectorComponents",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsDefinedByVectorComponents on DSLoadDefinition. Returns bool. Read-write.  Gets and sets if the magnitude and direction of this load is defined by vector components or a specified magnitude and direction entity.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.IsDefinedByVectorComponents: bool [get/set]\nDescription: Property IsDefinedByVectorComponents on DSLoadDefinition. Returns bool. Read-write.  Gets and sets if the magnitude and direction of this load is defined by vector components or a specified magnitude and direction entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.IsDefinedByVectorComponents\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "IsDefinedByVectorComponents",
@@ -192,7 +182,7 @@
     {
       "chunk_id": "DSLoadDefinition::IsDirectionEntityNaturalDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsDirectionEntityNaturalDirection on DSLoadDefinition. Returns bool. Read-write.  Gets and sets whether the direction of the load, when defined by an entity, is in the natural direction defined by the entity or reversed.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.IsDirectionEntityNaturalDirection: bool [get/set]\nDescription: Property IsDirectionEntityNaturalDirection on DSLoadDefinition. Returns bool. Read-write.  Gets and sets whether the direction of the load, when defined by an entity, is in the natural direction defined by the entity or reversed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.IsDirectionEntityNaturalDirection\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "IsDirectionEntityNaturalDirection",
@@ -215,7 +205,7 @@
     {
       "chunk_id": "DSLoadDefinition::IsDisplayed",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsDisplayed on DSLoadDefinition. Returns bool. Read-write.  Gets and sets if the arrow for the force or torque is displayed during the playback of the simulation.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.IsDisplayed: bool [get/set]\nDescription: Property IsDisplayed on DSLoadDefinition. Returns bool. Read-write.  Gets and sets if the arrow for the force or torque is displayed during the playback of the simulation.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.IsDisplayed\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "IsDisplayed",
@@ -238,7 +228,7 @@
     {
       "chunk_id": "DSLoadDefinition::Location",
       "chunk_type": "member",
-      "text_for_embedding": "Property Location on DSLoadDefinition. Returns Point. Read-only.  Gets the location of the load. The location is defined by specifying geometry and the location coordinate is inferred from the selected geometry.&amp;nbsp;This provides that inferred coordinate regardless of the entity that was used to specify the location.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.Location: Point [get]\nDescription: Property Location on DSLoadDefinition. Returns Point. Read-only.  Gets the location of the load. The location is defined by specifying geometry and the location coordinate is inferred from the selected geometry.&amp;nbsp;This provides that inferred coordinate regardless of the entity that was used to specify the location.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.Location\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "Location",
@@ -261,7 +251,7 @@
     {
       "chunk_id": "DSLoadDefinition::LocationEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Property LocationEntity on DSLoadDefinition. Returns object. Read-write.  Gets and sets Entity that defines the location of the load.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.LocationEntity: object [get/set]\nDescription: Property LocationEntity on DSLoadDefinition. Returns object. Read-write.  Gets and sets Entity that defines the location of the load.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.LocationEntity\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "LocationEntity",
@@ -284,7 +274,7 @@
     {
       "chunk_id": "DSLoadDefinition::Magnitude",
       "chunk_type": "member",
-      "text_for_embedding": "Property Magnitude on DSLoadDefinition. Returns DSValue. Read-only.  Gets the DSValue object that defines the magnitude of the load. The value of the magnitude can be accessed through the returned DSValue object. This property returns Nothing in the case where the IsDefinedByVectorComponents is True. To change the definition of the load to be defined by a magnitude and direction use the SetByMagnitudeAndDirection method. Setting the magnitude using the SetValueUsingArray method of the DSValue object is currently limited to motion, magnitude, and x,y,z coordinates.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.Magnitude: DSValue [get]\nDescription: Property Magnitude on DSLoadDefinition. Returns DSValue. Read-only.  Gets the DSValue object that defines the magnitude of the load. The value of the magnitude can be accessed through the returned DSValue object. This property returns Nothing in the case where the IsDefinedByVectorComponents is True. To change the definition of the load to be defined by a magnitude and direction use the SetByMagnitudeAndDirection method. Setting the magnitude using the SetValueUsingArray method of the DSValue object is currently limited to motion, magnitude, and x,y,z coordinates.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.Magnitude\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "Magnitude",
@@ -307,7 +297,7 @@
     {
       "chunk_id": "DSLoadDefinition::SetByMagnitudeAndDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByMagnitudeAndDirection on DSLoadDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object Magnitude, [MarshalAs(UnmanagedType.IDispatch), object DirectionEntity, bool NaturalEntityDirection. Specifies the direction and magnitude of this load to be defined by a magnitude value and a direction defined by an entity.",
+      "text_for_embedding": "METHOD: DSLoadDefinition.SetByMagnitudeAndDirection(object Magnitude, object DirectionEntity, bool NaturalEntityDirection): void\nDescription: Method SetByMagnitudeAndDirection on DSLoadDefinition. Returns void. Parameters: object Magnitude, object DirectionEntity, bool NaturalEntityDirection. Specifies the direction and magnitude of this load to be defined by a magnitude value and a direction defined by an entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.SetByMagnitudeAndDirection\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "SetByMagnitudeAndDirection",
@@ -315,7 +305,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DSLoadDefinition.SetByMagnitudeAndDirection([MarshalAs(UnmanagedType.Struct), object Magnitude, [MarshalAs(UnmanagedType.IDispatch), object DirectionEntity, bool NaturalEntityDirection): void",
+        "signature": "DSLoadDefinition.SetByMagnitudeAndDirection(object Magnitude, object DirectionEntity, bool NaturalEntityDirection): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.SetByMagnitudeAndDirection",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -324,13 +314,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "DSLoadDefinition::SetByVector",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetByVector on DSLoadDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Struct), object XComponent, [MarshalAs(UnmanagedType.Struct), object YComponent, [MarshalAs(UnmanagedType.Struct), object ZComponent. Specifies the direction and magnitude of this load to be defined by the x, y, z components of a vector.",
+      "text_for_embedding": "METHOD: DSLoadDefinition.SetByVector(object XComponent, object YComponent, object ZComponent): void\nDescription: Method SetByVector on DSLoadDefinition. Returns void. Parameters: object XComponent, object YComponent, object ZComponent. Specifies the direction and magnitude of this load to be defined by the x, y, z components of a vector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.SetByVector\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "SetByVector",
@@ -338,7 +328,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DSLoadDefinition.SetByVector([MarshalAs(UnmanagedType.Struct), object XComponent, [MarshalAs(UnmanagedType.Struct), object YComponent, [MarshalAs(UnmanagedType.Struct), object ZComponent): void",
+        "signature": "DSLoadDefinition.SetByVector(object XComponent, object YComponent, object ZComponent): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.SetByVector",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -347,13 +337,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "DSLoadDefinition::Vector",
       "chunk_type": "member",
-      "text_for_embedding": "Property Vector on DSLoadDefinition. Returns Vector. Read-only.  Gets a Vector indicating the vector of the load.&amp;nbsp;This can be used to get the load vector regardless of whether it has been defined using geometry or the x, y, z, components.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.Vector: Vector [get]\nDescription: Property Vector on DSLoadDefinition. Returns Vector. Read-only.  Gets a Vector indicating the vector of the load.&amp;nbsp;This can be used to get the load vector regardless of whether it has been defined using geometry or the x, y, z, components.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.Vector\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "Vector",
@@ -376,7 +366,7 @@
     {
       "chunk_id": "DSLoadDefinition::VectorXComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property VectorXComponent on DSLoadDefinition. Returns DSValue. Read-only.  Gets the DSValue object that defines the X component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.VectorXComponent: DSValue [get]\nDescription: Property VectorXComponent on DSLoadDefinition. Returns DSValue. Read-only.  Gets the DSValue object that defines the X component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.VectorXComponent\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "VectorXComponent",
@@ -399,7 +389,7 @@
     {
       "chunk_id": "DSLoadDefinition::VectorYComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property VectorYComponent on DSLoadDefinition. Returns DSValue. Read-only.  Gets the DSValue object that defines the Y component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.VectorYComponent: DSValue [get]\nDescription: Property VectorYComponent on DSLoadDefinition. Returns DSValue. Read-only.  Gets the DSValue object that defines the Y component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.VectorYComponent\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "VectorYComponent",
@@ -422,7 +412,7 @@
     {
       "chunk_id": "DSLoadDefinition::VectorZComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property VectorZComponent on DSLoadDefinition. Returns DSValue. Read-only.  Gets the DSValue object that defines the Z component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.VectorZComponent: DSValue [get]\nDescription: Property VectorZComponent on DSLoadDefinition. Returns DSValue. Read-only.  Gets the DSValue object that defines the Z component of the vector. This property returns Nothing in the case where the IsDefinedByVectorComponents is False.&amp;nbsp;To change the definition of the load to be defined by a vector use the SetByVector method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.VectorZComponent\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "VectorZComponent",
@@ -445,7 +435,7 @@
     {
       "chunk_id": "DSLoadDefinition::IsSuppressed",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsSuppressed on DSLoadDefinition. Returns bool. Read-write.  Gets and sets whether the load is suppressed.",
+      "text_for_embedding": "PROPERTY: DSLoadDefinition.IsSuppressed: bool [get/set]\nDescription: Property IsSuppressed on DSLoadDefinition. Returns bool. Read-write.  Gets and sets whether the load is suppressed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->AssemblyDocument > ComponentDefinition->AssemblyComponentDefinition > SimulationManager->SimulationManager > DynamicSimulations->DynamicSimulations > [index]->DynamicSimulation > DSLoads->DSLoads > [index]->DSLoad > Definition->DSLoadDefinition.IsSuppressed\nDocument Types: assembly",
       "metadata": {
         "type_name": "DSLoadDefinition",
         "member_name": "IsSuppressed",

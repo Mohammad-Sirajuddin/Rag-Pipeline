@@ -11,19 +11,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ErrorManager::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ErrorManager. The ErrorManager object contains methods and properties to get errors and warnings that occurred during an API call, add to Inventor's errors or to display them. Properties: AllMessages, HasErrors, HasWarnings, IsMessageSectionActive, LastMessage. Methods: AddMessage, Clear, Show, StartMessageSection. Access path: Application > ErrorManager->ErrorManager.",
-      "metadata": {
-        "type_name": "ErrorManager",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ErrorManager::AddMessage",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddMessage on ErrorManager. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string Message, bool Error, [MarshalAs(UnmanagedType.Struct), In, object Reserved. Method that adds a new message at the current level in the message tree.",
+      "text_for_embedding": "METHOD: ErrorManager.AddMessage(string Message, bool Error, object Reserved): void\nDescription: Method AddMessage on ErrorManager. Returns void. Parameters: string Message, bool Error, object Reserved. Method that adds a new message at the current level in the message tree.\nAccess Path: Application > ErrorManager->ErrorManager.AddMessage\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "AddMessage",
@@ -31,7 +21,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ErrorManager.AddMessage([MarshalAs(UnmanagedType.BStr), string Message, bool Error, [MarshalAs(UnmanagedType.Struct), In, object Reserved): void",
+        "signature": "ErrorManager.AddMessage(string Message, bool Error, object Reserved): void",
         "access_chain": "Application > ErrorManager->ErrorManager.AddMessage",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -40,13 +30,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ErrorManager::AllMessages",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllMessages on ErrorManager. Returns string. Read-only.  Property that returns an XML string containing all messages (errors and warnings).",
+      "text_for_embedding": "PROPERTY: ErrorManager.AllMessages: string [get]\nDescription: Property AllMessages on ErrorManager. Returns string. Read-only.  Property that returns an XML string containing all messages (errors and warnings).\nAccess Path: Application > ErrorManager->ErrorManager.AllMessages\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "AllMessages",
@@ -69,7 +59,7 @@
     {
       "chunk_id": "ErrorManager::Clear",
       "chunk_type": "member",
-      "text_for_embedding": "Method Clear on ErrorManager. Returns void. Parameters: no parameters. Method that clears all errors and warnings. This method returns a failure if there are any active message sections (indicated by the IsMessageSectionActive property).",
+      "text_for_embedding": "METHOD: ErrorManager.Clear(): void\nDescription: Method Clear on ErrorManager. Returns void. Parameters: no parameters. Method that clears all errors and warnings. This method returns a failure if there are any active message sections (indicated by the IsMessageSectionActive property).\nAccess Path: Application > ErrorManager->ErrorManager.Clear\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "Clear",
@@ -92,7 +82,7 @@
     {
       "chunk_id": "ErrorManager::HasErrors",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasErrors on ErrorManager. Returns bool. Read-only.  Property that returns whether there are any recorded errors.",
+      "text_for_embedding": "PROPERTY: ErrorManager.HasErrors: bool [get]\nDescription: Property HasErrors on ErrorManager. Returns bool. Read-only.  Property that returns whether there are any recorded errors.\nAccess Path: Application > ErrorManager->ErrorManager.HasErrors\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "HasErrors",
@@ -115,7 +105,7 @@
     {
       "chunk_id": "ErrorManager::HasWarnings",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasWarnings on ErrorManager. Returns bool. Read-only.  Property that returns whether there are any recorded warnings.",
+      "text_for_embedding": "PROPERTY: ErrorManager.HasWarnings: bool [get]\nDescription: Property HasWarnings on ErrorManager. Returns bool. Read-only.  Property that returns whether there are any recorded warnings.\nAccess Path: Application > ErrorManager->ErrorManager.HasWarnings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "HasWarnings",
@@ -138,7 +128,7 @@
     {
       "chunk_id": "ErrorManager::IsMessageSectionActive",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsMessageSectionActive on ErrorManager. Returns bool. Read-only.  Property that returns whether there is any message section active.",
+      "text_for_embedding": "PROPERTY: ErrorManager.IsMessageSectionActive: bool [get]\nDescription: Property IsMessageSectionActive on ErrorManager. Returns bool. Read-only.  Property that returns whether there is any message section active.\nAccess Path: Application > ErrorManager->ErrorManager.IsMessageSectionActive\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "IsMessageSectionActive",
@@ -161,7 +151,7 @@
     {
       "chunk_id": "ErrorManager::LastMessage",
       "chunk_type": "member",
-      "text_for_embedding": "Property LastMessage on ErrorManager. Returns string. Read-only.  Property that returns the last recorded error/warning message. If there is a tree of errors/warnings, this property returns the most recent leaf error/warning.",
+      "text_for_embedding": "PROPERTY: ErrorManager.LastMessage: string [get]\nDescription: Property LastMessage on ErrorManager. Returns string. Read-only.  Property that returns the last recorded error/warning message. If there is a tree of errors/warnings, this property returns the most recent leaf error/warning.\nAccess Path: Application > ErrorManager->ErrorManager.LastMessage\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "LastMessage",
@@ -184,7 +174,7 @@
     {
       "chunk_id": "ErrorManager::Show",
       "chunk_type": "member",
-      "text_for_embedding": "Method Show on ErrorManager. Returns ButtonTypeEnum. Parameters: [MarshalAs(UnmanagedType.BStr), string Title, bool AllowAccept, bool AllowEdit. Method that displays the current error/warning or the stack of errors/warnings to the user.",
+      "text_for_embedding": "METHOD: ErrorManager.Show(string Title, bool AllowAccept, bool AllowEdit): ButtonTypeEnum\nDescription: Method Show on ErrorManager. Returns ButtonTypeEnum. Parameters: string Title, bool AllowAccept, bool AllowEdit. Method that displays the current error/warning or the stack of errors/warnings to the user.\nAccess Path: Application > ErrorManager->ErrorManager.Show\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "Show",
@@ -192,7 +182,7 @@
         "return_type": "ButtonTypeEnum",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ErrorManager.Show([MarshalAs(UnmanagedType.BStr), string Title, bool AllowAccept, bool AllowEdit): ButtonTypeEnum",
+        "signature": "ErrorManager.Show(string Title, bool AllowAccept, bool AllowEdit): ButtonTypeEnum",
         "access_chain": "Application > ErrorManager->ErrorManager.Show",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -201,13 +191,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ErrorManager::StartMessageSection",
       "chunk_type": "member",
-      "text_for_embedding": "Method StartMessageSection on ErrorManager. Returns MessageSection. Parameters: no parameters. Method that starts a message section and returns a MessageSection object which can be used to clear, adopt or retain error/warning messages created during the section.",
+      "text_for_embedding": "METHOD: ErrorManager.StartMessageSection(): MessageSection\nDescription: Method StartMessageSection on ErrorManager. Returns MessageSection. Parameters: no parameters. Method that starts a message section and returns a MessageSection object which can be used to clear, adopt or retain error/warning messages created during the section.\nAccess Path: Application > ErrorManager->ErrorManager.StartMessageSection\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ErrorManager",
         "member_name": "StartMessageSection",

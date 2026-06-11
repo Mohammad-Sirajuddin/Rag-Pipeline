@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SketchArcs3D::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SketchArcs3D. The SketchArcs3D object provides access to all the sketch arcs ( objects, including bends) in a 3D sketch and provides methods to create additional bends. See the article in the overviews section. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddAsBend, AddByCenterStartEndPoint, AddByCenterStartSweepAngle, AddByThreePoints. Collection of SketchArc3D (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.",
-      "metadata": {
-        "type_name": "SketchArcs3D",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SketchArcs3D::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on SketchArcs3D. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: SketchArcs3D.Count: int [get]\nDescription: Property Count on SketchArcs3D. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.Count\nDocument Types: part",
       "metadata": {
         "type_name": "SketchArcs3D",
         "member_name": "Count",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "SketchArcs3D::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on SketchArcs3D. Returns SketchArc3D by index.",
+      "text_for_embedding": "PROPERTY: SketchArcs3D.Item: SketchArc3D [get]\nDescription: Item indexer on SketchArcs3D. Returns SketchArc3D by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D[index]\nDocument Types: part",
       "metadata": {
         "type_name": "SketchArcs3D",
         "member_name": "Item",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "SketchArcs3D::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on SketchArcs3D. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: SketchArcs3D.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on SketchArcs3D. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "SketchArcs3D",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "SketchArcs3D::AddAsBend",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAsBend on SketchArcs3D. Returns SketchArc3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchLine3D LineOne, [MarshalAs(UnmanagedType.Interface), SketchLine3D LineTwo, [MarshalAs(UnmanagedType.Struct), In, object BendRadius. Method that creates a new bend feature based on the two input lines.",
+      "text_for_embedding": "METHOD: SketchArcs3D.AddAsBend(SketchLine3D LineOne, SketchLine3D LineTwo, object BendRadius): SketchArc3D\nDescription: Method AddAsBend on SketchArcs3D. Returns SketchArc3D. Parameters: SketchLine3D LineOne, SketchLine3D LineTwo, object BendRadius. Method that creates a new bend feature based on the two input lines.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddAsBend\nDocument Types: part",
       "metadata": {
         "type_name": "SketchArcs3D",
         "member_name": "AddAsBend",
@@ -107,7 +97,7 @@
         "return_type": "SketchArc3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchArcs3D.AddAsBend([MarshalAs(UnmanagedType.Interface), SketchLine3D LineOne, [MarshalAs(UnmanagedType.Interface), SketchLine3D LineTwo, [MarshalAs(UnmanagedType.Struct), In, object BendRadius): SketchArc3D",
+        "signature": "SketchArcs3D.AddAsBend(SketchLine3D LineOne, SketchLine3D LineTwo, object BendRadius): SketchArc3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddAsBend",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddAsBend",
@@ -116,13 +106,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "SketchArcs3D::AddByCenterStartEndPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByCenterStartEndPoint on SketchArcs3D. Returns SketchArc3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint, [MarshalAs(UnmanagedType.Struct), In, object Normal, bool CounterClockwise. Method that creates a new sketch arc defined by a center point and two points defining the start and end. Method that creates a new sketch arc defined by a center point and two points defining the start and end.",
+      "text_for_embedding": "METHOD: SketchArcs3D.AddByCenterStartEndPoint(object CenterPoint, object StartPoint, object EndPoint, object Normal, bool CounterClockwise): SketchArc3D\nDescription: Method AddByCenterStartEndPoint on SketchArcs3D. Returns SketchArc3D. Parameters: object CenterPoint, object StartPoint, object EndPoint, object Normal, bool CounterClockwise. Method that creates a new sketch arc defined by a center point and two points defining the start and end. Method that creates a new sketch arc defined by a center point and two points defining the start and end.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByCenterStartEndPoint\nDocument Types: part",
       "metadata": {
         "type_name": "SketchArcs3D",
         "member_name": "AddByCenterStartEndPoint",
@@ -130,7 +120,7 @@
         "return_type": "SketchArc3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchArcs3D.AddByCenterStartEndPoint([MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint, [MarshalAs(UnmanagedType.Struct), In, object Normal, bool CounterClockwise): SketchArc3D",
+        "signature": "SketchArcs3D.AddByCenterStartEndPoint(object CenterPoint, object StartPoint, object EndPoint, object Normal, bool CounterClockwise): SketchArc3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByCenterStartEndPoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByCenterStartEndPoint",
@@ -139,13 +129,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "10"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "SketchArcs3D::AddByCenterStartSweepAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByCenterStartSweepAngle on SketchArcs3D. Returns SketchArc3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.Interface), UnitVector Normal, [MarshalAs(UnmanagedType.Interface), UnitVector ReferenceVector, double Radius, double StartAngle, double SweepAngle. Method that creates a new sketch arc using the input point and angles.",
+      "text_for_embedding": "METHOD: SketchArcs3D.AddByCenterStartSweepAngle(object CenterPoint, UnitVector Normal, UnitVector ReferenceVector, double Radius, double StartAngle, double SweepAngle): SketchArc3D\nDescription: Method AddByCenterStartSweepAngle on SketchArcs3D. Returns SketchArc3D. Parameters: object CenterPoint, UnitVector Normal, UnitVector ReferenceVector, double Radius, double StartAngle, double SweepAngle. Method that creates a new sketch arc using the input point and angles.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByCenterStartSweepAngle\nDocument Types: part",
       "metadata": {
         "type_name": "SketchArcs3D",
         "member_name": "AddByCenterStartSweepAngle",
@@ -153,7 +143,7 @@
         "return_type": "SketchArc3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchArcs3D.AddByCenterStartSweepAngle([MarshalAs(UnmanagedType.IDispatch), object CenterPoint, [MarshalAs(UnmanagedType.Interface), UnitVector Normal, [MarshalAs(UnmanagedType.Interface), UnitVector ReferenceVector, double Radius, double StartAngle, double SweepAngle): SketchArc3D",
+        "signature": "SketchArcs3D.AddByCenterStartSweepAngle(object CenterPoint, UnitVector Normal, UnitVector ReferenceVector, double Radius, double StartAngle, double SweepAngle): SketchArc3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByCenterStartSweepAngle",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByCenterStartSweepAngle",
@@ -162,13 +152,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "9"
+        "param_count": "6"
       }
     },
     {
       "chunk_id": "SketchArcs3D::AddByThreePoints",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByThreePoints on SketchArcs3D. Returns SketchArc3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.IDispatch), object MidPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint. Method that creates a new sketch arc that passes through the three input points. All the points must lie on the same plane.",
+      "text_for_embedding": "METHOD: SketchArcs3D.AddByThreePoints(object StartPoint, object MidPoint, object EndPoint): SketchArc3D\nDescription: Method AddByThreePoints on SketchArcs3D. Returns SketchArc3D. Parameters: object StartPoint, object MidPoint, object EndPoint. Method that creates a new sketch arc that passes through the three input points. All the points must lie on the same plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByThreePoints\nDocument Types: part",
       "metadata": {
         "type_name": "SketchArcs3D",
         "member_name": "AddByThreePoints",
@@ -176,7 +166,7 @@
         "return_type": "SketchArc3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchArcs3D.AddByThreePoints([MarshalAs(UnmanagedType.IDispatch), object StartPoint, [MarshalAs(UnmanagedType.IDispatch), object MidPoint, [MarshalAs(UnmanagedType.IDispatch), object EndPoint): SketchArc3D",
+        "signature": "SketchArcs3D.AddByThreePoints(object StartPoint, object MidPoint, object EndPoint): SketchArc3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByThreePoints",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > SketchArcs3D->SketchArcs3D.AddByThreePoints",
@@ -185,7 +175,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     }
   ]

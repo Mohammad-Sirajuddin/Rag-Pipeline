@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "TitleBlock::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface TitleBlock. The TitleBlock object represents the instance of a title block on a sheet. Properties: Parent, Definition, Location, Position, Transformation, Name, RangeBox. Methods: Delete, GetResultText, SetPromptResultText. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.",
-      "metadata": {
-        "type_name": "TitleBlock",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "TitleBlock::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on TitleBlock. Returns Sheet. Read-only.  Property returning the parent sheet object.",
+      "text_for_embedding": "PROPERTY: TitleBlock.Parent: Sheet [get]\nDescription: Property Parent on TitleBlock. Returns Sheet. Read-only.  Property returning the parent sheet object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "Parent",
@@ -49,7 +39,7 @@
     {
       "chunk_id": "TitleBlock::Definition",
       "chunk_type": "member",
-      "text_for_embedding": "Property Definition on TitleBlock. Returns TitleBlockDefinition. Read-only.  Property returning the title block definition object this title block is an instance of.",
+      "text_for_embedding": "PROPERTY: TitleBlock.Definition: TitleBlockDefinition [get]\nDescription: Property Definition on TitleBlock. Returns TitleBlockDefinition. Read-only.  Property returning the title block definition object this title block is an instance of.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.Definition\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "Definition",
@@ -72,7 +62,7 @@
     {
       "chunk_id": "TitleBlock::Location",
       "chunk_type": "member",
-      "text_for_embedding": "Property Location on TitleBlock. Returns TitleBlockLocationEnum. Read-only.  Property that returns the position of the title block on the sheet.",
+      "text_for_embedding": "PROPERTY: TitleBlock.Location: TitleBlockLocationEnum [get]\nDescription: Property Location on TitleBlock. Returns TitleBlockLocationEnum. Read-only.  Property that returns the position of the title block on the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.Location\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "Location",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "TitleBlock::Position",
       "chunk_type": "member",
-      "text_for_embedding": "Property Position on TitleBlock. Returns Point2d. Read-only.  Property that returns the position on the sheet where the origin of the title block definition's sketch is positioned.",
+      "text_for_embedding": "PROPERTY: TitleBlock.Position: Point2d [get]\nDescription: Property Position on TitleBlock. Returns Point2d. Read-only.  Property that returns the position on the sheet where the origin of the title block definition's sketch is positioned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.Position\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "Position",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "TitleBlock::Transformation",
       "chunk_type": "member",
-      "text_for_embedding": "Property Transformation on TitleBlock. Returns Matrix2d. Read-only.  Property that provides the transform that is applied to display the associated title block definition in the correct location on the sheet. The matrix defines the sheet to title block transform.",
+      "text_for_embedding": "PROPERTY: TitleBlock.Transformation: Matrix2d [get]\nDescription: Property Transformation on TitleBlock. Returns Matrix2d. Read-only.  Property that provides the transform that is applied to display the associated title block definition in the correct location on the sheet. The matrix defines the sheet to title block transform.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.Transformation\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "Transformation",
@@ -141,7 +131,7 @@
     {
       "chunk_id": "TitleBlock::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on TitleBlock. Returns void. Parameters: no parameters. Method that deletes the title block from the sheet.",
+      "text_for_embedding": "METHOD: TitleBlock.Delete(): void\nDescription: Method Delete on TitleBlock. Returns void. Parameters: no parameters. Method that deletes the title block from the sheet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "Delete",
@@ -164,7 +154,7 @@
     {
       "chunk_id": "TitleBlock::GetResultText",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetResultText on TitleBlock. Returns string. Parameters: [MarshalAs(UnmanagedType.Interface), TextBox DefinitionText. Method that returns the text that is currently displayed for a specific text box. This is useful for text boxes that use input from other sources to define their content, i.e. properties and prompted text. The string displayed within this text box is returned.",
+      "text_for_embedding": "METHOD: TitleBlock.GetResultText(TextBox DefinitionText): string\nDescription: Method GetResultText on TitleBlock. Returns string. Parameters: TextBox DefinitionText. Method that returns the text that is currently displayed for a specific text box. This is useful for text boxes that use input from other sources to define their content, i.e. properties and prompted text. The string displayed within this text box is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.GetResultText\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "GetResultText",
@@ -172,9 +162,32 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "TitleBlock.GetResultText([MarshalAs(UnmanagedType.Interface), TextBox DefinitionText): string",
+        "signature": "TitleBlock.GetResultText(TextBox DefinitionText): string",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.GetResultText",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.GetResultText",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "TitleBlock::SetPromptResultText",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: TitleBlock.SetPromptResultText(TextBox DefinitionText, string NewValue): void\nDescription: Method SetPromptResultText on TitleBlock. Returns void. Parameters: TextBox DefinitionText, string NewValue. Method that sets the text that was supplied for a specified title block that contains prompted text. The string displayed within this title block is changed.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.SetPromptResultText\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "TitleBlock",
+        "member_name": "SetPromptResultText",
+        "member_kind": "method",
+        "return_type": "void",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "TitleBlock.SetPromptResultText(TextBox DefinitionText, string NewValue): void",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.SetPromptResultText",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.SetPromptResultText",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -185,32 +198,9 @@
       }
     },
     {
-      "chunk_id": "TitleBlock::SetPromptResultText",
-      "chunk_type": "member",
-      "text_for_embedding": "Method SetPromptResultText on TitleBlock. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), TextBox DefinitionText, [MarshalAs(UnmanagedType.BStr), string NewValue. Method that sets the text that was supplied for a specified title block that contains prompted text. The string displayed within this title block is changed.",
-      "metadata": {
-        "type_name": "TitleBlock",
-        "member_name": "SetPromptResultText",
-        "member_kind": "method",
-        "return_type": "void",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "TitleBlock.SetPromptResultText([MarshalAs(UnmanagedType.Interface), TextBox DefinitionText, [MarshalAs(UnmanagedType.BStr), string NewValue): void",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.SetPromptResultText",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.SetPromptResultText",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
       "chunk_id": "TitleBlock::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on TitleBlock. Returns string. Read-write.  Gets and sets the name of the title block instance.",
+      "text_for_embedding": "PROPERTY: TitleBlock.Name: string [get/set]\nDescription: Property Name on TitleBlock. Returns string. Read-write.  Gets and sets the name of the title block instance.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.Name\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "Name",
@@ -233,7 +223,7 @@
     {
       "chunk_id": "TitleBlock::RangeBox",
       "chunk_type": "member",
-      "text_for_embedding": "Property RangeBox on TitleBlock. Returns Box2d. Read-only.  Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object.",
+      "text_for_embedding": "PROPERTY: TitleBlock.RangeBox: Box2d [get]\nDescription: Property RangeBox on TitleBlock. Returns Box2d. Read-only.  Property that returns a Box2D object which contains the lower-left and upper-right corners of a rectangle that is guaranteed to enclose this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > TitleBlock->TitleBlock.RangeBox\nDocument Types: drawing",
       "metadata": {
         "type_name": "TitleBlock",
         "member_name": "RangeBox",

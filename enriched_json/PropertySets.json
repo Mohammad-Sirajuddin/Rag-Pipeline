@@ -8,25 +8,16 @@
   "castable_to": [],
   "element_type": "PropertySet",
   "access_chain": [
-    "ApprenticeServer",
-    "Open->ApprenticeServerDocument",
+    "Application",
+    "ActiveDocument->_Document",
+    "(inherits)->Document",
     "PropertySets->PropertySets"
   ],
   "chunks": [
     {
-      "chunk_id": "PropertySets::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface PropertySets. Object that manages the collection of objects and provides the ability to add new property sets to the collection. See the article in the overviews section. Inherits: IEnumerable. Properties: Count, Dirty. Methods: Add, GetEnumerator, RefreshFromFile, FlushToFile, PropertySetExists. Collection of PropertySet (indexed access). Access path: ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets.",
-      "metadata": {
-        "type_name": "PropertySets",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "PropertySets::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on PropertySets. Returns PropertySet. Parameters: [MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.Struct), In, object InternalName. Adds a new PropertySet. The new set's FMTID can be optionally provided (as a string).",
+      "text_for_embedding": "METHOD: PropertySets.Add(string Name, object InternalName): PropertySet\nDescription: Method Add on PropertySets. Returns PropertySet. Parameters: string Name, object InternalName. Adds a new PropertySet. The new set's FMTID can be optionally provided (as a string).\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.Add\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySets",
         "member_name": "Add",
@@ -34,8 +25,8 @@
         "return_type": "PropertySet",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PropertySets.Add([MarshalAs(UnmanagedType.BStr), string Name, [MarshalAs(UnmanagedType.Struct), In, object InternalName): PropertySet",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets.Add",
+        "signature": "PropertySets.Add(string Name, object InternalName): PropertySet",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.Add",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -43,13 +34,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "PropertySets::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on PropertySets. Returns PropertySet by index.",
+      "text_for_embedding": "PROPERTY: PropertySets.Item: PropertySet [get]\nDescription: Item indexer on PropertySets. Returns PropertySet by index.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets[index]\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySets",
         "member_name": "Item",
@@ -58,7 +49,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySets.Item: PropertySet [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets[index]",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets[index]",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -72,7 +63,7 @@
     {
       "chunk_id": "PropertySets::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on PropertySets. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: PropertySets.Count: int [get]\nDescription: Property Count on PropertySets. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.Count\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySets",
         "member_name": "Count",
@@ -81,7 +72,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySets.Count: int [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets.Count",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.Count",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -95,7 +86,7 @@
     {
       "chunk_id": "PropertySets::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on PropertySets. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: PropertySets.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on PropertySets. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.GetEnumerator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySets",
         "member_name": "GetEnumerator",
@@ -104,7 +95,7 @@
         "chunk_type": "member",
         "type": "method",
         "signature": "PropertySets.GetEnumerator(): IEnumerator",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets.GetEnumerator",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.GetEnumerator",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -118,7 +109,7 @@
     {
       "chunk_id": "PropertySets::RefreshFromFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method RefreshFromFile on PropertySets. Returns void. Parameters: no parameters. Refresh all of the Properties in each of the PropertySets from the File. The 'dirty' flags are reset and any edits are lost. Please note that this method is available in Apprentice only.",
+      "text_for_embedding": "METHOD: PropertySets.RefreshFromFile(): void\nDescription: Method RefreshFromFile on PropertySets. Returns void. Parameters: no parameters. Refresh all of the Properties in each of the PropertySets from the File. The 'dirty' flags are reset and any edits are lost. Please note that this method is available in Apprentice only.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.RefreshFromFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySets",
         "member_name": "RefreshFromFile",
@@ -127,7 +118,7 @@
         "chunk_type": "member",
         "type": "method",
         "signature": "PropertySets.RefreshFromFile(): void",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets.RefreshFromFile",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.RefreshFromFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -141,7 +132,7 @@
     {
       "chunk_id": "PropertySets::FlushToFile",
       "chunk_type": "member",
-      "text_for_embedding": "Method FlushToFile on PropertySets. Returns void. Parameters: no parameters. Flush all of the Properties in each of the PropertySets onto the file. The 'dirty' flags are reset. Please note that this method is available in Apprentice only.",
+      "text_for_embedding": "METHOD: PropertySets.FlushToFile(): void\nDescription: Method FlushToFile on PropertySets. Returns void. Parameters: no parameters. Flush all of the Properties in each of the PropertySets onto the file. The 'dirty' flags are reset. Please note that this method is available in Apprentice only.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.FlushToFile\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySets",
         "member_name": "FlushToFile",
@@ -150,7 +141,7 @@
         "chunk_type": "member",
         "type": "method",
         "signature": "PropertySets.FlushToFile(): void",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets.FlushToFile",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.FlushToFile",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -164,7 +155,7 @@
     {
       "chunk_id": "PropertySets::Dirty",
       "chunk_type": "member",
-      "text_for_embedding": "Property Dirty on PropertySets. Returns bool. Read-only.  Property that returns a Boolean flag that indicates whether any of the Properties have been edited, deleted or created.",
+      "text_for_embedding": "PROPERTY: PropertySets.Dirty: bool [get]\nDescription: Property Dirty on PropertySets. Returns bool. Read-only.  Property that returns a Boolean flag that indicates whether any of the Properties have been edited, deleted or created.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.Dirty\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySets",
         "member_name": "Dirty",
@@ -173,7 +164,7 @@
         "chunk_type": "member",
         "type": "property",
         "signature": "PropertySets.Dirty: bool [get]",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets.Dirty",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.Dirty",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -187,7 +178,7 @@
     {
       "chunk_id": "PropertySets::PropertySetExists",
       "chunk_type": "member",
-      "text_for_embedding": "Method PropertySetExists on PropertySets. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string PropertySetName, [MarshalAs(UnmanagedType.Struct), object PropertySet. Function that returns a Boolean to indicate whether a PropertySet with the specified name exists in the PropertySets collection.",
+      "text_for_embedding": "METHOD: PropertySets.PropertySetExists(string PropertySetName, object PropertySet): bool\nDescription: Method PropertySetExists on PropertySets. Returns bool. Parameters: string PropertySetName, object PropertySet. Function that returns a Boolean to indicate whether a PropertySet with the specified name exists in the PropertySets collection.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.PropertySetExists\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "PropertySets",
         "member_name": "PropertySetExists",
@@ -195,8 +186,8 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "PropertySets.PropertySetExists([MarshalAs(UnmanagedType.BStr), string PropertySetName, [MarshalAs(UnmanagedType.Struct), object PropertySet): bool",
-        "access_chain": "ApprenticeServer > Open->ApprenticeServerDocument > PropertySets->PropertySets.PropertySetExists",
+        "signature": "PropertySets.PropertySetExists(string PropertySetName, object PropertySet): bool",
+        "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > PropertySets->PropertySets.PropertySetExists",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -204,7 +195,7 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     }
   ]

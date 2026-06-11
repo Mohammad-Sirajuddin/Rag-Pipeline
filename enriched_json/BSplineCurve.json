@@ -12,19 +12,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BSplineCurve::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BSplineCurve. The BSplineCurve object is a mathematical utility object that represents a NURBS curve. It is a transient object that is never shown graphically or saved in the Inventor document Properties: Evaluator. Methods: GetBSplineInfo, GetBSplineData, PutBSplineInfoAndData, get_PoleAtIndex, set_PoleAtIndex, Copy, ExtractPartial, Split. Access path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.",
-      "metadata": {
-        "type_name": "BSplineCurve",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BSplineCurve::GetBSplineInfo",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetBSplineInfo on BSplineCurve. Returns void. Parameters: int Order, int NumPoles, int NumKnots, bool IsRational, bool IsPeriodic, bool IsClosed, bool IsPlanar, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double PlaneVector. Gets general information about the definition of the spline, including its order, number of poles and knots, and its rational, periodic, closed, and planar states.",
+      "text_for_embedding": "METHOD: BSplineCurve.GetBSplineInfo(int Order, int NumPoles, int NumKnots, bool IsRational, bool IsPeriodic, bool IsClosed, bool IsPlanar, double PlaneVector): void\nDescription: Method GetBSplineInfo on BSplineCurve. Returns void. Parameters: int Order, int NumPoles, int NumKnots, bool IsRational, bool IsPeriodic, bool IsClosed, bool IsPlanar, double PlaneVector. Gets general information about the definition of the spline, including its order, number of poles and knots, and its rational, periodic, closed, and planar states.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.GetBSplineInfo\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "GetBSplineInfo",
@@ -32,7 +22,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BSplineCurve.GetBSplineInfo(int Order, int NumPoles, int NumKnots, bool IsRational, bool IsPeriodic, bool IsClosed, bool IsPlanar, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double PlaneVector): void",
+        "signature": "BSplineCurve.GetBSplineInfo(int Order, int NumPoles, int NumKnots, bool IsRational, bool IsPeriodic, bool IsClosed, bool IsPlanar, double PlaneVector): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.GetBSplineInfo",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -41,13 +31,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "11"
+        "param_count": "8"
       }
     },
     {
       "chunk_id": "BSplineCurve::GetBSplineData",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetBSplineData on BSplineCurve. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Poles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Knots, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Weights. Get the data defining this B-spline.",
+      "text_for_embedding": "METHOD: BSplineCurve.GetBSplineData(double Poles, double Knots, double Weights): void\nDescription: Method GetBSplineData on BSplineCurve. Returns void. Parameters: double Poles, double Knots, double Weights. Get the data defining this B-spline.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.GetBSplineData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "GetBSplineData",
@@ -55,7 +45,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BSplineCurve.GetBSplineData([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Poles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Knots, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Weights): void",
+        "signature": "BSplineCurve.GetBSplineData(double Poles, double Knots, double Weights): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.GetBSplineData",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -64,13 +54,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "12"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "BSplineCurve::PutBSplineInfoAndData",
       "chunk_type": "member",
-      "text_for_embedding": "Method PutBSplineInfoAndData on BSplineCurve. Returns void. Parameters: int Order, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Poles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Knots, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Weights, bool IsPeriodic. Sets the definition data of the spline.",
+      "text_for_embedding": "METHOD: BSplineCurve.PutBSplineInfoAndData(int Order, double Poles, double Knots, double Weights, bool IsPeriodic): void\nDescription: Method PutBSplineInfoAndData on BSplineCurve. Returns void. Parameters: int Order, double Poles, double Knots, double Weights, bool IsPeriodic. Sets the definition data of the spline.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.PutBSplineInfoAndData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "PutBSplineInfoAndData",
@@ -78,7 +68,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BSplineCurve.PutBSplineInfoAndData(int Order, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Poles, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Knots, [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, double Weights, bool IsPeriodic): void",
+        "signature": "BSplineCurve.PutBSplineInfoAndData(int Order, double Poles, double Knots, double Weights, bool IsPeriodic): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.PutBSplineInfoAndData",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -87,13 +77,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "14"
+        "param_count": "5"
       }
     },
     {
       "chunk_id": "BSplineCurve::get_PoleAtIndex",
       "chunk_type": "member",
-      "text_for_embedding": "Method get_PoleAtIndex on BSplineCurve. Returns Point. Parameters: int Index.",
+      "text_for_embedding": "METHOD: BSplineCurve.get_PoleAtIndex(int Index): Point\nDescription: Method get_PoleAtIndex on BSplineCurve. Returns Point. Parameters: int Index.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.get_PoleAtIndex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "get_PoleAtIndex",
@@ -116,7 +106,7 @@
     {
       "chunk_id": "BSplineCurve::set_PoleAtIndex",
       "chunk_type": "member",
-      "text_for_embedding": "Method set_PoleAtIndex on BSplineCurve. Returns void. Parameters: int Index, [MarshalAs(UnmanagedType.Interface), Point _param2.",
+      "text_for_embedding": "METHOD: BSplineCurve.set_PoleAtIndex(int Index, Point _param2): void\nDescription: Method set_PoleAtIndex on BSplineCurve. Returns void. Parameters: int Index, Point _param2.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.set_PoleAtIndex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "set_PoleAtIndex",
@@ -124,7 +114,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BSplineCurve.set_PoleAtIndex(int Index, [MarshalAs(UnmanagedType.Interface), Point _param2): void",
+        "signature": "BSplineCurve.set_PoleAtIndex(int Index, Point _param2): void",
         "access_chain": "Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.set_PoleAtIndex",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -133,13 +123,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "BSplineCurve::Evaluator",
       "chunk_type": "member",
-      "text_for_embedding": "Property Evaluator on BSplineCurve. Returns CurveEvaluator. Read-only.  Property that returns an evaluator object for the curve. The evaluator supports general curve evaluation functions.",
+      "text_for_embedding": "PROPERTY: BSplineCurve.Evaluator: CurveEvaluator [get]\nDescription: Property Evaluator on BSplineCurve. Returns CurveEvaluator. Read-only.  Property that returns an evaluator object for the curve. The evaluator supports general curve evaluation functions.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.Evaluator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "Evaluator",
@@ -162,7 +152,7 @@
     {
       "chunk_id": "BSplineCurve::Copy",
       "chunk_type": "member",
-      "text_for_embedding": "Method Copy on BSplineCurve. Returns BSplineCurve. Parameters: no parameters. Creates a copy of this BSplineCurve object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original BSplineCurve object.",
+      "text_for_embedding": "METHOD: BSplineCurve.Copy(): BSplineCurve\nDescription: Method Copy on BSplineCurve. Returns BSplineCurve. Parameters: no parameters. Creates a copy of this BSplineCurve object.&amp;nbsp;The result is entirely independent and can be edited without affecting the original BSplineCurve object.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.Copy\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "Copy",
@@ -185,7 +175,7 @@
     {
       "chunk_id": "BSplineCurve::ExtractPartial",
       "chunk_type": "member",
-      "text_for_embedding": "Method ExtractPartial on BSplineCurve. Returns BSplineCurve. Parameters: double StartParam, double EndParam. Creates a new curve by extracting a portion of an existing curve.",
+      "text_for_embedding": "METHOD: BSplineCurve.ExtractPartial(double StartParam, double EndParam): BSplineCurve\nDescription: Method ExtractPartial on BSplineCurve. Returns BSplineCurve. Parameters: double StartParam, double EndParam. Creates a new curve by extracting a portion of an existing curve.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.ExtractPartial\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "ExtractPartial",
@@ -208,7 +198,7 @@
     {
       "chunk_id": "BSplineCurve::Split",
       "chunk_type": "member",
-      "text_for_embedding": "Method Split on BSplineCurve. Returns void. Parameters: double SplitParam, BSplineCurve CurveOne, BSplineCurve CurveTwo. Creates two new curves that are the result of splitting this curve at the specified point. The original curve is left unchanged.",
+      "text_for_embedding": "METHOD: BSplineCurve.Split(double SplitParam, BSplineCurve CurveOne, BSplineCurve CurveTwo): void\nDescription: Method Split on BSplineCurve. Returns void. Parameters: double SplitParam, BSplineCurve CurveOne, BSplineCurve CurveTwo. Creates two new curves that are the result of splitting this curve at the specified point. The original curve is left unchanged.\nAccess Path: Application > TransientGeometry->TransientGeometry > CreateBSplineCurve->BSplineCurve.Split\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "BSplineCurve",
         "member_name": "Split",

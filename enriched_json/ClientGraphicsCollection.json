@@ -15,19 +15,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ClientGraphicsCollection::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ClientGraphicsCollection. The ClientGraphicsCollection object provides access to all of the existing objects associated with a graphics container. Inherits: IEnumerable. Properties: Count, NonTransacting. Methods: Add, GetEnumerator, AddNonTransacting. Collection of ClientGraphics (indexed access). Access path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection.",
-      "metadata": {
-        "type_name": "ClientGraphicsCollection",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ClientGraphicsCollection::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on ClientGraphicsCollection. Returns ClientGraphics by index.",
+      "text_for_embedding": "PROPERTY: ClientGraphicsCollection.Item: ClientGraphics [get]\nDescription: Item indexer on ClientGraphicsCollection. Returns ClientGraphics by index.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection[index]\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphicsCollection",
         "member_name": "Item",
@@ -50,7 +40,7 @@
     {
       "chunk_id": "ClientGraphicsCollection::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on ClientGraphicsCollection. Returns int. Read-only.  Property that returns the number of ClientGraphics objects associated with the graphic container.",
+      "text_for_embedding": "PROPERTY: ClientGraphicsCollection.Count: int [get]\nDescription: Property Count on ClientGraphicsCollection. Returns int. Read-only.  Property that returns the number of ClientGraphics objects associated with the graphic container.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection.Count\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphicsCollection",
         "member_name": "Count",
@@ -73,7 +63,7 @@
     {
       "chunk_id": "ClientGraphicsCollection::Add",
       "chunk_type": "member",
-      "text_for_embedding": "Method Add on ClientGraphicsCollection. Returns ClientGraphics. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId. Method that creates a new ClientGraphics object. The identifier supplied needs to uniquely identify the client. The method will fail in the case where a ClientGraphics object with this ClientId already exists on the object.",
+      "text_for_embedding": "METHOD: ClientGraphicsCollection.Add(string ClientId): ClientGraphics\nDescription: Method Add on ClientGraphicsCollection. Returns ClientGraphics. Parameters: string ClientId. Method that creates a new ClientGraphics object. The identifier supplied needs to uniquely identify the client. The method will fail in the case where a ClientGraphics object with this ClientId already exists on the object.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection.Add\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphicsCollection",
         "member_name": "Add",
@@ -81,7 +71,7 @@
         "return_type": "ClientGraphics",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientGraphicsCollection.Add([MarshalAs(UnmanagedType.BStr), string ClientId): ClientGraphics",
+        "signature": "ClientGraphicsCollection.Add(string ClientId): ClientGraphics",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection.Add",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -90,13 +80,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "ClientGraphicsCollection::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on ClientGraphicsCollection. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: ClientGraphicsCollection.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on ClientGraphicsCollection. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection.GetEnumerator\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphicsCollection",
         "member_name": "GetEnumerator",
@@ -119,7 +109,7 @@
     {
       "chunk_id": "ClientGraphicsCollection::AddNonTransacting",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddNonTransacting on ClientGraphicsCollection. Returns ClientGraphics. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId.",
+      "text_for_embedding": "METHOD: ClientGraphicsCollection.AddNonTransacting(string ClientId): ClientGraphics\nDescription: Method AddNonTransacting on ClientGraphicsCollection. Returns ClientGraphics. Parameters: string ClientId.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection.AddNonTransacting\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphicsCollection",
         "member_name": "AddNonTransacting",
@@ -127,7 +117,7 @@
         "return_type": "ClientGraphics",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ClientGraphicsCollection.AddNonTransacting([MarshalAs(UnmanagedType.BStr), string ClientId): ClientGraphics",
+        "signature": "ClientGraphicsCollection.AddNonTransacting(string ClientId): ClientGraphics",
         "access_chain": "Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection.AddNonTransacting",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -136,13 +126,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "ClientGraphicsCollection::NonTransacting",
       "chunk_type": "member",
-      "text_for_embedding": "Property NonTransacting on ClientGraphicsCollection. Returns bool. Read-only.  Read-only property that returns whether the creation of this ClientGraphicsColection object and all its associated data is non-transacting.",
+      "text_for_embedding": "PROPERTY: ClientGraphicsCollection.NonTransacting: bool [get]\nDescription: Property NonTransacting on ClientGraphicsCollection. Returns bool. Read-only.  Read-only property that returns whether the creation of this ClientGraphicsColection object and all its associated data is non-transacting.\nAccess Path: Application > ActiveDocument->_Document > (inherits)->Document > NonTransactingClientGraphicsCollection->ClientGraphicsCollection.NonTransacting\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ClientGraphicsCollection",
         "member_name": "NonTransacting",

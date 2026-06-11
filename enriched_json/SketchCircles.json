@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "SketchCircles::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface SketchCircles. The SketchCircles object provides access to all the objects in a sketch and provides methods to create additional sketch circles. See the article in the overviews section. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddByCenterRadius, AddByThreePoints. Collection of SketchCircle (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.",
-      "metadata": {
-        "type_name": "SketchCircles",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "SketchCircles::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on SketchCircles. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: SketchCircles.Count: int [get]\nDescription: Property Count on SketchCircles. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchCircles",
         "member_name": "Count",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "SketchCircles::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on SketchCircles. Returns SketchCircle by index.",
+      "text_for_embedding": "PROPERTY: SketchCircles.Item: SketchCircle [get]\nDescription: Item indexer on SketchCircles. Returns SketchCircle by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchCircles",
         "member_name": "Item",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "SketchCircles::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on SketchCircles. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: SketchCircles.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on SketchCircles. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchCircles",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "SketchCircles::AddByCenterRadius",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByCenterRadius on SketchCircles. Returns SketchCircle. Parameters: [MarshalAs(UnmanagedType.IDispatch), object CenterPoint, double Radius. Method that creates a new sketch circle at a specified location and radius.",
+      "text_for_embedding": "METHOD: SketchCircles.AddByCenterRadius(object CenterPoint, double Radius): SketchCircle\nDescription: Method AddByCenterRadius on SketchCircles. Returns SketchCircle. Parameters: object CenterPoint, double Radius. Method that creates a new sketch circle at a specified location and radius.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.AddByCenterRadius\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchCircles",
         "member_name": "AddByCenterRadius",
@@ -107,7 +97,7 @@
         "return_type": "SketchCircle",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchCircles.AddByCenterRadius([MarshalAs(UnmanagedType.IDispatch), object CenterPoint, double Radius): SketchCircle",
+        "signature": "SketchCircles.AddByCenterRadius(object CenterPoint, double Radius): SketchCircle",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.AddByCenterRadius",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.AddByCenterRadius",
         "access_chain_part": "",
@@ -116,13 +106,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "SketchCircles::AddByThreePoints",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddByThreePoints on SketchCircles. Returns SketchCircle. Parameters: [MarshalAs(UnmanagedType.Interface), Point2d PointOne, [MarshalAs(UnmanagedType.Interface), Point2d PointTwo, [MarshalAs(UnmanagedType.Interface), Point2d PointThree. Method that creates a new sketch circle passing through the three input points. The three points are any three points along the perimeter of the desired circle.",
+      "text_for_embedding": "METHOD: SketchCircles.AddByThreePoints(Point2d PointOne, Point2d PointTwo, Point2d PointThree): SketchCircle\nDescription: Method AddByThreePoints on SketchCircles. Returns SketchCircle. Parameters: Point2d PointOne, Point2d PointTwo, Point2d PointThree. Method that creates a new sketch circle passing through the three input points. The three points are any three points along the perimeter of the desired circle.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.AddByThreePoints\nDocument Types: drawing",
       "metadata": {
         "type_name": "SketchCircles",
         "member_name": "AddByThreePoints",
@@ -130,7 +120,7 @@
         "return_type": "SketchCircle",
         "chunk_type": "member",
         "type": "method",
-        "signature": "SketchCircles.AddByThreePoints([MarshalAs(UnmanagedType.Interface), Point2d PointOne, [MarshalAs(UnmanagedType.Interface), Point2d PointTwo, [MarshalAs(UnmanagedType.Interface), Point2d PointThree): SketchCircle",
+        "signature": "SketchCircles.AddByThreePoints(Point2d PointOne, Point2d PointTwo, Point2d PointThree): SketchCircle",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.AddByThreePoints",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > SketchCircles->SketchCircles.AddByThreePoints",
         "access_chain_part": "",
@@ -139,7 +129,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     }
   ]

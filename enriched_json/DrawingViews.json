@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "DrawingViews::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface DrawingViews. The DrawingViews collection object provides access to the objects associated with the sheet the collection was obtained from. It also provides method to create new drawing views. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddBaseView, _AddProjectedView, AddProjectedView, AddAssociativeDraftView, AddDraftView, AddSectionView, AddDetailView, AddAuxiliaryView, AddOverlayView, AddOverlayView2, _AddBaseView. Collection of DrawingView (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.",
-      "metadata": {
-        "type_name": "DrawingViews",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "DrawingViews::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on DrawingViews. Returns DrawingView by index.",
+      "text_for_embedding": "PROPERTY: DrawingViews.Item: DrawingView [get]\nDescription: Item indexer on DrawingViews. Returns DrawingView by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "Item",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "DrawingViews::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on DrawingViews. Returns int. Read-only.  Property that returns the number of items in this collection.",
+      "text_for_embedding": "PROPERTY: DrawingViews.Count: int [get]\nDescription: Property Count on DrawingViews. Returns int. Read-only.  Property that returns the number of items in this collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "Count",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "DrawingViews::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on DrawingViews. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: DrawingViews.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on DrawingViews. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "GetEnumerator",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "DrawingViews::AddBaseView",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddBaseView on DrawingViews. Returns DrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), _Document Model, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.BStr), string ModelViewName, [MarshalAs(UnmanagedType.Struct), In, object ArbitraryCamera, [MarshalAs(UnmanagedType.Struct), In, object AdditionalOptions.",
+      "text_for_embedding": "METHOD: DrawingViews.AddBaseView(_Document Model, Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, string ModelViewName, object ArbitraryCamera, object AdditionalOptions): DrawingView\nDescription: Method AddBaseView on DrawingViews. Returns DrawingView. Parameters: _Document Model, Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, string ModelViewName, object ArbitraryCamera, object AdditionalOptions.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddBaseView\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "AddBaseView",
@@ -105,55 +95,9 @@
         "return_type": "DrawingView",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DrawingViews.AddBaseView([MarshalAs(UnmanagedType.Interface), _Document Model, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.BStr), string ModelViewName, [MarshalAs(UnmanagedType.Struct), In, object ArbitraryCamera, [MarshalAs(UnmanagedType.Struct), In, object AdditionalOptions): DrawingView",
+        "signature": "DrawingViews.AddBaseView(_Document Model, Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, string ModelViewName, object ArbitraryCamera, object AdditionalOptions): DrawingView",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddBaseView",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddBaseView",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "15"
-      }
-    },
-    {
-      "chunk_id": "DrawingViews::_AddProjectedView",
-      "chunk_type": "member",
-      "text_for_embedding": "Method _AddProjectedView on DrawingViews. Returns DrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), Point2d Position, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object Scale.",
-      "metadata": {
-        "type_name": "DrawingViews",
-        "member_name": "_AddProjectedView",
-        "member_kind": "method",
-        "return_type": "DrawingView",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "DrawingViews._AddProjectedView([MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), Point2d Position, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object Scale): DrawingView",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews._AddProjectedView",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews._AddProjectedView",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "9"
-      }
-    },
-    {
-      "chunk_id": "DrawingViews::AddProjectedView",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddProjectedView on DrawingViews. Returns DrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), Point2d Position, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object Scale. Method that creates a projected .",
-      "metadata": {
-        "type_name": "DrawingViews",
-        "member_name": "AddProjectedView",
-        "member_kind": "method",
-        "return_type": "DrawingView",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "DrawingViews.AddProjectedView([MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), Point2d Position, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object Scale): DrawingView",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddProjectedView",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddProjectedView",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -164,9 +108,55 @@
       }
     },
     {
+      "chunk_id": "DrawingViews::_AddProjectedView",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: DrawingViews._AddProjectedView(DrawingView ParentView, Point2d Position, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, object Scale): DrawingView\nDescription: Method _AddProjectedView on DrawingViews. Returns DrawingView. Parameters: DrawingView ParentView, Point2d Position, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, object Scale.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews._AddProjectedView\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "DrawingViews",
+        "member_name": "_AddProjectedView",
+        "member_kind": "method",
+        "return_type": "DrawingView",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "DrawingViews._AddProjectedView(DrawingView ParentView, Point2d Position, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, object Scale): DrawingView",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews._AddProjectedView",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews._AddProjectedView",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "5"
+      }
+    },
+    {
+      "chunk_id": "DrawingViews::AddProjectedView",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: DrawingViews.AddProjectedView(DrawingView ParentView, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale): DrawingView\nDescription: Method AddProjectedView on DrawingViews. Returns DrawingView. Parameters: DrawingView ParentView, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale. Method that creates a projected .\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddProjectedView\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "DrawingViews",
+        "member_name": "AddProjectedView",
+        "member_kind": "method",
+        "return_type": "DrawingView",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "DrawingViews.AddProjectedView(DrawingView ParentView, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale): DrawingView",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddProjectedView",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddProjectedView",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "4"
+      }
+    },
+    {
       "chunk_id": "DrawingViews::AddAssociativeDraftView",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddAssociativeDraftView on DrawingViews. Returns DrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), _Document Model, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Scale, [MarshalAs(UnmanagedType.BStr), string Name.",
+      "text_for_embedding": "METHOD: DrawingViews.AddAssociativeDraftView(_Document Model, Point2d Position, double Scale, string Name): DrawingView\nDescription: Method AddAssociativeDraftView on DrawingViews. Returns DrawingView. Parameters: _Document Model, Point2d Position, double Scale, string Name.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddAssociativeDraftView\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "AddAssociativeDraftView",
@@ -174,7 +164,7 @@
         "return_type": "DrawingView",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DrawingViews.AddAssociativeDraftView([MarshalAs(UnmanagedType.Interface), _Document Model, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Scale, [MarshalAs(UnmanagedType.BStr), string Name): DrawingView",
+        "signature": "DrawingViews.AddAssociativeDraftView(_Document Model, Point2d Position, double Scale, string Name): DrawingView",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddAssociativeDraftView",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddAssociativeDraftView",
         "access_chain_part": "",
@@ -183,13 +173,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "DrawingViews::AddDraftView",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddDraftView on DrawingViews. Returns DrawingView. Parameters: double Scale, [MarshalAs(UnmanagedType.BStr), string Name. Method that creates a new draft . The newly created DrawingView is returned.",
+      "text_for_embedding": "METHOD: DrawingViews.AddDraftView(double Scale, string Name): DrawingView\nDescription: Method AddDraftView on DrawingViews. Returns DrawingView. Parameters: double Scale, string Name. Method that creates a new draft . The newly created DrawingView is returned.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddDraftView\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "AddDraftView",
@@ -197,7 +187,7 @@
         "return_type": "DrawingView",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DrawingViews.AddDraftView(double Scale, [MarshalAs(UnmanagedType.BStr), string Name): DrawingView",
+        "signature": "DrawingViews.AddDraftView(double Scale, string Name): DrawingView",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddDraftView",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddDraftView",
         "access_chain_part": "",
@@ -206,13 +196,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "DrawingViews::AddSectionView",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddSectionView on DrawingViews. Returns SectionDrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), DrawingSketch SectionLineSketch, [MarshalAs(UnmanagedType.Interface), Point2d Position, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object Scale, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name, bool Reserved, bool FullDepth, [MarshalAs(UnmanagedType.Struct), In, object SectionDepth. Method that creates a section drawing view.",
+      "text_for_embedding": "METHOD: DrawingViews.AddSectionView(DrawingView ParentView, DrawingSketch SectionLineSketch, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale, bool ShowLabel, string Name, bool Reserved, bool FullDepth, object SectionDepth): SectionDrawingView\nDescription: Method AddSectionView on DrawingViews. Returns SectionDrawingView. Parameters: DrawingView ParentView, DrawingSketch SectionLineSketch, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale, bool ShowLabel, string Name, bool Reserved, bool FullDepth, object SectionDepth. Method that creates a section drawing view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddSectionView\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "AddSectionView",
@@ -220,7 +210,7 @@
         "return_type": "SectionDrawingView",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DrawingViews.AddSectionView([MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), DrawingSketch SectionLineSketch, [MarshalAs(UnmanagedType.Interface), Point2d Position, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object Scale, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name, bool Reserved, bool FullDepth, [MarshalAs(UnmanagedType.Struct), In, object SectionDepth): SectionDrawingView",
+        "signature": "DrawingViews.AddSectionView(DrawingView ParentView, DrawingSketch SectionLineSketch, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale, bool ShowLabel, string Name, bool Reserved, bool FullDepth, object SectionDepth): SectionDrawingView",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddSectionView",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddSectionView",
         "access_chain_part": "",
@@ -229,13 +219,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "18"
+        "param_count": "10"
       }
     },
     {
       "chunk_id": "DrawingViews::AddDetailView",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddDetailView on DrawingViews. Returns DetailDrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), Point2d Position, DrawingViewStyleEnum ViewStyle, bool CircularFence, [MarshalAs(UnmanagedType.Interface), Point2d FenceCenterOrCornerOne, [MarshalAs(UnmanagedType.Struct), object FenceRadiusOrCornerTwo, [MarshalAs(UnmanagedType.Struct), In, object AttachPoint, [MarshalAs(UnmanagedType.Struct), In, object Scale, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name, bool Reserved. Method that creates a detail drawing view. This method fails if the parent sheet is not active.",
+      "text_for_embedding": "METHOD: DrawingViews.AddDetailView(DrawingView ParentView, Point2d Position, DrawingViewStyleEnum ViewStyle, bool CircularFence, Point2d FenceCenterOrCornerOne, object FenceRadiusOrCornerTwo, object AttachPoint, object Scale, bool ShowLabel, string Name, bool Reserved): DetailDrawingView\nDescription: Method AddDetailView on DrawingViews. Returns DetailDrawingView. Parameters: DrawingView ParentView, Point2d Position, DrawingViewStyleEnum ViewStyle, bool CircularFence, Point2d FenceCenterOrCornerOne, object FenceRadiusOrCornerTwo, object AttachPoint, object Scale, bool ShowLabel, string Name, bool Reserved. Method that creates a detail drawing view. This method fails if the parent sheet is not active.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddDetailView\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "AddDetailView",
@@ -243,55 +233,9 @@
         "return_type": "DetailDrawingView",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DrawingViews.AddDetailView([MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), Point2d Position, DrawingViewStyleEnum ViewStyle, bool CircularFence, [MarshalAs(UnmanagedType.Interface), Point2d FenceCenterOrCornerOne, [MarshalAs(UnmanagedType.Struct), object FenceRadiusOrCornerTwo, [MarshalAs(UnmanagedType.Struct), In, object AttachPoint, [MarshalAs(UnmanagedType.Struct), In, object Scale, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name, bool Reserved): DetailDrawingView",
+        "signature": "DrawingViews.AddDetailView(DrawingView ParentView, Point2d Position, DrawingViewStyleEnum ViewStyle, bool CircularFence, Point2d FenceCenterOrCornerOne, object FenceRadiusOrCornerTwo, object AttachPoint, object Scale, bool ShowLabel, string Name, bool Reserved): DetailDrawingView",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddDetailView",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddDetailView",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "20"
-      }
-    },
-    {
-      "chunk_id": "DrawingViews::AddAuxiliaryView",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddAuxiliaryView on DrawingViews. Returns DrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), DrawingCurve OrientationEdge, [MarshalAs(UnmanagedType.Interface), Point2d Position, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object Scale, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name. Method that creates an auxiliary drawing view.",
-      "metadata": {
-        "type_name": "DrawingViews",
-        "member_name": "AddAuxiliaryView",
-        "member_kind": "method",
-        "return_type": "DrawingView",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "DrawingViews.AddAuxiliaryView([MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.Interface), DrawingCurve OrientationEdge, [MarshalAs(UnmanagedType.Interface), Point2d Position, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object Scale, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name): DrawingView",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddAuxiliaryView",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddAuxiliaryView",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "13"
-      }
-    },
-    {
-      "chunk_id": "DrawingViews::AddOverlayView",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddOverlayView on DrawingViews. Returns DrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.BStr), string PositionalRepresentation, [MarshalAs(UnmanagedType.BStr), string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name. Method that creates an overlay drawing view.",
-      "metadata": {
-        "type_name": "DrawingViews",
-        "member_name": "AddOverlayView",
-        "member_kind": "method",
-        "return_type": "DrawingView",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "DrawingViews.AddOverlayView([MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.BStr), string PositionalRepresentation, [MarshalAs(UnmanagedType.BStr), string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name): DrawingView",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddOverlayView",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddOverlayView",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -302,9 +246,55 @@
       }
     },
     {
+      "chunk_id": "DrawingViews::AddAuxiliaryView",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: DrawingViews.AddAuxiliaryView(DrawingView ParentView, DrawingCurve OrientationEdge, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale, bool ShowLabel, string Name): DrawingView\nDescription: Method AddAuxiliaryView on DrawingViews. Returns DrawingView. Parameters: DrawingView ParentView, DrawingCurve OrientationEdge, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale, bool ShowLabel, string Name. Method that creates an auxiliary drawing view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddAuxiliaryView\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "DrawingViews",
+        "member_name": "AddAuxiliaryView",
+        "member_kind": "method",
+        "return_type": "DrawingView",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "DrawingViews.AddAuxiliaryView(DrawingView ParentView, DrawingCurve OrientationEdge, Point2d Position, DrawingViewStyleEnum ViewStyle, object Scale, bool ShowLabel, string Name): DrawingView",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddAuxiliaryView",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddAuxiliaryView",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "7"
+      }
+    },
+    {
+      "chunk_id": "DrawingViews::AddOverlayView",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: DrawingViews.AddOverlayView(DrawingView ParentView, string PositionalRepresentation, string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, string Name): DrawingView\nDescription: Method AddOverlayView on DrawingViews. Returns DrawingView. Parameters: DrawingView ParentView, string PositionalRepresentation, string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, string Name. Method that creates an overlay drawing view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddOverlayView\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "DrawingViews",
+        "member_name": "AddOverlayView",
+        "member_kind": "method",
+        "return_type": "DrawingView",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "DrawingViews.AddOverlayView(DrawingView ParentView, string PositionalRepresentation, string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, string Name): DrawingView",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddOverlayView",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddOverlayView",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "7"
+      }
+    },
+    {
       "chunk_id": "DrawingViews::AddOverlayView2",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddOverlayView2 on DrawingViews. Returns DrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.BStr), string ModelState, [MarshalAs(UnmanagedType.BStr), string PositionalRepresentation, [MarshalAs(UnmanagedType.BStr), string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name. Method that creates an overlay drawing view.",
+      "text_for_embedding": "METHOD: DrawingViews.AddOverlayView2(DrawingView ParentView, string ModelState, string PositionalRepresentation, string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, string Name): DrawingView\nDescription: Method AddOverlayView2 on DrawingViews. Returns DrawingView. Parameters: DrawingView ParentView, string ModelState, string PositionalRepresentation, string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, string Name. Method that creates an overlay drawing view.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddOverlayView2\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "AddOverlayView2",
@@ -312,7 +302,7 @@
         "return_type": "DrawingView",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DrawingViews.AddOverlayView2([MarshalAs(UnmanagedType.Interface), DrawingView ParentView, [MarshalAs(UnmanagedType.BStr), string ModelState, [MarshalAs(UnmanagedType.BStr), string PositionalRepresentation, [MarshalAs(UnmanagedType.BStr), string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, [MarshalAs(UnmanagedType.BStr), string Name): DrawingView",
+        "signature": "DrawingViews.AddOverlayView2(DrawingView ParentView, string ModelState, string PositionalRepresentation, string DesignViewRepresentation, bool DesignViewAssociative, DrawingViewStyleEnum ViewStyle, bool ShowLabel, string Name): DrawingView",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddOverlayView2",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews.AddOverlayView2",
         "access_chain_part": "",
@@ -321,13 +311,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "13"
+        "param_count": "8"
       }
     },
     {
       "chunk_id": "DrawingViews::_AddBaseView",
       "chunk_type": "member",
-      "text_for_embedding": "Method _AddBaseView on DrawingViews. Returns DrawingView. Parameters: [MarshalAs(UnmanagedType.Interface), _Document Model, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object ViewFileName, [MarshalAs(UnmanagedType.Struct), In, object ViewName, [MarshalAs(UnmanagedType.Struct), In, object ArbitraryCamera, [MarshalAs(UnmanagedType.Struct), In, object AdditionalOptions.",
+      "text_for_embedding": "METHOD: DrawingViews._AddBaseView(_Document Model, Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, object ViewFileName, object ViewName, object ArbitraryCamera, object AdditionalOptions): DrawingView\nDescription: Method _AddBaseView on DrawingViews. Returns DrawingView. Parameters: _Document Model, Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, object ViewFileName, object ViewName, object ArbitraryCamera, object AdditionalOptions.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews._AddBaseView\nDocument Types: drawing",
       "metadata": {
         "type_name": "DrawingViews",
         "member_name": "_AddBaseView",
@@ -335,7 +325,7 @@
         "return_type": "DrawingView",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DrawingViews._AddBaseView([MarshalAs(UnmanagedType.Interface), _Document Model, [MarshalAs(UnmanagedType.Interface), Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, [MarshalAs(UnmanagedType.Struct), In, object ViewFileName, [MarshalAs(UnmanagedType.Struct), In, object ViewName, [MarshalAs(UnmanagedType.Struct), In, object ArbitraryCamera, [MarshalAs(UnmanagedType.Struct), In, object AdditionalOptions): DrawingView",
+        "signature": "DrawingViews._AddBaseView(_Document Model, Point2d Position, double Scale, ViewOrientationTypeEnum ViewOrientation, DrawingViewStyleEnum ViewStyle, object ViewFileName, object ViewName, object ArbitraryCamera, object AdditionalOptions): DrawingView",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews._AddBaseView",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingViews->DrawingViews._AddBaseView",
         "access_chain_part": "",
@@ -344,7 +334,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "19"
+        "param_count": "9"
       }
     }
   ]

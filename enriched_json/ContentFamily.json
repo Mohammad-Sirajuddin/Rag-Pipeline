@@ -14,19 +14,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "ContentFamily::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface ContentFamily. The ContentFamily object represents a content center family and provides access to the information associated with a family. Properties: Description, DisplayName, MemberDirectory, IsModifiable, Manufacturer, Standard, StandardOrganization, StandardRevision, TableColumns, TableRows, Thumbnail, InternalName, ContentIdentifier, LibraryInternalName, LibraryName, IsCustom, FamilyType, FileNameColumn, TemplateFileName, HasiMates, RevisionId, DesignationColumn, ActiveCell. Methods: CreateMember, GetMemberFileName, GetCustomData, HasCustomData, Save. Access path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.",
-      "metadata": {
-        "type_name": "ContentFamily",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "ContentFamily::CreateMember",
       "chunk_type": "member",
-      "text_for_embedding": "Method CreateMember on ContentFamily. Returns string. Parameters: [MarshalAs(UnmanagedType.Struct), object Row, MemberManagerErrorsEnum FailureReason, string FailureMessage, ContentMemberRefreshEnum Refresh, bool Custom, [MarshalAs(UnmanagedType.BStr), string FileName, [MarshalAs(UnmanagedType.Struct), In, object CustomInput, [MarshalAs(UnmanagedType.Struct), In, object Options. Method that creates a member part for the specified table row. The full filename of the created member is returned. If the creation fails the FailureReason argument indicates the reason for failure.",
+      "text_for_embedding": "METHOD: ContentFamily.CreateMember(object Row, MemberManagerErrorsEnum FailureReason, string FailureMessage, ContentMemberRefreshEnum Refresh, bool Custom, string FileName, object CustomInput, object Options): string\nDescription: Method CreateMember on ContentFamily. Returns string. Parameters: object Row, MemberManagerErrorsEnum FailureReason, string FailureMessage, ContentMemberRefreshEnum Refresh, bool Custom, string FileName, object CustomInput, object Options. Method that creates a member part for the specified table row. The full filename of the created member is returned. If the creation fails the FailureReason argument indicates the reason for failure.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.CreateMember\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "CreateMember",
@@ -34,7 +24,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ContentFamily.CreateMember([MarshalAs(UnmanagedType.Struct), object Row, MemberManagerErrorsEnum FailureReason, string FailureMessage, ContentMemberRefreshEnum Refresh, bool Custom, [MarshalAs(UnmanagedType.BStr), string FileName, [MarshalAs(UnmanagedType.Struct), In, object CustomInput, [MarshalAs(UnmanagedType.Struct), In, object Options): string",
+        "signature": "ContentFamily.CreateMember(object Row, MemberManagerErrorsEnum FailureReason, string FailureMessage, ContentMemberRefreshEnum Refresh, bool Custom, string FileName, object CustomInput, object Options): string",
         "access_chain": "Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.CreateMember",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -43,13 +33,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "14"
+        "param_count": "8"
       }
     },
     {
       "chunk_id": "ContentFamily::GetMemberFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetMemberFileName on ContentFamily. Returns string. Parameters: [MarshalAs(UnmanagedType.Struct), object Row, bool Custom, [MarshalAs(UnmanagedType.Struct), In, object CustomInput.",
+      "text_for_embedding": "METHOD: ContentFamily.GetMemberFileName(object Row, bool Custom, object CustomInput): string\nDescription: Method GetMemberFileName on ContentFamily. Returns string. Parameters: object Row, bool Custom, object CustomInput.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.GetMemberFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "GetMemberFileName",
@@ -57,7 +47,7 @@
         "return_type": "string",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ContentFamily.GetMemberFileName([MarshalAs(UnmanagedType.Struct), object Row, bool Custom, [MarshalAs(UnmanagedType.Struct), In, object CustomInput): string",
+        "signature": "ContentFamily.GetMemberFileName(object Row, bool Custom, object CustomInput): string",
         "access_chain": "Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.GetMemberFileName",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -66,13 +56,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ContentFamily::Description",
       "chunk_type": "member",
-      "text_for_embedding": "Property Description on ContentFamily. Returns string. Read-write.  Gets/Sets the description of this family.",
+      "text_for_embedding": "PROPERTY: ContentFamily.Description: string [get/set]\nDescription: Property Description on ContentFamily. Returns string. Read-write.  Gets/Sets the description of this family.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.Description\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "Description",
@@ -95,7 +85,7 @@
     {
       "chunk_id": "ContentFamily::DisplayName",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisplayName on ContentFamily. Returns string. Read-write.  Gets/Sets the name of this family.",
+      "text_for_embedding": "PROPERTY: ContentFamily.DisplayName: string [get/set]\nDescription: Property DisplayName on ContentFamily. Returns string. Read-write.  Gets/Sets the name of this family.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.DisplayName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "DisplayName",
@@ -118,7 +108,7 @@
     {
       "chunk_id": "ContentFamily::GetCustomData",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetCustomData on ContentFamily. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId, [MarshalAs(UnmanagedType.BStr), string InternalName, [MarshalAs(UnmanagedType.SafeArray, byte CustomData. Method that gets the specified custom data from the family. The custom data is returned if it exists or this method will fail if the specified custom data does not exist. You can use the HasCustomData property to determine if custom data exists.",
+      "text_for_embedding": "METHOD: ContentFamily.GetCustomData(string ClientId, string InternalName, byte CustomData): void\nDescription: Method GetCustomData on ContentFamily. Returns void. Parameters: string ClientId, string InternalName, byte CustomData. Method that gets the specified custom data from the family. The custom data is returned if it exists or this method will fail if the specified custom data does not exist. You can use the HasCustomData property to determine if custom data exists.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.GetCustomData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "GetCustomData",
@@ -126,7 +116,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ContentFamily.GetCustomData([MarshalAs(UnmanagedType.BStr), string ClientId, [MarshalAs(UnmanagedType.BStr), string InternalName, [MarshalAs(UnmanagedType.SafeArray, byte CustomData): void",
+        "signature": "ContentFamily.GetCustomData(string ClientId, string InternalName, byte CustomData): void",
         "access_chain": "Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.GetCustomData",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -135,13 +125,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "ContentFamily::HasCustomData",
       "chunk_type": "member",
-      "text_for_embedding": "Method HasCustomData on ContentFamily. Returns bool. Parameters: [MarshalAs(UnmanagedType.BStr), string ClientId, [MarshalAs(UnmanagedType.BStr), string InternalName. Property indicates if the family has the specified custom data. Returns True if the data exists.",
+      "text_for_embedding": "METHOD: ContentFamily.HasCustomData(string ClientId, string InternalName): bool\nDescription: Method HasCustomData on ContentFamily. Returns bool. Parameters: string ClientId, string InternalName. Property indicates if the family has the specified custom data. Returns True if the data exists.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.HasCustomData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "HasCustomData",
@@ -149,7 +139,7 @@
         "return_type": "bool",
         "chunk_type": "member",
         "type": "method",
-        "signature": "ContentFamily.HasCustomData([MarshalAs(UnmanagedType.BStr), string ClientId, [MarshalAs(UnmanagedType.BStr), string InternalName): bool",
+        "signature": "ContentFamily.HasCustomData(string ClientId, string InternalName): bool",
         "access_chain": "Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.HasCustomData",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -158,13 +148,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "ContentFamily::MemberDirectory",
       "chunk_type": "member",
-      "text_for_embedding": "Property MemberDirectory on ContentFamily. Returns string. Read-write.  Gets/Sets the name of the directory where family members are saved.",
+      "text_for_embedding": "PROPERTY: ContentFamily.MemberDirectory: string [get/set]\nDescription: Property MemberDirectory on ContentFamily. Returns string. Read-write.  Gets/Sets the name of the directory where family members are saved.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.MemberDirectory\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "MemberDirectory",
@@ -187,7 +177,7 @@
     {
       "chunk_id": "ContentFamily::IsModifiable",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsModifiable on ContentFamily. Returns bool. Read-only.  Property that indicates if this library is writable or not. Returns True in the case where the library is modifiable.",
+      "text_for_embedding": "PROPERTY: ContentFamily.IsModifiable: bool [get]\nDescription: Property IsModifiable on ContentFamily. Returns bool. Read-only.  Property that indicates if this library is writable or not. Returns True in the case where the library is modifiable.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.IsModifiable\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "IsModifiable",
@@ -210,7 +200,7 @@
     {
       "chunk_id": "ContentFamily::Manufacturer",
       "chunk_type": "member",
-      "text_for_embedding": "Property Manufacturer on ContentFamily. Returns string. Read-write.  Gets/Sets the manufacturer of the parts within this family.",
+      "text_for_embedding": "PROPERTY: ContentFamily.Manufacturer: string [get/set]\nDescription: Property Manufacturer on ContentFamily. Returns string. Read-write.  Gets/Sets the manufacturer of the parts within this family.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.Manufacturer\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "Manufacturer",
@@ -233,7 +223,7 @@
     {
       "chunk_id": "ContentFamily::Save",
       "chunk_type": "member",
-      "text_for_embedding": "Method Save on ContentFamily. Returns void. Parameters: no parameters. Method that saves the changes that have been made to this family. This method fails if the family is not modifiable",
+      "text_for_embedding": "METHOD: ContentFamily.Save(): void\nDescription: Method Save on ContentFamily. Returns void. Parameters: no parameters. Method that saves the changes that have been made to this family. This method fails if the family is not modifiable\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.Save\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "Save",
@@ -256,7 +246,7 @@
     {
       "chunk_id": "ContentFamily::Standard",
       "chunk_type": "member",
-      "text_for_embedding": "Property Standard on ContentFamily. Returns string. Read-write.  Gets/Sets the standard this family is based on.",
+      "text_for_embedding": "PROPERTY: ContentFamily.Standard: string [get/set]\nDescription: Property Standard on ContentFamily. Returns string. Read-write.  Gets/Sets the standard this family is based on.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.Standard\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "Standard",
@@ -279,7 +269,7 @@
     {
       "chunk_id": "ContentFamily::StandardOrganization",
       "chunk_type": "member",
-      "text_for_embedding": "Property StandardOrganization on ContentFamily. Returns string. Read-write.  Gets/Sets the standard organization this family is part of.",
+      "text_for_embedding": "PROPERTY: ContentFamily.StandardOrganization: string [get/set]\nDescription: Property StandardOrganization on ContentFamily. Returns string. Read-write.  Gets/Sets the standard organization this family is part of.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.StandardOrganization\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "StandardOrganization",
@@ -302,7 +292,7 @@
     {
       "chunk_id": "ContentFamily::StandardRevision",
       "chunk_type": "member",
-      "text_for_embedding": "Property StandardRevision on ContentFamily. Returns string. Read-write.  Gets/Sets the standard revision this family is based on.",
+      "text_for_embedding": "PROPERTY: ContentFamily.StandardRevision: string [get/set]\nDescription: Property StandardRevision on ContentFamily. Returns string. Read-write.  Gets/Sets the standard revision this family is based on.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.StandardRevision\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "StandardRevision",
@@ -325,7 +315,7 @@
     {
       "chunk_id": "ContentFamily::TableColumns",
       "chunk_type": "member",
-      "text_for_embedding": "Property TableColumns on ContentFamily. Returns ContentTableColumns. Read-only.  Property that returns the collection of columns for the table associated with this family.",
+      "text_for_embedding": "PROPERTY: ContentFamily.TableColumns: ContentTableColumns [get]\nDescription: Property TableColumns on ContentFamily. Returns ContentTableColumns. Read-only.  Property that returns the collection of columns for the table associated with this family.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.TableColumns\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "TableColumns",
@@ -348,7 +338,7 @@
     {
       "chunk_id": "ContentFamily::TableRows",
       "chunk_type": "member",
-      "text_for_embedding": "Property TableRows on ContentFamily. Returns ContentTableRows. Read-only.  Property that returns the collection of rows for the table associated with this family.",
+      "text_for_embedding": "PROPERTY: ContentFamily.TableRows: ContentTableRows [get]\nDescription: Property TableRows on ContentFamily. Returns ContentTableRows. Read-only.  Property that returns the collection of rows for the table associated with this family.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.TableRows\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "TableRows",
@@ -371,7 +361,7 @@
     {
       "chunk_id": "ContentFamily::Thumbnail",
       "chunk_type": "member",
-      "text_for_embedding": "Property Thumbnail on ContentFamily. Returns stdole.IPictureDisp. Read-write.  Gets/Sets the image used for the thumbnail of this family.",
+      "text_for_embedding": "PROPERTY: ContentFamily.Thumbnail: stdole.IPictureDisp [get/set]\nDescription: Property Thumbnail on ContentFamily. Returns stdole.IPictureDisp. Read-write.  Gets/Sets the image used for the thumbnail of this family.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.Thumbnail\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "Thumbnail",
@@ -394,7 +384,7 @@
     {
       "chunk_id": "ContentFamily::InternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property InternalName on ContentFamily. Returns string. Read-only.  Property that returns the internal name of the ContentFamily. The internal name uniquely identifies this family with respect to other families in the library and it cannot be changed so it will remain consistent.",
+      "text_for_embedding": "PROPERTY: ContentFamily.InternalName: string [get]\nDescription: Property InternalName on ContentFamily. Returns string. Read-only.  Property that returns the internal name of the ContentFamily. The internal name uniquely identifies this family with respect to other families in the library and it cannot be changed so it will remain consistent.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.InternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "InternalName",
@@ -417,7 +407,7 @@
     {
       "chunk_id": "ContentFamily::ContentIdentifier",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContentIdentifier on ContentFamily. Returns string. Read-only.  Property that returns the identifier for this object. This can be used with the GetContentObject method of the ContentCenter object to obtain this object at a later time.",
+      "text_for_embedding": "PROPERTY: ContentFamily.ContentIdentifier: string [get]\nDescription: Property ContentIdentifier on ContentFamily. Returns string. Read-only.  Property that returns the identifier for this object. This can be used with the GetContentObject method of the ContentCenter object to obtain this object at a later time.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.ContentIdentifier\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "ContentIdentifier",
@@ -440,7 +430,7 @@
     {
       "chunk_id": "ContentFamily::LibraryInternalName",
       "chunk_type": "member",
-      "text_for_embedding": "Property LibraryInternalName on ContentFamily. Returns string. Read-only.  Property that returns the internal name of the library this family is defined within.",
+      "text_for_embedding": "PROPERTY: ContentFamily.LibraryInternalName: string [get]\nDescription: Property LibraryInternalName on ContentFamily. Returns string. Read-only.  Property that returns the internal name of the library this family is defined within.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.LibraryInternalName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "LibraryInternalName",
@@ -463,7 +453,7 @@
     {
       "chunk_id": "ContentFamily::LibraryName",
       "chunk_type": "member",
-      "text_for_embedding": "Property LibraryName on ContentFamily. Returns string. Read-only.  Property that returns the display name of the library this family is defined within.",
+      "text_for_embedding": "PROPERTY: ContentFamily.LibraryName: string [get]\nDescription: Property LibraryName on ContentFamily. Returns string. Read-only.  Property that returns the display name of the library this family is defined within.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.LibraryName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "LibraryName",
@@ -486,7 +476,7 @@
     {
       "chunk_id": "ContentFamily::IsCustom",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsCustom on ContentFamily. Returns bool. Read-only.  Property that indicates if this family is a custom or standard family. A custom family has at least one custom column and requires the additional input of the values for the custom columns and a filename when creating a member of the family.",
+      "text_for_embedding": "PROPERTY: ContentFamily.IsCustom: bool [get]\nDescription: Property IsCustom on ContentFamily. Returns bool. Read-only.  Property that indicates if this family is a custom or standard family. A custom family has at least one custom column and requires the additional input of the values for the custom columns and a filename when creating a member of the family.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.IsCustom\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "IsCustom",
@@ -509,7 +499,7 @@
     {
       "chunk_id": "ContentFamily::FamilyType",
       "chunk_type": "member",
-      "text_for_embedding": "Property FamilyType on ContentFamily. Returns ContentFamilyTypeEnum. Read-only.  Property that returns the constant that indicates what type of family this family is; kContentPartFamily or kContentFeatureFamily.",
+      "text_for_embedding": "PROPERTY: ContentFamily.FamilyType: ContentFamilyTypeEnum [get]\nDescription: Property FamilyType on ContentFamily. Returns ContentFamilyTypeEnum. Read-only.  Property that returns the constant that indicates what type of family this family is; kContentPartFamily or kContentFeatureFamily.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.FamilyType\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "FamilyType",
@@ -532,7 +522,7 @@
     {
       "chunk_id": "ContentFamily::FileNameColumn",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileNameColumn on ContentFamily. Returns ContentTableColumn. Read-only.  Property that returns the column representing family file name values.",
+      "text_for_embedding": "PROPERTY: ContentFamily.FileNameColumn: ContentTableColumn [get]\nDescription: Property FileNameColumn on ContentFamily. Returns ContentTableColumn. Read-only.  Property that returns the column representing family file name values.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.FileNameColumn\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "FileNameColumn",
@@ -555,7 +545,7 @@
     {
       "chunk_id": "ContentFamily::TemplateFileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property TemplateFileName on ContentFamily. Returns string. Read-only. ",
+      "text_for_embedding": "PROPERTY: ContentFamily.TemplateFileName: string [get]\nDescription: Property TemplateFileName on ContentFamily. Returns string. Read-only. \nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.TemplateFileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "TemplateFileName",
@@ -578,7 +568,7 @@
     {
       "chunk_id": "ContentFamily::HasiMates",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasiMates on ContentFamily. Returns bool. Read-only. ",
+      "text_for_embedding": "PROPERTY: ContentFamily.HasiMates: bool [get]\nDescription: Property HasiMates on ContentFamily. Returns bool. Read-only. \nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.HasiMates\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "HasiMates",
@@ -601,7 +591,7 @@
     {
       "chunk_id": "ContentFamily::RevisionId",
       "chunk_type": "member",
-      "text_for_embedding": "Property RevisionId on ContentFamily. Returns string. Read-only.  Property that returns the family revision Id, which is a GUID in string format.",
+      "text_for_embedding": "PROPERTY: ContentFamily.RevisionId: string [get]\nDescription: Property RevisionId on ContentFamily. Returns string. Read-only.  Property that returns the family revision Id, which is a GUID in string format.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.RevisionId\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "RevisionId",
@@ -624,7 +614,7 @@
     {
       "chunk_id": "ContentFamily::DesignationColumn",
       "chunk_type": "member",
-      "text_for_embedding": "Property DesignationColumn on ContentFamily. Returns ContentTableColumn. Read-only.  Property that returns the column representing family designation values.",
+      "text_for_embedding": "PROPERTY: ContentFamily.DesignationColumn: ContentTableColumn [get]\nDescription: Property DesignationColumn on ContentFamily. Returns ContentTableColumn. Read-only.  Property that returns the column representing family designation values.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.DesignationColumn\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "DesignationColumn",
@@ -647,7 +637,7 @@
     {
       "chunk_id": "ContentFamily::ActiveCell",
       "chunk_type": "member",
-      "text_for_embedding": "Property ActiveCell on ContentFamily. Returns ContentTableCell. Read-only.  Property that returns a floating cell object that caller can use for iterating the table using indices. Set the Row and Column properties on the returned object to iterate through the table.",
+      "text_for_embedding": "PROPERTY: ContentFamily.ActiveCell: ContentTableCell [get]\nDescription: Property ActiveCell on ContentFamily. Returns ContentTableCell. Read-only.  Property that returns a floating cell object that caller can use for iterating the table using indices. Set the Row and Column properties on the returned object to iterate through the table.\nAccess Path: Application > ContentCenter->ContentCenter > TreeViewTopNode->ContentTreeViewNode > Families->ContentFamiliesEnumerator > [index]->ContentFamily.ActiveCell\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "ContentFamily",
         "member_name": "ActiveCell",

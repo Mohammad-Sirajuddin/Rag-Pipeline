@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "LineAndTangentWorkPlaneDef::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface LineAndTangentWorkPlaneDef. Object that allows you to get and set the information that specifies a work plane that passes through a line and is tangent to a surface. Properties: Parent, Line, Face, ProximityPoint. Methods: GetData.",
-      "metadata": {
-        "type_name": "LineAndTangentWorkPlaneDef",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "LineAndTangentWorkPlaneDef::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on LineAndTangentWorkPlaneDef. Returns WorkPlane. Read-only.  Property returning the parent WorkPlane object.",
+      "text_for_embedding": "PROPERTY: LineAndTangentWorkPlaneDef.Parent: WorkPlane [get]\nDescription: Property Parent on LineAndTangentWorkPlaneDef. Returns WorkPlane. Read-only.  Property returning the parent WorkPlane object.\nAccess Path: LineAndTangentWorkPlaneDef.Parent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LineAndTangentWorkPlaneDef",
         "member_name": "Parent",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "LineAndTangentWorkPlaneDef::GetData",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetData on LineAndTangentWorkPlaneDef. Returns void. Parameters: object Line, Face Face, Point ProximityPoint. Method that gets all of the data defining a work that passes through the line and is tangent to the input face.",
+      "text_for_embedding": "METHOD: LineAndTangentWorkPlaneDef.GetData(object Line, Face Face, Point ProximityPoint): void\nDescription: Method GetData on LineAndTangentWorkPlaneDef. Returns void. Parameters: object Line, Face Face, Point ProximityPoint. Method that gets all of the data defining a work that passes through the line and is tangent to the input face.\nAccess Path: LineAndTangentWorkPlaneDef.GetData\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LineAndTangentWorkPlaneDef",
         "member_name": "GetData",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "LineAndTangentWorkPlaneDef::Line",
       "chunk_type": "member",
-      "text_for_embedding": "Property Line on LineAndTangentWorkPlaneDef. Returns object. Read-only.  Property that returns the line of a work plane that passes through a line and is tangent to a surface. This object can be a linear Edge, WorkAxis, or SketchLine object.",
+      "text_for_embedding": "PROPERTY: LineAndTangentWorkPlaneDef.Line: object [get]\nDescription: Property Line on LineAndTangentWorkPlaneDef. Returns object. Read-only.  Property that returns the line of a work plane that passes through a line and is tangent to a surface. This object can be a linear Edge, WorkAxis, or SketchLine object.\nAccess Path: LineAndTangentWorkPlaneDef.Line\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LineAndTangentWorkPlaneDef",
         "member_name": "Line",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "LineAndTangentWorkPlaneDef::Face",
       "chunk_type": "member",
-      "text_for_embedding": "Property Face on LineAndTangentWorkPlaneDef. Returns Face. Read-only.  Property that returns the tangent of the work plane. This face must either be a cylinder whose axis is parallel to the line, a cone that is positioned such that a valid tangent exists, or a sphere.",
+      "text_for_embedding": "PROPERTY: LineAndTangentWorkPlaneDef.Face: Face [get]\nDescription: Property Face on LineAndTangentWorkPlaneDef. Returns Face. Read-only.  Property that returns the tangent of the work plane. This face must either be a cylinder whose axis is parallel to the line, a cone that is positioned such that a valid tangent exists, or a sphere.\nAccess Path: LineAndTangentWorkPlaneDef.Face\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LineAndTangentWorkPlaneDef",
         "member_name": "Face",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "LineAndTangentWorkPlaneDef::ProximityPoint",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProximityPoint on LineAndTangentWorkPlaneDef. Returns Point. Read-only.  Property that returns the proximity point. The proximity point defines which of the two possible solutions is chosen when computing the tangent plane. This point is used for the initial computation and the specific point is not stored. During a recompute of the model the plane will remain on the same side of the tangent surface regardless of its position relative to the originally specified point. The point returned by this property is as an arbitrary point along the tangent between the face and plane.",
+      "text_for_embedding": "PROPERTY: LineAndTangentWorkPlaneDef.ProximityPoint: Point [get]\nDescription: Property ProximityPoint on LineAndTangentWorkPlaneDef. Returns Point. Read-only.  Property that returns the proximity point. The proximity point defines which of the two possible solutions is chosen when computing the tangent plane. This point is used for the initial computation and the specific point is not stored. During a recompute of the model the plane will remain on the same side of the tangent surface regardless of its position relative to the originally specified point. The point returned by this property is as an arbitrary point along the tangent between the face and plane.\nAccess Path: LineAndTangentWorkPlaneDef.ProximityPoint\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "LineAndTangentWorkPlaneDef",
         "member_name": "ProximityPoint",

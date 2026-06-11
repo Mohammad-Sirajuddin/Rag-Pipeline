@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "OrdinateDimensionSet::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface OrdinateDimensionSet. The OrdinateDimensionSet object represents an ordinate dimension set placed on a sheet. Properties: Parent, AttributeSets, AlignMembers, AllowBrokenLeaders, ContinuousRunning, DimensionType, DirectionReversed, Layer, Members, OriginMember, PositiveBothDirections, Precision, ShowDirection, Style, OriginArrowheadType. Methods: GetReferenceKey, AddMember, Delete. Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.",
-      "metadata": {
-        "type_name": "OrdinateDimensionSet",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "OrdinateDimensionSet::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on OrdinateDimensionSet. Returns Sheet. Read-only.  Property that returns the parent sheet of the object.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.Parent: Sheet [get]\nDescription: Property Parent on OrdinateDimensionSet. Returns Sheet. Read-only.  Property that returns the parent sheet of the object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.Parent\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on OrdinateDimensionSet. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on OrdinateDimensionSet. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.AttributeSets\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "AttributeSets",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on OrdinateDimensionSet. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: OrdinateDimensionSet.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on OrdinateDimensionSet. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.GetReferenceKey\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "GetReferenceKey",
@@ -82,32 +72,9 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "OrdinateDimensionSet.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "OrdinateDimensionSet.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.GetReferenceKey",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.GetReferenceKey",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "5"
-      }
-    },
-    {
-      "chunk_id": "OrdinateDimensionSet::AddMember",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddMember on OrdinateDimensionSet. Returns OrdinateDimension. Parameters: [MarshalAs(UnmanagedType.Interface), GeometryIntent GeometryIntent. Method that adds a member to the ordinate set and returns an OrdinateDimension object that represents the member.",
-      "metadata": {
-        "type_name": "OrdinateDimensionSet",
-        "member_name": "AddMember",
-        "member_kind": "method",
-        "return_type": "OrdinateDimension",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "OrdinateDimensionSet.AddMember([MarshalAs(UnmanagedType.Interface), GeometryIntent GeometryIntent): OrdinateDimension",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.AddMember",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.AddMember",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -118,9 +85,32 @@
       }
     },
     {
+      "chunk_id": "OrdinateDimensionSet::AddMember",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: OrdinateDimensionSet.AddMember(GeometryIntent GeometryIntent): OrdinateDimension\nDescription: Method AddMember on OrdinateDimensionSet. Returns OrdinateDimension. Parameters: GeometryIntent GeometryIntent. Method that adds a member to the ordinate set and returns an OrdinateDimension object that represents the member.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.AddMember\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "OrdinateDimensionSet",
+        "member_name": "AddMember",
+        "member_kind": "method",
+        "return_type": "OrdinateDimension",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "OrdinateDimensionSet.AddMember(GeometryIntent GeometryIntent): OrdinateDimension",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.AddMember",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.AddMember",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
       "chunk_id": "OrdinateDimensionSet::AlignMembers",
       "chunk_type": "member",
-      "text_for_embedding": "Property AlignMembers on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to align the text and the jog points of all the members.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.AlignMembers: bool [get/set]\nDescription: Property AlignMembers on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to align the text and the jog points of all the members.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.AlignMembers\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "AlignMembers",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::AllowBrokenLeaders",
       "chunk_type": "member",
-      "text_for_embedding": "Property AllowBrokenLeaders on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to allow jog points (movable vertices) on the dimensions.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.AllowBrokenLeaders: bool [get/set]\nDescription: Property AllowBrokenLeaders on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to allow jog points (movable vertices) on the dimensions.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.AllowBrokenLeaders\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "AllowBrokenLeaders",
@@ -166,7 +156,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::ContinuousRunning",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContinuousRunning on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to display continuity line between the set members.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.ContinuousRunning: bool [get/set]\nDescription: Property ContinuousRunning on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to display continuity line between the set members.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.ContinuousRunning\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "ContinuousRunning",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on OrdinateDimensionSet. Returns void. Parameters: no parameters. Method that deletes the OrdinateDimensionSet.",
+      "text_for_embedding": "METHOD: OrdinateDimensionSet.Delete(): void\nDescription: Method Delete on OrdinateDimensionSet. Returns void. Parameters: no parameters. Method that deletes the OrdinateDimensionSet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.Delete\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "Delete",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::DimensionType",
       "chunk_type": "member",
-      "text_for_embedding": "Property DimensionType on OrdinateDimensionSet. Returns DimensionTypeEnum. Read-only.  Property that returns the dimension type of the ordinate set. Possible values are kAlignedDimensionType, kHorizontalDimensionType and kVerticalDimensionType.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.DimensionType: DimensionTypeEnum [get]\nDescription: Property DimensionType on OrdinateDimensionSet. Returns DimensionTypeEnum. Read-only.  Property that returns the dimension type of the ordinate set. Possible values are kAlignedDimensionType, kHorizontalDimensionType and kVerticalDimensionType.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.DimensionType\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "DimensionType",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::DirectionReversed",
       "chunk_type": "member",
-      "text_for_embedding": "Property DirectionReversed on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to reverse the direction of positive numbers.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.DirectionReversed: bool [get/set]\nDescription: Property DirectionReversed on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to reverse the direction of positive numbers.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.DirectionReversed\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "DirectionReversed",
@@ -258,7 +248,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::Layer",
       "chunk_type": "member",
-      "text_for_embedding": "Property Layer on OrdinateDimensionSet. Returns Layer. Read-write.  Gets and sets the layer for the dimension set.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.Layer: Layer [get/set]\nDescription: Property Layer on OrdinateDimensionSet. Returns Layer. Read-write.  Gets and sets the layer for the dimension set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.Layer\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "Layer",
@@ -281,7 +271,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::Members",
       "chunk_type": "member",
-      "text_for_embedding": "Property Members on OrdinateDimensionSet. Returns OrdinateDimensionsEnumerator. Read-only.  Property that returns all the member OrdinateDimension objects.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.Members: OrdinateDimensionsEnumerator [get]\nDescription: Property Members on OrdinateDimensionSet. Returns OrdinateDimensionsEnumerator. Read-only.  Property that returns all the member OrdinateDimension objects.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.Members\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "Members",
@@ -304,7 +294,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::OriginMember",
       "chunk_type": "member",
-      "text_for_embedding": "Property OriginMember on OrdinateDimensionSet. Returns OrdinateDimension. Read-write.  Gets and sets the origin for the ordinate dimension set.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.OriginMember: OrdinateDimension [get/set]\nDescription: Property OriginMember on OrdinateDimensionSet. Returns OrdinateDimension. Read-write.  Gets and sets the origin for the ordinate dimension set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.OriginMember\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "OriginMember",
@@ -327,7 +317,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::PositiveBothDirections",
       "chunk_type": "member",
-      "text_for_embedding": "Property PositiveBothDirections on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether dimension values should be positive in both directions of the origin.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.PositiveBothDirections: bool [get/set]\nDescription: Property PositiveBothDirections on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether dimension values should be positive in both directions of the origin.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.PositiveBothDirections\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "PositiveBothDirections",
@@ -350,7 +340,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::Precision",
       "chunk_type": "member",
-      "text_for_embedding": "Property Precision on OrdinateDimensionSet. Returns int. Read-write.  Gets and sets the number of decimal places displayed for all the members in this set.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.Precision: int [get/set]\nDescription: Property Precision on OrdinateDimensionSet. Returns int. Read-write.  Gets and sets the number of decimal places displayed for all the members in this set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.Precision\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "Precision",
@@ -373,7 +363,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::ShowDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowDirection on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to place an arrow on the origin dimension pointing in the positive direction.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.ShowDirection: bool [get/set]\nDescription: Property ShowDirection on OrdinateDimensionSet. Returns bool. Read-write.  Gets and sets whether to place an arrow on the origin dimension pointing in the positive direction.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.ShowDirection\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "ShowDirection",
@@ -396,7 +386,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::Style",
       "chunk_type": "member",
-      "text_for_embedding": "Property Style on OrdinateDimensionSet. Returns DimensionStyle. Read-write.  Gets and sets the dimension style used for this dimension set.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.Style: DimensionStyle [get/set]\nDescription: Property Style on OrdinateDimensionSet. Returns DimensionStyle. Read-write.  Gets and sets the dimension style used for this dimension set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.Style\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "Style",
@@ -419,7 +409,7 @@
     {
       "chunk_id": "OrdinateDimensionSet::OriginArrowheadType",
       "chunk_type": "member",
-      "text_for_embedding": "Property OriginArrowheadType on OrdinateDimensionSet. Returns ArrowheadTypeEnum. Read-write.  Read-write property that gets and sets the arrowhead type for the origin member of the ordinate dimension set.",
+      "text_for_embedding": "PROPERTY: OrdinateDimensionSet.OriginArrowheadType: ArrowheadTypeEnum [get/set]\nDescription: Property OriginArrowheadType on OrdinateDimensionSet. Returns ArrowheadTypeEnum. Read-write.  Read-write property that gets and sets the arrowhead type for the origin member of the ordinate dimension set.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > DrawingDimensions->DrawingDimensions > OrdinateDimensionSets->OrdinateDimensionSets > [index]->OrdinateDimensionSet.OriginArrowheadType\nDocument Types: drawing",
       "metadata": {
         "type_name": "OrdinateDimensionSet",
         "member_name": "OriginArrowheadType",

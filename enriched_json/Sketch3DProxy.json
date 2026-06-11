@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "Sketch3DProxy::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface Sketch3DProxy. This is an assembly-context proxy object derived from its native definition-context object. Properties: AttributeSets, Name, Dependents, Profiles3D, SketchEntities3D, SketchArcs3D, SketchLines3D, SketchPoints3D, SketchCircles3D, SketchEllipses3D, SketchEllipticalArcs3D, SketchSplines3D, ReferencedEntity, HasReferenceComponent, ReferenceComponent, Visible, GeometricConstraints3D, Consumed, OverrideColor, SketchFixedSplines3D, SilhouetteCurves, DisabledActionTypes, DimensionsVisible, Shared, DeferUpdates, DimensionConstraints3D, HealthStatus, IsOwnedByFeature, OwnedBy, Exported, SketchControlPointSplines3D, SketchEquationCurves3D, IntersectionCurves, OnFaceCurves, HelicalCurves, CheckSumValue, ProjectToSurfaceCurves, NativeObject, ContainingOccurrence. Methods: Delete, Edit, ExitEdit, Include, _CrossPartInclude, GetReferenceKey, SetEndOfPart, Solve.",
-      "metadata": {
-        "type_name": "Sketch3DProxy",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "Sketch3DProxy::AttributeSets",
       "chunk_type": "member",
-      "text_for_embedding": "Property AttributeSets on Sketch3DProxy. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.AttributeSets: AttributeSets [get]\nDescription: Property AttributeSets on Sketch3DProxy. Returns AttributeSets. Read-only.  Property that returns the AttributeSets collection object associated with this object.\nAccess Path: Sketch3DProxy.AttributeSets\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "AttributeSets",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "Sketch3DProxy::Name",
       "chunk_type": "member",
-      "text_for_embedding": "Property Name on Sketch3DProxy. Returns string. Read-write.  Gets and sets name of the 3D sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.Name: string [get/set]\nDescription: Property Name on Sketch3DProxy. Returns string. Read-write.  Gets and sets name of the 3D sketch.\nAccess Path: Sketch3DProxy.Name\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Name",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "Sketch3DProxy::Delete",
       "chunk_type": "member",
-      "text_for_embedding": "Method Delete on Sketch3DProxy. Returns void. Parameters: no parameters. Method that deletes the 3D sketch. This method will fail in the cases where the sketch is active, and when there are dependents on the sketch. In the cases where other geometry, besides a feature, is dependent on the sketch, the dependent geometry will be deleted or modified.",
+      "text_for_embedding": "METHOD: Sketch3DProxy.Delete(): void\nDescription: Method Delete on Sketch3DProxy. Returns void. Parameters: no parameters. Method that deletes the 3D sketch. This method will fail in the cases where the sketch is active, and when there are dependents on the sketch. In the cases where other geometry, besides a feature, is dependent on the sketch, the dependent geometry will be deleted or modified.\nAccess Path: Sketch3DProxy.Delete\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Delete",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "Sketch3DProxy::Dependents",
       "chunk_type": "member",
-      "text_for_embedding": "Property Dependents on Sketch3DProxy. Returns ObjectsEnumerator. Read-only.  Property that returns a collection of the objects that are dependent on the 3D sketch. Examples of objects that can be returned are profiles, features, work features, other sketches, and assembly constraints.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.Dependents: ObjectsEnumerator [get]\nDescription: Property Dependents on Sketch3DProxy. Returns ObjectsEnumerator. Read-only.  Property that returns a collection of the objects that are dependent on the 3D sketch. Examples of objects that can be returned are profiles, features, work features, other sketches, and assembly constraints.\nAccess Path: Sketch3DProxy.Dependents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Dependents",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "Sketch3DProxy::Edit",
       "chunk_type": "member",
-      "text_for_embedding": "Method Edit on Sketch3DProxy. Returns void. Parameters: no parameters. Method that causes the Sketch environment to be invoked with this sketch available for interactive edit.",
+      "text_for_embedding": "METHOD: Sketch3DProxy.Edit(): void\nDescription: Method Edit on Sketch3DProxy. Returns void. Parameters: no parameters. Method that causes the Sketch environment to be invoked with this sketch available for interactive edit.\nAccess Path: Sketch3DProxy.Edit\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Edit",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "Sketch3DProxy::ExitEdit",
       "chunk_type": "member",
-      "text_for_embedding": "Method ExitEdit on Sketch3DProxy. Returns void. Parameters: no parameters. Method that causes the Sketch environment to be closed and the user interface to return to the previous environment. This is equivalent to the Return command. This method is only valid in the case where this sketch is open for edit within the user interface. Calling this method in other cases will not do anything.",
+      "text_for_embedding": "METHOD: Sketch3DProxy.ExitEdit(): void\nDescription: Method ExitEdit on Sketch3DProxy. Returns void. Parameters: no parameters. Method that causes the Sketch environment to be closed and the user interface to return to the previous environment. This is equivalent to the Return command. This method is only valid in the case where this sketch is open for edit within the user interface. Calling this method in other cases will not do anything.\nAccess Path: Sketch3DProxy.ExitEdit\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "ExitEdit",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "Sketch3DProxy::Include",
       "chunk_type": "member",
-      "text_for_embedding": "Method Include on Sketch3DProxy. Returns SketchEntity3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Entity. Method that creates a new sketch entity by copying other entities into the sketch.",
+      "text_for_embedding": "METHOD: Sketch3DProxy.Include(object Entity): SketchEntity3D\nDescription: Method Include on Sketch3DProxy. Returns SketchEntity3D. Parameters: object Entity. Method that creates a new sketch entity by copying other entities into the sketch.\nAccess Path: Sketch3DProxy.Include\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Include",
@@ -168,8 +158,31 @@
         "return_type": "SketchEntity3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sketch3DProxy.Include([MarshalAs(UnmanagedType.IDispatch), object Entity): SketchEntity3D",
+        "signature": "Sketch3DProxy.Include(object Entity): SketchEntity3D",
         "access_chain": "Sketch3DProxy.Include",
+        "access_chain_drawing": "",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "part,assembly,drawing",
+        "is_universal": "True",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
+      "chunk_id": "Sketch3DProxy::_CrossPartInclude",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: Sketch3DProxy._CrossPartInclude(object Entity, ComponentOccurrence DestinationOccurrence): SketchEntity3D\nDescription: Method _CrossPartInclude on Sketch3DProxy. Returns SketchEntity3D. Parameters: object Entity, ComponentOccurrence DestinationOccurrence.\nAccess Path: Sketch3DProxy._CrossPartInclude\nDocument Types: part,assembly,drawing",
+      "metadata": {
+        "type_name": "Sketch3DProxy",
+        "member_name": "_CrossPartInclude",
+        "member_kind": "method",
+        "return_type": "SketchEntity3D",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "Sketch3DProxy._CrossPartInclude(object Entity, ComponentOccurrence DestinationOccurrence): SketchEntity3D",
+        "access_chain": "Sketch3DProxy._CrossPartInclude",
         "access_chain_drawing": "",
         "access_chain_part": "",
         "access_chain_assembly": "",
@@ -181,32 +194,9 @@
       }
     },
     {
-      "chunk_id": "Sketch3DProxy::_CrossPartInclude",
-      "chunk_type": "member",
-      "text_for_embedding": "Method _CrossPartInclude on Sketch3DProxy. Returns SketchEntity3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object Entity, [MarshalAs(UnmanagedType.Interface), ComponentOccurrence DestinationOccurrence.",
-      "metadata": {
-        "type_name": "Sketch3DProxy",
-        "member_name": "_CrossPartInclude",
-        "member_kind": "method",
-        "return_type": "SketchEntity3D",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "Sketch3DProxy._CrossPartInclude([MarshalAs(UnmanagedType.IDispatch), object Entity, [MarshalAs(UnmanagedType.Interface), ComponentOccurrence DestinationOccurrence): SketchEntity3D",
-        "access_chain": "Sketch3DProxy._CrossPartInclude",
-        "access_chain_drawing": "",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "part,assembly,drawing",
-        "is_universal": "True",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
       "chunk_id": "Sketch3DProxy::Profiles3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property Profiles3D on Sketch3DProxy. Returns Profiles3D. Read-only.  Property that returns the Profiles3D collection object.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.Profiles3D: Profiles3D [get]\nDescription: Property Profiles3D on Sketch3DProxy. Returns Profiles3D. Read-only.  Property that returns the Profiles3D collection object.\nAccess Path: Sketch3DProxy.Profiles3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Profiles3D",
@@ -229,7 +219,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchEntities3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEntities3D on Sketch3DProxy. Returns SketchEntities3DEnumerator. Read-only.  Property that returns a collection of all geometric entities on the sketch, regardless of their type.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchEntities3D: SketchEntities3DEnumerator [get]\nDescription: Property SketchEntities3D on Sketch3DProxy. Returns SketchEntities3DEnumerator. Read-only.  Property that returns a collection of all geometric entities on the sketch, regardless of their type.\nAccess Path: Sketch3DProxy.SketchEntities3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchEntities3D",
@@ -252,7 +242,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchArcs3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchArcs3D on Sketch3DProxy. Returns SketchArcs3D. Read-only.  Property that returns the SketchArcs3D collection object. This collection provides access to the existing arcs and bends in the sketch and provides functionality to create new bends.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchArcs3D: SketchArcs3D [get]\nDescription: Property SketchArcs3D on Sketch3DProxy. Returns SketchArcs3D. Read-only.  Property that returns the SketchArcs3D collection object. This collection provides access to the existing arcs and bends in the sketch and provides functionality to create new bends.\nAccess Path: Sketch3DProxy.SketchArcs3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchArcs3D",
@@ -275,7 +265,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchLines3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchLines3D on Sketch3DProxy. Returns SketchLines3D. Read-only.  Property that returns the SketchLines3D collection object. This collection provides access to the existing lines in the sketch and provides functionality to create new lines.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchLines3D: SketchLines3D [get]\nDescription: Property SketchLines3D on Sketch3DProxy. Returns SketchLines3D. Read-only.  Property that returns the SketchLines3D collection object. This collection provides access to the existing lines in the sketch and provides functionality to create new lines.\nAccess Path: Sketch3DProxy.SketchLines3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchLines3D",
@@ -298,7 +288,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchPoints3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchPoints3D on Sketch3DProxy. Returns SketchPoints3D. Read-only.  Property that returns the SketchPoints3D collection object. This collection provides access to the existing points in the sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchPoints3D: SketchPoints3D [get]\nDescription: Property SketchPoints3D on Sketch3DProxy. Returns SketchPoints3D. Read-only.  Property that returns the SketchPoints3D collection object. This collection provides access to the existing points in the sketch.\nAccess Path: Sketch3DProxy.SketchPoints3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchPoints3D",
@@ -321,7 +311,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchCircles3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchCircles3D on Sketch3DProxy. Returns SketchCircles3D. Read-only.  Property that returns the SketchCircles3D collection object. This collection provides access to the existing circles in the sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchCircles3D: SketchCircles3D [get]\nDescription: Property SketchCircles3D on Sketch3DProxy. Returns SketchCircles3D. Read-only.  Property that returns the SketchCircles3D collection object. This collection provides access to the existing circles in the sketch.\nAccess Path: Sketch3DProxy.SketchCircles3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchCircles3D",
@@ -344,7 +334,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchEllipses3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEllipses3D on Sketch3DProxy. Returns SketchEllipses3D. Read-only.  Property that returns the SketchEllipses3D collection object. This collection provides access to the existing ellipses in the sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchEllipses3D: SketchEllipses3D [get]\nDescription: Property SketchEllipses3D on Sketch3DProxy. Returns SketchEllipses3D. Read-only.  Property that returns the SketchEllipses3D collection object. This collection provides access to the existing ellipses in the sketch.\nAccess Path: Sketch3DProxy.SketchEllipses3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchEllipses3D",
@@ -367,7 +357,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchEllipticalArcs3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEllipticalArcs3D on Sketch3DProxy. Returns SketchEllipticalArcs3D. Read-only.  Property that returns the SketchEllipticalArcs3D collection object. This collection provides access to the existing elliptical arcs in the sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchEllipticalArcs3D: SketchEllipticalArcs3D [get]\nDescription: Property SketchEllipticalArcs3D on Sketch3DProxy. Returns SketchEllipticalArcs3D. Read-only.  Property that returns the SketchEllipticalArcs3D collection object. This collection provides access to the existing elliptical arcs in the sketch.\nAccess Path: Sketch3DProxy.SketchEllipticalArcs3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchEllipticalArcs3D",
@@ -390,7 +380,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchSplines3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchSplines3D on Sketch3DProxy. Returns SketchSplines3D. Read-only.  Property that returns the SketchSplines3D collection object. This collection provides access to the existing splines in the sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchSplines3D: SketchSplines3D [get]\nDescription: Property SketchSplines3D on Sketch3DProxy. Returns SketchSplines3D. Read-only.  Property that returns the SketchSplines3D collection object. This collection provides access to the existing splines in the sketch.\nAccess Path: Sketch3DProxy.SketchSplines3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchSplines3D",
@@ -413,7 +403,7 @@
     {
       "chunk_id": "Sketch3DProxy::GetReferenceKey",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetReferenceKey on Sketch3DProxy. Returns void. Parameters: [MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.",
+      "text_for_embedding": "METHOD: Sketch3DProxy.GetReferenceKey(byte ReferenceKey, int KeyContext): void\nDescription: Method GetReferenceKey on Sketch3DProxy. Returns void. Parameters: byte ReferenceKey, int KeyContext. Method that generates and returns the reference key for this entity.\nAccess Path: Sketch3DProxy.GetReferenceKey\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "GetReferenceKey",
@@ -421,7 +411,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "Sketch3DProxy.GetReferenceKey([MarshalAs(UnmanagedType.SafeArray, SafeArraySubType, In, byte ReferenceKey, int KeyContext): void",
+        "signature": "Sketch3DProxy.GetReferenceKey(byte ReferenceKey, int KeyContext): void",
         "access_chain": "Sketch3DProxy.GetReferenceKey",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -430,13 +420,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "5"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "Sketch3DProxy::ReferencedEntity",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferencedEntity on Sketch3DProxy. Returns Sketch3D. Read-only.  Property that returns the referenced 3D sketch, if there is one. Currently this property always returns 'Nothing'; it was implemented to support future functionality.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.ReferencedEntity: Sketch3D [get]\nDescription: Property ReferencedEntity on Sketch3DProxy. Returns Sketch3D. Read-only.  Property that returns the referenced 3D sketch, if there is one. Currently this property always returns 'Nothing'; it was implemented to support future functionality.\nAccess Path: Sketch3DProxy.ReferencedEntity\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "ReferencedEntity",
@@ -459,7 +449,7 @@
     {
       "chunk_id": "Sketch3DProxy::HasReferenceComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property HasReferenceComponent on Sketch3DProxy. Returns bool. Read-only.  Property that specifies if the object was created as the result of a derived part.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.HasReferenceComponent: bool [get]\nDescription: Property HasReferenceComponent on Sketch3DProxy. Returns bool. Read-only.  Property that specifies if the object was created as the result of a derived part.\nAccess Path: Sketch3DProxy.HasReferenceComponent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "HasReferenceComponent",
@@ -482,7 +472,7 @@
     {
       "chunk_id": "Sketch3DProxy::ReferenceComponent",
       "chunk_type": "member",
-      "text_for_embedding": "Property ReferenceComponent on Sketch3DProxy. Returns ReferenceComponent. Read-only.  Property that returns the ReferenceComponent that resulted in the creation of this feature.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.ReferenceComponent: ReferenceComponent [get]\nDescription: Property ReferenceComponent on Sketch3DProxy. Returns ReferenceComponent. Read-only.  Property that returns the ReferenceComponent that resulted in the creation of this feature.\nAccess Path: Sketch3DProxy.ReferenceComponent\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "ReferenceComponent",
@@ -505,7 +495,7 @@
     {
       "chunk_id": "Sketch3DProxy::Visible",
       "chunk_type": "member",
-      "text_for_embedding": "Property Visible on Sketch3DProxy. Returns bool. Read-write.  Gets and sets the visibility of the sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.Visible: bool [get/set]\nDescription: Property Visible on Sketch3DProxy. Returns bool. Read-write.  Gets and sets the visibility of the sketch.\nAccess Path: Sketch3DProxy.Visible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Visible",
@@ -528,7 +518,7 @@
     {
       "chunk_id": "Sketch3DProxy::GeometricConstraints3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property GeometricConstraints3D on Sketch3DProxy. Returns GeometricConstraints3D. Read-only.  Property that returns a collection of all geometric constraints on the 3D sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.GeometricConstraints3D: GeometricConstraints3D [get]\nDescription: Property GeometricConstraints3D on Sketch3DProxy. Returns GeometricConstraints3D. Read-only.  Property that returns a collection of all geometric constraints on the 3D sketch.\nAccess Path: Sketch3DProxy.GeometricConstraints3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "GeometricConstraints3D",
@@ -551,7 +541,7 @@
     {
       "chunk_id": "Sketch3DProxy::SetEndOfPart",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetEndOfPart on Sketch3DProxy. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature.",
+      "text_for_embedding": "METHOD: Sketch3DProxy.SetEndOfPart(bool Before): void\nDescription: Method SetEndOfPart on Sketch3DProxy. Returns void. Parameters: bool Before. Method that repositions the end-of-part marker relative to the object this method is called from. The argument defines if the end-of-part marker will be positioned just before or just after the object. If the object is contained within another object and is not in the top level of the browser, the positioning of the marker will be relative to the top-level object the calling object is contained within. An example of this case is a sketch that has not been shared and has been consumed by a feature. Another example is a nested work feature.\nAccess Path: Sketch3DProxy.SetEndOfPart\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SetEndOfPart",
@@ -574,7 +564,7 @@
     {
       "chunk_id": "Sketch3DProxy::Consumed",
       "chunk_type": "member",
-      "text_for_embedding": "Property Consumed on Sketch3DProxy. Returns bool. Read-only.  Gets whether the 3D Sketch is consumed or not.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.Consumed: bool [get]\nDescription: Property Consumed on Sketch3DProxy. Returns bool. Read-only.  Gets whether the 3D Sketch is consumed or not.\nAccess Path: Sketch3DProxy.Consumed\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Consumed",
@@ -597,7 +587,7 @@
     {
       "chunk_id": "Sketch3DProxy::OverrideColor",
       "chunk_type": "member",
-      "text_for_embedding": "Property OverrideColor on Sketch3DProxy. Returns Color. Read-write.  Specifies the override color, if any, for this sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.OverrideColor: Color [get/set]\nDescription: Property OverrideColor on Sketch3DProxy. Returns Color. Read-write.  Specifies the override color, if any, for this sketch.\nAccess Path: Sketch3DProxy.OverrideColor\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "OverrideColor",
@@ -620,7 +610,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchFixedSplines3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchFixedSplines3D on Sketch3DProxy. Returns SketchFixedSplines3D. Read-only.  Property that gets the collection object.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchFixedSplines3D: SketchFixedSplines3D [get]\nDescription: Property SketchFixedSplines3D on Sketch3DProxy. Returns SketchFixedSplines3D. Read-only.  Property that gets the collection object.\nAccess Path: Sketch3DProxy.SketchFixedSplines3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchFixedSplines3D",
@@ -643,7 +633,7 @@
     {
       "chunk_id": "Sketch3DProxy::SilhouetteCurves",
       "chunk_type": "member",
-      "text_for_embedding": "Property SilhouetteCurves on Sketch3DProxy. Returns SilhouetteCurves. Read-only.  Gets the SilhouetteCurve collection Object.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SilhouetteCurves: SilhouetteCurves [get]\nDescription: Property SilhouetteCurves on Sketch3DProxy. Returns SilhouetteCurves. Read-only.  Gets the SilhouetteCurve collection Object.\nAccess Path: Sketch3DProxy.SilhouetteCurves\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SilhouetteCurves",
@@ -666,7 +656,7 @@
     {
       "chunk_id": "Sketch3DProxy::DisabledActionTypes",
       "chunk_type": "member",
-      "text_for_embedding": "Property DisabledActionTypes on Sketch3DProxy. Returns ActionTypeEnum. Read-write.  Gets and sets the action types valid for this sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.DisabledActionTypes: ActionTypeEnum [get/set]\nDescription: Property DisabledActionTypes on Sketch3DProxy. Returns ActionTypeEnum. Read-write.  Gets and sets the action types valid for this sketch.\nAccess Path: Sketch3DProxy.DisabledActionTypes\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "DisabledActionTypes",
@@ -689,7 +679,7 @@
     {
       "chunk_id": "Sketch3DProxy::DimensionsVisible",
       "chunk_type": "member",
-      "text_for_embedding": "Property DimensionsVisible on Sketch3DProxy. Returns bool. Read-write.  Gets and sets whether the dimensions on the sketch are visible.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.DimensionsVisible: bool [get/set]\nDescription: Property DimensionsVisible on Sketch3DProxy. Returns bool. Read-write.  Gets and sets whether the dimensions on the sketch are visible.\nAccess Path: Sketch3DProxy.DimensionsVisible\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "DimensionsVisible",
@@ -712,7 +702,7 @@
     {
       "chunk_id": "Sketch3DProxy::Shared",
       "chunk_type": "member",
-      "text_for_embedding": "Property Shared on Sketch3DProxy. Returns bool. Read-write.  Gets and sets whether the sketch is shared or not.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.Shared: bool [get/set]\nDescription: Property Shared on Sketch3DProxy. Returns bool. Read-write.  Gets and sets whether the sketch is shared or not.\nAccess Path: Sketch3DProxy.Shared\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Shared",
@@ -735,7 +725,7 @@
     {
       "chunk_id": "Sketch3DProxy::DeferUpdates",
       "chunk_type": "member",
-      "text_for_embedding": "Property DeferUpdates on Sketch3DProxy. Returns bool. Read-write.  Gets and sets whether to defer the solving of the sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.DeferUpdates: bool [get/set]\nDescription: Property DeferUpdates on Sketch3DProxy. Returns bool. Read-write.  Gets and sets whether to defer the solving of the sketch.\nAccess Path: Sketch3DProxy.DeferUpdates\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "DeferUpdates",
@@ -758,7 +748,7 @@
     {
       "chunk_id": "Sketch3DProxy::Solve",
       "chunk_type": "member",
-      "text_for_embedding": "Method Solve on Sketch3DProxy. Returns void. Parameters: no parameters. Method that causes the sketch to solve.",
+      "text_for_embedding": "METHOD: Sketch3DProxy.Solve(): void\nDescription: Method Solve on Sketch3DProxy. Returns void. Parameters: no parameters. Method that causes the sketch to solve.\nAccess Path: Sketch3DProxy.Solve\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Solve",
@@ -781,7 +771,7 @@
     {
       "chunk_id": "Sketch3DProxy::DimensionConstraints3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property DimensionConstraints3D on Sketch3DProxy. Returns DimensionConstraints3D. Read-only.  Property that returns a collection of all dimension constraints on the 3D sketch.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.DimensionConstraints3D: DimensionConstraints3D [get]\nDescription: Property DimensionConstraints3D on Sketch3DProxy. Returns DimensionConstraints3D. Read-only.  Property that returns a collection of all dimension constraints on the 3D sketch.\nAccess Path: Sketch3DProxy.DimensionConstraints3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "DimensionConstraints3D",
@@ -804,7 +794,7 @@
     {
       "chunk_id": "Sketch3DProxy::HealthStatus",
       "chunk_type": "member",
-      "text_for_embedding": "Property HealthStatus on Sketch3DProxy. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.HealthStatus: HealthStatusEnum [get]\nDescription: Property HealthStatus on Sketch3DProxy. Returns HealthStatusEnum. Read-only.  Property that returns an enum indicating the current state of the object.\nAccess Path: Sketch3DProxy.HealthStatus\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "HealthStatus",
@@ -827,7 +817,7 @@
     {
       "chunk_id": "Sketch3DProxy::IsOwnedByFeature",
       "chunk_type": "member",
-      "text_for_embedding": "Property IsOwnedByFeature on Sketch3DProxy. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.IsOwnedByFeature: bool [get]\nDescription: Property IsOwnedByFeature on Sketch3DProxy. Returns bool. Read-only.  Property that returns whether this object is owned by a feature. If True, the OwnedBy property returns the owning feature.\nAccess Path: Sketch3DProxy.IsOwnedByFeature\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "IsOwnedByFeature",
@@ -850,7 +840,7 @@
     {
       "chunk_id": "Sketch3DProxy::OwnedBy",
       "chunk_type": "member",
-      "text_for_embedding": "Property OwnedBy on Sketch3DProxy. Returns PartFeature. Read-only.  Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.OwnedBy: PartFeature [get]\nDescription: Property OwnedBy on Sketch3DProxy. Returns PartFeature. Read-only.  Read-only property that returns the client feature that owns this object.&amp;nbsp;This property returns Nothing if the IsOwnedByFeature property returns False.\nAccess Path: Sketch3DProxy.OwnedBy\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "OwnedBy",
@@ -873,7 +863,7 @@
     {
       "chunk_id": "Sketch3DProxy::Exported",
       "chunk_type": "member",
-      "text_for_embedding": "Property Exported on Sketch3DProxy. Returns bool. Read-write.  Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.Exported: bool [get/set]\nDescription: Property Exported on Sketch3DProxy. Returns bool. Read-write.  Read-write property that gets and sets whether the object is exported. Objects must be marked for export in order for them to be derived.\nAccess Path: Sketch3DProxy.Exported\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "Exported",
@@ -896,7 +886,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchControlPointSplines3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchControlPointSplines3D on Sketch3DProxy. Returns SketchControlPointSplines3D. Read-only.  Read-only property that returns the SketchControlPointSplines3D collection object.&amp;nbsp;This collection provides access to the existing control point splines in the sketch and provides functionality to create new control point curves.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchControlPointSplines3D: SketchControlPointSplines3D [get]\nDescription: Property SketchControlPointSplines3D on Sketch3DProxy. Returns SketchControlPointSplines3D. Read-only.  Read-only property that returns the SketchControlPointSplines3D collection object.&amp;nbsp;This collection provides access to the existing control point splines in the sketch and provides functionality to create new control point curves.\nAccess Path: Sketch3DProxy.SketchControlPointSplines3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchControlPointSplines3D",
@@ -919,7 +909,7 @@
     {
       "chunk_id": "Sketch3DProxy::SketchEquationCurves3D",
       "chunk_type": "member",
-      "text_for_embedding": "Property SketchEquationCurves3D on Sketch3DProxy. Returns SketchEquationCurves3D. Read-only.  Read-only property that returns the SketchEquationCurves3D collection object.&amp;nbsp;This collection provides access to the existing equation curves in the sketch and provides functionality to create new equation curves.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.SketchEquationCurves3D: SketchEquationCurves3D [get]\nDescription: Property SketchEquationCurves3D on Sketch3DProxy. Returns SketchEquationCurves3D. Read-only.  Read-only property that returns the SketchEquationCurves3D collection object.&amp;nbsp;This collection provides access to the existing equation curves in the sketch and provides functionality to create new equation curves.\nAccess Path: Sketch3DProxy.SketchEquationCurves3D\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "SketchEquationCurves3D",
@@ -942,7 +932,7 @@
     {
       "chunk_id": "Sketch3DProxy::IntersectionCurves",
       "chunk_type": "member",
-      "text_for_embedding": "Property IntersectionCurves on Sketch3DProxy. Returns IntersectionCurves. Read-only.  Read-only property that returns the IntersectionCurves collection object.&amp;nbsp;This collection provides access to the existing intersection curves in the sketch and provides functionality to create new intersection curves.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.IntersectionCurves: IntersectionCurves [get]\nDescription: Property IntersectionCurves on Sketch3DProxy. Returns IntersectionCurves. Read-only.  Read-only property that returns the IntersectionCurves collection object.&amp;nbsp;This collection provides access to the existing intersection curves in the sketch and provides functionality to create new intersection curves.\nAccess Path: Sketch3DProxy.IntersectionCurves\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "IntersectionCurves",
@@ -965,7 +955,7 @@
     {
       "chunk_id": "Sketch3DProxy::OnFaceCurves",
       "chunk_type": "member",
-      "text_for_embedding": "Property OnFaceCurves on Sketch3DProxy. Returns OnFaceCurves. Read-only.  Gets the 3D Sketch OnFaceCurves collection Object.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.OnFaceCurves: OnFaceCurves [get]\nDescription: Property OnFaceCurves on Sketch3DProxy. Returns OnFaceCurves. Read-only.  Gets the 3D Sketch OnFaceCurves collection Object.\nAccess Path: Sketch3DProxy.OnFaceCurves\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "OnFaceCurves",
@@ -988,7 +978,7 @@
     {
       "chunk_id": "Sketch3DProxy::HelicalCurves",
       "chunk_type": "member",
-      "text_for_embedding": "Property HelicalCurves on Sketch3DProxy. Returns HelicalCurves. Read-only.  Gets the HelicalCurves collection object.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.HelicalCurves: HelicalCurves [get]\nDescription: Property HelicalCurves on Sketch3DProxy. Returns HelicalCurves. Read-only.  Gets the HelicalCurves collection object.\nAccess Path: Sketch3DProxy.HelicalCurves\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "HelicalCurves",
@@ -1011,7 +1001,7 @@
     {
       "chunk_id": "Sketch3DProxy::CheckSumValue",
       "chunk_type": "member",
-      "text_for_embedding": "Property CheckSumValue on Sketch3DProxy. Returns int. Read-only.  Gets sketch checksum value.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.CheckSumValue: int [get]\nDescription: Property CheckSumValue on Sketch3DProxy. Returns int. Read-only.  Gets sketch checksum value.\nAccess Path: Sketch3DProxy.CheckSumValue\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "CheckSumValue",
@@ -1034,7 +1024,7 @@
     {
       "chunk_id": "Sketch3DProxy::ProjectToSurfaceCurves",
       "chunk_type": "member",
-      "text_for_embedding": "Property ProjectToSurfaceCurves on Sketch3DProxy. Returns ProjectToSurfaceCurves. Read-only.  Read-only property that returns the ProjectToSurfaceCurves collection object. This object provides access to all the existing ProjectToSurfaceCurve objects in the sketch and also provides methods to create new ProjectToSurfaceCurve objects.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.ProjectToSurfaceCurves: ProjectToSurfaceCurves [get]\nDescription: Property ProjectToSurfaceCurves on Sketch3DProxy. Returns ProjectToSurfaceCurves. Read-only.  Read-only property that returns the ProjectToSurfaceCurves collection object. This object provides access to all the existing ProjectToSurfaceCurve objects in the sketch and also provides methods to create new ProjectToSurfaceCurve objects.\nAccess Path: Sketch3DProxy.ProjectToSurfaceCurves\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "ProjectToSurfaceCurves",
@@ -1057,7 +1047,7 @@
     {
       "chunk_id": "Sketch3DProxy::NativeObject",
       "chunk_type": "member",
-      "text_for_embedding": "Property NativeObject on Sketch3DProxy. Returns Sketch3D. Read-only.  Gets the object in the context of the definition instead of the containing assembly.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.NativeObject: Sketch3D [get]\nDescription: Property NativeObject on Sketch3DProxy. Returns Sketch3D. Read-only.  Gets the object in the context of the definition instead of the containing assembly.\nAccess Path: Sketch3DProxy.NativeObject\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "NativeObject",
@@ -1080,7 +1070,7 @@
     {
       "chunk_id": "Sketch3DProxy::ContainingOccurrence",
       "chunk_type": "member",
-      "text_for_embedding": "Property ContainingOccurrence on Sketch3DProxy. Returns ComponentOccurrence. Read-only.  Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence.",
+      "text_for_embedding": "PROPERTY: Sketch3DProxy.ContainingOccurrence: ComponentOccurrence [get]\nDescription: Property ContainingOccurrence on Sketch3DProxy. Returns ComponentOccurrence. Read-only.  Property that returns the ComponentOccurrence that the native object is being referenced through. The returned occurrence is the containing occurrence.\nAccess Path: Sketch3DProxy.ContainingOccurrence\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "Sketch3DProxy",
         "member_name": "ContainingOccurrence",

@@ -10,19 +10,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "FileDialog::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface FileDialog. The FileDialog object represents the Inventor dialogs that are displayed when the user invokes the Place Component or Save As command. In the API, the FileDialog object provides the ability to use these same dialogs when a filename is needed from the user. It is very similar in concept to the Microsoft common file control. Properties: CancelError, DialogTitle, FileName, Filter, FilterIndex, InitialDirectory, SuppressResolutionWarnings, OptionsEnabled, FileDialogEvents, MultiSelectEnabled, InsertMode, OptionValues, ShowQuickLaunch, EnableSkipAllUnresolvedFilesOption, EnableLODRepresentationOption, DesignViewAssociative, ShowExistingDesignViewsOnlyInDropdown, ShowExistingLevelOfDetailsOnlyInDropdown. Methods: ShowSave, ShowOpen, SetHelpContext, SetHelpTopic.",
-      "metadata": {
-        "type_name": "FileDialog",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "FileDialog::CancelError",
       "chunk_type": "member",
-      "text_for_embedding": "Property CancelError on FileDialog. Returns bool. Read-write.  Generate error when user cancels dialog if true.",
+      "text_for_embedding": "PROPERTY: FileDialog.CancelError: bool [get/set]\nDescription: Property CancelError on FileDialog. Returns bool. Read-write.  Generate error when user cancels dialog if true.\nAccess Path: FileDialog.CancelError\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "CancelError",
@@ -45,7 +35,7 @@
     {
       "chunk_id": "FileDialog::DialogTitle",
       "chunk_type": "member",
-      "text_for_embedding": "Property DialogTitle on FileDialog. Returns string. Read-write.  The string displayed in the dialog's title bar.",
+      "text_for_embedding": "PROPERTY: FileDialog.DialogTitle: string [get/set]\nDescription: Property DialogTitle on FileDialog. Returns string. Read-write.  The string displayed in the dialog's title bar.\nAccess Path: FileDialog.DialogTitle\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "DialogTitle",
@@ -68,7 +58,7 @@
     {
       "chunk_id": "FileDialog::FileName",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileName on FileDialog. Returns string. Read-write.  The selected filename.&amp;nbsp;Can be pre-set to initialize the selected filename in the dialog.",
+      "text_for_embedding": "PROPERTY: FileDialog.FileName: string [get/set]\nDescription: Property FileName on FileDialog. Returns string. Read-write.  The selected filename.&amp;nbsp;Can be pre-set to initialize the selected filename in the dialog.\nAccess Path: FileDialog.FileName\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "FileName",
@@ -91,7 +81,7 @@
     {
       "chunk_id": "FileDialog::Filter",
       "chunk_type": "member",
-      "text_for_embedding": "Property Filter on FileDialog. Returns string. Read-write.  The filter used to limit the types of files displayed in the dialog.",
+      "text_for_embedding": "PROPERTY: FileDialog.Filter: string [get/set]\nDescription: Property Filter on FileDialog. Returns string. Read-write.  The filter used to limit the types of files displayed in the dialog.\nAccess Path: FileDialog.Filter\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "Filter",
@@ -114,7 +104,7 @@
     {
       "chunk_id": "FileDialog::FilterIndex",
       "chunk_type": "member",
-      "text_for_embedding": "Property FilterIndex on FileDialog. Returns int. Read-write.  The index of the default filter in the filter string (first index is 1).",
+      "text_for_embedding": "PROPERTY: FileDialog.FilterIndex: int [get/set]\nDescription: Property FilterIndex on FileDialog. Returns int. Read-write.  The index of the default filter in the filter string (first index is 1).\nAccess Path: FileDialog.FilterIndex\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "FilterIndex",
@@ -137,7 +127,7 @@
     {
       "chunk_id": "FileDialog::InitialDirectory",
       "chunk_type": "member",
-      "text_for_embedding": "Property InitialDirectory on FileDialog. Returns string. Read-write.  The initial directory displayed in the file dialog.&amp;nbsp;This can also be set with the filename property.",
+      "text_for_embedding": "PROPERTY: FileDialog.InitialDirectory: string [get/set]\nDescription: Property InitialDirectory on FileDialog. Returns string. Read-write.  The initial directory displayed in the file dialog.&amp;nbsp;This can also be set with the filename property.\nAccess Path: FileDialog.InitialDirectory\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "InitialDirectory",
@@ -160,7 +150,7 @@
     {
       "chunk_id": "FileDialog::ShowSave",
       "chunk_type": "member",
-      "text_for_embedding": "Method ShowSave on FileDialog. Returns void. Parameters: no parameters. Method that displays the Save As dialog. If the user selects an existing file a warning message is displayed notifying them that the file already exists and the file will be overwritten if they continue. The use of this method does not actually perform a save but only returns the filename the user has specified through the dialog.",
+      "text_for_embedding": "METHOD: FileDialog.ShowSave(): void\nDescription: Method ShowSave on FileDialog. Returns void. Parameters: no parameters. Method that displays the Save As dialog. If the user selects an existing file a warning message is displayed notifying them that the file already exists and the file will be overwritten if they continue. The use of this method does not actually perform a save but only returns the filename the user has specified through the dialog.\nAccess Path: FileDialog.ShowSave\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "ShowSave",
@@ -183,7 +173,7 @@
     {
       "chunk_id": "FileDialog::ShowOpen",
       "chunk_type": "member",
-      "text_for_embedding": "Method ShowOpen on FileDialog. Returns void. Parameters: no parameters. Method that displays the open dialog. The existence of the specified file is checked for by the dialog, so only valid filenames will be returned. This does not actually open the file but only returns the filename the user has specified through the dialog.",
+      "text_for_embedding": "METHOD: FileDialog.ShowOpen(): void\nDescription: Method ShowOpen on FileDialog. Returns void. Parameters: no parameters. Method that displays the open dialog. The existence of the specified file is checked for by the dialog, so only valid filenames will be returned. This does not actually open the file but only returns the filename the user has specified through the dialog.\nAccess Path: FileDialog.ShowOpen\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "ShowOpen",
@@ -206,7 +196,7 @@
     {
       "chunk_id": "FileDialog::SetHelpContext",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetHelpContext on FileDialog. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, int Context. Method that sets the HTML Help Context to display when the help button is pressed in the FileDialog.",
+      "text_for_embedding": "METHOD: FileDialog.SetHelpContext(string FileName, int Context): void\nDescription: Method SetHelpContext on FileDialog. Returns void. Parameters: string FileName, int Context. Method that sets the HTML Help Context to display when the help button is pressed in the FileDialog.\nAccess Path: FileDialog.SetHelpContext\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "SetHelpContext",
@@ -214,7 +204,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileDialog.SetHelpContext([MarshalAs(UnmanagedType.BStr), string FileName, int Context): void",
+        "signature": "FileDialog.SetHelpContext(string FileName, int Context): void",
         "access_chain": "FileDialog.SetHelpContext",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -223,13 +213,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "FileDialog::SetHelpTopic",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetHelpTopic on FileDialog. Returns void. Parameters: [MarshalAs(UnmanagedType.BStr), string FileName, [MarshalAs(UnmanagedType.BStr), string TopicName. Method that sets the HTML Help Topic to display when the help button is pressed in the FileDialog.",
+      "text_for_embedding": "METHOD: FileDialog.SetHelpTopic(string FileName, string TopicName): void\nDescription: Method SetHelpTopic on FileDialog. Returns void. Parameters: string FileName, string TopicName. Method that sets the HTML Help Topic to display when the help button is pressed in the FileDialog.\nAccess Path: FileDialog.SetHelpTopic\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "SetHelpTopic",
@@ -237,7 +227,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "FileDialog.SetHelpTopic([MarshalAs(UnmanagedType.BStr), string FileName, [MarshalAs(UnmanagedType.BStr), string TopicName): void",
+        "signature": "FileDialog.SetHelpTopic(string FileName, string TopicName): void",
         "access_chain": "FileDialog.SetHelpTopic",
         "access_chain_drawing": "",
         "access_chain_part": "",
@@ -246,13 +236,13 @@
         "is_universal": "True",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "FileDialog::SuppressResolutionWarnings",
       "chunk_type": "member",
-      "text_for_embedding": "Property SuppressResolutionWarnings on FileDialog. Returns bool. Read-write.  Specifies whether or not to warn that a file is being saved outside of a project resolvable location.",
+      "text_for_embedding": "PROPERTY: FileDialog.SuppressResolutionWarnings: bool [get/set]\nDescription: Property SuppressResolutionWarnings on FileDialog. Returns bool. Read-write.  Specifies whether or not to warn that a file is being saved outside of a project resolvable location.\nAccess Path: FileDialog.SuppressResolutionWarnings\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "SuppressResolutionWarnings",
@@ -275,7 +265,7 @@
     {
       "chunk_id": "FileDialog::OptionsEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property OptionsEnabled on FileDialog. Returns bool. Read-write.  Gets and sets whether the 'Options' button on the dialog is enabled. If the button is enabled and the user clicks it, the OnOptions event is fired.",
+      "text_for_embedding": "PROPERTY: FileDialog.OptionsEnabled: bool [get/set]\nDescription: Property OptionsEnabled on FileDialog. Returns bool. Read-write.  Gets and sets whether the 'Options' button on the dialog is enabled. If the button is enabled and the user clicks it, the OnOptions event is fired.\nAccess Path: FileDialog.OptionsEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "OptionsEnabled",
@@ -298,7 +288,7 @@
     {
       "chunk_id": "FileDialog::FileDialogEvents",
       "chunk_type": "member",
-      "text_for_embedding": "Property FileDialogEvents on FileDialog. Returns FileDialogEvents. Read-only.  Property that returns the FileDialogEvents object.",
+      "text_for_embedding": "PROPERTY: FileDialog.FileDialogEvents: FileDialogEvents [get]\nDescription: Property FileDialogEvents on FileDialog. Returns FileDialogEvents. Read-only.  Property that returns the FileDialogEvents object.\nAccess Path: FileDialog.FileDialogEvents\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "FileDialogEvents",
@@ -321,7 +311,7 @@
     {
       "chunk_id": "FileDialog::MultiSelectEnabled",
       "chunk_type": "member",
-      "text_for_embedding": "Property MultiSelectEnabled on FileDialog. Returns bool. Read-write.  Gets and sets whether the 'Open' dialog should allow the selection of multiple files.&amp;nbsp;If multiple files are selected by the user, the FileName property returns a string containing all selected file names delimited by a vertical bar ('|').",
+      "text_for_embedding": "PROPERTY: FileDialog.MultiSelectEnabled: bool [get/set]\nDescription: Property MultiSelectEnabled on FileDialog. Returns bool. Read-write.  Gets and sets whether the 'Open' dialog should allow the selection of multiple files.&amp;nbsp;If multiple files are selected by the user, the FileName property returns a string containing all selected file names delimited by a vertical bar ('|').\nAccess Path: FileDialog.MultiSelectEnabled\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "MultiSelectEnabled",
@@ -344,7 +334,7 @@
     {
       "chunk_id": "FileDialog::InsertMode",
       "chunk_type": "member",
-      "text_for_embedding": "Property InsertMode on FileDialog. Returns bool. Read-write.  Gets and sets whether the FileDialog is being used for inserting a file (as opposed to opening one). If set to True, the OnFileInsertDialog event is fired by the ShowOpen method; if set to False, the OnFileOpenDialog event is fired. This defaults to True when a FileDialog is created.",
+      "text_for_embedding": "PROPERTY: FileDialog.InsertMode: bool [get/set]\nDescription: Property InsertMode on FileDialog. Returns bool. Read-write.  Gets and sets whether the FileDialog is being used for inserting a file (as opposed to opening one). If set to True, the OnFileInsertDialog event is fired by the ShowOpen method; if set to False, the OnFileOpenDialog event is fired. This defaults to True when a FileDialog is created.\nAccess Path: FileDialog.InsertMode\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "InsertMode",
@@ -367,7 +357,7 @@
     {
       "chunk_id": "FileDialog::OptionValues",
       "chunk_type": "member",
-      "text_for_embedding": "Property OptionValues on FileDialog. Returns NameValueMap. Read-only.  Read-only property that returns the settings the user specified in the options dialog when a file type known to Inventor was selected. This includes the standard Inventor types (.ipt, .iam, .idw, etc.) and also any files types supported by any translator add-ins. In the case where it’s an unknown type (i.e. .txt, .xml), or if no options were specified this property will return Nothing. The NameValueMap that’s returned can be used directly as the NameValueMap for the corresponding translator add-in.",
+      "text_for_embedding": "PROPERTY: FileDialog.OptionValues: NameValueMap [get]\nDescription: Property OptionValues on FileDialog. Returns NameValueMap. Read-only.  Read-only property that returns the settings the user specified in the options dialog when a file type known to Inventor was selected. This includes the standard Inventor types (.ipt, .iam, .idw, etc.) and also any files types supported by any translator add-ins. In the case where it’s an unknown type (i.e. .txt, .xml), or if no options were specified this property will return Nothing. The NameValueMap that’s returned can be used directly as the NameValueMap for the corresponding translator add-in.\nAccess Path: FileDialog.OptionValues\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "OptionValues",
@@ -390,7 +380,7 @@
     {
       "chunk_id": "FileDialog::ShowQuickLaunch",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowQuickLaunch on FileDialog. Returns bool. Read-write.  Gets and sets whether the quick launch controls on the dialog are visible or not. When the dialog is in insert mode the quick launch controls will be always hidden, so to show the quick launch controls the InsertMode should be set to False also.",
+      "text_for_embedding": "PROPERTY: FileDialog.ShowQuickLaunch: bool [get/set]\nDescription: Property ShowQuickLaunch on FileDialog. Returns bool. Read-write.  Gets and sets whether the quick launch controls on the dialog are visible or not. When the dialog is in insert mode the quick launch controls will be always hidden, so to show the quick launch controls the InsertMode should be set to False also.\nAccess Path: FileDialog.ShowQuickLaunch\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "ShowQuickLaunch",
@@ -413,7 +403,7 @@
     {
       "chunk_id": "FileDialog::EnableSkipAllUnresolvedFilesOption",
       "chunk_type": "member",
-      "text_for_embedding": "Property EnableSkipAllUnresolvedFilesOption on FileDialog. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileDialog.EnableSkipAllUnresolvedFilesOption: bool [get/set]\nDescription: Property EnableSkipAllUnresolvedFilesOption on FileDialog. Returns bool. Read-write. \nAccess Path: FileDialog.EnableSkipAllUnresolvedFilesOption\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "EnableSkipAllUnresolvedFilesOption",
@@ -436,7 +426,7 @@
     {
       "chunk_id": "FileDialog::EnableLODRepresentationOption",
       "chunk_type": "member",
-      "text_for_embedding": "Property EnableLODRepresentationOption on FileDialog. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileDialog.EnableLODRepresentationOption: bool [get/set]\nDescription: Property EnableLODRepresentationOption on FileDialog. Returns bool. Read-write. \nAccess Path: FileDialog.EnableLODRepresentationOption\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "EnableLODRepresentationOption",
@@ -459,7 +449,7 @@
     {
       "chunk_id": "FileDialog::DesignViewAssociative",
       "chunk_type": "member",
-      "text_for_embedding": "Property DesignViewAssociative on FileDialog. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileDialog.DesignViewAssociative: bool [get/set]\nDescription: Property DesignViewAssociative on FileDialog. Returns bool. Read-write. \nAccess Path: FileDialog.DesignViewAssociative\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "DesignViewAssociative",
@@ -482,7 +472,7 @@
     {
       "chunk_id": "FileDialog::ShowExistingDesignViewsOnlyInDropdown",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowExistingDesignViewsOnlyInDropdown on FileDialog. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileDialog.ShowExistingDesignViewsOnlyInDropdown: bool [get/set]\nDescription: Property ShowExistingDesignViewsOnlyInDropdown on FileDialog. Returns bool. Read-write. \nAccess Path: FileDialog.ShowExistingDesignViewsOnlyInDropdown\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "ShowExistingDesignViewsOnlyInDropdown",
@@ -505,7 +495,7 @@
     {
       "chunk_id": "FileDialog::ShowExistingLevelOfDetailsOnlyInDropdown",
       "chunk_type": "member",
-      "text_for_embedding": "Property ShowExistingLevelOfDetailsOnlyInDropdown on FileDialog. Returns bool. Read-write. ",
+      "text_for_embedding": "PROPERTY: FileDialog.ShowExistingLevelOfDetailsOnlyInDropdown: bool [get/set]\nDescription: Property ShowExistingLevelOfDetailsOnlyInDropdown on FileDialog. Returns bool. Read-write. \nAccess Path: FileDialog.ShowExistingLevelOfDetailsOnlyInDropdown\nDocument Types: part,assembly,drawing",
       "metadata": {
         "type_name": "FileDialog",
         "member_name": "ShowExistingLevelOfDetailsOnlyInDropdown",

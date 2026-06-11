@@ -16,19 +16,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "BIMConduitConnectorDefinition::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface BIMConduitConnectorDefinition. BIMConduitConnectorDefinition object. Properties: Parent, ConnectorShape, Direction, Geometry, Origin, ConnectionType, Diameter, DiameterOverride. Methods: ReverseDirection, SetShape. Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.",
-      "metadata": {
-        "type_name": "BIMConduitConnectorDefinition",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "BIMConduitConnectorDefinition::Parent",
       "chunk_type": "member",
-      "text_for_embedding": "Property Parent on BIMConduitConnectorDefinition. Returns BIMConnector. Read-only.  Property that returns the parent BIMConnector that this definition is associated with.&amp;nbsp;If the definition was created using one of the Create methods this property will return Nothing since the definition isn’t associated with a connector yet.",
+      "text_for_embedding": "PROPERTY: BIMConduitConnectorDefinition.Parent: BIMConnector [get]\nDescription: Property Parent on BIMConduitConnectorDefinition. Returns BIMConnector. Read-only.  Property that returns the parent BIMConnector that this definition is associated with.&amp;nbsp;If the definition was created using one of the Create methods this property will return Nothing since the definition isn’t associated with a connector yet.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.Parent\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "Parent",
@@ -51,7 +41,7 @@
     {
       "chunk_id": "BIMConduitConnectorDefinition::ConnectorShape",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConnectorShape on BIMConduitConnectorDefinition. Returns BIMConnectorShapeEnum. Read-only.  Read-only property that specifies the shape of the connector.&amp;nbsp;To change the shape, use the SetShape method.",
+      "text_for_embedding": "PROPERTY: BIMConduitConnectorDefinition.ConnectorShape: BIMConnectorShapeEnum [get]\nDescription: Property ConnectorShape on BIMConduitConnectorDefinition. Returns BIMConnectorShapeEnum. Read-only.  Read-only property that specifies the shape of the connector.&amp;nbsp;To change the shape, use the SetShape method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.ConnectorShape\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "ConnectorShape",
@@ -74,7 +64,7 @@
     {
       "chunk_id": "BIMConduitConnectorDefinition::Direction",
       "chunk_type": "member",
-      "text_for_embedding": "Property Direction on BIMConduitConnectorDefinition. Returns UnitVector. Read-only.  Read-only property that indicates the direction of the connection.&amp;nbsp;This property will return Nothing in the case where a valid set of referenced geometries have not yet been defined.",
+      "text_for_embedding": "PROPERTY: BIMConduitConnectorDefinition.Direction: UnitVector [get]\nDescription: Property Direction on BIMConduitConnectorDefinition. Returns UnitVector. Read-only.  Read-only property that indicates the direction of the connection.&amp;nbsp;This property will return Nothing in the case where a valid set of referenced geometries have not yet been defined.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.Direction\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "Direction",
@@ -97,7 +87,7 @@
     {
       "chunk_id": "BIMConduitConnectorDefinition::Geometry",
       "chunk_type": "member",
-      "text_for_embedding": "Property Geometry on BIMConduitConnectorDefinition. Returns ObjectCollection. Read-only.  Read-only property that gets the geometry that defines the shape of the connection.&amp;nbsp;The returned collection is independent of the connector and any changes made to the contents of the collection will not affect the connector.&amp;nbsp;To change the geometry or the shape of the connector use the SetShape method.",
+      "text_for_embedding": "PROPERTY: BIMConduitConnectorDefinition.Geometry: ObjectCollection [get]\nDescription: Property Geometry on BIMConduitConnectorDefinition. Returns ObjectCollection. Read-only.  Read-only property that gets the geometry that defines the shape of the connection.&amp;nbsp;The returned collection is independent of the connector and any changes made to the contents of the collection will not affect the connector.&amp;nbsp;To change the geometry or the shape of the connector use the SetShape method.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.Geometry\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "Geometry",
@@ -120,7 +110,7 @@
     {
       "chunk_id": "BIMConduitConnectorDefinition::ReverseDirection",
       "chunk_type": "member",
-      "text_for_embedding": "Method ReverseDirection on BIMConduitConnectorDefinition. Returns void. Parameters: no parameters. Method that will reverse the direction of the connection.",
+      "text_for_embedding": "METHOD: BIMConduitConnectorDefinition.ReverseDirection(): void\nDescription: Method ReverseDirection on BIMConduitConnectorDefinition. Returns void. Parameters: no parameters. Method that will reverse the direction of the connection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.ReverseDirection\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "ReverseDirection",
@@ -143,7 +133,7 @@
     {
       "chunk_id": "BIMConduitConnectorDefinition::SetShape",
       "chunk_type": "member",
-      "text_for_embedding": "Method SetShape on BIMConduitConnectorDefinition. Returns void. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape. Method that used to set the shape of the connector.",
+      "text_for_embedding": "METHOD: BIMConduitConnectorDefinition.SetShape(ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape): void\nDescription: Method SetShape on BIMConduitConnectorDefinition. Returns void. Parameters: ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape. Method that used to set the shape of the connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.SetShape\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "SetShape",
@@ -151,7 +141,7 @@
         "return_type": "void",
         "chunk_type": "member",
         "type": "method",
-        "signature": "BIMConduitConnectorDefinition.SetShape([MarshalAs(UnmanagedType.Interface), ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape): void",
+        "signature": "BIMConduitConnectorDefinition.SetShape(ObjectCollection Geometry, BIMConnectorShapeEnum ConnectorShape): void",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.SetShape",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.SetShape",
@@ -160,13 +150,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "BIMConduitConnectorDefinition::Origin",
       "chunk_type": "member",
-      "text_for_embedding": "Property Origin on BIMConduitConnectorDefinition. Returns Point. Read-only.  Read-only property that returns the origin of the connector.",
+      "text_for_embedding": "PROPERTY: BIMConduitConnectorDefinition.Origin: Point [get]\nDescription: Property Origin on BIMConduitConnectorDefinition. Returns Point. Read-only.  Read-only property that returns the origin of the connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.Origin\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "Origin",
@@ -189,7 +179,7 @@
     {
       "chunk_id": "BIMConduitConnectorDefinition::ConnectionType",
       "chunk_type": "member",
-      "text_for_embedding": "Property ConnectionType on BIMConduitConnectorDefinition. Returns BIMConduitConnectionTypeEnum. Read-write.  Read-write property that gets and sets the connection type for this connector.",
+      "text_for_embedding": "PROPERTY: BIMConduitConnectorDefinition.ConnectionType: BIMConduitConnectionTypeEnum [get/set]\nDescription: Property ConnectionType on BIMConduitConnectorDefinition. Returns BIMConduitConnectionTypeEnum. Read-write.  Read-write property that gets and sets the connection type for this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.ConnectionType\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "ConnectionType",
@@ -212,7 +202,7 @@
     {
       "chunk_id": "BIMConduitConnectorDefinition::Diameter",
       "chunk_type": "member",
-      "text_for_embedding": "Property Diameter on BIMConduitConnectorDefinition. Returns object. Read-only.  Read-only property that provides access to the connector diameter. When the BIMConduitConnectorDefinition object has been created using the CreateConduitConnectorDefinition method, this property returns a Double indicating the diameter, (in centimeters), of the connector as defined by the input geometry. After the definition object has been used to create a connector, this property returns a parameter that defines the diameter of the connector. To change the diameter of an existing connector you can either edit the geometry that’s controlling the diameter or set the override diameter using the DiameterOverride property.",
+      "text_for_embedding": "PROPERTY: BIMConduitConnectorDefinition.Diameter: object [get]\nDescription: Property Diameter on BIMConduitConnectorDefinition. Returns object. Read-only.  Read-only property that provides access to the connector diameter. When the BIMConduitConnectorDefinition object has been created using the CreateConduitConnectorDefinition method, this property returns a Double indicating the diameter, (in centimeters), of the connector as defined by the input geometry. After the definition object has been used to create a connector, this property returns a parameter that defines the diameter of the connector. To change the diameter of an existing connector you can either edit the geometry that’s controlling the diameter or set the override diameter using the DiameterOverride property.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.Diameter\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "Diameter",
@@ -235,7 +225,7 @@
     {
       "chunk_id": "BIMConduitConnectorDefinition::DiameterOverride",
       "chunk_type": "member",
-      "text_for_embedding": "Property DiameterOverride on BIMConduitConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the diameter override for this connector.",
+      "text_for_embedding": "PROPERTY: BIMConduitConnectorDefinition.DiameterOverride: object [get/set]\nDescription: Property DiameterOverride on BIMConduitConnectorDefinition. Returns object. Read-write.  Read-write property that gets and sets the diameter override for this connector.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > BIMComponent->BIMComponent > Connectors->BIMConnectors > CreateConduitConnectorDefinition->BIMConduitConnectorDefinition.DiameterOverride\nDocument Types: part",
       "metadata": {
         "type_name": "BIMConduitConnectorDefinition",
         "member_name": "DiameterOverride",

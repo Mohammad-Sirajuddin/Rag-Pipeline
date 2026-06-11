@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "GeometricConstraints::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface GeometricConstraints. The GeometricConstraints object provides access to all the geometric sketch constraints ( objects) in a sketch and provides methods to create additional geometric sketch constraints. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddCoincident, AddCollinear, AddConcentric, AddEqualLength, AddEqualRadius, AddGround, AddHorizontal, AddHorizontalAlign, AddMidpoint, AddParallel, AddPerpendicular, AddSymmetry, _AddTangent, AddTangent, AddVertical, AddVerticalAlign, AddSmooth, AddMidPointToArc. Collection of GeometricConstraint (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "GeometricConstraints::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on GeometricConstraints. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: GeometricConstraints.Count: int [get]\nDescription: Property Count on GeometricConstraints. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.Count\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "Count",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "GeometricConstraints::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on GeometricConstraints. Returns GeometricConstraint by index.",
+      "text_for_embedding": "PROPERTY: GeometricConstraints.Item: GeometricConstraint [get]\nDescription: Item indexer on GeometricConstraints. Returns GeometricConstraint by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints[index]\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "Item",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "GeometricConstraints::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on GeometricConstraints. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: GeometricConstraints.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on GeometricConstraints. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.GetEnumerator\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "GeometricConstraints::AddCoincident",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddCoincident on GeometricConstraints. Returns CoincidentConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo. Method that creates a new coincident constraint between two entities. One of the input entities must be a sketch point. The other entity can be a point or any other type of sketch entity.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddCoincident(SketchEntity EntityOne, SketchEntity EntityTwo): CoincidentConstraint\nDescription: Method AddCoincident on GeometricConstraints. Returns CoincidentConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo. Method that creates a new coincident constraint between two entities. One of the input entities must be a sketch point. The other entity can be a point or any other type of sketch entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddCoincident\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddCoincident",
@@ -107,124 +97,9 @@
         "return_type": "CoincidentConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddCoincident([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo): CoincidentConstraint",
+        "signature": "GeometricConstraints.AddCoincident(SketchEntity EntityOne, SketchEntity EntityTwo): CoincidentConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddCoincident",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddCoincident",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "GeometricConstraints::AddCollinear",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddCollinear on GeometricConstraints. Returns CollinearConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis. Method that creates a new collinear constraint between the two input sketch entities. Valid objects for input include lines, ellipses, and elliptical arcs. Either the major or minor axis of an ellipse is used, depending on the value of the EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become collinear to the other entity. This method will fail if the constraint overconstrains the sketch.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "member_name": "AddCollinear",
-        "member_kind": "method",
-        "return_type": "CollinearConstraint",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "GeometricConstraints.AddCollinear([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): CollinearConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddCollinear",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddCollinear",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "6"
-      }
-    },
-    {
-      "chunk_id": "GeometricConstraints::AddConcentric",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddConcentric on GeometricConstraints. Returns ConcentricConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo. Method that creates a new concentric constraint between the two input sketch entities. The two entities must be circles, arcs, ellipses, or elliptical arcs. This method will fail if the constraint overconstrains the sketch.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "member_name": "AddConcentric",
-        "member_kind": "method",
-        "return_type": "ConcentricConstraint",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "GeometricConstraints.AddConcentric([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo): ConcentricConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddConcentric",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddConcentric",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "GeometricConstraints::AddEqualLength",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddEqualLength on GeometricConstraints. Returns EqualLengthConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchLine LineOne, [MarshalAs(UnmanagedType.Interface), SketchLine LineTwo. Method that creates a new equal length constraint between the two input sketch lines. This method will fail if the constraint overconstrains the sketch.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "member_name": "AddEqualLength",
-        "member_kind": "method",
-        "return_type": "EqualLengthConstraint",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "GeometricConstraints.AddEqualLength([MarshalAs(UnmanagedType.Interface), SketchLine LineOne, [MarshalAs(UnmanagedType.Interface), SketchLine LineTwo): EqualLengthConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualLength",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualLength",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "GeometricConstraints::AddEqualRadius",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddEqualRadius on GeometricConstraints. Returns EqualRadiusConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo. Method that creates a new equal radius constraint between the two input sketch entities. Valid input entities are circles and arcs. This method will fail if the constraint overconstrains the sketch.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "member_name": "AddEqualRadius",
-        "member_kind": "method",
-        "return_type": "EqualRadiusConstraint",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "GeometricConstraints.AddEqualRadius([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo): EqualRadiusConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualRadius",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualRadius",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "4"
-      }
-    },
-    {
-      "chunk_id": "GeometricConstraints::AddGround",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddGround on GeometricConstraints. Returns GroundConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity Entity. Method that creates a new ground constraint on the input sketch entity. This method will fail if the constraint overconstrains the sketch.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "member_name": "AddGround",
-        "member_kind": "method",
-        "return_type": "GroundConstraint",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "GeometricConstraints.AddGround([MarshalAs(UnmanagedType.Interface), SketchEntity Entity): GroundConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddGround",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddGround",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -235,9 +110,124 @@
       }
     },
     {
+      "chunk_id": "GeometricConstraints::AddCollinear",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddCollinear(SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): CollinearConstraint\nDescription: Method AddCollinear on GeometricConstraints. Returns CollinearConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis. Method that creates a new collinear constraint between the two input sketch entities. Valid objects for input include lines, ellipses, and elliptical arcs. Either the major or minor axis of an ellipse is used, depending on the value of the EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become collinear to the other entity. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddCollinear\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "GeometricConstraints",
+        "member_name": "AddCollinear",
+        "member_kind": "method",
+        "return_type": "CollinearConstraint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GeometricConstraints.AddCollinear(SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): CollinearConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddCollinear",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddCollinear",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "4"
+      }
+    },
+    {
+      "chunk_id": "GeometricConstraints::AddConcentric",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddConcentric(SketchEntity EntityOne, SketchEntity EntityTwo): ConcentricConstraint\nDescription: Method AddConcentric on GeometricConstraints. Returns ConcentricConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo. Method that creates a new concentric constraint between the two input sketch entities. The two entities must be circles, arcs, ellipses, or elliptical arcs. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddConcentric\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "GeometricConstraints",
+        "member_name": "AddConcentric",
+        "member_kind": "method",
+        "return_type": "ConcentricConstraint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GeometricConstraints.AddConcentric(SketchEntity EntityOne, SketchEntity EntityTwo): ConcentricConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddConcentric",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddConcentric",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "GeometricConstraints::AddEqualLength",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddEqualLength(SketchLine LineOne, SketchLine LineTwo): EqualLengthConstraint\nDescription: Method AddEqualLength on GeometricConstraints. Returns EqualLengthConstraint. Parameters: SketchLine LineOne, SketchLine LineTwo. Method that creates a new equal length constraint between the two input sketch lines. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualLength\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "GeometricConstraints",
+        "member_name": "AddEqualLength",
+        "member_kind": "method",
+        "return_type": "EqualLengthConstraint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GeometricConstraints.AddEqualLength(SketchLine LineOne, SketchLine LineTwo): EqualLengthConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualLength",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualLength",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "GeometricConstraints::AddEqualRadius",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddEqualRadius(SketchEntity EntityOne, SketchEntity EntityTwo): EqualRadiusConstraint\nDescription: Method AddEqualRadius on GeometricConstraints. Returns EqualRadiusConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo. Method that creates a new equal radius constraint between the two input sketch entities. Valid input entities are circles and arcs. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualRadius\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "GeometricConstraints",
+        "member_name": "AddEqualRadius",
+        "member_kind": "method",
+        "return_type": "EqualRadiusConstraint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GeometricConstraints.AddEqualRadius(SketchEntity EntityOne, SketchEntity EntityTwo): EqualRadiusConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualRadius",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddEqualRadius",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "GeometricConstraints::AddGround",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddGround(SketchEntity Entity): GroundConstraint\nDescription: Method AddGround on GeometricConstraints. Returns GroundConstraint. Parameters: SketchEntity Entity. Method that creates a new ground constraint on the input sketch entity. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddGround\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "GeometricConstraints",
+        "member_name": "AddGround",
+        "member_kind": "method",
+        "return_type": "GroundConstraint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GeometricConstraints.AddGround(SketchEntity Entity): GroundConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddGround",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddGround",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "1"
+      }
+    },
+    {
       "chunk_id": "GeometricConstraints::AddHorizontal",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddHorizontal on GeometricConstraints. Returns HorizontalConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity Entity, bool UseEllipseMajorAxis. Method that creates a new horizontal constraint on the input sketch entity. Valid input objects are lines, ellipses, and elliptical arcs. Either the major or minor axis of an ellipse is used depending on the value of the EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become horizontal. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddHorizontal(SketchEntity Entity, bool UseEllipseMajorAxis): HorizontalConstraint\nDescription: Method AddHorizontal on GeometricConstraints. Returns HorizontalConstraint. Parameters: SketchEntity Entity, bool UseEllipseMajorAxis. Method that creates a new horizontal constraint on the input sketch entity. Valid input objects are lines, ellipses, and elliptical arcs. Either the major or minor axis of an ellipse is used depending on the value of the EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become horizontal. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddHorizontal\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddHorizontal",
@@ -245,7 +235,7 @@
         "return_type": "HorizontalConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddHorizontal([MarshalAs(UnmanagedType.Interface), SketchEntity Entity, bool UseEllipseMajorAxis): HorizontalConstraint",
+        "signature": "GeometricConstraints.AddHorizontal(SketchEntity Entity, bool UseEllipseMajorAxis): HorizontalConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddHorizontal",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddHorizontal",
         "access_chain_part": "",
@@ -254,13 +244,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "3"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeometricConstraints::AddHorizontalAlign",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddHorizontalAlign on GeometricConstraints. Returns HorizontalAlignConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchPoint PointOne, [MarshalAs(UnmanagedType.Interface), SketchPoint PointTwo. Method that creates a new horizontal alignment constraint between two sketch points. This causes the two points to align along the same horizontal axis. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddHorizontalAlign(SketchPoint PointOne, SketchPoint PointTwo): HorizontalAlignConstraint\nDescription: Method AddHorizontalAlign on GeometricConstraints. Returns HorizontalAlignConstraint. Parameters: SketchPoint PointOne, SketchPoint PointTwo. Method that creates a new horizontal alignment constraint between two sketch points. This causes the two points to align along the same horizontal axis. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddHorizontalAlign\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddHorizontalAlign",
@@ -268,7 +258,7 @@
         "return_type": "HorizontalAlignConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddHorizontalAlign([MarshalAs(UnmanagedType.Interface), SketchPoint PointOne, [MarshalAs(UnmanagedType.Interface), SketchPoint PointTwo): HorizontalAlignConstraint",
+        "signature": "GeometricConstraints.AddHorizontalAlign(SketchPoint PointOne, SketchPoint PointTwo): HorizontalAlignConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddHorizontalAlign",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddHorizontalAlign",
         "access_chain_part": "",
@@ -277,13 +267,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeometricConstraints::AddMidpoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddMidpoint on GeometricConstraints. Returns MidpointConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchPoint Point, [MarshalAs(UnmanagedType.Interface), SketchLine Line. Method that creates a new midpoint constraint between the point and line. This causes the input sketch point to be positioned at the midpoint of the input line. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddMidpoint(SketchPoint Point, SketchLine Line): MidpointConstraint\nDescription: Method AddMidpoint on GeometricConstraints. Returns MidpointConstraint. Parameters: SketchPoint Point, SketchLine Line. Method that creates a new midpoint constraint between the point and line. This causes the input sketch point to be positioned at the midpoint of the input line. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddMidpoint\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddMidpoint",
@@ -291,7 +281,7 @@
         "return_type": "MidpointConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddMidpoint([MarshalAs(UnmanagedType.Interface), SketchPoint Point, [MarshalAs(UnmanagedType.Interface), SketchLine Line): MidpointConstraint",
+        "signature": "GeometricConstraints.AddMidpoint(SketchPoint Point, SketchLine Line): MidpointConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddMidpoint",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddMidpoint",
         "access_chain_part": "",
@@ -300,13 +290,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeometricConstraints::AddParallel",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddParallel on GeometricConstraints. Returns ParallelConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis. Method that creates a new parallel constraint between the two input sketch entities. Valid objects for input include lines and ellipses. Either the major or minor axis of an ellipse is used depending on the values of UseEllipseMajorAxis input arguments. When an ellipse is used, the specified axis of the ellipse will become parallel to the other entity. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddParallel(SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): ParallelConstraint\nDescription: Method AddParallel on GeometricConstraints. Returns ParallelConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis. Method that creates a new parallel constraint between the two input sketch entities. Valid objects for input include lines and ellipses. Either the major or minor axis of an ellipse is used depending on the values of UseEllipseMajorAxis input arguments. When an ellipse is used, the specified axis of the ellipse will become parallel to the other entity. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddParallel\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddParallel",
@@ -314,7 +304,7 @@
         "return_type": "ParallelConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddParallel([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): ParallelConstraint",
+        "signature": "GeometricConstraints.AddParallel(SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): ParallelConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddParallel",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddParallel",
         "access_chain_part": "",
@@ -323,13 +313,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "GeometricConstraints::AddPerpendicular",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddPerpendicular on GeometricConstraints. Returns PerpendicularConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis. Method that creates a new perpendicular constraint between the two input sketch entities. Valid objects for input include lines and ellipses. Either the major or minor axis of an ellipse is used depending on the value of EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become perpendicular to the other entity. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddPerpendicular(SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): PerpendicularConstraint\nDescription: Method AddPerpendicular on GeometricConstraints. Returns PerpendicularConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis. Method that creates a new perpendicular constraint between the two input sketch entities. Valid objects for input include lines and ellipses. Either the major or minor axis of an ellipse is used depending on the value of EllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become perpendicular to the other entity. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddPerpendicular\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddPerpendicular",
@@ -337,55 +327,9 @@
         "return_type": "PerpendicularConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddPerpendicular([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): PerpendicularConstraint",
+        "signature": "GeometricConstraints.AddPerpendicular(SketchEntity EntityOne, SketchEntity EntityTwo, bool UseEllipseOneMajorAxis, bool UseEllipseTwoMajorAxis): PerpendicularConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddPerpendicular",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddPerpendicular",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "6"
-      }
-    },
-    {
-      "chunk_id": "GeometricConstraints::AddSymmetry",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddSymmetry on GeometricConstraints. Returns SymmetryConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, [MarshalAs(UnmanagedType.Interface), SketchLine SymmetryAxis. Method that creates a new symmetry constraint between the two input entities about the specified line. The two input entities must be of the same type. This method will fail if the constraint overconstrains the sketch.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "member_name": "AddSymmetry",
-        "member_kind": "method",
-        "return_type": "SymmetryConstraint",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "GeometricConstraints.AddSymmetry([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, [MarshalAs(UnmanagedType.Interface), SketchLine SymmetryAxis): SymmetryConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddSymmetry",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddSymmetry",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "6"
-      }
-    },
-    {
-      "chunk_id": "GeometricConstraints::_AddTangent",
-      "chunk_type": "member",
-      "text_for_embedding": "Method _AddTangent on GeometricConstraints. Returns TangentSketchConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "member_name": "_AddTangent",
-        "member_kind": "method",
-        "return_type": "TangentSketchConstraint",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "GeometricConstraints._AddTangent([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo): TangentSketchConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints._AddTangent",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints._AddTangent",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -396,42 +340,19 @@
       }
     },
     {
-      "chunk_id": "GeometricConstraints::AddTangent",
+      "chunk_id": "GeometricConstraints::AddSymmetry",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddTangent on GeometricConstraints. Returns TangentSketchConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint. Method that creates a new tangent constraint. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddSymmetry(SketchEntity EntityOne, SketchEntity EntityTwo, SketchLine SymmetryAxis): SymmetryConstraint\nDescription: Method AddSymmetry on GeometricConstraints. Returns SymmetryConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo, SketchLine SymmetryAxis. Method that creates a new symmetry constraint between the two input entities about the specified line. The two input entities must be of the same type. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddSymmetry\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
-        "member_name": "AddTangent",
+        "member_name": "AddSymmetry",
         "member_kind": "method",
-        "return_type": "TangentSketchConstraint",
+        "return_type": "SymmetryConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddTangent([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint): TangentSketchConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddTangent",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddTangent",
-        "access_chain_part": "",
-        "access_chain_assembly": "",
-        "doc_types": "drawing",
-        "is_universal": "False",
-        "has_broken_chain": "False",
-        "has_parameters": "True",
-        "param_count": "7"
-      }
-    },
-    {
-      "chunk_id": "GeometricConstraints::AddVertical",
-      "chunk_type": "member",
-      "text_for_embedding": "Method AddVertical on GeometricConstraints. Returns VerticalConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity Entity, bool UseEllipseMajorAxis. Method that creates a new vertical constraint on the input sketch entity. Valid input objects are lines and ellipses. Either the major or minor axis of an ellipse is used depending on the value of the UseEllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become vertical. This method will fail if the constraint overconstrains the sketch.",
-      "metadata": {
-        "type_name": "GeometricConstraints",
-        "member_name": "AddVertical",
-        "member_kind": "method",
-        "return_type": "VerticalConstraint",
-        "chunk_type": "member",
-        "type": "method",
-        "signature": "GeometricConstraints.AddVertical([MarshalAs(UnmanagedType.Interface), SketchEntity Entity, bool UseEllipseMajorAxis): VerticalConstraint",
-        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddVertical",
-        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddVertical",
+        "signature": "GeometricConstraints.AddSymmetry(SketchEntity EntityOne, SketchEntity EntityTwo, SketchLine SymmetryAxis): SymmetryConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddSymmetry",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddSymmetry",
         "access_chain_part": "",
         "access_chain_assembly": "",
         "doc_types": "drawing",
@@ -442,9 +363,78 @@
       }
     },
     {
+      "chunk_id": "GeometricConstraints::_AddTangent",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: GeometricConstraints._AddTangent(SketchEntity EntityOne, SketchEntity EntityTwo): TangentSketchConstraint\nDescription: Method _AddTangent on GeometricConstraints. Returns TangentSketchConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints._AddTangent\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "GeometricConstraints",
+        "member_name": "_AddTangent",
+        "member_kind": "method",
+        "return_type": "TangentSketchConstraint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GeometricConstraints._AddTangent(SketchEntity EntityOne, SketchEntity EntityTwo): TangentSketchConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints._AddTangent",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints._AddTangent",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
+      "chunk_id": "GeometricConstraints::AddTangent",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddTangent(SketchEntity EntityOne, SketchEntity EntityTwo, object ProximityPoint): TangentSketchConstraint\nDescription: Method AddTangent on GeometricConstraints. Returns TangentSketchConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo, object ProximityPoint. Method that creates a new tangent constraint. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddTangent\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "GeometricConstraints",
+        "member_name": "AddTangent",
+        "member_kind": "method",
+        "return_type": "TangentSketchConstraint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GeometricConstraints.AddTangent(SketchEntity EntityOne, SketchEntity EntityTwo, object ProximityPoint): TangentSketchConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddTangent",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddTangent",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "3"
+      }
+    },
+    {
+      "chunk_id": "GeometricConstraints::AddVertical",
+      "chunk_type": "member",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddVertical(SketchEntity Entity, bool UseEllipseMajorAxis): VerticalConstraint\nDescription: Method AddVertical on GeometricConstraints. Returns VerticalConstraint. Parameters: SketchEntity Entity, bool UseEllipseMajorAxis. Method that creates a new vertical constraint on the input sketch entity. Valid input objects are lines and ellipses. Either the major or minor axis of an ellipse is used depending on the value of the UseEllipseMajorAxis input argument. When an ellipse is used, the specified axis of the ellipse will become vertical. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddVertical\nDocument Types: drawing",
+      "metadata": {
+        "type_name": "GeometricConstraints",
+        "member_name": "AddVertical",
+        "member_kind": "method",
+        "return_type": "VerticalConstraint",
+        "chunk_type": "member",
+        "type": "method",
+        "signature": "GeometricConstraints.AddVertical(SketchEntity Entity, bool UseEllipseMajorAxis): VerticalConstraint",
+        "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddVertical",
+        "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddVertical",
+        "access_chain_part": "",
+        "access_chain_assembly": "",
+        "doc_types": "drawing",
+        "is_universal": "False",
+        "has_broken_chain": "False",
+        "has_parameters": "True",
+        "param_count": "2"
+      }
+    },
+    {
       "chunk_id": "GeometricConstraints::AddVerticalAlign",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddVerticalAlign on GeometricConstraints. Returns VerticalAlignConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchPoint PointOne, [MarshalAs(UnmanagedType.Interface), SketchPoint PointTwo. Method that creates a new vertical alignment constraint between two sketch points. This causes the two points to align along the same vertical axis. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddVerticalAlign(SketchPoint PointOne, SketchPoint PointTwo): VerticalAlignConstraint\nDescription: Method AddVerticalAlign on GeometricConstraints. Returns VerticalAlignConstraint. Parameters: SketchPoint PointOne, SketchPoint PointTwo. Method that creates a new vertical alignment constraint between two sketch points. This causes the two points to align along the same vertical axis. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddVerticalAlign\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddVerticalAlign",
@@ -452,7 +442,7 @@
         "return_type": "VerticalAlignConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddVerticalAlign([MarshalAs(UnmanagedType.Interface), SketchPoint PointOne, [MarshalAs(UnmanagedType.Interface), SketchPoint PointTwo): VerticalAlignConstraint",
+        "signature": "GeometricConstraints.AddVerticalAlign(SketchPoint PointOne, SketchPoint PointTwo): VerticalAlignConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddVerticalAlign",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddVerticalAlign",
         "access_chain_part": "",
@@ -461,13 +451,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeometricConstraints::AddSmooth",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddSmooth on GeometricConstraints. Returns SmoothConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint. Method that creates a new smooth (G2-continuous) constraint. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddSmooth(SketchEntity EntityOne, SketchEntity EntityTwo, object ProximityPoint): SmoothConstraint\nDescription: Method AddSmooth on GeometricConstraints. Returns SmoothConstraint. Parameters: SketchEntity EntityOne, SketchEntity EntityTwo, object ProximityPoint. Method that creates a new smooth (G2-continuous) constraint. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddSmooth\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddSmooth",
@@ -475,7 +465,7 @@
         "return_type": "SmoothConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddSmooth([MarshalAs(UnmanagedType.Interface), SketchEntity EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity EntityTwo, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint): SmoothConstraint",
+        "signature": "GeometricConstraints.AddSmooth(SketchEntity EntityOne, SketchEntity EntityTwo, object ProximityPoint): SmoothConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddSmooth",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddSmooth",
         "access_chain_part": "",
@@ -484,13 +474,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "GeometricConstraints::AddMidPointToArc",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddMidPointToArc on GeometricConstraints. Returns MidpointConstraint. Parameters: [MarshalAs(UnmanagedType.Interface), SketchPoint Point, [MarshalAs(UnmanagedType.Interface), SketchArc Arc. Creates a new midpoint constraint between the point and arc.",
+      "text_for_embedding": "METHOD: GeometricConstraints.AddMidPointToArc(SketchPoint Point, SketchArc Arc): MidpointConstraint\nDescription: Method AddMidPointToArc on GeometricConstraints. Returns MidpointConstraint. Parameters: SketchPoint Point, SketchArc Arc. Creates a new midpoint constraint between the point and arc.\nAccess Path: Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddMidPointToArc\nDocument Types: drawing",
       "metadata": {
         "type_name": "GeometricConstraints",
         "member_name": "AddMidPointToArc",
@@ -498,7 +488,7 @@
         "return_type": "MidpointConstraint",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints.AddMidPointToArc([MarshalAs(UnmanagedType.Interface), SketchPoint Point, [MarshalAs(UnmanagedType.Interface), SketchArc Arc): MidpointConstraint",
+        "signature": "GeometricConstraints.AddMidPointToArc(SketchPoint Point, SketchArc Arc): MidpointConstraint",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddMidPointToArc",
         "access_chain_drawing": "Application > ActiveDocument->_Document > (cast)->DrawingDocument > ActiveSheet->Sheet > Sketches->DrawingSketches > [index]->DrawingSketch > GeometricConstraints->GeometricConstraints.AddMidPointToArc",
         "access_chain_part": "",
@@ -507,7 +497,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     }
   ]

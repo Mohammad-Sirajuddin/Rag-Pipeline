@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "DimensionConstraints3D::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface DimensionConstraints3D. The DimensionConstraints3D object provides access to all the dimension sketch constraints in a 3D sketch and provides methods to create additional dimension sketch constraints. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, GetDimensionPlane, AddTwoLineAngle, AddPointAndPlaneDistance, AddTwoPointDistance, AddLineLength, AddRadius, AddSplineLength. Collection of DimensionConstraint3D (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.",
-      "metadata": {
-        "type_name": "DimensionConstraints3D",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "DimensionConstraints3D::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on DimensionConstraints3D. Returns int. Read-only.  Property that specifies the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: DimensionConstraints3D.Count: int [get]\nDescription: Property Count on DimensionConstraints3D. Returns int. Read-only.  Property that specifies the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.Count\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "Count",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "DimensionConstraints3D::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on DimensionConstraints3D. Returns DimensionConstraint3D by index.",
+      "text_for_embedding": "PROPERTY: DimensionConstraints3D.Item: DimensionConstraint3D [get]\nDescription: Item indexer on DimensionConstraints3D. Returns DimensionConstraint3D by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D[index]\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "Item",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "DimensionConstraints3D::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on DimensionConstraints3D. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: DimensionConstraints3D.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on DimensionConstraints3D. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "DimensionConstraints3D::GetDimensionPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetDimensionPlane on DimensionConstraints3D. Returns Plane. Parameters: [MarshalAs(UnmanagedType.Interface), ObjectCollection Entities. Method that gets the transient dimension plane used to place and position the dimension text when a dimension constraint is applied to the specified input entities.",
+      "text_for_embedding": "METHOD: DimensionConstraints3D.GetDimensionPlane(ObjectCollection Entities): Plane\nDescription: Method GetDimensionPlane on DimensionConstraints3D. Returns Plane. Parameters: ObjectCollection Entities. Method that gets the transient dimension plane used to place and position the dimension text when a dimension constraint is applied to the specified input entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.GetDimensionPlane\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "GetDimensionPlane",
@@ -107,7 +97,7 @@
         "return_type": "Plane",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DimensionConstraints3D.GetDimensionPlane([MarshalAs(UnmanagedType.Interface), ObjectCollection Entities): Plane",
+        "signature": "DimensionConstraints3D.GetDimensionPlane(ObjectCollection Entities): Plane",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.GetDimensionPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.GetDimensionPlane",
@@ -116,13 +106,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "DimensionConstraints3D::AddTwoLineAngle",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddTwoLineAngle on DimensionConstraints3D. Returns TwoLineAngleDimConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchLine3D LineOne, [MarshalAs(UnmanagedType.Interface), SketchLine3D LineTwo, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven. Method that creates a new angular dimension constraint between two 3D sketch lines. This method will fail if the two input 3D sketch lines that need to be constrained are not co-planar. This method will also fail in the case where a driving dimension is specified and it will overconstrain the sketch.",
+      "text_for_embedding": "METHOD: DimensionConstraints3D.AddTwoLineAngle(SketchLine3D LineOne, SketchLine3D LineTwo, object TextPoint, bool Driven): TwoLineAngleDimConstraint3D\nDescription: Method AddTwoLineAngle on DimensionConstraints3D. Returns TwoLineAngleDimConstraint3D. Parameters: SketchLine3D LineOne, SketchLine3D LineTwo, object TextPoint, bool Driven. Method that creates a new angular dimension constraint between two 3D sketch lines. This method will fail if the two input 3D sketch lines that need to be constrained are not co-planar. This method will also fail in the case where a driving dimension is specified and it will overconstrain the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddTwoLineAngle\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "AddTwoLineAngle",
@@ -130,7 +120,7 @@
         "return_type": "TwoLineAngleDimConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DimensionConstraints3D.AddTwoLineAngle([MarshalAs(UnmanagedType.Interface), SketchLine3D LineOne, [MarshalAs(UnmanagedType.Interface), SketchLine3D LineTwo, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven): TwoLineAngleDimConstraint3D",
+        "signature": "DimensionConstraints3D.AddTwoLineAngle(SketchLine3D LineOne, SketchLine3D LineTwo, object TextPoint, bool Driven): TwoLineAngleDimConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddTwoLineAngle",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddTwoLineAngle",
@@ -139,13 +129,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "DimensionConstraints3D::AddPointAndPlaneDistance",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddPointAndPlaneDistance on DimensionConstraints3D. Returns PointAndPlaneDistanceDimConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchPoint3D Point, [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven. Method that creates a new linear dimension constraint between a 3D sketch point and a planar face or workplane. This method will fail if the input 3D sketch point lies on the input plane specified by the face or workplane. This method will also fail in the case where a driving dimension is specified and it will overconstrain the sketch.",
+      "text_for_embedding": "METHOD: DimensionConstraints3D.AddPointAndPlaneDistance(SketchPoint3D Point, object Plane, object TextPoint, bool Driven): PointAndPlaneDistanceDimConstraint3D\nDescription: Method AddPointAndPlaneDistance on DimensionConstraints3D. Returns PointAndPlaneDistanceDimConstraint3D. Parameters: SketchPoint3D Point, object Plane, object TextPoint, bool Driven. Method that creates a new linear dimension constraint between a 3D sketch point and a planar face or workplane. This method will fail if the input 3D sketch point lies on the input plane specified by the face or workplane. This method will also fail in the case where a driving dimension is specified and it will overconstrain the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddPointAndPlaneDistance\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "AddPointAndPlaneDistance",
@@ -153,7 +143,7 @@
         "return_type": "PointAndPlaneDistanceDimConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DimensionConstraints3D.AddPointAndPlaneDistance([MarshalAs(UnmanagedType.Interface), SketchPoint3D Point, [MarshalAs(UnmanagedType.IDispatch), object Plane, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven): PointAndPlaneDistanceDimConstraint3D",
+        "signature": "DimensionConstraints3D.AddPointAndPlaneDistance(SketchPoint3D Point, object Plane, object TextPoint, bool Driven): PointAndPlaneDistanceDimConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddPointAndPlaneDistance",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddPointAndPlaneDistance",
@@ -162,13 +152,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "DimensionConstraints3D::AddTwoPointDistance",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddTwoPointDistance on DimensionConstraints3D. Returns TwoPointDistanceDimConstraint3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object PointOne, [MarshalAs(UnmanagedType.IDispatch), object PointTwo, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven. Method that creates a new linear dimension constraint between a 3D sketch point and another 3D sketch point, vertex or workpoint. This method will fail in the case where a driving dimension is specified and it will overconstrain the sketch.",
+      "text_for_embedding": "METHOD: DimensionConstraints3D.AddTwoPointDistance(object PointOne, object PointTwo, object TextPoint, bool Driven): TwoPointDistanceDimConstraint3D\nDescription: Method AddTwoPointDistance on DimensionConstraints3D. Returns TwoPointDistanceDimConstraint3D. Parameters: object PointOne, object PointTwo, object TextPoint, bool Driven. Method that creates a new linear dimension constraint between a 3D sketch point and another 3D sketch point, vertex or workpoint. This method will fail in the case where a driving dimension is specified and it will overconstrain the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddTwoPointDistance\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "AddTwoPointDistance",
@@ -176,7 +166,7 @@
         "return_type": "TwoPointDistanceDimConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DimensionConstraints3D.AddTwoPointDistance([MarshalAs(UnmanagedType.IDispatch), object PointOne, [MarshalAs(UnmanagedType.IDispatch), object PointTwo, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven): TwoPointDistanceDimConstraint3D",
+        "signature": "DimensionConstraints3D.AddTwoPointDistance(object PointOne, object PointTwo, object TextPoint, bool Driven): TwoPointDistanceDimConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddTwoPointDistance",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddTwoPointDistance",
@@ -185,13 +175,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "8"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "DimensionConstraints3D::AddLineLength",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddLineLength on DimensionConstraints3D. Returns LineLengthDimConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchLine3D Line, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven. Method that creates a new linear dimension constraint that defines the length of a 3D sketch line. This method will fail in the case where a driving dimension is specified and it will overconstrain the sketch.",
+      "text_for_embedding": "METHOD: DimensionConstraints3D.AddLineLength(SketchLine3D Line, object TextPoint, bool Driven): LineLengthDimConstraint3D\nDescription: Method AddLineLength on DimensionConstraints3D. Returns LineLengthDimConstraint3D. Parameters: SketchLine3D Line, object TextPoint, bool Driven. Method that creates a new linear dimension constraint that defines the length of a 3D sketch line. This method will fail in the case where a driving dimension is specified and it will overconstrain the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddLineLength\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "AddLineLength",
@@ -199,7 +189,7 @@
         "return_type": "LineLengthDimConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DimensionConstraints3D.AddLineLength([MarshalAs(UnmanagedType.Interface), SketchLine3D Line, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven): LineLengthDimConstraint3D",
+        "signature": "DimensionConstraints3D.AddLineLength(SketchLine3D Line, object TextPoint, bool Driven): LineLengthDimConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddLineLength",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddLineLength",
@@ -208,13 +198,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "DimensionConstraints3D::AddRadius",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddRadius on DimensionConstraints3D. Returns RadiusDimConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven. Method that creates a new radius dimension constraint on the input circle or arc.",
+      "text_for_embedding": "METHOD: DimensionConstraints3D.AddRadius(SketchEntity3D Entity, object TextPoint, bool Driven): RadiusDimConstraint3D\nDescription: Method AddRadius on DimensionConstraints3D. Returns RadiusDimConstraint3D. Parameters: SketchEntity3D Entity, object TextPoint, bool Driven. Method that creates a new radius dimension constraint on the input circle or arc.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddRadius\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "AddRadius",
@@ -222,7 +212,7 @@
         "return_type": "RadiusDimConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DimensionConstraints3D.AddRadius([MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven): RadiusDimConstraint3D",
+        "signature": "DimensionConstraints3D.AddRadius(SketchEntity3D Entity, object TextPoint, bool Driven): RadiusDimConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddRadius",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddRadius",
@@ -231,13 +221,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "DimensionConstraints3D::AddSplineLength",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddSplineLength on DimensionConstraints3D. Returns SplineLengthDimConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D SketchSpline, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven. Method that creates a new spline length dimension constraint that defines the length of a 3D sketch spline.",
+      "text_for_embedding": "METHOD: DimensionConstraints3D.AddSplineLength(SketchEntity3D SketchSpline, object TextPoint, bool Driven): SplineLengthDimConstraint3D\nDescription: Method AddSplineLength on DimensionConstraints3D. Returns SplineLengthDimConstraint3D. Parameters: SketchEntity3D SketchSpline, object TextPoint, bool Driven. Method that creates a new spline length dimension constraint that defines the length of a 3D sketch spline.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddSplineLength\nDocument Types: part",
       "metadata": {
         "type_name": "DimensionConstraints3D",
         "member_name": "AddSplineLength",
@@ -245,7 +235,7 @@
         "return_type": "SplineLengthDimConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "DimensionConstraints3D.AddSplineLength([MarshalAs(UnmanagedType.Interface), SketchEntity3D SketchSpline, [MarshalAs(UnmanagedType.Struct), In, object TextPoint, bool Driven): SplineLengthDimConstraint3D",
+        "signature": "DimensionConstraints3D.AddSplineLength(SketchEntity3D SketchSpline, object TextPoint, bool Driven): SplineLengthDimConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddSplineLength",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > DimensionConstraints3D->DimensionConstraints3D.AddSplineLength",
@@ -254,7 +244,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "3"
       }
     }
   ]

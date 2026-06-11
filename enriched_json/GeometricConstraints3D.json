@@ -18,19 +18,9 @@
   ],
   "chunks": [
     {
-      "chunk_id": "GeometricConstraints3D::__type__",
-      "chunk_type": "type",
-      "text_for_embedding": "Interface GeometricConstraints3D. The GeometricConstraints3D object provides access to all the geometric sketch constraints ( objects) in a 3D sketch and provides methods to create additional geometric sketch constraints. Inherits: IEnumerable. Properties: Count. Methods: GetEnumerator, AddTangent, AddCollinear, AddGround, AddParallel, AddPerpendicular, AddCustom, AddSmooth, AddCoincident, AddMidpoint, AddParallelToXAxis, AddParallelToYAxis, AddParallelToZAxis, AddParallelToXYPlane, AddParallelToYZPlane, AddParallelToXZPlane, AddEqual, AddOnFace. Collection of GeometricConstraint3D (indexed access). Access path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.",
-      "metadata": {
-        "type_name": "GeometricConstraints3D",
-        "kind": "interface",
-        "chunk_type": "type"
-      }
-    },
-    {
       "chunk_id": "GeometricConstraints3D::Count",
       "chunk_type": "member",
-      "text_for_embedding": "Property Count on GeometricConstraints3D. Returns int. Read-only.  Property that returns the number of items in the collection.",
+      "text_for_embedding": "PROPERTY: GeometricConstraints3D.Count: int [get]\nDescription: Property Count on GeometricConstraints3D. Returns int. Read-only.  Property that returns the number of items in the collection.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.Count\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "Count",
@@ -53,7 +43,7 @@
     {
       "chunk_id": "GeometricConstraints3D::Item",
       "chunk_type": "member",
-      "text_for_embedding": "Item indexer on GeometricConstraints3D. Returns GeometricConstraint3D by index.",
+      "text_for_embedding": "PROPERTY: GeometricConstraints3D.Item: GeometricConstraint3D [get]\nDescription: Item indexer on GeometricConstraints3D. Returns GeometricConstraint3D by index.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D[index]\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "Item",
@@ -76,7 +66,7 @@
     {
       "chunk_id": "GeometricConstraints3D::GetEnumerator",
       "chunk_type": "member",
-      "text_for_embedding": "Method GetEnumerator on GeometricConstraints3D. Returns IEnumerator. Parameters: no parameters.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.GetEnumerator(): IEnumerator\nDescription: Method GetEnumerator on GeometricConstraints3D. Returns IEnumerator. Parameters: no parameters.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.GetEnumerator\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "GetEnumerator",
@@ -99,7 +89,7 @@
     {
       "chunk_id": "GeometricConstraints3D::AddTangent",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddTangent on GeometricConstraints3D. Returns TangentConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint. Method that creates a new tangent constraint. This method will fail if the constraint overconstrains the sketch or if the two input entities do not share at least one common sketch point. In creating the constraint, the method attempts to match the existing orientation between the two curves. If the dot product of the direction vectors for the curves at the tangent point is greater than 0.0 the options for the tangent constraint is set to be outward. That means that if you look at the curves and ignore the parameterization, the curves will be going in opposite directions.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddTangent(SketchEntity3D EntityOne, object EntityTwo, object ProximityPoint): TangentConstraint3D\nDescription: Method AddTangent on GeometricConstraints3D. Returns TangentConstraint3D. Parameters: SketchEntity3D EntityOne, object EntityTwo, object ProximityPoint. Method that creates a new tangent constraint. This method will fail if the constraint overconstrains the sketch or if the two input entities do not share at least one common sketch point. In creating the constraint, the method attempts to match the existing orientation between the two curves. If the dot product of the direction vectors for the curves at the tangent point is greater than 0.0 the options for the tangent constraint is set to be outward. That means that if you look at the curves and ignore the parameterization, the curves will be going in opposite directions.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddTangent\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddTangent",
@@ -107,7 +97,7 @@
         "return_type": "TangentConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddTangent([MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint): TangentConstraint3D",
+        "signature": "GeometricConstraints3D.AddTangent(SketchEntity3D EntityOne, object EntityTwo, object ProximityPoint): TangentConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddTangent",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddTangent",
@@ -116,13 +106,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddCollinear",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddCollinear on GeometricConstraints3D. Returns CollinearConstraint3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo, bool Reserved1, bool Reserved2. Method that creates a new collinear constraint between the two input objects. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddCollinear(object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2): CollinearConstraint3D\nDescription: Method AddCollinear on GeometricConstraints3D. Returns CollinearConstraint3D. Parameters: object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2. Method that creates a new collinear constraint between the two input objects. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCollinear\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddCollinear",
@@ -130,7 +120,7 @@
         "return_type": "CollinearConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddCollinear([MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo, bool Reserved1, bool Reserved2): CollinearConstraint3D",
+        "signature": "GeometricConstraints3D.AddCollinear(object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2): CollinearConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCollinear",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCollinear",
@@ -139,13 +129,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddGround",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddGround on GeometricConstraints3D. Returns GroundConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity. Method that creates a new ground constraint on the input sketch entity. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddGround(SketchEntity3D Entity): GroundConstraint3D\nDescription: Method AddGround on GeometricConstraints3D. Returns GroundConstraint3D. Parameters: SketchEntity3D Entity. Method that creates a new ground constraint on the input sketch entity. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddGround\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddGround",
@@ -153,7 +143,7 @@
         "return_type": "GroundConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddGround([MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity): GroundConstraint3D",
+        "signature": "GeometricConstraints3D.AddGround(SketchEntity3D Entity): GroundConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddGround",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddGround",
@@ -162,13 +152,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddParallel",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddParallel on GeometricConstraints3D. Returns ParallelConstraint3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo, bool Reserved1, bool Reserved2. Method that creates a new parallel constraint between the two input entities. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddParallel(object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2): ParallelConstraint3D\nDescription: Method AddParallel on GeometricConstraints3D. Returns ParallelConstraint3D. Parameters: object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2. Method that creates a new parallel constraint between the two input entities. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallel\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddParallel",
@@ -176,7 +166,7 @@
         "return_type": "ParallelConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddParallel([MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo, bool Reserved1, bool Reserved2): ParallelConstraint3D",
+        "signature": "GeometricConstraints3D.AddParallel(object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2): ParallelConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallel",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallel",
@@ -185,13 +175,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddPerpendicular",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddPerpendicular on GeometricConstraints3D. Returns PerpendicularConstraint3D. Parameters: [MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo, bool Reserved1, bool Reserved2. Method that creates a new perpendicular constraint between the two input entities. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddPerpendicular(object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2): PerpendicularConstraint3D\nDescription: Method AddPerpendicular on GeometricConstraints3D. Returns PerpendicularConstraint3D. Parameters: object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2. Method that creates a new perpendicular constraint between the two input entities. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddPerpendicular\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddPerpendicular",
@@ -199,7 +189,7 @@
         "return_type": "PerpendicularConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddPerpendicular([MarshalAs(UnmanagedType.IDispatch), object EntityOne, [MarshalAs(UnmanagedType.IDispatch), object EntityTwo, bool Reserved1, bool Reserved2): PerpendicularConstraint3D",
+        "signature": "GeometricConstraints3D.AddPerpendicular(object EntityOne, object EntityTwo, bool Reserved1, bool Reserved2): PerpendicularConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddPerpendicular",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddPerpendicular",
@@ -208,13 +198,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "6"
+        "param_count": "4"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddCustom",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddCustom on GeometricConstraints3D. Returns CustomConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity, [MarshalAs(UnmanagedType.BStr), string ClientId. Method that creates a new custom constraint on the input sketch entity.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddCustom(SketchEntity3D Entity, string ClientId): CustomConstraint3D\nDescription: Method AddCustom on GeometricConstraints3D. Returns CustomConstraint3D. Parameters: SketchEntity3D Entity, string ClientId. Method that creates a new custom constraint on the input sketch entity.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCustom\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddCustom",
@@ -222,7 +212,7 @@
         "return_type": "CustomConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddCustom([MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity, [MarshalAs(UnmanagedType.BStr), string ClientId): CustomConstraint3D",
+        "signature": "GeometricConstraints3D.AddCustom(SketchEntity3D Entity, string ClientId): CustomConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCustom",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCustom",
@@ -231,13 +221,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddSmooth",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddSmooth on GeometricConstraints3D. Returns SmoothConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityTwo, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint. Method that creates a new smooth (G2-continuous) constraint. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddSmooth(SketchEntity3D EntityOne, SketchEntity3D EntityTwo, object ProximityPoint): SmoothConstraint3D\nDescription: Method AddSmooth on GeometricConstraints3D. Returns SmoothConstraint3D. Parameters: SketchEntity3D EntityOne, SketchEntity3D EntityTwo, object ProximityPoint. Method that creates a new smooth (G2-continuous) constraint. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddSmooth\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddSmooth",
@@ -245,7 +235,7 @@
         "return_type": "SmoothConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddSmooth([MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityTwo, [MarshalAs(UnmanagedType.Struct), In, object ProximityPoint): SmoothConstraint3D",
+        "signature": "GeometricConstraints3D.AddSmooth(SketchEntity3D EntityOne, SketchEntity3D EntityTwo, object ProximityPoint): SmoothConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddSmooth",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddSmooth",
@@ -254,13 +244,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "7"
+        "param_count": "3"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddCoincident",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddCoincident on GeometricConstraints3D. Returns CoincidentConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityTwo. Method that creates a new coincident constraint between two entities. One of the input entities must be a sketch point. The other entity can be any other type of sketch entity (but not a sketch point). Placing a coincident constraint between two points will fail. Use the ConnectTo method on the SketchPoint3D object to merge two points. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddCoincident(SketchEntity3D EntityOne, SketchEntity3D EntityTwo): CoincidentConstraint3D\nDescription: Method AddCoincident on GeometricConstraints3D. Returns CoincidentConstraint3D. Parameters: SketchEntity3D EntityOne, SketchEntity3D EntityTwo. Method that creates a new coincident constraint between two entities. One of the input entities must be a sketch point. The other entity can be any other type of sketch entity (but not a sketch point). Placing a coincident constraint between two points will fail. Use the ConnectTo method on the SketchPoint3D object to merge two points. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCoincident\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddCoincident",
@@ -268,7 +258,7 @@
         "return_type": "CoincidentConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddCoincident([MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityTwo): CoincidentConstraint3D",
+        "signature": "GeometricConstraints3D.AddCoincident(SketchEntity3D EntityOne, SketchEntity3D EntityTwo): CoincidentConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCoincident",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddCoincident",
@@ -277,13 +267,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddMidpoint",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddMidpoint on GeometricConstraints3D. Returns MidpointConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchPoint3D Point, [MarshalAs(UnmanagedType.Interface), SketchLine3D Line. Method that creates a new midpoint constraint between the input point and the midpoint of the line. This causes the input sketch point to be positioned at the midpoint of the \\input line. This method will fail if the constraint overconstrains the sketch.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddMidpoint(SketchPoint3D Point, SketchLine3D Line): MidpointConstraint3D\nDescription: Method AddMidpoint on GeometricConstraints3D. Returns MidpointConstraint3D. Parameters: SketchPoint3D Point, SketchLine3D Line. Method that creates a new midpoint constraint between the input point and the midpoint of the line. This causes the input sketch point to be positioned at the midpoint of the \\input line. This method will fail if the constraint overconstrains the sketch.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddMidpoint\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddMidpoint",
@@ -291,7 +281,7 @@
         "return_type": "MidpointConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddMidpoint([MarshalAs(UnmanagedType.Interface), SketchPoint3D Point, [MarshalAs(UnmanagedType.Interface), SketchLine3D Line): MidpointConstraint3D",
+        "signature": "GeometricConstraints3D.AddMidpoint(SketchPoint3D Point, SketchLine3D Line): MidpointConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddMidpoint",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddMidpoint",
@@ -300,13 +290,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddParallelToXAxis",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddParallelToXAxis on GeometricConstraints3D. Returns ParallelToXAxisConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchLine3D Line. Creates a new parallel constraint between the input entity and X-axis.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddParallelToXAxis(SketchLine3D Line): ParallelToXAxisConstraint3D\nDescription: Method AddParallelToXAxis on GeometricConstraints3D. Returns ParallelToXAxisConstraint3D. Parameters: SketchLine3D Line. Creates a new parallel constraint between the input entity and X-axis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXAxis\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddParallelToXAxis",
@@ -314,7 +304,7 @@
         "return_type": "ParallelToXAxisConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddParallelToXAxis([MarshalAs(UnmanagedType.Interface), SketchLine3D Line): ParallelToXAxisConstraint3D",
+        "signature": "GeometricConstraints3D.AddParallelToXAxis(SketchLine3D Line): ParallelToXAxisConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXAxis",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXAxis",
@@ -323,13 +313,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddParallelToYAxis",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddParallelToYAxis on GeometricConstraints3D. Returns ParallelToYAxisConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchLine3D Line. Creates a new parallel constraint between the input entity and Y-axis.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddParallelToYAxis(SketchLine3D Line): ParallelToYAxisConstraint3D\nDescription: Method AddParallelToYAxis on GeometricConstraints3D. Returns ParallelToYAxisConstraint3D. Parameters: SketchLine3D Line. Creates a new parallel constraint between the input entity and Y-axis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToYAxis\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddParallelToYAxis",
@@ -337,7 +327,7 @@
         "return_type": "ParallelToYAxisConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddParallelToYAxis([MarshalAs(UnmanagedType.Interface), SketchLine3D Line): ParallelToYAxisConstraint3D",
+        "signature": "GeometricConstraints3D.AddParallelToYAxis(SketchLine3D Line): ParallelToYAxisConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToYAxis",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToYAxis",
@@ -346,13 +336,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddParallelToZAxis",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddParallelToZAxis on GeometricConstraints3D. Returns ParallelToZAxisConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchLine3D Line. Creates a new parallel constraint between the input entity and Z-axis.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddParallelToZAxis(SketchLine3D Line): ParallelToZAxisConstraint3D\nDescription: Method AddParallelToZAxis on GeometricConstraints3D. Returns ParallelToZAxisConstraint3D. Parameters: SketchLine3D Line. Creates a new parallel constraint between the input entity and Z-axis.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToZAxis\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddParallelToZAxis",
@@ -360,7 +350,7 @@
         "return_type": "ParallelToZAxisConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddParallelToZAxis([MarshalAs(UnmanagedType.Interface), SketchLine3D Line): ParallelToZAxisConstraint3D",
+        "signature": "GeometricConstraints3D.AddParallelToZAxis(SketchLine3D Line): ParallelToZAxisConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToZAxis",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToZAxis",
@@ -369,13 +359,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddParallelToXYPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddParallelToXYPlane on GeometricConstraints3D. Returns ParallelToXYPlaneConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity. Creates a new parallel constraint between the input entity and XY-plane.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddParallelToXYPlane(SketchEntity3D Entity): ParallelToXYPlaneConstraint3D\nDescription: Method AddParallelToXYPlane on GeometricConstraints3D. Returns ParallelToXYPlaneConstraint3D. Parameters: SketchEntity3D Entity. Creates a new parallel constraint between the input entity and XY-plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXYPlane\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddParallelToXYPlane",
@@ -383,7 +373,7 @@
         "return_type": "ParallelToXYPlaneConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddParallelToXYPlane([MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity): ParallelToXYPlaneConstraint3D",
+        "signature": "GeometricConstraints3D.AddParallelToXYPlane(SketchEntity3D Entity): ParallelToXYPlaneConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXYPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXYPlane",
@@ -392,13 +382,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddParallelToYZPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddParallelToYZPlane on GeometricConstraints3D. Returns ParallelToYZPlaneConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity. Creates a new parallel constraint between the input entity and YZ-plane.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddParallelToYZPlane(SketchEntity3D Entity): ParallelToYZPlaneConstraint3D\nDescription: Method AddParallelToYZPlane on GeometricConstraints3D. Returns ParallelToYZPlaneConstraint3D. Parameters: SketchEntity3D Entity. Creates a new parallel constraint between the input entity and YZ-plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToYZPlane\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddParallelToYZPlane",
@@ -406,7 +396,7 @@
         "return_type": "ParallelToYZPlaneConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddParallelToYZPlane([MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity): ParallelToYZPlaneConstraint3D",
+        "signature": "GeometricConstraints3D.AddParallelToYZPlane(SketchEntity3D Entity): ParallelToYZPlaneConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToYZPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToYZPlane",
@@ -415,13 +405,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddParallelToXZPlane",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddParallelToXZPlane on GeometricConstraints3D. Returns ParallelToXZPlaneConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity. Creates a new parallel constraint between the input entity and XZ-plane.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddParallelToXZPlane(SketchEntity3D Entity): ParallelToXZPlaneConstraint3D\nDescription: Method AddParallelToXZPlane on GeometricConstraints3D. Returns ParallelToXZPlaneConstraint3D. Parameters: SketchEntity3D Entity. Creates a new parallel constraint between the input entity and XZ-plane.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXZPlane\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddParallelToXZPlane",
@@ -429,7 +419,7 @@
         "return_type": "ParallelToXZPlaneConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddParallelToXZPlane([MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity): ParallelToXZPlaneConstraint3D",
+        "signature": "GeometricConstraints3D.AddParallelToXZPlane(SketchEntity3D Entity): ParallelToXZPlaneConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXZPlane",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddParallelToXZPlane",
@@ -438,13 +428,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "2"
+        "param_count": "1"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddEqual",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddEqual on GeometricConstraints3D. Returns EqualConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityTwo. Creates a new equal constraint between the input entities.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddEqual(SketchEntity3D EntityOne, SketchEntity3D EntityTwo): EqualConstraint3D\nDescription: Method AddEqual on GeometricConstraints3D. Returns EqualConstraint3D. Parameters: SketchEntity3D EntityOne, SketchEntity3D EntityTwo. Creates a new equal constraint between the input entities.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddEqual\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddEqual",
@@ -452,7 +442,7 @@
         "return_type": "EqualConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddEqual([MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityOne, [MarshalAs(UnmanagedType.Interface), SketchEntity3D EntityTwo): EqualConstraint3D",
+        "signature": "GeometricConstraints3D.AddEqual(SketchEntity3D EntityOne, SketchEntity3D EntityTwo): EqualConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddEqual",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddEqual",
@@ -461,13 +451,13 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     },
     {
       "chunk_id": "GeometricConstraints3D::AddOnFace",
       "chunk_type": "member",
-      "text_for_embedding": "Method AddOnFace on GeometricConstraints3D. Returns OnFaceConstraint3D. Parameters: [MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity, [MarshalAs(UnmanagedType.IDispatch), object Face. Creates a new on face constraint between the input entity and face.",
+      "text_for_embedding": "METHOD: GeometricConstraints3D.AddOnFace(SketchEntity3D Entity, object Face): OnFaceConstraint3D\nDescription: Method AddOnFace on GeometricConstraints3D. Returns OnFaceConstraint3D. Parameters: SketchEntity3D Entity, object Face. Creates a new on face constraint between the input entity and face.\nAccess Path: Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddOnFace\nDocument Types: part",
       "metadata": {
         "type_name": "GeometricConstraints3D",
         "member_name": "AddOnFace",
@@ -475,7 +465,7 @@
         "return_type": "OnFaceConstraint3D",
         "chunk_type": "member",
         "type": "method",
-        "signature": "GeometricConstraints3D.AddOnFace([MarshalAs(UnmanagedType.Interface), SketchEntity3D Entity, [MarshalAs(UnmanagedType.IDispatch), object Face): OnFaceConstraint3D",
+        "signature": "GeometricConstraints3D.AddOnFace(SketchEntity3D Entity, object Face): OnFaceConstraint3D",
         "access_chain": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddOnFace",
         "access_chain_drawing": "",
         "access_chain_part": "Application > ActiveDocument->_Document > (cast)->PartDocument > ComponentDefinition->PartComponentDefinition > Sketches3D->Sketches3D > [index]->Sketch3D > GeometricConstraints3D->GeometricConstraints3D.AddOnFace",
@@ -484,7 +474,7 @@
         "is_universal": "False",
         "has_broken_chain": "False",
         "has_parameters": "True",
-        "param_count": "4"
+        "param_count": "2"
       }
     }
   ]
